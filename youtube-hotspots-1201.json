@@ -1,0 +1,278 @@
+{
+ "updated": "2026-12-01",
+ "market": "overseas",
+ "timezone": "Asia/Shanghai",
+ "collected_at": "2026-12-01 07:00–09:30（北京时间）",
+ "window": "YouTube 采集 bot 629 条 + 主管补搜 12 组（本周筛选）+ 抽帧核实",
+ "source": "overseas-daily-1201",
+ "themes": [
+  {
+   "id": "t1",
+   "badge": "上升速",
+   "title": "MAGI-2“便宜 6 倍”比价战铺开：官号 + 返佣达人一起喊，开始出现“免费无限”",
+   "judgment": "Higgsfield 官号自己的 MAGI-2 测评已经 18.1 万，Rourke 那条从 11-27 的 9.7 万涨到 18.9 万；这几天又多了 JOEY、Dani Builds、Tao Prompts 等一批“MAGI-2 vs Seedance 2.5 便宜 6 倍”，简介全挂 Higgsfield 黑五链接（最高 75% 折扣）。Creator House 标题直接写“Seedance 2.5 免费无限”。X 上 @EHuanglu 也在发 Vivix“45 秒 1440p 只花 0.68 美元”（未独立验证）。对 Topview：对手抢的是“便宜”和“无限”两个词，T1 用“Seedance 2.5 一样的效果，3.8折的价格”，再配“30 天无限”。",
+   "evidence": [
+    {
+     "id": "-Jm16O41Q1Q",
+     "title": "I Found a Cheaper Way to Make AI Films (NEW Claude Skill for free in description)",
+     "channel": "JOEY",
+     "url": "https://www.youtube.com/watch?v=-Jm16O41Q1Q",
+     "views": 56297,
+     "views_label": "5.6万",
+     "duration": "14:07",
+     "uploaded": "11-27",
+     "stats": "5.6万播放 · 14:07 · 11-27 · JOEY",
+     "thumb": "https://i.ytimg.com/vi/-Jm16O41Q1Q/hqdefault.jpg",
+     "why": "评论 208；挂 Higgsfield 黑五返佣链接",
+     "sponsored": true
+    },
+    {
+     "id": "8qUUlV53KyQ",
+     "title": "MAGI-2 vs Seedance 2.5: Is AI Video Actually Cheap Now? (13 tests)",
+     "channel": "Dani Builds",
+     "url": "https://www.youtube.com/watch?v=8qUUlV53KyQ",
+     "views": 47808,
+     "views_label": "4.8万",
+     "duration": "12:28",
+     "uploaded": "11-26",
+     "stats": "4.8万播放 · 12:28 · 11-26 · Dani Builds",
+     "thumb": "https://i.ytimg.com/vi/8qUUlV53KyQ/hqdefault.jpg",
+     "why": "2,490 订阅；挂 Higgsfield 黑五 7 折返佣链接",
+     "sponsored": true
+    },
+    {
+     "id": "AXozzr_HZSU",
+     "title": "Goodbye Dola AI | Generate Seedance 2.5 FREE & UNLIMITED AI Videos | No VPN required",
+     "channel": "Creator House",
+     "url": "https://www.youtube.com/watch?v=AXozzr_HZSU",
+     "views": 27062,
+     "views_label": "2.7万",
+     "duration": "11:26",
+     "uploaded": "11-29",
+     "stats": "2.7万播放 · 11:26 · 11-29 · Creator House",
+     "thumb": "https://i.ytimg.com/vi/AXozzr_HZSU/hqdefault.jpg",
+     "why": "标题打“Seedance 2.5 免费无限”；是否合作未核实",
+     "sponsored": false
+    },
+    {
+     "id": "_jEFcFftcy8",
+     "title": "MAGI-2 vs Seedance 2.5: Same Quality for 6x Less? (Full Guide)",
+     "channel": "Tao Prompts",
+     "url": "https://www.youtube.com/watch?v=_jEFcFftcy8",
+     "views": 23326,
+     "views_label": "2.3万",
+     "duration": "18:20",
+     "uploaded": "11-28",
+     "stats": "2.3万播放 · 18:20 · 11-28 · Tao Prompts",
+     "thumb": "https://i.ytimg.com/vi/_jEFcFftcy8/hqdefault.jpg",
+     "why": "挂 Higgsfield 75% 折扣链接 + 卖提示词指南",
+     "sponsored": true
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "badge": "持续",
+   "title": "CapCut / Dreamina 黑五达人教程矩阵：“一张产品图 → 黑五广告”，官方广告喊“最长 30 天无限 Seedance 2.5”",
+   "judgment": "Eigi and AI（100 万订阅）10.7 万、BMF MEDIA 5.1 万、Matthias Dangl 4.5 万、AI WORLDWIDE 3.1 万，结构几乎一样：一张产品图 → 多角度产品图 → Seedance 2.5 出视频 → 拼成黑五广告，简介统一挂 capcut.com/tv2 或 capcutpc_kol 跟踪链接（首月 9 折起）。Dreamina 的 Google 官方广告同期打“最长 30 天无限 Seedance 2.5”“0 积分”。对 Topview：“30 天无限”已经不是独家说法，要和 T1 3.8 折、Wan 3.0“30 秒 720p 只要 $1.20，365 天无限”一起讲。",
+   "evidence": [
+    {
+     "id": "NnO9Ahg-NEo",
+     "title": "Black Friday Marketing with CapCut PC – AI Video Editor & CapCut Agent Tutorial",
+     "channel": "Eigi and AI",
+     "url": "https://www.youtube.com/watch?v=NnO9Ahg-NEo",
+     "views": 106982,
+     "views_label": "10.7万",
+     "duration": "9:01",
+     "uploaded": "11-29",
+     "stats": "10.7万播放 · 9:01 · 11-29 · Eigi and AI",
+     "thumb": "https://i.ytimg.com/vi/NnO9Ahg-NEo/hqdefault.jpg",
+     "why": "评论 121；capcut.com/tv2 跟踪链接",
+     "sponsored": true
+    },
+    {
+     "id": "KGvSxYns_3E",
+     "title": "Black Friday Marketing With AI — Dreamina + CapCut PC AI Video Editor!",
+     "channel": "BMF MEDIA",
+     "url": "https://www.youtube.com/watch?v=KGvSxYns_3E",
+     "views": 51114,
+     "views_label": "5.1万",
+     "duration": "7:27",
+     "uploaded": "11-25",
+     "stats": "5.1万播放 · 7:27 · 11-25 · BMF MEDIA",
+     "thumb": "https://i.ytimg.com/vi/KGvSxYns_3E/hqdefault.jpg",
+     "why": "评论 342；utm_campaign=ccblackfriday",
+     "sponsored": true
+    },
+    {
+     "id": "XDQbo6PgyVA",
+     "title": "AI Ad Maker & AI Video Editor: 2 Black Friday Ads From One Photo (CapCut PC)",
+     "channel": "Matthias Dangl",
+     "url": "https://www.youtube.com/watch?v=XDQbo6PgyVA",
+     "views": 44790,
+     "views_label": "4.5万",
+     "duration": "8:11",
+     "uploaded": "11-26",
+     "stats": "4.5万播放 · 8:11 · 11-26 · Matthias Dangl",
+     "thumb": "https://i.ytimg.com/vi/XDQbo6PgyVA/hqdefault.jpg",
+     "why": "评论 1；capcut.com/tv2 跟踪链接",
+     "sponsored": true
+    },
+    {
+     "id": "dWTY6gLjPKw",
+     "title": "Black Friday Advertising with AI Video Editor | Heatless Curling Set Campaign in CapCut PC",
+     "channel": "AI WORLDWIDE",
+     "url": "https://www.youtube.com/watch?v=dWTY6gLjPKw",
+     "views": 30873,
+     "views_label": "3.1万",
+     "duration": "7:01",
+     "uploaded": "11-27",
+     "stats": "3.1万播放 · 7:01 · 11-27 · AI WORLDWIDE",
+     "thumb": "https://i.ytimg.com/vi/dWTY6gLjPKw/hqdefault.jpg",
+     "why": "download_channel=capcutpc_kol",
+     "sponsored": true
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "badge": "上升速",
+   "title": "圣诞接棒：90 年代圣诞喜剧 + 宝宝圣诞梗",
+   "judgment": "感恩节、黑五过完，圣诞 AI 短片开始放量：Nescafilm 逃婚新娘 12.8 万（主榜 #5）、Anna Movies 圣诞烤饼干 7.9 万，同号《爸爸的圣诞惊喜》涨到 45.1 万（见仍在爆）。AI Minis 圣诞夜误会求婚 14.9 万、Copycat Cuties 宝宝给“婆婆”包礼物 37.8 万，但评论都只有个位数，疑似投流。CapCut 的 #4KforSeedance25 创作者活动也出了圣诞短片（NIMBI《最后一次投递》）。对 Topview：节点日历 12-04 进入圣诞借势期，90 年代圣诞喜剧、30 秒一个反转是现成模板。",
+   "evidence": [
+    {
+     "id": "3lOlm5XyBqE",
+     "title": "Runaway Bride on Christmas Day 🎄 #90s #Drama",
+     "channel": "Nescafilm نسكافيلم",
+     "url": "https://www.youtube.com/shorts/3lOlm5XyBqE",
+     "views": 127833,
+     "views_label": "12.8万",
+     "duration": "0:30",
+     "uploaded": "11-29",
+     "stats": "12.8万播放 · 0:30 · 11-29 · Nescafilm نسكافيلم",
+     "thumb": "https://i.ytimg.com/vi/3lOlm5XyBqE/hqdefault.jpg",
+     "why": "主榜 #5；评论 24",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    },
+    {
+     "id": "0RTrpxyi67k",
+     "title": "He Just Wanted to Bake Cookies… 😂 | AI Short Film",
+     "channel": "Anna Movies AI",
+     "url": "https://www.youtube.com/shorts/0RTrpxyi67k",
+     "views": 79079,
+     "views_label": "7.9万",
+     "duration": "0:30",
+     "uploaded": "11-27",
+     "stats": "7.9万播放 · 0:30 · 11-27 · Anna Movies AI",
+     "thumb": "https://i.ytimg.com/vi/0RTrpxyi67k/hqdefault.jpg",
+     "why": "评论 15；同号圣诞系列",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    },
+    {
+     "id": "86zegguyRlI",
+     "title": "She Wasn't Supposed to See This… 😭❄️",
+     "channel": "AI Minis Aaliyah",
+     "url": "https://www.youtube.com/shorts/86zegguyRlI",
+     "views": 148759,
+     "views_label": "14.9万",
+     "duration": "0:29",
+     "uploaded": "11-27",
+     "stats": "14.9万播放 · 0:29 · 11-27 · AI Minis Aaliyah · ⚠️疑似投流（评论/播放 0.0054%）",
+     "thumb": "https://i.ytimg.com/vi/86zegguyRlI/hqdefault.jpg",
+     "why": "1,680 订阅；评论 8",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    },
+    {
+     "id": "um7_ReHMZRI",
+     "title": "2 Year Old Got The Big Bow For Her Mother-In-Law. She Doesn't Have One. 🎁😂",
+     "channel": "Copycat Cuties",
+     "url": "https://www.youtube.com/shorts/um7_ReHMZRI",
+     "views": 377809,
+     "views_label": "37.8万",
+     "duration": "0:15",
+     "uploaded": "11-28",
+     "stats": "37.8万播放 · 0:15 · 11-28 · Copycat Cuties · ⚠️疑似投流（评论/播放 0.0016%）",
+     "thumb": "https://i.ytimg.com/vi/um7_ReHMZRI/hqdefault.jpg",
+     "why": "评论 6",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "badge": "持续",
+   "title": "⚠ 品牌互怼假帖子梗扩散：假官号 X 帖 + AI 测试画面 + 反应梗图（只学结构）",
+   "judgment": "11-22 起 That Fish 的“百事 vs 可口可乐”假帖子梗，现在扩散到更多号：That Fish 新一条“百事压路机测试被 Dr Pepper 拆穿”32.5 万、VadogZ“苹果忘了去 AI 水印”11.1 万、less 8.0 万、Catmeme“iPhone 擦除过头了”8.2 万，都只有 5–6 秒。笑点从“测试结果”变成“被抓到 AI 水印”。用了真实品牌，Topview 不能直接用，只学“假帖子 + 打脸回复”的结构。",
+   "evidence": [
+    {
+     "id": "mY4dz-lMzkI",
+     "title": "Dr Pepper Exposed The Hole Under Pepsi's Steamroller Test 💀🥤",
+     "channel": "That Fish",
+     "url": "https://www.youtube.com/watch?v=mY4dz-lMzkI",
+     "views": 324749,
+     "views_label": "32.5万",
+     "duration": "0:06",
+     "uploaded": "11-30",
+     "stats": "32.5万播放 · 0:06 · 11-30 · That Fish · ⚠️疑似投流（评论/播放 0.0071%）",
+     "thumb": "https://i.ytimg.com/vi/mY4dz-lMzkI/hqdefault.jpg",
+     "why": "评论 23；⚠ 真实品牌",
+     "sponsored": false
+    },
+    {
+     "id": "or972eIYrzk",
+     "title": "Apple forgot to remove the AI watermark 😂",
+     "channel": "VadogZ",
+     "url": "https://www.youtube.com/watch?v=or972eIYrzk",
+     "views": 110736,
+     "views_label": "11.1万",
+     "duration": "0:05",
+     "uploaded": "11-29",
+     "stats": "11.1万播放 · 0:05 · 11-29 · VadogZ · ⚠️疑似投流（评论/播放 0.0099%）",
+     "thumb": "https://i.ytimg.com/vi/or972eIYrzk/hqdefault.jpg",
+     "why": "评论 11；⚠ 真实品牌",
+     "sponsored": false
+    },
+    {
+     "id": "C7_l8xYRoro",
+     "title": "Pepsi Caught Coca-Cola Cheating With AI 💀😭",
+     "channel": "less",
+     "url": "https://www.youtube.com/watch?v=C7_l8xYRoro",
+     "views": 79565,
+     "views_label": "8.0万",
+     "duration": "0:05",
+     "uploaded": "11-29",
+     "stats": "8.0万播放 · 0:05 · 11-29 · less",
+     "thumb": "https://i.ytimg.com/vi/C7_l8xYRoro/hqdefault.jpg",
+     "why": "评论 10；⚠ 真实品牌",
+     "sponsored": false
+    },
+    {
+     "id": "gxexQHOisgI",
+     "title": "iPhone Erased A Little Too Much",
+     "channel": "Catmeme",
+     "url": "https://www.youtube.com/watch?v=gxexQHOisgI",
+     "views": 81705,
+     "views_label": "8.2万",
+     "duration": "0:06",
+     "uploaded": "11-27",
+     "stats": "8.2万播放 · 0:06 · 11-27 · Catmeme",
+     "thumb": "https://i.ytimg.com/vi/gxexQHOisgI/hqdefault.jpg",
+     "why": "评论 7；⚠ 真实品牌",
+     "sponsored": false
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "theme_cards": 4,
+  "evidence_videos": 16
+ }
+}
