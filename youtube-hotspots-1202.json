@@ -1,0 +1,342 @@
+{
+ "updated": "2026-12-02",
+ "market": "overseas",
+ "timezone": "Asia/Shanghai",
+ "collected_at": "2026-12-02 07:00–08:40（北京时间）",
+ "window": "YouTube 采集 bot 549 条 + 主管补搜 10 组（本周筛选）+ 元数据复核",
+ "source": "overseas-daily-1202",
+ "themes": [
+  {
+   "id": "t1",
+   "badge": "新出路",
+   "title": "“聊天就能做动效”：Claude / Magnific 动效教程扎堆",
+   "judgment": "这周 Ben AI、Kingy AI、Higgsfield 官号、Jack Roberts 都在讲同一件事：打字描述，AI 直接出动效视频（Claude Design / Claude Motion、Magnific Move）。4 条 9.0 万–12.4 万，简介全挂返佣链接或课程，Higgsfield 官号还把 Claude 动效接进自己的 MCP。为什么重要：动效以前要 AE，现在变成“一句话”，教程类流量正在转向这里。对 Topview：首页已有 Motion Video 模板，可以拍“一句话出产品动效”的对比。",
+   "evidence": [
+    {
+     "id": "6JkQlMufzGE",
+     "title": "Claude Design 2.0 is Unbelievably Good (Master it in 17 min)",
+     "channel": "Ben AI",
+     "url": "https://www.youtube.com/watch?v=6JkQlMufzGE",
+     "views": 124428,
+     "views_label": "12.4万",
+     "duration": "17:48",
+     "uploaded": "11-27",
+     "stats": "12.4万播放 · 17:48 · 11-27 · Ben AI",
+     "thumb": "https://i.ytimg.com/vi/6JkQlMufzGE/hqdefault.jpg",
+     "why": "简介挂工具返佣 + 课程",
+     "sponsored": true
+    },
+    {
+     "id": "Hk4Pq4z6ZAQ",
+     "title": "I Made Pro Motion Graphics by just chatting…(Magnific Move)",
+     "channel": "Kingy AI",
+     "url": "https://www.youtube.com/watch?v=Hk4Pq4z6ZAQ",
+     "views": 108758,
+     "views_label": "10.9万",
+     "duration": "6:23",
+     "uploaded": "11-30",
+     "stats": "10.9万播放 · 6:23 · 11-30 · Kingy AI",
+     "thumb": "https://i.ytimg.com/vi/Hk4Pq4z6ZAQ/hqdefault.jpg",
+     "why": "231 万订阅；Magnific 返佣链接",
+     "sponsored": true
+    },
+    {
+     "id": "aI3GJhX8rQs",
+     "title": "The ONLY Motion Graphics Guide You Need in 2027 (Take My Prompts)",
+     "channel": "Higgsfield AI",
+     "url": "https://www.youtube.com/watch?v=aI3GJhX8rQs",
+     "views": 98646,
+     "views_label": "9.9万",
+     "duration": "12:25",
+     "uploaded": "11-30",
+     "stats": "9.9万播放 · 12:25 · 11-30 · Higgsfield AI",
+     "thumb": "https://i.ytimg.com/vi/aI3GJhX8rQs/hqdefault.jpg",
+     "why": "工具官号；挂 Higgsfield MCP 链接",
+     "sponsored": true
+    },
+    {
+     "id": "tYBXBUG0g0g",
+     "title": "Claude Video Editing is So Good... It Feels Illegal",
+     "channel": "Jack Roberts",
+     "url": "https://www.youtube.com/watch?v=tYBXBUG0g0g",
+     "views": 90057,
+     "views_label": "9.0万",
+     "duration": "12:48",
+     "uploaded": "11-25",
+     "stats": "9.0万播放 · 12:48 · 11-25 · Jack Roberts",
+     "thumb": "https://i.ytimg.com/vi/tYBXBUG0g0g/hqdefault.jpg",
+     "why": "简介挂 7 折返佣 + 课程",
+     "sponsored": true
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "badge": "上升速",
+   "title": "AI 数字人“Emma”崩溃梗：让它把 A 念 100 遍",
+   "judgment": "Nuance Labs 的 Emma / Nora 数字人这周成了测试梗：X 上“让 Emma 把字母 A 重复 100 遍，它崩溃尖叫”2,406 万视频播放（采集时，回复只有 2 条，疑似投流）；YouTube 上一批真人录屏“我把 Emma 逼急了”“它说完‘耶稣是主’就卡了”，单条 13 万–24 万，评论很多。热度来自“它到底是不是人”的好奇。这是数字人对话产品，不是文生视频，Topview 只学“测试 AI”的题材，不做恐怖向。",
+   "evidence": [
+    {
+     "id": "S9f14hBHRKc",
+     "title": "You will Not Believe what Happened while speaking to Emma Ai",
+     "channel": "NewNew Shops",
+     "url": "https://www.youtube.com/watch?v=S9f14hBHRKc",
+     "views": 237129,
+     "views_label": "23.7万",
+     "duration": "28:24",
+     "uploaded": "11-25",
+     "stats": "23.7万播放 · 28:24 · 11-25 · NewNew Shops",
+     "thumb": "https://i.ytimg.com/vi/S9f14hBHRKc/hqdefault.jpg",
+     "why": "2,520 订阅；评论 1,200",
+     "sponsored": false
+    },
+    {
+     "id": "uAD41FBMdvw",
+     "title": "Nora AI Glitches After Saying \"Jesus Is Lord\"",
+     "channel": "Sling and Stone",
+     "url": "https://www.youtube.com/watch?v=uAD41FBMdvw",
+     "views": 202989,
+     "views_label": "20.3万",
+     "duration": "20:03",
+     "uploaded": "11-29",
+     "stats": "20.3万播放 · 20:03 · 11-29 · Sling and Stone",
+     "thumb": "https://i.ytimg.com/vi/uAD41FBMdvw/hqdefault.jpg",
+     "why": "评论 1,200；宗教向解读",
+     "sponsored": false
+    },
+    {
+     "id": "i_49aZ2oSk8",
+     "title": "I Pressed Emma AI Too Hard… Then She Started SEEING THINGS!",
+     "channel": "Social Fire eCHURCH",
+     "url": "https://www.youtube.com/watch?v=i_49aZ2oSk8",
+     "views": 197836,
+     "views_label": "19.8万",
+     "duration": "14:49",
+     "uploaded": "11-26",
+     "stats": "19.8万播放 · 14:49 · 11-26 · Social Fire eCHURCH",
+     "thumb": "https://i.ytimg.com/vi/i_49aZ2oSk8/hqdefault.jpg",
+     "why": "评论 936",
+     "sponsored": false
+    },
+    {
+     "id": "QQW4zTjeO84",
+     "title": "I Told Emma AI It Was Being Deleted… Its Reaction Was Unsettling",
+     "channel": "The Real Adriana Cooper",
+     "url": "https://www.youtube.com/watch?v=QQW4zTjeO84",
+     "views": 134356,
+     "views_label": "13.4万",
+     "duration": "14:40",
+     "uploaded": "11-25",
+     "stats": "13.4万播放 · 14:40 · 11-25 · The Real Adriana Cooper",
+     "thumb": "https://i.ytimg.com/vi/QQW4zTjeO84/hqdefault.jpg",
+     "why": "3,890 订阅；评论 1,500",
+     "sponsored": false
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "badge": "持续",
+   "title": "90 年代圣诞爱情喜剧量产：情节开始互抄",
+   "judgment": "圣诞前 3 周，“90 年代爱情喜剧”短片继续放量：Nostalgic《我可以两个都要吗？》67.6 万（评论 158），Emily Bennett、Karina Vance、HaileyChoFilms 都在 29 万–58 万。Nostalgic 这条“礼物是小狗，她却看上送货小哥”和 11-27 Anna Movies 那条几乎同一情节，Emily Bennett 和 Karina Vance 评论都很少，疑似投流。对 Topview：节点日历 12-04 进入圣诞借势期，模板现成，但要换情节，别再做“送货小哥”。",
+   "evidence": [
+    {
+     "id": "VG8sYXZyB8k",
+     "title": "CAN I KEEP BOTH? ❄️🎁 90s Christmas RomCom",
+     "channel": "Nostalgic Series by Anastasia",
+     "url": "https://www.youtube.com/shorts/VG8sYXZyB8k",
+     "views": 675634,
+     "views_label": "67.6万",
+     "duration": "0:19",
+     "uploaded": "12-01",
+     "stats": "67.6万播放 · 0:19 · 12-01 · Nostalgic Series by Anastasia",
+     "thumb": "https://i.ytimg.com/vi/VG8sYXZyB8k/hqdefault.jpg",
+     "why": "评论 158；主榜降权（套路重复）",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    },
+    {
+     "id": "8pHDkGjLFvM",
+     "title": "A little kindness could have saved him a lot of money. 💸",
+     "channel": "Emily Bennett | AI Creator",
+     "url": "https://www.youtube.com/shorts/8pHDkGjLFvM",
+     "views": 576194,
+     "views_label": "57.6万",
+     "duration": "0:28",
+     "uploaded": "11-29",
+     "stats": "57.6万播放 · 0:28 · 11-29 · Emily Bennett | AI Creator · ⚠️疑似投流（评论/播放 0.0017%）",
+     "thumb": "https://i.ytimg.com/vi/8pHDkGjLFvM/hqdefault.jpg",
+     "why": "3,540 订阅；简介卖课程",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    },
+    {
+     "id": "tymr4ZkrSdY",
+     "title": "He Will Remember This Day Forever 🎄",
+     "channel": "Karina Vance AI Film Maker",
+     "url": "https://www.youtube.com/shorts/tymr4ZkrSdY",
+     "views": 354554,
+     "views_label": "35.5万",
+     "duration": "1:00",
+     "uploaded": "11-25",
+     "stats": "35.5万播放 · 1:00 · 11-25 · Karina Vance AI Film Maker · ⚠️疑似投流（评论/播放 0.0076%）",
+     "thumb": "https://i.ytimg.com/vi/tymr4ZkrSdY/hqdefault.jpg",
+     "why": "481 订阅；评论 27",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    },
+    {
+     "id": "9wnTjFttMb4",
+     "title": "She's Just a Waitress. | The Christmas Tip (1998) 🎄",
+     "channel": "HaileyChoFilms",
+     "url": "https://www.youtube.com/shorts/9wnTjFttMb4",
+     "views": 290243,
+     "views_label": "29.0万",
+     "duration": "0:22",
+     "uploaded": "11-27",
+     "stats": "29.0万播放 · 0:22 · 11-27 · HaileyChoFilms",
+     "thumb": "https://i.ytimg.com/vi/9wnTjFttMb4/hqdefault.jpg",
+     "why": "评论数未取到；原创 AI 短片",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "badge": "持续",
+   "title": "⚠ 品牌互怼假帖子梗：That Fish 一条一天涨到 496 万（只学结构）",
+   "judgment": "That Fish“百事压路机被 Dr Pepper 拆穿”从 12-01 报告时的 32.5 万涨到 496.4 万（评论 170，疑似投流），同号又出了“Dr Pepper 不放过可口可乐”“FBI 要更大的乐高拆解机”，搬运号 packyy 和 SPUP（耐克 vs 新百伦）跟进，全是 5–6 秒：假官号 X 帖子 + AI 测试画面 + 打脸回复。用的都是真实品牌，Topview 不能直接用，只学结构。",
+   "evidence": [
+    {
+     "id": "IxYZ0whtACM",
+     "title": "Dr Pepper Didn't Let Coca-Cola Get Away With It 💀🥤",
+     "channel": "That Fish",
+     "url": "https://www.youtube.com/watch?v=IxYZ0whtACM",
+     "views": 231723,
+     "views_label": "23.2万",
+     "duration": "0:05",
+     "uploaded": "12-02",
+     "stats": "23.2万播放 · 0:05 · 12-02 · That Fish · ⚠️疑似投流（评论/播放 0.0039%）",
+     "thumb": "https://i.ytimg.com/vi/IxYZ0whtACM/hqdefault.jpg",
+     "why": "评论 9；⚠ 真实品牌",
+     "sponsored": false
+    },
+    {
+     "id": "SFRLZWmq368",
+     "title": "The FBI Asked For A Bigger LEGO Reset Machine 💀🧱",
+     "channel": "That Fish",
+     "url": "https://www.youtube.com/watch?v=SFRLZWmq368",
+     "views": 170960,
+     "views_label": "17.1万",
+     "duration": "0:06",
+     "uploaded": "11-29",
+     "stats": "17.1万播放 · 0:06 · 11-29 · That Fish · ⚠️疑似投流（评论/播放 0.0053%）",
+     "thumb": "https://i.ytimg.com/vi/SFRLZWmq368/hqdefault.jpg",
+     "why": "评论 9；⚠ 真实品牌",
+     "sponsored": false
+    },
+    {
+     "id": "3SrjOra6HBI",
+     "title": "Dr Pepper Exposed The Hole Under Pepsi's Steamroller Test 💀🥤",
+     "channel": "packyy",
+     "url": "https://www.youtube.com/watch?v=3SrjOra6HBI",
+     "views": 140766,
+     "views_label": "14.1万",
+     "duration": "0:06",
+     "uploaded": "12-01",
+     "stats": "14.1万播放 · 0:06 · 12-01 · packyy · ⚠️疑似投流（评论/播放 0.0092%）",
+     "thumb": "https://i.ytimg.com/vi/3SrjOra6HBI/hqdefault.jpg",
+     "why": "395 订阅，搬运 That Fish；⚠ 真实品牌",
+     "sponsored": false
+    },
+    {
+     "id": "BUWuWrSQoqU",
+     "title": "What Was Nike Making Shoes Out of in 1972 & 1982? 💀👟",
+     "channel": "SPUP",
+     "url": "https://www.youtube.com/watch?v=BUWuWrSQoqU",
+     "views": 56645,
+     "views_label": "5.7万",
+     "duration": "0:05",
+     "uploaded": "11-30",
+     "stats": "5.7万播放 · 0:05 · 11-30 · SPUP",
+     "thumb": "https://i.ytimg.com/vi/BUWuWrSQoqU/hqdefault.jpg",
+     "why": "评论 3；⚠ 真实品牌",
+     "sponsored": false
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "badge": "持续",
+   "title": "CapCut 黑五教程第二波：“Seedance 2.5 Flash 便宜 35%”",
+   "judgment": "上周是“一张产品图 → 黑五广告”，这周 CapCut 达人换成“Seedance 2.5 Flash 改产品广告细节”“同一组素材出 3 条广告”，Crypto SJ 13.1 万、Shark Numbers 5.7 万、Crypto Horizon 4.6 万、CAPITAL R 3.3 万，简介全挂 capcut.com 跟踪链接。CapCut 的 Google 广告今天同时在打“别家贵一倍 + 最多 30 天无限 Seedance 2.5”。对 Topview：对手在抢“便宜”，T1 用“Seedance 2.5 一样的效果，3.8折的价格”（$0.22/秒 vs 官方 $0.585/秒），再配“30 天无限”。",
+   "evidence": [
+    {
+     "id": "3aPfMS1v-P4",
+     "title": "Seedance 2.5 Flash + AI Edit: Fix One Detail in Your Product Ad | CapCut Web",
+     "channel": "Crypto SJ",
+     "url": "https://www.youtube.com/watch?v=3aPfMS1v-P4",
+     "views": 130948,
+     "views_label": "13.1万",
+     "duration": "7:12",
+     "uploaded": "12-01",
+     "stats": "13.1万播放 · 7:12 · 12-01 · Crypto SJ",
+     "thumb": "https://i.ytimg.com/vi/3aPfMS1v-P4/hqdefault.jpg",
+     "why": "评论 151；utm_campaign=CryptoSJ",
+     "sponsored": true
+    },
+    {
+     "id": "guBwpPHw4t4",
+     "title": "Black Friday Advertising: Create a Premium Ad with CapCut PC's AI Video Editor",
+     "channel": "Shark Numbers",
+     "url": "https://www.youtube.com/watch?v=guBwpPHw4t4",
+     "views": 57398,
+     "views_label": "5.7万",
+     "duration": "11:32",
+     "uploaded": "12-01",
+     "stats": "5.7万播放 · 11:32 · 12-01 · Shark Numbers",
+     "thumb": "https://i.ytimg.com/vi/guBwpPHw4t4/hqdefault.jpg",
+     "why": "203 万订阅；capcut.com/tv2 跟踪链接",
+     "sponsored": true
+    },
+    {
+     "id": "MQVvPB7OWK0",
+     "title": "Black Friday Marketing: 3 Ads from One AI Shoot | Dreamina & CapCut PC",
+     "channel": "Crypto Horizon",
+     "url": "https://www.youtube.com/watch?v=MQVvPB7OWK0",
+     "views": 46037,
+     "views_label": "4.6万",
+     "duration": "9:43",
+     "uploaded": "11-30",
+     "stats": "4.6万播放 · 9:43 · 11-30 · Crypto Horizon",
+     "thumb": "https://i.ytimg.com/vi/MQVvPB7OWK0/hqdefault.jpg",
+     "why": "评论 168；CapCut 合作",
+     "sponsored": true
+    },
+    {
+     "id": "NEo5qNuzTE8",
+     "title": "I Tested Seedance 2.5 Flash: Create AI Videos for 35% Less with CapCut Web",
+     "channel": "CAPITAL R",
+     "url": "https://www.youtube.com/watch?v=NEo5qNuzTE8",
+     "views": 33310,
+     "views_label": "3.3万",
+     "duration": "10:12",
+     "uploaded": "12-01",
+     "stats": "3.3万播放 · 10:12 · 12-01 · CAPITAL R",
+     "thumb": "https://i.ytimg.com/vi/NEo5qNuzTE8/hqdefault.jpg",
+     "why": "utm_campaign=CAPITALR_OS",
+     "sponsored": true
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "theme_cards": 5,
+  "evidence_videos": 20
+ }
+}
