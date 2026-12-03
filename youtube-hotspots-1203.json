@@ -1,0 +1,294 @@
+{
+ "updated": "2026-12-03",
+ "market": "overseas",
+ "timezone": "Asia/Shanghai",
+ "collected_at": "2026-12-03 07:00–08:50（北京时间）",
+ "window": "YouTube 采集 bot 515 条（海外新收 122）+ 主管元数据复核",
+ "source": "overseas-daily-1203",
+ "themes": [
+  {
+   "id": "t1",
+   "badge": "新",
+   "title": "“便宜”变成新卖点：MAGI-2 自称 $0.08/秒，Seedance 3.0 传闻与 Seed Audio 1.5",
+   "judgment": "Dan Kieft 的视频标题写“0.08$/秒的 AI 视频生成器能打过 Seedance 2.5 吗”，简介写“MAGI-2 比 Seedance 2.5 便宜 6 倍”（均为作者自称，未独立验证；简介挂 Higgsfield 返佣链接）；X 上同一时间 @AYi_AInotes 开源 MAGI-2 提示词 3.6 万、@simonecanciello 晒 Wan 3.0 prime“15 秒 $1.05”（约 $0.07/秒）；Theoretically Media 讲 ByteDance 发 Seed Audio 1.5（6 分钟音频、分轨、30 种语言配音）并说 Seedance 3.0 有泄露。对 Topview：比价战场在升温，对手报价 $0.07–0.08/秒，T1 是“Seedance 2.5 一样的效果，3.8折的价格”（$0.22/秒 vs 官方 $0.585/秒），Wan 3.0 是“30 秒 720p 只要 $1.20，365 天无限”（折 $0.04/秒），都要配“30 天无限 / 365 天无限”这种包月口径对打，别只讲单价。",
+   "evidence": [
+    {
+     "id": "EXelr2nagZ0",
+     "title": "Can an 0.08$/sec AI Video Generator Beat Seedance 2.5?",
+     "channel": "Dan Kieft",
+     "url": "https://www.youtube.com/watch?v=EXelr2nagZ0",
+     "views": 19115,
+     "views_label": "1.9万",
+     "duration": "21:44",
+     "uploaded": "12-02",
+     "stats": "1.9万播放 · 21:44 · 12-02 · Dan Kieft",
+     "thumb": "https://i.ytimg.com/vi/EXelr2nagZ0/hqdefault.jpg",
+     "why": "33.9 万订阅；评论 14；简介挂 Higgsfield 返佣",
+     "sponsored": true
+    },
+    {
+     "id": "Q0eTGIT3QDo",
+     "title": "ByteDance Drops Seed Audio 1.5 & Seedance 3.0 Leaks Are Wild!",
+     "channel": "Theoretically Media",
+     "url": "https://www.youtube.com/watch?v=Q0eTGIT3QDo",
+     "views": 49990,
+     "views_label": "5.0万",
+     "duration": "15:34",
+     "uploaded": "12-02",
+     "stats": "5.0万播放 · 15:34 · 12-02 · Theoretically Media",
+     "thumb": "https://i.ytimg.com/vi/Q0eTGIT3QDo/hqdefault.jpg",
+     "why": "20.2 万订阅；评论 141；测评非付费",
+     "sponsored": false
+    },
+    {
+     "id": "bhjb_eMZpAY",
+     "title": "Cheaper AI Videos: Seedance 2.5 Flash + AI Edit on CapCut Web",
+     "channel": "Mohammad Khalid Crypto",
+     "url": "https://www.youtube.com/watch?v=bhjb_eMZpAY",
+     "views": 37548,
+     "views_label": "3.8万",
+     "duration": "6:10",
+     "uploaded": "12-02",
+     "stats": "3.8万播放 · 6:10 · 12-02 · Mohammad Khalid Crypto",
+     "thumb": "https://i.ytimg.com/vi/bhjb_eMZpAY/hqdefault.jpg",
+     "why": "简介 CapCut Web 跟踪链接；“比 Seedance 2.5 便宜 35%”",
+     "sponsored": true
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "badge": "持续",
+   "title": "CapCut 教程第三波：“一句话让 Agent 剪广告”（ChatGPT 插件 / CapCut Agent）",
+   "judgment": "黑五之后 CapCut 达人不再只讲“一张产品图出广告”，改推“在 ChatGPT 里直接调 CapCut 插件”（Approved AI 7.7 万：一句话做 GTA 6 风格预告）和“CapCut Agent 批量改 UGC 广告”（James Talk 3.5 万），Shark Numbers 那条涨到 10.4 万（昨天 5.7 万）。Alex Nord Ai 用 Dreamina Canvas + Codex 把一张产品图变 3 条广告 2.9 万。简介基本都是 CapCut 跟踪链接或返佣，是付费合作。对 Topview：对手的叙事从“便宜”转到“聊天就能出片”，Topview 可以拍同题材对比：一张产品图 → 3 条节日广告，口播点明用 Seedance 2.5 30 天无限。",
+   "evidence": [
+    {
+     "id": "BIMzl0Zp1-w",
+     "title": "ChatGPT + CapCut: I Made a GTA 6-Style Trailer in One Chat | MCP Video Editing",
+     "channel": "Approved AI",
+     "url": "https://www.youtube.com/watch?v=BIMzl0Zp1-w",
+     "views": 77312,
+     "views_label": "7.7万",
+     "duration": "6:22",
+     "uploaded": "12-01",
+     "stats": "7.7万播放 · 6:22 · 12-01 · Approved AI",
+     "thumb": "https://i.ytimg.com/vi/BIMzl0Zp1-w/hqdefault.jpg",
+     "why": "45.1 万订阅；简介 CapCut 官方插件链接 + utm",
+     "sponsored": true
+    },
+    {
+     "id": "guBwpPHw4t4",
+     "title": "Black Friday Advertising: Create a Premium Ad with CapCut PC's AI Video Editor",
+     "channel": "Shark Numbers",
+     "url": "https://www.youtube.com/watch?v=guBwpPHw4t4",
+     "views": 104211,
+     "views_label": "10.4万",
+     "duration": "11:32",
+     "uploaded": "12-01",
+     "stats": "10.4万播放 · 11:32 · 12-01 · Shark Numbers",
+     "thumb": "https://i.ytimg.com/vi/guBwpPHw4t4/hqdefault.jpg",
+     "why": "12-02 报告时 5.7 万，一天涨 4.7 万；capcut.com 跟踪链接",
+     "sponsored": true
+    },
+    {
+     "id": "DDpmDQiUiZ8",
+     "title": "AI Video Editor: Batch Edit UGC Ads Faster | CapCut Agent",
+     "channel": "James Talk",
+     "url": "https://www.youtube.com/watch?v=DDpmDQiUiZ8",
+     "views": 34809,
+     "views_label": "3.5万",
+     "duration": "12:17",
+     "uploaded": "12-02",
+     "stats": "3.5万播放 · 12:17 · 12-02 · James Talk",
+     "thumb": "https://i.ytimg.com/vi/DDpmDQiUiZ8/hqdefault.jpg",
+     "why": "224 万订阅；CapCut Pro 折扣链接",
+     "sponsored": true
+    },
+    {
+     "id": "Bd4KmrQm4ik",
+     "title": "I Turned One Product Photo Into 3 AI Ads | Dreamina Canvas + Codex",
+     "channel": "Alex Nord Ai",
+     "url": "https://www.youtube.com/watch?v=Bd4KmrQm4ik",
+     "views": 28696,
+     "views_label": "2.9万",
+     "duration": "9:02",
+     "uploaded": "12-02",
+     "stats": "2.9万播放 · 9:02 · 12-02 · Alex Nord Ai",
+     "thumb": "https://i.ytimg.com/vi/Bd4KmrQm4ik/hqdefault.jpg",
+     "why": "一张产品图 → 3 条广告；工具为 Dreamina",
+     "sponsored": false
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "badge": "新形式",
+   "title": "“GoPro POV 动物派对”：给动物戴 GoPro，第一人称闯进派对",
+   "judgment": "Kennyslowbird（42 万订阅）连发两条：袋鼠派对（14 秒，3.6 万）——画面从一双手给袋鼠扣上 GoPro 开始，袋鼠蹦进夜里的 DJ 派对；章鱼派对（21 秒，1.3 万）。标签带 #higgsfield，简介挂 Higgsfield 返佣和电子书，属于付费推广账号，评论几乎为零（章鱼 1 条），热度一般。值得记的是形式：动物第一人称 + 鱼眼镜头 + 突然进入夸张场景，一条提示词就能出一系列。对 Topview：作为形式线索，可以做“宠物戴 GoPro 的一天”系列，卖点是同一只宠物多集一致。",
+   "evidence": [
+    {
+     "id": "sAYlhGuO29A",
+     "title": "POV: The Kangaroo Party #kangaroo #gopro #higgsfield",
+     "channel": "Kennyslowbird",
+     "url": "https://www.youtube.com/shorts/sAYlhGuO29A",
+     "views": 35976,
+     "views_label": "3.6万",
+     "duration": "0:14",
+     "uploaded": "12-01",
+     "stats": "3.6万播放 · 0:14 · 12-01 · Kennyslowbird",
+     "thumb": "https://i.ytimg.com/vi/sAYlhGuO29A/hqdefault.jpg",
+     "why": "简介 Higgsfield 返佣；评论未取到",
+     "sponsored": true,
+     "portrait": true,
+     "format": "shorts"
+    },
+    {
+     "id": "l2dY8Xqwqs4",
+     "title": "GoPro POV: I discovered an underwater octopus party #higgsfield",
+     "channel": "Kennyslowbird",
+     "url": "https://www.youtube.com/shorts/l2dY8Xqwqs4",
+     "views": 12703,
+     "views_label": "1.3万",
+     "duration": "0:21",
+     "uploaded": "12-02",
+     "stats": "1.3万播放 · 0:21 · 12-02 · Kennyslowbird",
+     "thumb": "https://i.ytimg.com/vi/l2dY8Xqwqs4/hqdefault.jpg",
+     "why": "简介 Higgsfield 返佣；评论 1",
+     "sponsored": true,
+     "portrait": true,
+     "format": "shorts"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "badge": "上升",
+   "title": "“让 N 个 AI 做同一件事，看谁最好”：评论区自带吵架",
+   "judgment": "Egoist_void《我让 4 个 AI 让五条悟哭》49.9 万播放、评论 1,900（评论/播放 0.38%，远高于普通 Shorts）：同一个动漫镜头分别标着 ChatGPT、Gemini、Grok、Copilot，观众投票“哪个哭得最像”。同款“哪个 AI 加的发型最好看”出现在 K-pop 艺人图上：Harleys_hawaii 18.0 万（评论 704）、Daisy_Daze 3.3 万。这三条的素材是动漫 IP 或真人艺人，Topview 不能照搬，但形式本身（同一提示词 + 多个模型并排 + 一句投票）正好对应“S/A/B/C 比价榜”方向。对 Topview：拍“同一个提示词，Seedance 2.5 / Wan 3.0 / T1 各跑一遍，评论投票”，素材用原创角色，评论区的争论就是互动。",
+   "evidence": [
+    {
+     "id": "eBeBD4ZPp_s",
+     "title": "I Asked 4 AIs To Make Gojo Cry… 😭💀",
+     "channel": "Egoist_void",
+     "url": "https://www.youtube.com/shorts/eBeBD4ZPp_s",
+     "views": 499017,
+     "views_label": "49.9万",
+     "duration": "0:19",
+     "uploaded": "12-01",
+     "stats": "49.9万播放 · 0:19 · 12-01 · Egoist_void",
+     "thumb": "https://i.ytimg.com/vi/eBeBD4ZPp_s/hqdefault.jpg",
+     "why": "2,430 订阅；评论 1,900；⚠ 动漫 IP",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    },
+    {
+     "id": "TN5h4RbbyYI",
+     "title": "Which AI adds best hair? (Lara ver) #katseye",
+     "channel": "Harleys_hawaii",
+     "url": "https://www.youtube.com/shorts/TN5h4RbbyYI",
+     "views": 180062,
+     "views_label": "18.0万",
+     "duration": "0:21",
+     "uploaded": "12-01",
+     "stats": "18.0万播放 · 0:21 · 12-01 · Harleys_hawaii",
+     "thumb": "https://i.ytimg.com/vi/TN5h4RbbyYI/hqdefault.jpg",
+     "why": "613 订阅；评论 704；⚠ 真人艺人形象",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    },
+    {
+     "id": "dKAAA_ShKSA",
+     "title": "Which AI add best hair? (Rosé ver.)",
+     "channel": "Daisy_Daze",
+     "url": "https://www.youtube.com/shorts/dKAAA_ShKSA",
+     "views": 32658,
+     "views_label": "3.3万",
+     "duration": "0:17",
+     "uploaded": "12-02",
+     "stats": "3.3万播放 · 0:17 · 12-02 · Daisy_Daze",
+     "thumb": "https://i.ytimg.com/vi/dKAAA_ShKSA/hqdefault.jpg",
+     "why": "同款；⚠ 真人艺人形象",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "badge": "持续",
+   "title": "圣诞借势：90 年代圣诞喜剧继续涨，新增“婆婆复仇 / 婚礼揭穿”强冲突",
+   "judgment": "Nostalgic Series by Anastasia 的《我可以两个都要吗？》已 93.2 万（昨天 67.6 万），同号《他的双标》12.6 万；YUK Romatic 同一模板做“陌生人车窗当镜子”7.5 万、“婚礼蛋糕揭穿出轨”2.2 万；Island Yaad（230 订阅）做“婆婆圣诞礼物复仇”1.6 万；Approved AI 教人“把童年回忆变成真实圣诞礼物”7.5 万。节点日历 12-04 进入圣诞借势期，套路在从暖心转向强冲突。对 Topview：同模板别再做，换“反差角色 + 圣诞小屋”（见主榜 #1）；教程类可以做“把孩子的画变成圣诞礼物视频”。",
+   "evidence": [
+    {
+     "id": "yMcwMBFvQtQ",
+     "title": "HIS DOUBLE STANDARDS 🧳💅🏼 90's Christmas",
+     "channel": "Nostalgic Series by Anastasia",
+     "url": "https://www.youtube.com/shorts/yMcwMBFvQtQ",
+     "views": 126176,
+     "views_label": "12.6万",
+     "duration": "0:30",
+     "uploaded": "12-02",
+     "stats": "12.6万播放 · 0:30 · 12-02 · Nostalgic Series by Anastasia",
+     "thumb": "https://i.ytimg.com/vi/yMcwMBFvQtQ/hqdefault.jpg",
+     "why": "1.9 万订阅；评论 23",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    },
+    {
+     "id": "u219K6OCKGk",
+     "title": "I Turned My Childhood Memories Into a Real Christmas Gift With AI",
+     "channel": "Approved AI",
+     "url": "https://www.youtube.com/watch?v=u219K6OCKGk",
+     "views": 74859,
+     "views_label": "7.5万",
+     "duration": "8:49",
+     "uploaded": "12-02",
+     "stats": "7.5万播放 · 8:49 · 12-02 · Approved AI",
+     "thumb": "https://i.ytimg.com/vi/u219K6OCKGk/hqdefault.jpg",
+     "why": "45.1 万订阅；教程",
+     "sponsored": false
+    },
+    {
+     "id": "1Vo7YZ2BWGg",
+     "title": "She Pushed Over the Wedding Cake to Expose His Secret Affair! | 90s Rom-Com AI Mini",
+     "channel": "YUK Romatic",
+     "url": "https://www.youtube.com/shorts/1Vo7YZ2BWGg",
+     "views": 22141,
+     "views_label": "2.2万",
+     "duration": "0:30",
+     "uploaded": "12-02",
+     "stats": "2.2万播放 · 0:30 · 12-02 · YUK Romatic",
+     "thumb": "https://i.ytimg.com/vi/1Vo7YZ2BWGg/hqdefault.jpg",
+     "why": "1.7 万订阅；评论 3",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    },
+    {
+     "id": "y7OsezJfX_M",
+     "title": "The Ultimate Mother-in-Law Christmas Gift Revenge! | 90s Rom-Com AI Mini Movie",
+     "channel": "Island Yaad AI",
+     "url": "https://www.youtube.com/shorts/y7OsezJfX_M",
+     "views": 16043,
+     "views_label": "1.6万",
+     "duration": "0:29",
+     "uploaded": "12-02",
+     "stats": "1.6万播放 · 0:29 · 12-02 · Island Yaad AI",
+     "thumb": "https://i.ytimg.com/vi/y7OsezJfX_M/hqdefault.jpg",
+     "why": "230 订阅；评论 1",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "theme_cards": 5,
+  "evidence_videos": 16
+ }
+}
