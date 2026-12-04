@@ -24,7 +24,7 @@
     --shadow: 0 1px 2px rgba(15,23,42,0.04), 0 4px 12px rgba(15,23,42,0.05);
     --radius: 14px;
     --gap: 20px;
-    --max: 1120px;
+    --max: none;
     --font: "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
       system-ui, -apple-system, sans-serif;
   }
@@ -657,6 +657,42 @@
   .compads-theme-head .theme-sub { font-size: .78rem; color: var(--text-dim); }
   .compads-theme.is-influencer .compads-theme-head { border-bottom-color: #fdba74; }
 
+
+  /* 2026-12-04：页面铺满宽度；竖屏卡收窄，封面 9:16 高约 200px，左右不再空一大块 */
+  #grid {
+    grid-template-columns: repeat(auto-fit, 156px);
+    justify-content: space-between;
+    gap: 14px 14px;
+  }
+  #grid .cover.is-portrait,
+  #compads-grid .cover.is-portrait {
+    width: 112px;
+    max-width: 100%;
+    height: 200px;
+    aspect-ratio: 9 / 16;
+    margin: 8px auto 0;
+    border-radius: 10px;
+  }
+  #compads-grid .wall {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: stretch;
+  }
+  #compads-grid .compads-orient-break {
+    flex: 0 0 100%;
+    width: 100%;
+  }
+  #compads-grid .wall-card {
+    width: 248px;
+    flex: 0 0 248px;
+    grid-column: auto;
+  }
+  #compads-grid .wall-card.is-portrait {
+    width: 136px;
+    flex: 0 0 136px;
+  }
+
   /* —— 手机 —— */
   @media (max-width: 760px) {
     .hot-section { padding: 16px 14px 14px; margin-top: 12px; order: 0; }
@@ -687,7 +723,8 @@
     .lead { padding: 16px 16px 14px; flex-basis: 100%; }
     .today-list li { font-size: .9rem; }
     .novel-section { padding: 14px 16px; flex-basis: 100%; }
-    .wall { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .wall, #grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    #compads-grid .wall-card, #compads-grid .wall-card.is-portrait { width: auto; flex: 1 1 calc(50% - 10px); max-width: calc(50% - 5px); }
     .wall-card { border-radius: 12px; }
     .card-body { padding: 9px 10px 11px; gap: 5px; }
     .card-title { font-size: .84rem; line-height: 1.38; }
