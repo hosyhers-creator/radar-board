@@ -658,39 +658,73 @@
   .compads-theme.is-influencer .compads-theme-head { border-bottom-color: #fdba74; }
 
 
-  /* 2026-12-04：页面铺满宽度；竖屏卡收窄，封面 9:16 高约 200px，左右不再空一大块 */
+  /* 2026-12-04：整页铺满；卡片从左按固定间距排，不再两端拉开。竖屏封面跟卡片同宽，高度约 200–240 */
   #grid {
-    grid-template-columns: repeat(auto-fit, 156px);
-    justify-content: space-between;
-    gap: 14px 14px;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    justify-content: start;
+    grid-auto-flow: row;
+    gap: 16px;
   }
-  #grid .cover.is-portrait,
-  #compads-grid .cover.is-portrait {
-    width: 112px;
-    max-width: 100%;
-    height: 200px;
-    aspect-ratio: 9 / 16;
-    margin: 8px auto 0;
-    border-radius: 10px;
+  #grid .wall-card,
+  #grid .wall-card.is-portrait,
+  #grid .wall-card.is-square,
+  #grid .wall-card.no-cover,
+  #grid .wall-card:not(.is-portrait):not(.is-square) {
+    grid-column: span 1;
   }
-  #compads-grid .wall {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 14px;
+  #grid .wall-card.is-portrait {
+    display: grid;
+    grid-template-columns: 112px minmax(0, 1fr);
     align-items: stretch;
   }
+  #grid .wall-card.is-portrait > .cover.is-portrait {
+    width: 112px;
+    height: 200px;
+    aspect-ratio: 9 / 16;
+    margin: 12px 0 12px 12px;
+    border-radius: 10px;
+    align-self: start;
+  }
+  #grid .wall-card.is-portrait .cm-views b { font-size: 1.05rem; }
+  #grid .wall-card.is-portrait .cover-badges { top: 6px; left: 6px; }
+  #grid .wall-card.is-portrait .rank { top: 6px; right: 6px; min-width: 28px; height: 22px; font-size: .72rem; padding: 0 6px; }
+  #grid .wall-card.is-portrait .cm { left: 6px; right: 6px; bottom: 6px; gap: 4px; }
+  #grid .wall-card.is-portrait .cm-pill { font-size: .58rem; padding: 1px 5px; }
+  #grid .wall-card.is-portrait .cm-views small { display: none; }
+  #compads-grid .wall {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+    align-items: stretch;
+    justify-content: start;
+  }
   #compads-grid .compads-orient-break {
-    flex: 0 0 100%;
-    width: 100%;
+    grid-column: 1 / -1;
+    width: auto;
+    flex: none;
   }
-  #compads-grid .wall-card {
-    width: 248px;
-    flex: 0 0 248px;
-    grid-column: auto;
+  #compads-grid .wall-card,
+  #compads-grid .wall-card.is-portrait,
+  #compads-grid .wall-card.is-square {
+    width: auto;
+    flex: none;
+    grid-column: span 1;
   }
-  #compads-grid .wall-card.is-portrait {
-    width: 136px;
-    flex: 0 0 136px;
+  #compads-grid .cover.is-portrait {
+    width: 124px;
+    max-width: 100%;
+    height: 220px;
+    aspect-ratio: 9 / 16;
+    margin: 10px auto 0;
+    border-radius: 10px;
+  }
+  .yt-theme-body {
+    grid-template-columns: minmax(280px, 4fr) minmax(0, 8fr);
+    gap: 20px;
+  }
+  .yt-evidence {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 12px;
   }
 
   /* —— 手机 —— */
@@ -723,7 +757,9 @@
     .lead { padding: 16px 16px 14px; flex-basis: 100%; }
     .today-list li { font-size: .9rem; }
     .novel-section { padding: 14px 16px; flex-basis: 100%; }
-    .wall, #grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .wall, #grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+    #grid .wall-card.is-portrait { grid-template-columns: 96px minmax(0, 1fr); }
+    #grid .wall-card.is-portrait > .cover.is-portrait { width: 96px; height: 170px; margin: 10px 0 10px 10px; }
     #compads-grid .wall-card, #compads-grid .wall-card.is-portrait { width: auto; flex: 1 1 calc(50% - 10px); max-width: calc(50% - 5px); }
     .wall-card { border-radius: 12px; }
     .card-body { padding: 9px 10px 11px; gap: 5px; }
