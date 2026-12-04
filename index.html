@@ -408,7 +408,7 @@
   .today-list li { position: relative; padding-left: 18px; font-size: 0.93rem; line-height: 1.65; color: #1f2937; }
   .today-list li::before { content: ""; position: absolute; left: 2px; top: 0.72em; width: 7px; height: 7px; border-radius: 50%; background: var(--primary); }
   .today-list li b { font-weight: 700; color: var(--text); }
-  .lead:not(.open) .today-list li { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .lead:not(.open) .today-list li { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
   .lead:not(.open) .today-list li:nth-child(n+5) { display: none; }
   .lead:not(.open) .meta-row { display: none; }
   .today-more { appearance: none; border: 0; background: none; font: inherit; font-size: .8rem; color: var(--primary); cursor: pointer; padding: 8px 0 0; }
@@ -626,13 +626,30 @@
 
 
   /* —— 2026-12-04 版面：顶部热点块 + 竞品按主题上下分组 —— */
-  .hot-section { margin-top: 20px; padding: 16px 20px 14px; background: #fff; border: 1px solid var(--border); border-left: 5px solid #ea580c; border-radius: 14px; box-shadow: 0 1px 2px rgba(17,24,39,.04); scroll-margin-top: 108px; }
-  .hot-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-bottom: 8px; }
-  .hot-head h2 { font-size: 1.2rem; font-weight: 800; letter-spacing: -0.01em; color: #111827; }
-  .hot-head .hot-pill { font-size: .68rem; font-weight: 700; padding: 1px 9px; border-radius: 999px; background: #fff7ed; border: 1px solid #fed7aa; color: #c2410c; }
-  .hot-list { display: flex; flex-direction: column; gap: 8px; }
-  .hot-item { display: flex; gap: 10px; align-items: baseline; font-size: .95rem; line-height: 1.6; color: #1f2937; }
-  .hot-tag { flex: none; font-size: .72rem; font-weight: 700; padding: 1px 9px; border-radius: 999px; background: #fff7ed; border: 1px solid #fed7aa; color: #c2410c; white-space: nowrap; }
+  .hot-section { margin-top: 18px; padding: 20px 24px 18px; background: linear-gradient(180deg, #fff7ed 0%, #fff 72%); border: 1px solid #fed7aa; border-left: 6px solid #ea580c; border-radius: 16px; box-shadow: 0 8px 24px rgba(234,88,12,.06); scroll-margin-top: 108px; }
+  .hot-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-bottom: 12px; }
+  .hot-head h2 { font-size: 1.45rem; font-weight: 800; letter-spacing: -0.02em; color: #9a3412; }
+  .hot-head .hot-pill { font-size: .72rem; font-weight: 700; padding: 2px 10px; border-radius: 999px; background: #fff; border: 1px solid #fdba74; color: #c2410c; }
+  .hot-list { display: flex; flex-direction: column; gap: 10px; }
+  .hot-item { display: grid; grid-template-columns: 5.6em minmax(0, 1fr); gap: 12px; align-items: start; font-size: 1.02rem; line-height: 1.65; color: #1f2937; }
+  .hot-tag { justify-self: start; font-size: .74rem; font-weight: 800; padding: 3px 0; border-radius: 0; background: none; border: 0; color: #c2410c; white-space: nowrap; letter-spacing: .02em; }
+  .hot-item + .hot-item { padding-top: 10px; border-top: 1px dashed #fed7aa; }
+  /* 竞品：同一主题里横版、方形、竖版分行排，封面保持原比例，同一行高度一致 */
+  .compads-orient-break { grid-column: 1 / -1; height: 0; margin: 0; padding: 0; border: 0; }
+  #compads-grid .wall-card { order: 1; }
+  #compads-grid .wall-card.is-square { order: 3; }
+  #compads-grid .wall-card.is-portrait { order: 5; }
+  #compads-grid .compads-orient-break.before-sq { order: 2; }
+  #compads-grid .compads-orient-break.before-port { order: 4; }
+  #compads-grid .compads-orient-break.before-land { order: 0; }
+  #compads-grid .wall { align-items: stretch; grid-auto-flow: row; }
+  .wall-card.no-cover { align-self: start; }
+  .compads-theme-head h3 { display: inline-flex; align-items: center; gap: 8px; }
+  .compads-theme.is-influencer .compads-theme-head h3::before,
+  .compads-theme.is-official .compads-theme-head h3::before {
+    content: ""; width: 8px; height: 8px; border-radius: 50%; background: #ea580c; flex: none;
+  }
+  .compads-theme.is-official .compads-theme-head h3::before { background: #64748b; }
   .compads-theme + .compads-theme { margin-top: 30px; }
   .compads-theme-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 0 0 12px; padding-bottom: 8px; border-bottom: 2px solid var(--border); }
   .compads-theme-head h3 { font-size: 1.05rem; font-weight: 800; letter-spacing: -0.01em; color: #111827; }
@@ -642,8 +659,10 @@
 
   /* —— 手机 —— */
   @media (max-width: 760px) {
-    .hot-section { padding: 14px 14px 12px; margin-top: 14px; }
-    .hot-item { font-size: .9rem; flex-direction: column; gap: 3px; align-items: flex-start; }
+    .hot-section { padding: 16px 14px 14px; margin-top: 12px; order: 0; }
+    .hot-head h2 { font-size: 1.25rem; }
+    .hot-item { font-size: .95rem; grid-template-columns: minmax(0, 1fr); gap: 2px; }
+    .anchors { flex-wrap: wrap; overflow: visible; row-gap: 0; }
     .wrap { padding: 0 12px 56px; }
     .topbar { margin: 0 -12px; padding: 10px 12px 0; }
     .topbar-inner { gap: 8px 12px; flex-wrap: nowrap; justify-content: space-between; }
@@ -656,9 +675,9 @@
     .wrap { display: flex; flex-direction: column; }
     .top-grid { display: contents; }
     .lead { order: 1; margin-top: 14px; }
-    .gbar-wrap { order: 2; }
-    .wall-section { order: 3; margin-top: 24px; }
-    .novel-section { order: 4; margin-top: 28px; }
+    .gbar-wrap { order: 3; }
+    .wall-section { order: 4; margin-top: 24px; }
+    .novel-section { order: 2; margin-top: 12px; }
     .yt-section { order: 5; }
     .yt-hint { order: 5; }
     .compads-section { order: 6; }
@@ -1668,6 +1687,12 @@ function compadsLinks(it) {
 }
 /* 红人植入：JSON 里显式写了 theme 就用它；没写时，标题带「达人」或「植入」的算红人植入。
    口播但标题没写达人的（如 HeyGen UGC、CapCut 韩国女生口播）保留在官方短广告，由 theme 字段手动改。 */
+function compadsOrient(it) {
+  const o = String(it.video_orient || "");
+  if (o === "port" || o === "portrait") return "port";
+  if (o === "sq" || o === "square") return "sq";
+  return "land";
+}
 function compadsTheme(it) {
   if (it.theme === "influencer" || it.theme === "official") return it.theme;
   return /达人|植入/.test(String(it.title || "")) ? "influencer" : "official";
@@ -1734,11 +1759,23 @@ function renderCompads(viewKey) {
   const groups = { influencer: [], official: [] };
   items.forEach(it => {
     const c = renderCompadsCard(it);
-    if (c) groups[compadsTheme(it)].push(c);
+    if (c) groups[compadsTheme(it)].push({ html: c, orient: compadsOrient(it) });
   });
+  const wallHtml = (entries) => {
+    const order = ["land", "sq", "port"];
+    const buckets = { land: [], sq: [], port: [] };
+    entries.forEach(e => buckets[e.orient].push(e.html));
+    const parts = [];
+    order.forEach(k => {
+      if (!buckets[k].length) return;
+      if (parts.length) parts.push(`<div class="compads-orient-break before-${k}" aria-hidden="true"></div>`);
+      parts.push(buckets[k].join(""));
+    });
+    return parts.join("");
+  };
   const themeHtml = (key, name, sub) => groups[key].length ? `<div class="compads-theme is-${key}" data-theme="${key}">
       <div class="compads-theme-head"><h3>${name}</h3><span class="theme-n">${groups[key].length} 张</span><span class="theme-sub">${sub}</span></div>
-      <div class="wall">${groups[key].join("")}</div></div>` : "";
+      <div class="wall">${wallHtml(groups[key])}</div></div>` : "";
   grid.innerHTML = viewKey === "weekly" ? `<div class="wall">${cards.join("")}</div>`
     : themeHtml("influencer", "红人植入", "达人替竞品做的教程 / 测评 / 植入，通常挂追踪或推广链接")
     + themeHtml("official", "官方 / 品牌短广告", "竞品自己投的短广告、价格卡、功能卡和剧集式素材");
@@ -1769,6 +1806,7 @@ function renderToday(view) {
   let sents = (raw.match(/[^。]+。?/g) || []).map(s => s.trim()).filter(Boolean);
   if (sents.length < 3) sents = sents.flatMap(s => s.split(/；/).map((x, i, a) => (x.trim() + (i < a.length - 1 ? "。" : ""))).filter(Boolean));
   if (sents.length > 3) { const f = sents.filter(s => !/^(主榜|精选)\s*\d/.test(s)); if (f.length >= 3) sents = f; }
+  sents = sents.filter(x => !/^覆盖北京时间/.test(x));
   sents = sents.slice(0, 5);
   const li = sents.map(s => {
     const m = s.match(/^([^：:，,]{1,16})[：:](.+)$/);
