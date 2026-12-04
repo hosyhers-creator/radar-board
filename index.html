@@ -658,39 +658,35 @@
   .compads-theme.is-influencer .compads-theme-head { border-bottom-color: #fdba74; }
 
 
-  /* 2026-12-04：整页铺满；卡片从左按固定间距排，不再两端拉开。竖屏封面跟卡片同宽，高度约 200–240 */
+  /* 2026-12-04：竖屏卡恢复上图下文，文字紧跟封面，不再左右拆开、中间留空 */
   #grid {
-    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    grid-template-columns: repeat(auto-fill, 220px);
     justify-content: start;
+    align-items: start;
     grid-auto-flow: row;
     gap: 16px;
   }
   #grid .wall-card,
   #grid .wall-card.is-portrait,
   #grid .wall-card.is-square,
-  #grid .wall-card.no-cover,
-  #grid .wall-card:not(.is-portrait):not(.is-square) {
+  #grid .wall-card.no-cover {
     grid-column: span 1;
-  }
-  #grid .wall-card.is-portrait {
-    display: grid;
-    grid-template-columns: 112px minmax(0, 1fr);
+    display: flex;
+    flex-direction: column;
     align-items: stretch;
   }
-  #grid .wall-card.is-portrait > .cover.is-portrait {
-    width: 112px;
-    height: 200px;
-    aspect-ratio: 9 / 16;
-    margin: 12px 0 12px 12px;
-    border-radius: 10px;
-    align-self: start;
+  #grid .wall-card:not(.is-portrait):not(.is-square) {
+    grid-column: span 2;
   }
-  #grid .wall-card.is-portrait .cm-views b { font-size: 1.05rem; }
-  #grid .wall-card.is-portrait .cover-badges { top: 6px; left: 6px; }
-  #grid .wall-card.is-portrait .rank { top: 6px; right: 6px; min-width: 28px; height: 22px; font-size: .72rem; padding: 0 6px; }
-  #grid .wall-card.is-portrait .cm { left: 6px; right: 6px; bottom: 6px; gap: 4px; }
-  #grid .wall-card.is-portrait .cm-pill { font-size: .58rem; padding: 1px 5px; }
-  #grid .wall-card.is-portrait .cm-views small { display: none; }
+  #grid .wall-card.is-portrait > .cover.is-portrait {
+    width: 124px;
+    height: 220px;
+    aspect-ratio: 9 / 16;
+    margin: 12px auto 0;
+    border-radius: 10px;
+  }
+  #grid .card-body { flex: 0 0 auto; }
+  #grid .use-box { margin-top: 8px; }
   #compads-grid .wall {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
@@ -757,9 +753,10 @@
     .lead { padding: 16px 16px 14px; flex-basis: 100%; }
     .today-list li { font-size: .9rem; }
     .novel-section { padding: 14px 16px; flex-basis: 100%; }
-    .wall, #grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
-    #grid .wall-card.is-portrait { grid-template-columns: 96px minmax(0, 1fr); }
-    #grid .wall-card.is-portrait > .cover.is-portrait { width: 96px; height: 170px; margin: 10px 0 10px 10px; }
+    .wall, #grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    #grid .wall-card.is-portrait { display: flex; flex-direction: column; }
+    #grid .wall-card.is-portrait > .cover.is-portrait { width: 112px; height: 200px; margin: 10px auto 0; }
+    #grid .wall-card:not(.is-portrait):not(.is-square) { grid-column: span 2; }
     #compads-grid .wall-card, #compads-grid .wall-card.is-portrait { width: auto; flex: 1 1 calc(50% - 10px); max-width: calc(50% - 5px); }
     .wall-card { border-radius: 12px; }
     .card-body { padding: 9px 10px 11px; gap: 5px; }
