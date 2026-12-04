@@ -658,40 +658,77 @@
   .compads-theme.is-influencer .compads-theme-head { border-bottom-color: #fdba74; }
 
 
-  /* 2026-12-04：竖屏卡恢复上图下文，文字紧跟封面，不再左右拆开、中间留空 */
+  /* 2026-12-04 重建：依据 GitHub 上的 dashboard-design（宽屏加列、卡片内部不留空洞）
+     和 ui-visual-composition（相关文字挨在一起）。
+     素材墙、竞品卡统一成「左封面 + 右文字」；文字从上到下紧挨，蓝色用法框不沉底。
+     横屏封面铺满左侧整列高度，用完整显示，避免封面下面露出一块空白。 */
+  .top-grid { align-items: start; }
+  .novel-section { align-self: start; }
+
   #grid {
-    grid-template-columns: repeat(auto-fill, 220px);
+    grid-template-columns: repeat(auto-fill, minmax(720px, 1fr));
     justify-content: start;
-    align-items: start;
+    align-items: stretch;
     grid-auto-flow: row;
     gap: 16px;
   }
   #grid .wall-card,
   #grid .wall-card.is-portrait,
   #grid .wall-card.is-square,
-  #grid .wall-card.no-cover {
+  #grid .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) {
     grid-column: span 1;
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 336px minmax(0, 1fr);
+    align-items: start;
+  }
+  #grid .wall-card.is-portrait {
+    grid-template-columns: 124px minmax(0, 1fr);
     align-items: stretch;
   }
-  #grid .wall-card:not(.is-portrait):not(.is-square) {
-    grid-column: span 2;
+  #grid .wall-card.no-cover {
+    grid-column: span 1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+  }
+  #grid .wall-card > .cover {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin: 0;
+    border-radius: 0;
+    align-self: start;
+    background: #0f172a;
+  }
+  #grid .wall-card > .cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
   }
   #grid .wall-card.is-portrait > .cover.is-portrait {
     width: 124px;
-    height: 220px;
-    aspect-ratio: 9 / 16;
-    margin: 12px auto 0;
-    border-radius: 10px;
+    height: 100%;
+    min-height: 220px;
+    aspect-ratio: auto;
+    margin: 0;
+    border-radius: 0;
   }
-  #grid .card-body { flex: 0 0 auto; }
-  #grid .use-box { margin-top: 8px; }
+  #grid .wall-card.is-portrait > .cover.is-portrait img {
+    object-fit: cover;
+  }
+  #grid .wall-card > .card-body {
+    flex: none;
+    padding: 14px 16px 16px;
+    gap: 6px;
+    justify-content: flex-start;
+  }
+  #grid .use-box,
+  #compads-grid .use-box { margin-top: 8px; }
   #compads-grid .wall {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(740px, 1fr));
     gap: 16px;
-    align-items: stretch;
+    align-items: start;
     justify-content: start;
   }
   #compads-grid .compads-orient-break {
@@ -705,22 +742,59 @@
     width: auto;
     flex: none;
     grid-column: span 1;
+    display: grid;
+    grid-template-columns: 320px minmax(0, 1fr);
+    align-items: start;
+  }
+  #compads-grid .wall-card.is-portrait {
+    grid-template-columns: 124px minmax(0, 1fr);
+  }
+  #compads-grid .wall-card > .cover {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin: 0;
+    border-radius: 0;
+    align-self: start;
+    background: #0f172a;
+  }
+  #compads-grid .wall-card > .cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
   }
   #compads-grid .cover.is-portrait {
     width: 124px;
     max-width: 100%;
     height: 220px;
     aspect-ratio: 9 / 16;
-    margin: 10px auto 0;
-    border-radius: 10px;
+    margin: 0;
+    border-radius: 0;
   }
+  #compads-grid .wall-card > .card-body {
+    padding: 14px 16px 16px;
+    gap: 6px;
+    justify-content: flex-start;
+  }
+
   .yt-theme-body {
-    grid-template-columns: minmax(280px, 4fr) minmax(0, 8fr);
-    gap: 20px;
+    grid-template-columns: minmax(300px, 5fr) minmax(0, 7fr);
+    gap: 16px 20px;
+    align-items: start;
   }
+  .yt-text { display: contents; }
+  .yt-judgment { grid-column: 1; grid-row: 1; }
   .yt-evidence {
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    grid-column: 2;
+    grid-row: 1;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
     gap: 12px;
+    align-content: start;
+  }
+  .yt-text .use-box {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    margin-top: 0;
   }
 
   /* —— 手机 —— */
@@ -753,11 +827,17 @@
     .lead { padding: 16px 16px 14px; flex-basis: 100%; }
     .today-list li { font-size: .9rem; }
     .novel-section { padding: 14px 16px; flex-basis: 100%; }
-    .wall, #grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-    #grid .wall-card.is-portrait { display: flex; flex-direction: column; }
-    #grid .wall-card.is-portrait > .cover.is-portrait { width: 112px; height: 200px; margin: 10px auto 0; }
-    #grid .wall-card:not(.is-portrait):not(.is-square) { grid-column: span 2; }
-    #compads-grid .wall-card, #compads-grid .wall-card.is-portrait { width: auto; flex: 1 1 calc(50% - 10px); max-width: calc(50% - 5px); }
+    .wall, #grid, #compads-grid .wall { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+    #grid .wall-card,
+    #grid .wall-card.is-portrait,
+    #compads-grid .wall-card,
+    #compads-grid .wall-card.is-portrait { display: grid; grid-template-columns: 112px minmax(0, 1fr); }
+    #grid .wall-card:not(.is-portrait):not(.is-square):not(.no-cover),
+    #compads-grid .wall-card:not(.is-portrait):not(.is-square) { grid-template-columns: 168px minmax(0, 1fr); }
+    #grid .wall-card.no-cover { grid-template-columns: minmax(0, 1fr); }
+    #grid .wall-card.is-portrait > .cover.is-portrait,
+    #compads-grid .cover.is-portrait { width: 112px; min-height: 200px; height: 100%; margin: 0; }
+    #grid .wall-card:not(.is-portrait):not(.is-square) { grid-column: span 1; }
     .wall-card { border-radius: 12px; }
     .card-body { padding: 9px 10px 11px; gap: 5px; }
     .card-title { font-size: .84rem; line-height: 1.38; }
@@ -772,7 +852,10 @@
     .sec-head h2, .yt-head h2, .compads-head h2 { font-size: 1.15rem; }
     .yt-theme { padding: 14px; }
     .yt-theme-body { grid-template-columns: minmax(0, 1fr); gap: 14px; }
-    .yt-evidence { grid-template-columns: minmax(0, 1fr); }
+    .yt-judgment, .yt-evidence, .yt-text .use-box { grid-column: 1; }
+    .yt-judgment { grid-row: 1; }
+    .yt-evidence { grid-row: 2; grid-template-columns: minmax(0, 1fr); }
+    .yt-text .use-box { grid-row: 3; }
     .dlg { padding: 0; align-items: stretch; }
     .dlg-panel, .dlg-panel.land { width: 100%; max-height: none; height: 100dvh; border-radius: 0; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
     .dlg-media, .dlg-panel.land .dlg-media { aspect-ratio: auto; height: 42vh; max-height: none; }
