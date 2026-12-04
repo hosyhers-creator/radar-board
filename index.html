@@ -1093,7 +1093,647 @@
     }
   }
 
+
+
+  /* 2026-12-04：正常可阅读页面。左右留出边距；卡片加高，竖屏封面加大；宽屏两列，标题多露几行。 */
+  @media (min-width: 1101px) {
+    .wrap { padding-left: 64px; padding-right: 64px; }
+    .topbar { margin-left: -64px; margin-right: -64px; padding-left: 64px; padding-right: 64px; }
+
+    #grid,
+    #compads-grid .wall {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 36px;
+      align-items: stretch;
+    }
+    #grid .wall-card,
+    #grid .wall-card.is-portrait,
+    #grid .wall-card.is-square,
+    #grid .wall-card.no-cover,
+    #grid .wall-card:not(.is-portrait):not(.is-square):not(.no-cover),
+    #compads-grid .wall-card,
+    #compads-grid .wall-card.is-portrait,
+    #compads-grid .wall-card.is-square,
+    #compads-grid .wall-card.no-cover,
+    #compads-grid .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) {
+      grid-column: span 1;
+    }
+
+    #grid .wall-card.is-portrait,
+    #compads-grid .wall-card.is-portrait {
+      grid-template-columns: 180px minmax(0, 1fr);
+      align-items: stretch;
+    }
+    #grid .wall-card.is-portrait > .cover.is-portrait,
+    #compads-grid .wall-card.is-portrait > .cover,
+    #compads-grid .cover.is-portrait {
+      width: 180px;
+      height: auto;
+      min-height: 300px;
+      aspect-ratio: auto;
+      align-self: stretch;
+    }
+
+    #grid .wall-card:not(.is-portrait):not(.is-square):not(.no-cover),
+    #compads-grid .wall-card:not(.is-portrait):not(.is-square) {
+      grid-template-columns: 300px minmax(0, 1fr);
+      align-items: stretch;
+    }
+    #grid .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) > .cover,
+    #compads-grid .wall-card:not(.is-portrait):not(.is-square) > .cover {
+      width: 300px;
+      height: 169px;
+      aspect-ratio: 16 / 9;
+      align-self: center;
+    }
+
+    #grid .wall-card > .card-body,
+    #compads-grid .wall-card > .card-body {
+      padding: 24px 28px 26px;
+      gap: 10px;
+      justify-content: center;
+    }
+    #grid .card-title,
+    #compads-grid .card-title {
+      -webkit-line-clamp: unset;
+      display: block;
+      overflow: visible;
+      font-size: 1.05rem;
+      line-height: 1.5;
+    }
+    #grid .card-why,
+    #compads-grid .card-why {
+      -webkit-line-clamp: 3;
+    }
+  }
+
   .hidden { display: none !important; }
+
+
+/* preview-bake-2026-12-04: browser preview CSS written into the file so publish matches the preview */
+/* id=exp-css */
+/* Skill-based layout preview, not published.
+   Brief: text left, cover right. 4 cards a row. Equal side padding.
+   impeccable layout: tight pair (text + its cover), 12px gap; cards 16px apart.
+   design-taste layout-v4 §4: splits text left / visual right, top-aligned;
+   row starts on left line and ends on right line; no dead space between a short text and its picture.
+   Incumbent white report kept. */
+@media (min-width: 1101px) {
+  .wrap {
+    padding-left: 48px !important;
+    padding-right: 48px !important;
+  }
+  .topbar {
+    margin-left: -48px !important;
+    margin-right: -48px !important;
+    padding-left: 48px !important;
+    padding-right: 48px !important;
+  }
+
+  #grid,
+  #compads-grid .wall {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 16px !important;
+    align-items: stretch !important;
+    justify-content: stretch !important;
+    grid-auto-flow: row !important;
+  }
+
+  #grid > .wall-card,
+  #grid > .wall-card.is-portrait,
+  #grid > .wall-card.is-square,
+  #grid > .wall-card.no-cover,
+  #compads-grid .wall > .wall-card,
+  #compads-grid .wall > .wall-card.is-portrait,
+  #compads-grid .wall > .wall-card.is-square,
+  #compads-grid .wall > .wall-card.no-cover {
+    grid-column: span 1 !important;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    grid-template-areas: "body cover" !important;
+    column-gap: 12px !important;
+    row-gap: 0 !important;
+    align-items: start !important;
+    justify-content: stretch !important;
+    padding: 12px !important;
+    min-width: 0 !important;
+    overflow: hidden !important;
+  }
+
+  #grid .wall-card > .card-body,
+  #compads-grid .wall-card > .card-body {
+    grid-area: body !important;
+    min-width: 0 !important;
+    padding: 2px 0 0 !important;
+    gap: 6px !important;
+    justify-content: flex-start !important;
+  }
+
+  /* portrait cover on the right, modest */
+  #grid .wall-card.is-portrait > .cover,
+  #grid .wall-card.is-square > .cover,
+  #compads-grid .wall-card.is-portrait > .cover,
+  #compads-grid .wall-card.is-square > .cover {
+    grid-area: cover !important;
+    position: relative !important;
+    width: 78px !important;
+    height: 138px !important;
+    min-height: 0 !important;
+    max-height: 138px !important;
+    aspect-ratio: 9 / 16 !important;
+    margin: 0 !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+    align-self: start !important;
+  }
+
+  /* landscape cover on the right, 16:9, not a poster */
+  #grid .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) > .cover,
+  #compads-grid .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) > .cover {
+    grid-area: cover !important;
+    position: relative !important;
+    width: 132px !important;
+    height: 74px !important;
+    min-height: 0 !important;
+    aspect-ratio: 16 / 9 !important;
+    margin: 0 !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+    align-self: start !important;
+  }
+
+  #grid .wall-card > .cover img,
+  #compads-grid .wall-card > .cover img {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+
+  #grid .card-title,
+  #compads-grid .card-title {
+    font-size: 0.92rem !important;
+    line-height: 1.4 !important;
+    display: -webkit-box !important;
+    -webkit-line-clamp: 3 !important;
+    -webkit-box-orient: vertical !important;
+    overflow: hidden !important;
+  }
+
+  /* YouTube theme: left copy, right videos. Each video: text left, cover right. */
+  .yt-theme {
+    display: grid !important;
+    grid-template-columns: minmax(260px, 320px) minmax(0, 1fr) !important;
+    column-gap: 24px !important;
+    row-gap: 8px !important;
+    align-items: start !important;
+    padding: 16px 18px !important;
+  }
+  .yt-theme-head {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    margin: 0 !important;
+  }
+  .yt-theme-body {
+    display: contents !important;
+  }
+  .yt-text {
+    display: contents !important;
+  }
+  .yt-judgment {
+    grid-column: 1 !important;
+    grid-row: 2 !important;
+    order: 0 !important;
+    margin: 0 !important;
+  }
+  .yt-text .use-box {
+    grid-column: 1 !important;
+    grid-row: 3 !important;
+    order: 0 !important;
+    margin: 0 !important;
+  }
+
+  .yt-evidence {
+    grid-column: 2 !important;
+    grid-row: 1 / span 3 !important;
+    order: 0 !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+    align-items: stretch !important;
+    justify-content: stretch !important;
+  }
+
+  .yt-ev {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    grid-template-areas: "meta thumb" !important;
+    column-gap: 10px !important;
+    align-items: start !important;
+    justify-content: stretch !important;
+    width: auto !important;
+    max-width: none !important;
+    padding: 8px 10px !important;
+    min-width: 0 !important;
+  }
+  .yt-ev-meta {
+    grid-area: meta !important;
+    order: 0 !important;
+    flex: none !important;
+    width: auto !important;
+    max-width: none !important;
+    min-width: 0 !important;
+  }
+  .yt-ev-thumb,
+  .yt-ev-thumb.is-portrait {
+    grid-area: thumb !important;
+    order: 0 !important;
+    position: relative !important;
+    flex: none !important;
+    width: 72px !important;
+    height: 128px !important;
+    aspect-ratio: 9 / 16 !important;
+    align-self: start !important;
+  }
+  .yt-ev-thumb:not(.is-portrait) {
+    width: 120px !important;
+    height: 68px !important;
+    aspect-ratio: 16 / 9 !important;
+  }
+  .yt-ev-thumb img {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+}
+
+
+/* YouTube 2x2 on the right. Each video hugs: text column capped, cover next to it.
+   Both video columns start-aligned so the four covers line up in two columns.
+   Leftover sits after the cover, not between text and cover. */
+@media (min-width: 1101px) {
+  .yt-theme {
+    grid-template-columns: minmax(250px, 320px) minmax(0, 1fr) !important;
+    column-gap: 28px !important;
+  }
+  .yt-evidence {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    column-gap: 20px !important;
+    row-gap: 14px !important;
+    align-items: start !important;
+    justify-items: start !important;
+  }
+  .yt-ev {
+    display: grid !important;
+    grid-template-columns: minmax(0, 280px) auto !important;
+    grid-template-areas: "meta thumb" !important;
+    column-gap: 10px !important;
+    width: max-content !important;
+    max-width: 100% !important;
+    justify-content: start !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+  .yt-ev-meta {
+    grid-area: meta !important;
+    width: 280px !important;
+    max-width: 280px !important;
+  }
+  .yt-ev-thumb:not(.is-portrait) {
+    width: 128px !important;
+    height: 72px !important;
+  }
+  .yt-ev-thumb.is-portrait {
+    width: 72px !important;
+    height: 128px !important;
+  }
+}
+
+/* Pull the video group to the right edge; let the theme copy use the left.
+   design-taste: no dead space beside short text; last visual ends on the right line.
+   impeccable: tight group = one video's text + its cover. */
+@media (min-width: 1101px) {
+  .yt-theme {
+    grid-template-columns: minmax(300px, 1fr) max-content !important;
+    column-gap: 32px !important;
+  }
+  .yt-evidence {
+    width: max-content !important;
+    max-width: 100% !important;
+    justify-self: end !important;
+    grid-template-columns: max-content max-content !important;
+    column-gap: 28px !important;
+    row-gap: 16px !important;
+  }
+  .yt-ev {
+    grid-template-columns: minmax(0, 250px) auto !important;
+  }
+  .yt-ev-meta {
+    width: 250px !important;
+    max-width: 250px !important;
+  }
+}
+
+
+/* id=hug-test */
+
+@media (min-width: 1101px) {
+  .yt-ev {
+    grid-template-columns: fit-content(250px) auto !important;
+    width: max-content !important;
+    justify-self: end !important;
+  }
+  .yt-ev-meta,
+  .yt-ev-title,
+  .yt-ev-views,
+  .yt-ev .card-chips {
+    width: fit-content !important;
+    max-width: 250px !important;
+  }
+}
+
+/* id=opaque-head */
+.topbar{background:#fff !important; backdrop-filter:none !important; -webkit-backdrop-filter:none !important;}
+
+/* id=spanbox */
+
+  @media (min-width: 1101px) {
+    #compads-grid .wall > .wall-card {
+      grid-template-columns: minmax(0, 1fr) auto !important;
+      grid-template-areas:
+        "chips cover"
+        "title cover"
+        "kv cover"
+        "why cover"
+        "use use" !important;
+      align-items: start !important;
+    }
+    #compads-grid .wall-card > .card-body { display: contents !important; }
+    #compads-grid .wall-card .card-chips { grid-area: chips !important; }
+    #compads-grid .wall-card .card-title { grid-area: title !important; }
+    #compads-grid .wall-card .card-kv { grid-area: kv !important; }
+    #compads-grid .wall-card .card-why { grid-area: why !important; }
+    #compads-grid .wall-card .use-box { grid-area: use !important; width: auto !important; }
+    #compads-grid .wall-card > .cover { grid-area: cover !important; }
+  }
+
+/* id=orphanfix */
+
+  @media (min-width: 1101px) {
+    #grid > .wall-card.is-portrait,
+    #compads-grid .wall > .wall-card.is-portrait {
+      padding: 10px !important;
+      column-gap: 8px !important;
+    }
+    #grid .wall-card.is-portrait > .cover,
+    #compads-grid .wall-card.is-portrait > .cover {
+      width: 72px !important;
+      height: 128px !important;
+      max-height: 128px !important;
+    }
+  }
+
+/* id=stackright */
+
+  @media (min-width: 1101px) {
+    #grid > .wall-card:not(.is-portrait):not(.is-square):not(.no-cover),
+    #compads-grid .wall > .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) {
+      display: grid !important;
+      grid-template-columns: minmax(0, 1fr) 168px !important;
+      grid-template-areas:
+        "chips cover"
+        "title cover"
+        "kv use"
+        "why use" !important;
+      column-gap: 12px !important;
+      row-gap: 6px !important;
+      align-items: start !important;
+      align-content: start !important;
+      padding: 12px !important;
+    }
+    #grid > .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) > .card-body,
+    #compads-grid .wall > .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) > .card-body {
+      display: contents !important;
+    }
+    #grid > .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) > .cover,
+    #compads-grid .wall > .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) > .cover {
+      grid-column: 2 !important;
+      grid-row: 1 / 3 !important;
+      width: 168px !important;
+      height: auto !important;
+      aspect-ratio: 16 / 9 !important;
+      align-self: start !important;
+    }
+    #grid .wall-card:not(.is-portrait) .card-chips,
+    #compads-grid .wall-card:not(.is-portrait) .card-chips { grid-area: chips !important; }
+    #grid .wall-card:not(.is-portrait) .card-title,
+    #compads-grid .wall-card:not(.is-portrait) .card-title {
+      grid-area: title !important;
+      -webkit-line-clamp: unset !important;
+      display: block !important;
+      overflow: visible !important;
+    }
+    #grid .wall-card:not(.is-portrait) .card-kv,
+    #compads-grid .wall-card:not(.is-portrait) .card-kv { grid-area: kv !important; }
+    #grid .wall-card:not(.is-portrait) .card-why,
+    #compads-grid .wall-card:not(.is-portrait) .card-why { grid-area: why !important; }
+    #grid .wall-card:not(.is-portrait) .use-box,
+    #compads-grid .wall-card:not(.is-portrait) .use-box {
+      grid-column: 2 !important;
+      grid-row: 3 / 5 !important;
+      width: auto !important;
+      align-self: start !important;
+      margin: 0 !important;
+    }
+    #grid > .wall-card:not(.is-portrait):not(.is-square):not(.no-cover):not(:has(.card-chips)),
+    #compads-grid .wall > .wall-card:not(.is-portrait):not(.is-square):not(.no-cover):not(:has(.card-chips)) {
+      grid-template-areas:
+        "title cover"
+        "kv use"
+        "why use" !important;
+    }
+    #grid > .wall-card:not(.is-portrait):not(.is-square):not(.no-cover):not(:has(.card-chips)) > .cover,
+    #compads-grid .wall > .wall-card:not(.is-portrait):not(.is-square):not(.no-cover):not(:has(.card-chips)) > .cover {
+      grid-row: 1 / 2 !important;
+    }
+    #grid > .wall-card:not(.is-portrait):not(.is-square):not(.no-cover):not(:has(.card-chips)) .use-box,
+    #compads-grid .wall > .wall-card:not(.is-portrait):not(.is-square):not(.no-cover):not(:has(.card-chips)) .use-box {
+      grid-row: 2 / 4 !important;
+    }
+    #grid > .wall-card:not(.is-portrait):not(.is-square):not(.no-cover):not(:has(.card-chips)) .card-kv,
+    #grid > .wall-card:not(.is-portrait):not(.is-square):not(.no-cover):not(:has(.card-chips)) .card-why {
+      transform: translateY(-52px);
+    }
+  }
+
+/* id=smallbadge */
+
+@media (min-width: 1101px) {
+  .wall-card.is-portrait .cover-badges {
+    top: 4px !important;
+    left: 4px !important;
+  }
+  .wall-card.is-portrait .cover-badges .badge {
+    font-size: 8px !important;
+    line-height: 1 !important;
+    padding: 2px 4px !important;
+    letter-spacing: 0 !important;
+  }
+  .wall-card.is-portrait .rank {
+    top: 4px !important;
+    right: 4px !important;
+    min-width: 16px !important;
+    height: 15px !important;
+    padding: 0 3px !important;
+    font-size: 8px !important;
+  }
+}
+
+/* id=smallland */
+
+@media (min-width: 1101px) {
+  .wall-card:not(.is-portrait):not(.is-square) > .cover .cover-badges {
+    top: 6px !important;
+    left: 6px !important;
+  }
+  .wall-card:not(.is-portrait):not(.is-square) > .cover .cover-badges .badge {
+    font-size: 9px !important;
+    line-height: 1.1 !important;
+    padding: 2px 6px !important;
+  }
+  .wall-card:not(.is-portrait):not(.is-square) > .cover .rank {
+    top: 6px !important;
+    right: 6px !important;
+    min-width: 22px !important;
+    height: 18px !important;
+    padding: 0 5px !important;
+    font-size: 9px !important;
+  }
+  .wall-card.is-portrait > .cover .cm-views b {
+    font-size: 12px !important;
+    line-height: 1.1 !important;
+  }
+  .wall-card.is-portrait > .cover .cm-views small {
+    font-size: 8px !important;
+  }
+  .wall-card.is-portrait > .cover .cm-pill {
+    font-size: 8px !important;
+    padding: 1px 4px !important;
+  }
+}
+
+/* id=badgealign */
+
+@media (min-width: 1101px) {
+  .wall-card > .cover .cover-badges {
+    line-height: 1 !important;
+    display: flex !important;
+    align-items: flex-start !important;
+  }
+}
+
+/* id=ytrow */
+
+@media (min-width: 1101px) {
+  .yt-theme:has(.yt-ev-thumb.is-portrait) .yt-evidence {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    width: 100% !important;
+    justify-self: stretch !important;
+    column-gap: 16px !important;
+  }
+  .yt-theme:has(.yt-ev-thumb.is-portrait) {
+    grid-template-columns: minmax(280px, 420px) minmax(0, 1fr) !important;
+    column-gap: 28px !important;
+  }
+  .yt-theme:has(.yt-ev-thumb.is-portrait) .yt-ev {
+    justify-self: stretch !important;
+    width: auto !important;
+    grid-template-columns: minmax(0, 1fr) auto !important;
+  }
+  .yt-theme:has(.yt-ev-thumb.is-portrait) .yt-ev-meta {
+    width: auto !important;
+    max-width: none !important;
+  }
+}
+
+/* id=ytbadge */
+
+@media (min-width: 1101px) {
+  .yt-theme-head { flex-wrap: nowrap !important; align-items: flex-start !important; gap: 8px !important; }
+  .yt-theme-head h3 { flex: 1 1 auto !important; min-width: 0 !important; width: auto !important; }
+  .yt-theme-head .badge { flex: 0 0 auto !important; margin-top: 2px !important; }
+}
+
+/* id=ytsubgrid */
+
+@media (min-width: 1101px) {
+  .yt-theme:not(:has(.yt-ev-thumb.is-portrait)) {
+    grid-template-columns: 420px minmax(0, 1fr) !important;
+    column-gap: 28px !important;
+  }
+  .yt-theme:not(:has(.yt-ev-thumb.is-portrait)) .yt-evidence {
+    display: grid !important;
+    grid-template-columns: 250px 128px 250px 128px !important;
+    column-gap: 10px !important;
+    row-gap: 16px !important;
+    width: 100% !important;
+    max-width: none !important;
+    justify-self: stretch !important;
+    justify-content: end !important;
+    align-items: start !important;
+  }
+  .yt-theme:not(:has(.yt-ev-thumb.is-portrait)) .yt-ev {
+    display: grid !important;
+    grid-template-columns: subgrid !important;
+    grid-column: span 2 !important;
+    width: auto !important;
+    max-width: none !important;
+    justify-self: stretch !important;
+    column-gap: 10px !important;
+    padding: 0 !important;
+  }
+  .yt-theme:not(:has(.yt-ev-thumb.is-portrait)) .yt-ev-meta {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    width: auto !important;
+    max-width: none !important;
+    justify-self: stretch !important;
+  }
+  .yt-theme:not(:has(.yt-ev-thumb.is-portrait)) .yt-ev-title,
+  .yt-theme:not(:has(.yt-ev-thumb.is-portrait)) .yt-ev-views,
+  .yt-theme:not(:has(.yt-ev-thumb.is-portrait)) .yt-ev .card-chips {
+    width: auto !important;
+    max-width: none !important;
+  }
+  .yt-theme:not(:has(.yt-ev-thumb.is-portrait)) .yt-ev-thumb {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    width: 128px !important;
+    height: 72px !important;
+    justify-self: start !important;
+  }
+}
+
+/* id=ytleftfill */
+
+@media (min-width: 1101px) {
+  .yt-theme:not(:has(.yt-ev-thumb.is-portrait)) {
+    grid-template-columns: minmax(420px, 1fr) 786px !important;
+    column-gap: 28px !important;
+  }
+  .yt-theme:not(:has(.yt-ev-thumb.is-portrait)) .yt-evidence {
+    grid-template-columns: 250px 128px 250px 128px !important;
+    justify-content: end !important;
+    width: 786px !important;
+  }
+}
 </style>
 </head>
 <body>
@@ -2903,6 +3543,7 @@ function fillRadarRowGaps() {
     });
     root.querySelectorAll(':scope > .radar-orient-break').forEach(n => n.remove());
     if (window.innerWidth < 1101) return;
+    return; /* 2026-12-04 两列等宽，不再拉宽横屏 */
     const kids = [...root.children].filter(el => el.classList.contains('wall-card') || el.classList.contains('compads-orient-break'));
     kids.sort((a, b) => {
       const oa = parseInt(getComputedStyle(a).order, 10) || 0;
