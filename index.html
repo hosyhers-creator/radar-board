@@ -874,6 +874,96 @@
     .dlg-panel { --mw: 320px; grid-template-columns: 320px minmax(0, 1fr); }
   }
 
+
+  /* 2026-12-04 按已下载的 skill 重排：
+     dashboard-design：宽屏加列，不把卡片拉宽；卡片内部不留空洞。
+     ui-visual-composition / impeccable layout：相关文字挨在一起，封面和它的说明是一组。
+     taste-skill：同一行的卡片左右对齐到页面两侧，行内不留半边空白。 */
+  #grid,
+  #compads-grid .wall {
+    grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+    justify-content: start;
+    align-items: start;
+    gap: 16px;
+  }
+  #grid .wall-card,
+  #grid .wall-card.is-portrait,
+  #grid .wall-card.is-square,
+  #grid .wall-card:not(.is-portrait):not(.is-square):not(.no-cover),
+  #compads-grid .wall-card,
+  #compads-grid .wall-card.is-portrait,
+  #compads-grid .wall-card.is-square {
+    display: grid;
+    grid-template-columns: 248px minmax(0, 1fr);
+    align-items: start;
+    align-self: start;
+  }
+  #grid .wall-card.is-portrait,
+  #compads-grid .wall-card.is-portrait {
+    grid-template-columns: 112px minmax(0, 1fr);
+  }
+  #grid .wall-card.no-cover {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  /* 横屏卡改成上图下文：左封面只有 248×140，右边文字一窄就折行，封面下面还会空一块。
+     上图下文让封面和说明都占满卡片宽度，文字从上到下紧挨。竖屏仍是左封面右文字，封面 112×200。 */
+  #grid .wall-card:not(.is-portrait):not(.is-square):not(.no-cover),
+  #grid .wall-card.is-square,
+  #compads-grid .wall-card:not(.is-portrait):not(.is-square),
+  #compads-grid .wall-card.is-square {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #grid .wall-card > .cover,
+  #compads-grid .wall-card > .cover {
+    width: 100%;
+    height: 200px;
+    aspect-ratio: auto;
+    align-self: start;
+    margin: 0;
+  }
+  #grid .wall-card > .cover img,
+  #compads-grid .wall-card > .cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  #grid .wall-card.is-portrait > .cover.is-portrait,
+  #compads-grid .cover.is-portrait {
+    width: 112px;
+    height: 200px;
+    min-height: 0;
+    aspect-ratio: 9 / 16;
+    align-self: start;
+  }
+  #grid .wall-card > .card-body,
+  #compads-grid .wall-card > .card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 6px;
+    padding: 12px 14px 14px;
+    min-width: 0;
+  }
+  #grid .use-box,
+  #compads-grid .use-box {
+    margin-top: 6px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+
+  @media (max-width: 760px) {
+    #grid,
+    #compads-grid .wall { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+    #grid .wall-card,
+    #grid .wall-card.is-portrait,
+    #compads-grid .wall-card,
+    #compads-grid .wall-card.is-portrait { grid-template-columns: 112px minmax(0, 1fr); }
+    #grid .wall-card:not(.is-portrait):not(.is-square):not(.no-cover),
+    #compads-grid .wall-card:not(.is-portrait):not(.is-square) { grid-template-columns: 168px minmax(0, 1fr); }
+    #grid .wall-card.no-cover { grid-template-columns: minmax(0, 1fr); }
+  }
+
   .hidden { display: none !important; }
 </style>
 </head>
