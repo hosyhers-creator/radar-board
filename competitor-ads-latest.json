@@ -1,90 +1,38 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "timezone": "Asia/Shanghai",
   "baseline": false,
   "platform_status": {
-    "Google": "部分可行（Playwright 调公开 SearchCreatives RPC，format=VIDEO）；今日取到 874 条视频创意",
-    "Meta": "部分可行（无 API token；Playwright 公开页）；今日取到 106 条。官方 API 待 token。",
-    "TikTok": "部分可行（Playwright 拦截 Top Ads 列表；未登录无品牌关键词搜）；列表素材 {'US': 20, 'KR': 5}，命中竞品 0 条"
+    "Google": "部分可行（Playwright 调公开 SearchCreatives RPC，format=VIDEO）；今日取到 847 条视频创意",
+    "Meta": "部分可行（无 API token；Playwright 公开页）；今日取到 132 条。官方 API 待 token。",
+    "TikTok": "部分可行（Playwright 拦截 Top Ads 列表；未登录无品牌关键词搜）；列表素材 {'US': 'error: Page.goto: net::ERR_TIMED_OUT at https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en?period=7&region=US\\nCall log:\\n  - navigating to \"https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en?period=7&region=US\", waiting until \"domcontentloaded\"\\n', 'KR': 'error: Page.goto: Navigation to \"https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en?period=7&region=KR\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\\nCall log:\\n  - navigating to \"https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en?period=7&region=KR\", waiting until \"domcontentloaded\"\\n'}，命中竞品 0 条"
   },
   "items": [
     {
       "badge": "新开投",
-      "competitor": "Higgsfield",
+      "competitor": "Vidu",
       "platform": "google",
       "regions": [
         "KR"
       ],
       "first_shown": "2026-12-03",
-      "title": "Higgsfield · KR：拿达人的 AI 手绘风动画短片《Two Ravens》当广告投（7:12）",
-      "stats": "首投 2026-12-03 · RANSOMWEAR LLC · YouTube 原片 7:12",
-      "analysis": "画面：Chris Machowski 的 7 分钟黑暗奇幻动画短片（简介写入选 DMOFF 2026 官方单元，是「小团队用 AI 辅助做动画能做到多远」的测试）。整片统一成厚涂油画质感：开场木门上「TWO RAVENS」片名 → 铁匠锻剑、火花特写 → 卫兵把铁匠从铁匠铺拖走、神父特写 → 紫袍巫师在刻满符文的石室里施法、紫色雷光 → 雪山远景、乌鸦掠过城堡庭院。全片没有教程和口播，也没有价格信息，就是一部完整作品。 可借鉴：Higgsfield 在韩国区直接拿「达人的完整 AI 动画作品」当品牌片投，卖的是「画风统一、角色前后一致」的上限，而不是功能清单。对 Topview：可以挑 1 部用 Seedance 2.5 做的统一画风短剧/动画（韩国观众吃古装、奇幻），剪 30–60 秒精华版投放，片尾一句「用 Topview 做的」，权益口径用「Seedance 2.5 30 天无限」。",
-      "link": "https://adstransparency.google.com/advertiser/AR00383321132473778177/creative/CR10284962788489035777?region=KR",
-      "cover": "media/ads_google_CR10284962788489035777.jpg",
-      "yt_id": "4V56VkR0OvA",
-      "yt_url": "https://www.youtube.com/watch?v=4V56VkR0OvA",
-      "player": "youtube",
+      "title": "Vidu · KR：Q4 Preview「电影级视觉」大片混剪 23 秒（英文）",
+      "stats": "首投 2026-12-03 · ShengShu AI HK Limited · YouTube 原片 0:23",
+      "analysis": "画面：23 秒横屏英文混剪，宣传 Vidu Q4 Preview。每个镜头下方都叠着一个 Vidu 提示词输入框，大字依次是「Cinematic visuals」「all in one seamless flow」「image-to-video」「complex scenes connect smoothly」「lighting」「camera movement」「every frame is full of cinematic feel」「straight to the final cut」：太空战舰、巨兽从海里伸手抓航母、瞳孔里倒映火箭发射、火箭升空、太空站、城市楼群间涌来的巨浪；结尾 Vidu 标志压在影视海报墙上 + vidu.com。素材名写「影视短片_电影级视觉表现_二创」，投韩国区但用英文。 可借鉴：提示词框和成片同屏，观众一眼看懂「打一句话就出这个」；一个关键词配一个镜头，节奏很快。对 Topview：可做同款「提示词框 + 大片镜头」15–25 秒混剪，每个镜头标出用的模型（Seedance 2.5 / T1），结尾一句「Seedance 2.5、T1 30 天无限」。",
+      "link": "https://adstransparency.google.com/advertiser/AR13500956930192965633/creative/CR13431360446904926209?region=KR",
+      "cover": "media/ads_google_CR13431360446904926209.jpg",
+      "yt_id": "2T5j1v1hfq8",
+      "yt_url": "https://www.youtube.com/watch?v=2T5j1v1hfq8",
+      "video": "media/ads_google_CR13431360446904926209.mp4",
+      "player": "local",
       "video_orient": "land",
-      "yt_title": "Two Ravens | A Dark Fantasy Animated Short Film",
-      "yt_channel": "Chris Machowski",
-      "yt_duration": 432,
+      "yt_title": "Vidu Q4-视频-影视短片_电影级视觉表现_二创-WCM-10.25-GG-英语-1.mp4",
+      "yt_duration": 23,
       "video_status": "ok",
-      "gatc_link": "https://adstransparency.google.com/advertiser/AR00383321132473778177/creative/CR10284962788489035777?region=KR",
+      "gatc_link": "https://adstransparency.google.com/advertiser/AR13500956930192965633/creative/CR13431360446904926209?region=KR",
       "is_topview_impersonation": null,
       "is_new": true,
-      "copy": "Two Ravens | A Dark Fantasy Animated Short Film Official Selection, DMOFF 2026\n\nYoung blacksmith Edrin has just finished a masterwork for a reclusive sorcerer in the mountains. By dawn, the town’s corrupt priest has branded him a heretic for it, dragged him from his forge in chains and claimed the sword for himself. Far away, the Ravenwright learns what his order has cost an innocent man. Caught in a holy war that was never Edrin’s to fight, the old sorcerer does the only thing he can: he forges a flock of ravens from storm and lightning and sends them to bring the blacksmith home, whatever it costs him.\n\nThis film was made as a use case te"
-    },
-    {
-      "badge": "新开投",
-      "competitor": "Pollo AI",
-      "platform": "google",
-      "regions": [
-        "US"
-      ],
-      "first_shown": "2026-12-03",
-      "title": "Pollo AI · US：达人 Blog With Ben「Pollo AI 变成一站式视频工作室」测评（10:10）",
-      "stats": "首投 2026-12-03 · NEXGENAI LIMITED · YouTube 原片 10:10",
-      "analysis": "画面：男博主 Ben Cummings 在客厅对着麦克风口播，穿插 Pollo AI 网页录屏，按三段讲三个功能：①「Image to Video」一张照片（橙衣女生站在山间草地）生成电影感片段，演示选模型、分辨率、时长；②「Video Agent」从一句想法规划并生成整条视频，中间插大字卡「DON'T DESCRIBE IT AGAIN.」（不用再重复描述）；③「Marketing Studio」几下点击做品牌广告。画面里常用「手机拿在手里」的包装展示生成结果。简介给专属链接和 BEN20 码打 8 折。 可借鉴：「一个产品 = 三个功能」的章节式测评好懂、好剪成短版；「不用再描述一遍」这种一句话痛点卡值得学。对 Topview：Topview 也是「图生视频 + 智能体 + 营销广告」一站式，可以找同类小型 SaaS 测评号做同结构测评，每人一个专属码，生成环节点名 Seedance 2.5 / T1（T1 用「3.8折」口径）。",
-      "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR04875260026714849281?region=US",
-      "cover": "media/ads_google_CR04875260026714849281.jpg",
-      "yt_id": "Mk3jYKQxp2g",
-      "yt_url": "https://www.youtube.com/watch?v=Mk3jYKQxp2g",
-      "player": "youtube",
-      "video_orient": "land",
-      "yt_title": "Pollo AI Just Became an All-in-One Video Studio",
-      "yt_channel": "Blog With Ben",
-      "yt_duration": 610,
-      "video_status": "ok",
-      "gatc_link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR04875260026714849281?region=US",
-      "is_topview_impersonation": null,
-      "is_new": true,
-      "copy": "Pollo AI Just Became an All-in-One Video Studio Try Pollo AI here: https://pollo.ai/go/A619xnY and use code BEN20 for 20% off (exclusive for this channel)\n\nPollo AI just became an all-in-one video studio. In this video, I'll show you three of its most powerful features. First, you'll learn how to use Image to Video to turn a single photo into a cinematic clip. Then we'll look at the Video Agent, which can plan and create complete videos for you from a simple idea. Finally, we'll explore Marketing Studio, where you can create ads and marketing content for your brand in just a few clicks.\n\nWhether you're a creator, marketer, or small business"
-    },
-    {
-      "badge": "新开投",
-      "competitor": "Flova",
-      "platform": "google",
-      "regions": [
-        "KR"
-      ],
-      "first_shown": "2026-12-01",
-      "title": "Flova · KR：达人用 Flova 1.5 剧本生视频做原创短片《去 3000 年的列车》（7:40）",
-      "stats": "首投 2026-12-01 · FLOVA PTE. LTD. · YouTube 原片 7:40",
-      "analysis": "画面：AI Mastery Studio 女主讲人（红毛衣）口播 + 录屏，把原创故事《The Train to Year 3000》做成连续片段：卡通 3D 风女主 Maya 戴红围巾、拿着黄铜车票，在未来城市、列车车厢、海底隧道（鲸鱼游过）几个场景之间穿梭。录屏展示 Flova 的 Agent 模式比较拍法、规划镜头、出故事板，再用「资产库」复用角色和道具参考，保证换场景人还是同一个人；画面全程有大号逐字字幕。简介写明 Flova 赞助，挂推荐码链接。注意：投的是韩国区，原片是英文。 可借鉴：用「同一角色穿越三个完全不同场景」来证明角色一致性，比空讲功能直观得多；资产库复用是 Flova 的主打卖点。对 Topview：可以做同款「一个角色 × 三个场景」的演示短片，突出 Topview 角色一致性，生成用 Seedance 2.5（30 天无限）；投韩国最好出韩语版字幕，不要像它一样直接投英文原片。",
-      "link": "https://adstransparency.google.com/advertiser/AR12554248788425834497/creative/CR09239138114474082305?region=KR",
-      "cover": "media/ads_google_CR09239138114474082305.jpg",
-      "yt_id": "23b0Cn0o0Fc",
-      "yt_url": "https://www.youtube.com/watch?v=23b0Cn0o0Fc",
-      "player": "youtube",
-      "video_orient": "land",
-      "yt_title": "Flova AI 1.5: Script to Video — The Train to Year 3000",
-      "yt_channel": "AI Mastery Studio",
-      "yt_duration": 460,
-      "video_status": "ok",
-      "gatc_link": "https://adstransparency.google.com/advertiser/AR12554248788425834497/creative/CR09239138114474082305?region=KR",
-      "is_topview_impersonation": null,
-      "is_new": true,
-      "copy": "Flova AI 1.5: Script to Video — The Train to Year 3000 How do you keep one character recognizable as the world around her changes? In this Flova AI 1.5 tutorial, I turn an original story, The Train to Year 3000, into a connected sequence about Maya and her journey through three very different settings.\n\nI use Flova’s Agent Mode to compare filming approaches, plan shots, build a storyboard, and refine scenes based on creative feedback. I also explore how the Asset Library helps me reuse character and prop references across scenes.\n\nThis video is sponsored by Flova AI.\n\nExplore Flova AI: https://www.flova.ai/?refCode=V6DDJLT3\n\nWhere should Maya’s tr"
+      "copy": "Vidu Q4-视频-影视短片_电影级视觉表现_二创-WCM-10.25-GG-英语-1.mp4"
     },
     {
       "competitor": "CapCut",
@@ -92,9 +40,9 @@
         "US"
       ],
       "first_shown": "2026-11-27",
-      "title": "Dreamina Canvas · US：达人「用新画布做 AI 广告」教程系列（共 9 条）",
-      "analysis": "系列共 9 条（11-27 起；12-03 新开投 5 条，广告主都是 WHATECH MOBILE，投的是 Dreamina 素材），都是 Dreamina 2.0「画布优先（Canvas-first）」改版后的达人植入，画面右上角统一挂「Dreamina AI · ∞ SEEDANCE UNLIMITED」角标。简介里的优惠：早期几条写首月 Basic $0.29、Standard 季度会员 30 天无限 Seedance 2.5/2.0；12-03 这批改成黑五口径「CapCut Pro 用户用同一账号登录 Dreamina 领最多 10 次免费 Seedance 2.0 生成，再加 $5 解锁 7 天无限 Seedance 2.0」。各条差别——①AiMinds 7:20（本卡主视频）：用 Canvas 做 FIZZUP 能量饮料电影感广告；②Mewtix AI 6:24：一张图做 Veyron 香水奢侈品广告；③TeckLord Ai 6:45：「Seedance 2.5 黑五无限」Canvas 教程；④Youri van Hofwegen 22:10：用 Canvas 做分镜长讲解；12-03 新开投 5 条：⑤Crypto Bolt 5:04：在 Canvas 里接 Codex / GPT-6 Astra，从产品图做无人机广告（雪山日出航拍）；⑥AI Mastery Studio 9:06：女主讲人做原创科幻片《The Last Signal》（2149 年废墟城市、太空服探险者），Canvas 上出分镜再拼到时间线；⑦Crypto Kingdom 4:24：在 Codex 对话里调 Dreamina，做头戴耳机产品图 → 都市男模戴耳机的生活方式广告；⑧JACK AI & TECH 5:47：「一个 AI 智能体 = 一整个营销团队」，用 Dreamina Marketing Studio + Claude/Codex 出整套营销素材（先展示 Seedance 价格表）；⑨Trainer1300 6:16：锁定一个橙衣女快递员角色，做多机位、3D 导演台布光，再导出到 Premiere。其余 8 条 YouTube 原片见下方「相关视频」。 画面（12-03 这批我抽帧看了前 4 分钟）：结构高度一致——几秒成片钩子 → 达人小窗口播 + Canvas 节点图录屏（角色三视图 → 多个镜头节点 → 时间线粗剪）→ 导出 Premiere / Final Cut；几条都在演示「从 Codex / Claude 对话直接调用 Dreamina」。 可借鉴：①一周内在同一广告主下集中铺中小科技号，统一角标 + 统一优惠话术、各自换题材（无人机、耳机、科幻片、快递员）；②「锁定一个角色 → 多机位 / 多场景」是现在讲角色一致性的标准演示；③「接进 AI 智能体」正成为新卖点（CapCut 插件系列也是这个方向）。对 Topview：做同款「一张商品图 → 节点式分镜 → 30 秒广告」演示，突出 Topview 一站式不用导出别的软件；价格只说「Seedance 2.5 / T1 30 天无限」「T1 3.8折」，不要跟它比 $5 / $0.29。",
-      "series_n": 9,
+      "title": "Dreamina Canvas · US：达人「用新画布做 AI 广告」教程系列（共 10 条）",
+      "analysis": "系列共 10 条（11-27 起；12-03 新开投 5 条，广告主都是 WHATECH MOBILE，投的是 Dreamina 素材），都是 Dreamina 2.0「画布优先（Canvas-first）」改版后的达人植入，画面右上角统一挂「Dreamina AI · ∞ SEEDANCE UNLIMITED」角标。简介里的优惠：早期几条写首月 Basic $0.29、Standard 季度会员 30 天无限 Seedance 2.5/2.0；12-03 这批改成黑五口径「CapCut Pro 用户用同一账号登录 Dreamina 领最多 10 次免费 Seedance 2.0 生成，再加 $5 解锁 7 天无限 Seedance 2.0」。各条差别——①AiMinds 7:20（本卡主视频）：用 Canvas 做 FIZZUP 能量饮料电影感广告；②Mewtix AI 6:24：一张图做 Veyron 香水奢侈品广告；③TeckLord Ai 6:45：「Seedance 2.5 黑五无限」Canvas 教程；④Youri van Hofwegen 22:10：用 Canvas 做分镜长讲解；12-03 新开投 5 条：⑤Crypto Bolt 5:04：在 Canvas 里接 Codex / GPT-6 Astra，从产品图做无人机广告（雪山日出航拍）；⑥AI Mastery Studio 9:06：女主讲人做原创科幻片《The Last Signal》（2149 年废墟城市、太空服探险者），Canvas 上出分镜再拼到时间线；⑦Crypto Kingdom 4:24：在 Codex 对话里调 Dreamina，做头戴耳机产品图 → 都市男模戴耳机的生活方式广告；⑧JACK AI & TECH 5:47：「一个 AI 智能体 = 一整个营销团队」，用 Dreamina Marketing Studio + Claude/Codex 出整套营销素材（先展示 Seedance 价格表）；⑨Trainer1300 6:16：锁定一个橙衣女快递员角色，做多机位、3D 导演台布光，再导出到 Premiere。⑩12-06 新上页：TeckLord Ai 7:25「Create Stunning AI Videos with Dreamina Canvas & Seedance 2.0 | Free & $5 Offer!」（12-03 首投，同一达人的第二条，主打 CapCut Pro 账号免费次数 + $5 解锁）。其余 9 条 YouTube 原片见下方「相关视频」。 画面（12-03 这批我抽帧看了前 4 分钟）：结构高度一致——几秒成片钩子 → 达人小窗口播 + Canvas 节点图录屏（角色三视图 → 多个镜头节点 → 时间线粗剪）→ 导出 Premiere / Final Cut；几条都在演示「从 Codex / Claude 对话直接调用 Dreamina」。 可借鉴：①一周内在同一广告主下集中铺中小科技号，统一角标 + 统一优惠话术、各自换题材（无人机、耳机、科幻片、快递员）；②「锁定一个角色 → 多机位 / 多场景」是现在讲角色一致性的标准演示；③「接进 AI 智能体」正成为新卖点（CapCut 插件系列也是这个方向）。对 Topview：做同款「一张商品图 → 节点式分镜 → 30 秒广告」演示，突出 Topview 一站式不用导出别的软件；价格只说「Seedance 2.5 / T1 30 天无限」「T1 3.8折」，不要跟它比 $5 / $0.29。",
+      "series_n": 10,
       "advertiser": "WHATECH MOBILE CO., LIMITED",
       "platform": "google",
       "link": "https://adstransparency.google.com/advertiser/AR10748871423129812993/creative/CR11185690410544529409?region=US",
@@ -145,13 +93,100 @@
         {
           "title": "YouTube · Trainer1300 · 6:16",
           "href": "https://www.youtube.com/watch?v=_HU9iWgWxsk"
+        },
+        {
+          "title": "TeckLord Ai「Dreamina Canvas & Seedance 2.0 | Free & $5」· 7:25（YouTube）",
+          "href": "https://www.youtube.com/watch?v=YeyTGQRWcQs",
+          "orient": "land",
+          "poster": "media/ads_google_CR14925728690447843329.jpg"
         }
       ],
       "is_topview_impersonation": null,
       "badge": "新开投",
       "is_new": true,
-      "stats": "系列共 9 条 · 首投 2026-11-27 · WHATECH MOBILE CO., LIMITED · 末次展示 12-04（12-05 扫描）",
+      "stats": "系列共 10 条 · 首投 2026-11-27 · WHATECH MOBILE CO., LIMITED · 末次展示 12-05（12-06 扫描）",
       "curated_key": "cc-dreamina-canvas-us"
+    },
+    {
+      "badge": "新开投",
+      "competitor": "Vidu",
+      "platform": "google",
+      "regions": [
+        "KR"
+      ],
+      "first_shown": "2026-12-03",
+      "title": "Vidu · KR：萌宠播客小剧场「戴耳机的猫狗抢主人薯片」音画同步 24 秒（英文）",
+      "stats": "首投 2026-12-03 · ShengShu AI HK Limited · YouTube 原片 0:24",
+      "analysis": "画面：24 秒横屏英文。戴耳机的橘猫和柯基坐在播客麦克风前像主播一样对话，男主人拿着一袋薯片走进来（字幕「Just one chip」「into a hilarious comedy」）；中间切 Vidu 网页录屏「Create Anything You Imagine」，字幕「just describe the scene and dialogue」「It generates video and sound together」（写好场景和台词，视频和声音一起生成）；再回到猫狗说话「bringing every character and every punchline to life」，结尾「Try Vidu Q4 Preview today!」+ Vidu 标志。素材名写「萌宠短剧音画同步拟人对白反转」。 可借鉴：拟人萌宠 + 播客场景是正火的格式，卖点只讲一个「台词和画面一起出」。对 Topview：用同一对宠物角色做 2–3 集拟人对白小剧场，顺带展示角色前后一致；价格只说「Seedance 2.5 30 天无限」。",
+      "link": "https://adstransparency.google.com/advertiser/AR13500956930192965633/creative/CR13697917249849917441?region=KR",
+      "cover": "media/ads_google_CR13697917249849917441.jpg",
+      "yt_id": "Up9aQjW1MJI",
+      "yt_url": "https://www.youtube.com/watch?v=Up9aQjW1MJI",
+      "video": "media/ads_google_CR13697917249849917441.mp4",
+      "player": "local",
+      "video_orient": "land",
+      "yt_title": "ViduQ4-视频-萌宠短剧音画同步拟人对白反转-JY-261201-GG-英语-横.mp4",
+      "yt_duration": 24,
+      "video_status": "ok",
+      "gatc_link": "https://adstransparency.google.com/advertiser/AR13500956930192965633/creative/CR13697917249849917441?region=KR",
+      "is_topview_impersonation": null,
+      "is_new": true,
+      "copy": "ViduQ4-视频-萌宠短剧音画同步拟人对白反转-JY-261201-GG-英语-横.mp4"
+    },
+    {
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "first_shown": "2026-12-03",
+      "platform": "google",
+      "link": "https://adstransparency.google.com/advertiser/AR09122903337233022977/creative/CR01669673458352521217?region=KR",
+      "gatc_link": "https://adstransparency.google.com/advertiser/AR09122903337233022977/creative/CR01669673458352521217?region=KR",
+      "cover": "media/ads_google_CR01669673458352521217.jpg",
+      "video": "media/ads_google_CR01669673458352521217.mp4",
+      "player": "local",
+      "video_orient": "port",
+      "yt_id": "qtUtxKhqQk8",
+      "yt_url": "https://www.youtube.com/watch?v=qtUtxKhqQk8",
+      "yt_title": "kch_honey92_省钱_深模.mp4",
+      "yt_channel": "Dreamina AI",
+      "yt_duration": 30,
+      "video_status": "ok",
+      "series_n": 5,
+      "advertiser": "Tiktok Pte. Ltd.",
+      "is_topview_impersonation": null,
+      "title": "CapCut（Dreamina）· KR：韩国达人「0 积分无限用」竖屏短教程系列（共 5 条，30–44 秒）",
+      "analysis": "系列共 5 条（广告主 Tiktok Pte. Ltd.，12-03/12-04 首投；素材名统一是「达人名_省钱_题材」，韩语配音 + 韩英双字幕，右上角常驻「드리미나 AI · 0 크레딧으로 무제한」（Dreamina，0 积分无限用）角标）。各条：①kch_honey92「深模」0:30（本卡主视频）：男达人和一只穿同款绿夹克的 AI 橘猫左右对比「为什么这只猫跳得更好？」，演示 Canvas 上传猫图 → Motion Capture 抽真人舞蹈动作 → Seedance 生成，原片 / 动作骨架 / 成片三联对比；②kch_honey92「迭代」0:32：一张头戴耳机产品图做成冰川、沙漠、太空三版广告，演示调色、Canvas Agent 出新版本、接 Codex；③ai_newpd「迭代·全自动」0:38：女生抱猫自拍说「算法推的几百万播放视频」，在探索页挑同款 → Canvas 自动拆 3 个场景 × 4 张图 → Seedance 2.5 出「巨猫抱人」片；④mir.onfilm「GTA 6」0:44：GTA 风迈阿密粉紫色调红色跑车追逐短片，再演示在 Codex 里选 GPT 6.2 接 Dreamina Canvas CLI；⑤sia.afk「电影短片」0:40：腊肠狗和小猫萌宠短片 + 真人女生，演示上传角色图 → Seedance 2.5 生成。结尾统一亮价格卡「Standard 季度会员：Seedance 2.0·2.5 30 天无限、GPT Image 2.5 60 天无限」，再用「评论区留言 Dreamina → 私信发链接」收尾。其余 4 条本地视频见下方「相关视频」。 可借鉴：①先给反常识成片钩子（猫跳舞、巨猫抱人、GTA 跑车），3 秒内切录屏；②同一模板换 5 个达人 5 个题材批量铺，角标和结尾价格卡统一；③「评论关键词 → 私信发链接」的互动收尾。对 Topview：CapCut 在韩国也打「Seedance 30 天无限」，和我们口径正面撞上；可做同样 30–40 秒韩语竖屏：成片钩子 → Topview 录屏 → 结尾「Seedance 2.5、T1 30 天无限，T1 3.8折」，多找几位韩国中小达人各换一个题材。",
+      "extra_links": [
+        {
+          "title": "kch_honey92 耳机产品图换场景 · 0:32（本地）",
+          "href": "media/ads_google_CR06780062766767013889.mp4",
+          "orient": "port",
+          "poster": "media/ads_google_CR06780062766767013889.jpg"
+        },
+        {
+          "title": "ai_newpd 巨猫抱人 · 0:38（本地）",
+          "href": "media/ads_google_CR03710877212900065281.mp4",
+          "orient": "port",
+          "poster": "media/ads_google_CR03710877212900065281.jpg"
+        },
+        {
+          "title": "mir.onfilm GTA 风跑车 · 0:44（本地）",
+          "href": "media/ads_google_CR09502277635279945729.mp4",
+          "orient": "land",
+          "poster": "media/ads_google_CR09502277635279945729.jpg"
+        },
+        {
+          "title": "sia.afk 腊肠狗和小猫 · 0:40（本地）",
+          "href": "media/ads_google_CR13156315414193504257.mp4",
+          "orient": "land",
+          "poster": "media/ads_google_CR13156315414193504257.jpg"
+        }
+      ],
+      "badge": "新开投",
+      "is_new": true,
+      "stats": "系列共 5 条 · 首投 2026-12-03 · Tiktok Pte. Ltd. · 末次展示 12-05（12-06 扫描）",
+      "curated_key": "kr-dreamina-0credit-creators"
     },
     {
       "competitor": "CapCut",
@@ -242,7 +277,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "系列共 16 条 · 首投 2026-11-23 · Tiktok Pte. Ltd. · 末次展示 12-04（12-05 扫描）",
+      "stats": "系列共 16 条 · 首投 2026-11-23 · Tiktok Pte. Ltd. · 末次展示 12-04（12-06 扫描）",
       "curated_key": "cc-chatgpt-plugin"
     },
     {
@@ -282,7 +317,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "系列共 2 条 · 首投 2026-11-18 · 毕佳璇 · 末次展示 12-04（12-05 扫描）",
+      "stats": "系列共 2 条 · 首投 2026-11-18 · 毕佳璇 · 末次展示 12-05（12-06 扫描）",
       "curated_key": "kling-bf-us"
     },
     {
@@ -315,7 +350,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "首投 2026-08-19 · FLOVA PTE. LTD. · 末次展示 12-04（12-05 扫描）",
+      "stats": "首投 2026-08-19 · FLOVA PTE. LTD. · 末次展示 12-05（12-06 扫描）",
       "curated_key": "flova-sd25-us"
     },
     {
@@ -358,7 +393,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "系列共 3 条 · 首投 2026-11-19 · James Pelton · 末次展示 12-04（12-05 扫描）",
+      "stats": "系列共 3 条 · 首投 2026-11-19 · James Pelton · 末次展示 12-05（12-06 扫描）",
       "curated_key": "higgsfield-pelton"
     },
     {
@@ -399,7 +434,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "系列共 2 条 · 首投 2026-04-01 · HeyGen Technology Inc. · 末次展示 12-04（12-05 扫描）",
+      "stats": "系列共 2 条 · 首投 2026-04-01 · HeyGen Technology Inc. · 末次展示 12-05（12-06 扫描）",
       "curated_key": "heygen-ugc-kr"
     },
     {
@@ -442,7 +477,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "系列共 3 条 · 首投 2026-11-28 · Tiktok Pte. Ltd. · 末次展示 12-01（12-05 扫描）",
+      "stats": "系列共 3 条 · 首投 2026-11-28 · Tiktok Pte. Ltd. · 末次展示 12-01（12-06 扫描）",
       "curated_key": "cc-bf-admaker-us"
     },
     {
@@ -485,7 +520,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "系列共 2 条 · 首投 2026-11-17 · 毕佳璇 · 末次展示 12-04（12-05 扫描）",
+      "stats": "系列共 2 条 · 首投 2026-11-17 · 毕佳璇 · 末次展示 12-05（12-06 扫描）",
       "curated_key": "kling-image-us"
     },
     {
@@ -527,7 +562,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "系列共 2 条 · 首投 2026-08-10 · FLOVA PTE. LTD. · 末次展示 12-04（12-05 扫描）",
+      "stats": "系列共 2 条 · 首投 2026-08-10 · FLOVA PTE. LTD. · 末次展示 12-05（12-06 扫描）",
       "curated_key": "flova-cli"
     },
     {
@@ -571,7 +606,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "系列共 3 条 · 首投 2026-11-18 · 陈世俣 · 末次展示 12-01（12-05 扫描）",
+      "stats": "系列共 3 条 · 首投 2026-11-18 · 陈世俣 · 末次展示 12-01（12-06 扫描）",
       "curated_key": "dreamina-bf-short"
     },
     {
@@ -603,7 +638,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "首投 2026-09-28 · 毕佳璇 · 末次展示 12-04（12-05 扫描）",
+      "stats": "首投 2026-09-28 · 毕佳璇 · 末次展示 12-05（12-06 扫描）",
       "curated_key": "kling-lipsync-us"
     },
     {
@@ -635,7 +670,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "首投 2026-11-05 · FLOVA PTE. LTD. · 末次展示 12-04（12-05 扫描）",
+      "stats": "首投 2026-11-05 · FLOVA PTE. LTD. · 末次展示 12-05（12-06 扫描）",
       "curated_key": "flova-script-kr"
     },
     {
@@ -685,7 +720,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "系列共 4 条 · 首投 2025-12-27 · Tiktok Pte. Ltd. · 末次展示 12-04（12-05 扫描）",
+      "stats": "系列共 4 条 · 首投 2025-12-27 · Tiktok Pte. Ltd. · 末次展示 12-05（12-06 扫描）",
       "curated_key": "cc-voice-us"
     },
     {
@@ -717,7 +752,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "首投 2026-09-29 · 毕佳璇 · 末次展示 12-04（12-05 扫描）",
+      "stats": "首投 2026-09-29 · 毕佳璇 · 末次展示 12-05（12-06 扫描）",
       "curated_key": "kling-storyboard-us"
     },
     {
@@ -758,7 +793,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "系列共 2 条 · 首投 2026-09-11 · FLOVA PTE. LTD. · 末次展示 12-04（12-05 扫描）",
+      "stats": "系列共 2 条 · 首投 2026-09-11 · FLOVA PTE. LTD. · 末次展示 12-05（12-06 扫描）",
       "curated_key": "flova-headphone-kr"
     },
     {
@@ -791,7 +826,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "首投 2026-10-27 · Tiktok Pte. Ltd. · 末次展示 12-04（12-05 扫描）",
+      "stats": "首投 2026-10-27 · Tiktok Pte. Ltd. · 末次展示 12-04（12-06 扫描）",
       "curated_key": "cc-worldcup-us"
     },
     {
@@ -823,7 +858,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "首投 2026-09-28 · 毕佳璇 · 末次展示 12-04（12-05 扫描）",
+      "stats": "首投 2026-09-28 · 毕佳璇 · 末次展示 12-05（12-06 扫描）",
       "curated_key": "kling-omni-us"
     },
     {
@@ -865,7 +900,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "系列共 2 条 · 首投 2026-11-04 · FLOVA PTE. LTD. · 末次展示 12-04（12-05 扫描）",
+      "stats": "系列共 2 条 · 首投 2026-11-04 · FLOVA PTE. LTD. · 末次展示 12-05（12-06 扫描）",
       "curated_key": "flova-vid-kr"
     },
     {
@@ -911,7 +946,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "系列共 3 条 · 首投 2026-08-24 · Tiktok Pte. Ltd. · 末次展示 12-04（12-05 扫描）",
+      "stats": "系列共 3 条 · 首投 2026-08-24 · Tiktok Pte. Ltd. · 末次展示 12-05（12-06 扫描）",
       "curated_key": "cc-tnt-seedance-us"
     },
     {
@@ -943,7 +978,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "首投 2026-09-28 · 毕佳璇 · 末次展示 12-04（12-05 扫描）",
+      "stats": "首投 2026-09-28 · 毕佳璇 · 末次展示 12-05（12-06 扫描）",
       "curated_key": "kling-quality-us"
     },
     {
@@ -975,7 +1010,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "首投 2026-10-21 · Tiktok Pte. Ltd. · 末次展示 12-04（12-05 扫描）",
+      "stats": "首投 2026-10-21 · Tiktok Pte. Ltd. · 末次展示 12-05（12-06 扫描）",
       "curated_key": "cc-pc-bf60-us"
     },
     {
@@ -1015,7 +1050,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "系列共 2 条 · 首投 2026-05-10 · 毕佳璇 · 末次展示 12-04（12-05 扫描）",
+      "stats": "系列共 2 条 · 首投 2026-05-10 · 毕佳璇 · 末次展示 12-05（12-06 扫描）",
       "curated_key": "kling-discount-kr"
     },
     {
@@ -1055,7 +1090,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "系列共 2 条 · 首投 2026-09-23 · Tiktok Pte. Ltd. · 末次展示 12-04（12-05 扫描）",
+      "stats": "系列共 2 条 · 首投 2026-09-23 · Tiktok Pte. Ltd. · 末次展示 12-05（12-06 扫描）",
       "curated_key": "dreamina-price-cards-us"
     },
     {
@@ -1095,7 +1130,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "系列共 2 条 · 首投 2026-05-09 · 毕佳璇 · 末次展示 12-04（12-05 扫描）",
+      "stats": "系列共 2 条 · 首投 2026-05-09 · 毕佳璇 · 末次展示 12-05（12-06 扫描）",
       "curated_key": "kling-quality-kr"
     },
     {
@@ -1127,7 +1162,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "首投 2026-05-25 · Tiktok Pte. Ltd. · 末次展示 12-02（12-05 扫描）",
+      "stats": "首投 2026-05-25 · Tiktok Pte. Ltd. · 末次展示 12-02（12-06 扫描）",
       "curated_key": "cc-design-us"
     },
     {
@@ -1170,7 +1205,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "系列共 2 条 · 首投 2026-05-12 · 毕佳璇 · 末次展示 12-04（12-05 扫描）",
+      "stats": "系列共 2 条 · 首投 2026-05-12 · 毕佳璇 · 末次展示 12-05（12-06 扫描）",
       "curated_key": "kling-oneclick-kr"
     },
     {
@@ -1254,7 +1289,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "系列共 10 条 · 首投 2026-11-18 · Tiktok Pte. Ltd. · 末次展示 12-01（12-05 扫描）",
+      "stats": "系列共 10 条 · 首投 2026-11-18 · Tiktok Pte. Ltd. · 末次展示 12-01（12-06 扫描）",
       "curated_key": "kr-cc-desktop-bf"
     },
     {
@@ -1286,83 +1321,8 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "首投 2026-05-08 · 毕佳璇 · 末次展示 12-04（12-05 扫描）",
+      "stats": "首投 2026-05-08 · 毕佳璇 · 末次展示 12-05（12-06 扫描）",
       "curated_key": "kling-4k-water-kr"
-    },
-    {
-      "competitor": "CapCut",
-      "regions": [
-        "KR"
-      ],
-      "first_shown": "2026-11-25",
-      "title": "CapCut（Dreamina）· KR：「0 积分无限用 Seedance 2.5」黑五口播 + 价格表系列（共 3 条，76–98 秒）",
-      "analysis": "系列共 3 条（广告主 陈世俣，Dreamina 官方投放，11-25 起，末次展示 12-01；英文口播、投韩国区），都是「真人口播 + Dreamina 录屏 + 价格卡」竖屏：①玫瑰精油 Seedance 2.5 产品片 + 金发女主播 1:38（本卡主视频）；②芦荟剃须膏换背景 + 女主播逐条念黑五套餐 1:16；③onechilldad 男口播 1:31（圣诞树前，「0 CREDITS UNLIMITED?!」「Hands-on AI Tutorial · Seedance 2.5 · One Image, Multiple Versions」，念 Standard Quarterly 送 7 天、Basic Quarterly $27 首付、Basic 首月 $0.29）。第 2、3 条的本地视频见下方「相关视频」。 98 秒竖屏（英文，投韩国区）：开场是 Seedance 2.5 生成的玫瑰精油瓶产品片，右上角常驻「0 CREDITS UNLIMITED」角标；金发女主播小窗口播，背景切 Dreamina 录屏——模型下拉里选 Seedance 2.5、开关打开「Unlimited」、提示词出精油广告，大字「THE OFFICIAL SEEDANCE PLATFORM」「MORE SEEDANCE MODEL OPTIONS」；后段亮黑五 63% OFF 倒计时和 Plus/Ultra 价格卡，结尾「Standard Quarterly 7 天 / Advanced Quarterly 14 天无限」。可借鉴：同一支产品片贯穿全程 + 角标常驻卖点，静音也看得懂。对 Topview：CapCut 正面抢“Seedance 2.5 无限用”这个点，我们的回应要更具体——Seedance 2.5 和 T1 都是 30 天无限（它季度包只给 7/14 天），T1「Seedance 2.5 一样的效果，3.8折的价格」，可做“天数对比”素材。",
-      "series_n": 3,
-      "advertiser": "陈世俣",
-      "platform": "google",
-      "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR13403458140326854657?region=KR",
-      "gatc_link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR13403458140326854657?region=KR",
-      "cover": "media/ads_google_CR13403458140326854657.jpg",
-      "video": "media/ads_google_CR13403458140326854657.mp4",
-      "player": "local",
-      "video_orient": "port",
-      "yt_id": "YFxKSezJ1UM",
-      "yt_url": "https://www.youtube.com/watch?v=YFxKSezJ1UM",
-      "yt_title": "thedintheusa",
-      "yt_channel": "Ads creative-02",
-      "yt_duration": 98,
-      "video_status": "ok",
-      "extra_links": [
-        {
-          "title": "芦荟剃须膏 + 女主播 · 1:16（本地）",
-          "href": "media/ads_google_CR15262459624012382209.mp4",
-          "orient": "port",
-          "poster": "media/ads_google_CR15262459624012382209.jpg"
-        },
-        {
-          "title": "onechilldad 男口播 · 1:31（本地）",
-          "href": "media/ads_google_CR10409549550543962113.mp4",
-          "orient": "port",
-          "poster": "media/ads_google_CR10409549550543962113.jpg"
-        }
-      ],
-      "is_topview_impersonation": null,
-      "badge": "在投",
-      "is_new": false,
-      "stats": "系列共 3 条 · 首投 2026-11-25 · 陈世俣 · 末次展示 12-01（12-05 扫描）",
-      "curated_key": "dreamina-bf-talk-kr"
-    },
-    {
-      "competitor": "Kling",
-      "regions": [
-        "KR"
-      ],
-      "first_shown": "2026-09-30",
-      "title": "Kling 4.0 · KR：App 电商素材「手持面霜口播」26 秒（Ecommerce MIX Effects）",
-      "analysis": "单条（韩国，9-30 首投，仍在投，末次展示 12-03，素材名 adsm_Kling_APP_KO_Ecommerce_MIX_Kling4.0F_Effects，广告主 毕佳璇/kling.ai）。 画面：26 秒：同一款面霜 VELONEA（深色罐）被 5 位不同女生（黑发、金发、卷发、短发）拿在手里，面前弹出一列提示词气泡，每位女生换一套场景（家居客厅、咖啡桌）口播，字幕是韩文；最后 KlingAI 4.0「You Call the Shots」+ App Store / Google Play。 可借鉴：同一个产品配 5 个不同面孔、不同场景口播，直观展示「批量换人」。对 Topview：这正是 Topview 的数字人/多面孔带货核心卖点，且支持更多语言；韩国区可以做「同一产品 10 种面孔」对比，价格口径用 30 天无限。",
-      "series_n": 1,
-      "advertiser": "毕佳璇",
-      "platform": "google",
-      "link": "https://adstransparency.google.com/advertiser/AR06703520050051022849/creative/CR06903284347697102849?region=KR",
-      "gatc_link": "https://adstransparency.google.com/advertiser/AR06703520050051022849/creative/CR06903284347697102849?region=KR",
-      "cover": "media/ads_google_CR06903284347697102849.jpg",
-      "video": "media/ads_google_CR06903284347697102849.mp4",
-      "player": "local",
-      "video_orient": "land",
-      "yt_id": "BOCbbEQFmcE",
-      "yt_url": "https://www.youtube.com/watch?v=BOCbbEQFmcE",
-      "yt_variants": [
-        "BOCbbEQFmcE"
-      ],
-      "yt_title": "adsm_Kling_APP_KO_Ecommerce_MIX_Kling4.0F__Effects_260921_横_MY_V09 (1).mp4",
-      "yt_duration": 26,
-      "yt_availability": "unlisted",
-      "video_status": "ok",
-      "is_topview_impersonation": null,
-      "badge": "在投",
-      "is_new": false,
-      "stats": "首投 2026-09-30 · 毕佳璇 · 末次展示 12-04（12-05 扫描）",
-      "curated_key": "kling-app-ecom-kr"
     },
     {
       "competitor": "CapCut",
@@ -1414,8 +1374,40 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "系列共 4 条 · 首投 2025-11-23 · 末次展示 12-04（12-05 扫描）",
+      "stats": "系列共 4 条 · 首投 2025-11-23 · 末次展示 12-05（12-06 扫描）",
       "curated_key": "kr-cc-feature-cards"
+    },
+    {
+      "competitor": "Kling",
+      "regions": [
+        "KR"
+      ],
+      "first_shown": "2026-09-30",
+      "title": "Kling 4.0 · KR：App 电商素材「手持面霜口播」26 秒（Ecommerce MIX Effects）",
+      "analysis": "单条（韩国，9-30 首投，仍在投，末次展示 12-03，素材名 adsm_Kling_APP_KO_Ecommerce_MIX_Kling4.0F_Effects，广告主 毕佳璇/kling.ai）。 画面：26 秒：同一款面霜 VELONEA（深色罐）被 5 位不同女生（黑发、金发、卷发、短发）拿在手里，面前弹出一列提示词气泡，每位女生换一套场景（家居客厅、咖啡桌）口播，字幕是韩文；最后 KlingAI 4.0「You Call the Shots」+ App Store / Google Play。 可借鉴：同一个产品配 5 个不同面孔、不同场景口播，直观展示「批量换人」。对 Topview：这正是 Topview 的数字人/多面孔带货核心卖点，且支持更多语言；韩国区可以做「同一产品 10 种面孔」对比，价格口径用 30 天无限。",
+      "series_n": 1,
+      "advertiser": "毕佳璇",
+      "platform": "google",
+      "link": "https://adstransparency.google.com/advertiser/AR06703520050051022849/creative/CR06903284347697102849?region=KR",
+      "gatc_link": "https://adstransparency.google.com/advertiser/AR06703520050051022849/creative/CR06903284347697102849?region=KR",
+      "cover": "media/ads_google_CR06903284347697102849.jpg",
+      "video": "media/ads_google_CR06903284347697102849.mp4",
+      "player": "local",
+      "video_orient": "land",
+      "yt_id": "BOCbbEQFmcE",
+      "yt_url": "https://www.youtube.com/watch?v=BOCbbEQFmcE",
+      "yt_variants": [
+        "BOCbbEQFmcE"
+      ],
+      "yt_title": "adsm_Kling_APP_KO_Ecommerce_MIX_Kling4.0F__Effects_260921_横_MY_V09 (1).mp4",
+      "yt_duration": 26,
+      "yt_availability": "unlisted",
+      "video_status": "ok",
+      "is_topview_impersonation": null,
+      "badge": "在投",
+      "is_new": false,
+      "stats": "首投 2026-09-30 · 毕佳璇 · 末次展示 12-05（12-06 扫描）",
+      "curated_key": "kling-app-ecom-kr"
     },
     {
       "competitor": "CapCut",
@@ -1446,7 +1438,7 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "首投 2026-09-23 · Tiktok Pte. Ltd. · 末次展示 12-04（12-05 扫描）",
+      "stats": "首投 2026-09-23 · Tiktok Pte. Ltd. · 末次展示 12-05（12-06 扫描）",
       "curated_key": "kr-dreamina-seedance-price"
     },
     {
@@ -1479,8 +1471,83 @@
       "is_topview_impersonation": null,
       "badge": "在投",
       "is_new": false,
-      "stats": "首投 2026-10-19 · Tiktok Pte. Ltd. · 末次展示 12-04（12-05 扫描）",
+      "stats": "首投 2026-10-19 · Tiktok Pte. Ltd. · 末次展示 12-05（12-06 扫描）",
       "curated_key": "kr-cc-21s"
+    },
+    {
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "first_shown": "2026-11-25",
+      "title": "CapCut（Dreamina）· KR：「0 积分无限用 Seedance 2.5」黑五口播 + 价格表系列（共 3 条，76–98 秒）",
+      "analysis": "系列共 3 条（广告主 陈世俣，Dreamina 官方投放，11-25 起，末次展示 12-01；英文口播、投韩国区），都是「真人口播 + Dreamina 录屏 + 价格卡」竖屏：①玫瑰精油 Seedance 2.5 产品片 + 金发女主播 1:38（本卡主视频）；②芦荟剃须膏换背景 + 女主播逐条念黑五套餐 1:16；③onechilldad 男口播 1:31（圣诞树前，「0 CREDITS UNLIMITED?!」「Hands-on AI Tutorial · Seedance 2.5 · One Image, Multiple Versions」，念 Standard Quarterly 送 7 天、Basic Quarterly $27 首付、Basic 首月 $0.29）。第 2、3 条的本地视频见下方「相关视频」。 98 秒竖屏（英文，投韩国区）：开场是 Seedance 2.5 生成的玫瑰精油瓶产品片，右上角常驻「0 CREDITS UNLIMITED」角标；金发女主播小窗口播，背景切 Dreamina 录屏——模型下拉里选 Seedance 2.5、开关打开「Unlimited」、提示词出精油广告，大字「THE OFFICIAL SEEDANCE PLATFORM」「MORE SEEDANCE MODEL OPTIONS」；后段亮黑五 63% OFF 倒计时和 Plus/Ultra 价格卡，结尾「Standard Quarterly 7 天 / Advanced Quarterly 14 天无限」。可借鉴：同一支产品片贯穿全程 + 角标常驻卖点，静音也看得懂。对 Topview：CapCut 正面抢“Seedance 2.5 无限用”这个点，我们的回应要更具体——Seedance 2.5 和 T1 都是 30 天无限（它季度包只给 7/14 天），T1「Seedance 2.5 一样的效果，3.8折的价格」，可做“天数对比”素材。",
+      "series_n": 3,
+      "advertiser": "陈世俣",
+      "platform": "google",
+      "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR13403458140326854657?region=KR",
+      "gatc_link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR13403458140326854657?region=KR",
+      "cover": "media/ads_google_CR13403458140326854657.jpg",
+      "video": "media/ads_google_CR13403458140326854657.mp4",
+      "player": "local",
+      "video_orient": "port",
+      "yt_id": "YFxKSezJ1UM",
+      "yt_url": "https://www.youtube.com/watch?v=YFxKSezJ1UM",
+      "yt_title": "thedintheusa",
+      "yt_channel": "Ads creative-02",
+      "yt_duration": 98,
+      "video_status": "ok",
+      "extra_links": [
+        {
+          "title": "芦荟剃须膏 + 女主播 · 1:16（本地）",
+          "href": "media/ads_google_CR15262459624012382209.mp4",
+          "orient": "port",
+          "poster": "media/ads_google_CR15262459624012382209.jpg"
+        },
+        {
+          "title": "onechilldad 男口播 · 1:31（本地）",
+          "href": "media/ads_google_CR10409549550543962113.mp4",
+          "orient": "port",
+          "poster": "media/ads_google_CR10409549550543962113.jpg"
+        }
+      ],
+      "is_topview_impersonation": null,
+      "badge": "今日未扫到",
+      "is_new": false,
+      "stats": "系列共 3 条 · 首投 2026-11-25 · 陈世俣 · 末次展示 未在 12-06 扫描中出现",
+      "curated_key": "dreamina-bf-talk-kr"
+    },
+    {
+      "competitor": "Flova",
+      "regions": [
+        "KR"
+      ],
+      "first_shown": "2026-09-25",
+      "title": "Flova · KR：「드라마 제작에 몇 주씩?」（做剧要几周？）图生 AI 短剧 24 秒 · 新开投",
+      "analysis": "单条（韩国，9-25 首投，12-03 仍在展示，素材名「Flova-韩语-图生-一键生成AI短剧-ZXX-0828」，广告主 FLOVA PTE. LTD.；今日扫描判定新开投）。 画面：24 秒方形，韩文字幕：「드라마 제작에 몇 주씩?」（做一部剧要花几周？）→ 眼睛特写「캐릭터와 얼굴이 끝까지 일관되게」（人物和脸从头到尾一致）→ 一排素材缩略图，字幕提到 Seedance 2.5 与「100+」→ 编辑界面「언제든 수정, 다시 만들 필요 없이」（随时修改，不用重做）→ 末世人物与机器人成片「지금 바로 제작 Flova × Seedance 2.5로 1080p」（现在就做，Flova × Seedance 2.5，1080p）→ 结尾 Flova.ai「Your Personal AI Video Agent Partner」。 可借鉴：直接在韩国用韩文打「AI 短剧」，痛点（几周）→ 一致性 → 可修改 → 1080p，节奏清楚，和韩国 AI 短剧的热度正好对上。对 Topview：韩国短剧是我们的主战场，可以拍「同一角色 3 集一致 + 可局部重来」的韩语对比素材，价格上 T1 3.8 折 + 30 天无限压过 Flova。",
+      "series_n": 1,
+      "advertiser": "FLOVA PTE. LTD.",
+      "platform": "google",
+      "link": "https://adstransparency.google.com/advertiser/AR12554248788425834497/creative/CR17757193095880900609?region=KR",
+      "gatc_link": "https://adstransparency.google.com/advertiser/AR12554248788425834497/creative/CR17757193095880900609?region=KR",
+      "cover": "media/ads_google_CR17757193095880900609.jpg",
+      "video": "media/ads_google_CR17757193095880900609.mp4",
+      "player": "local",
+      "video_orient": "sq",
+      "yt_id": "soIrT6YgmsM",
+      "yt_url": "https://www.youtube.com/watch?v=soIrT6YgmsM",
+      "yt_variants": [
+        "soIrT6YgmsM"
+      ],
+      "yt_title": "Flova-韩语-图生-一键生成AI短剧-ZXX-0828-方.mp4",
+      "yt_duration": 24,
+      "yt_availability": "unlisted",
+      "video_status": "ok",
+      "is_topview_impersonation": null,
+      "badge": "今日未扫到",
+      "is_new": false,
+      "stats": "首投 2026-09-25 · FLOVA PTE. LTD. · 末次展示 未在 12-06 扫描中出现",
+      "curated_key": "flova-drama-kr"
     },
     {
       "competitor": "CapCut",
@@ -1518,40 +1585,8 @@
       "is_topview_impersonation": null,
       "badge": "今日未扫到",
       "is_new": false,
-      "stats": "系列共 3 条 · 首投 2026-11-19 · WHATECH MOBILE CO., LIMITED · 末次展示 未在 12-05 扫描中出现",
+      "stats": "系列共 3 条 · 首投 2026-11-19 · WHATECH MOBILE CO., LIMITED · 末次展示 未在 12-06 扫描中出现",
       "curated_key": "kr-dreamina-marketing-tut"
-    },
-    {
-      "competitor": "Flova",
-      "regions": [
-        "KR"
-      ],
-      "first_shown": "2026-09-25",
-      "title": "Flova · KR：「드라마 제작에 몇 주씩?」（做剧要几周？）图生 AI 短剧 24 秒 · 新开投",
-      "analysis": "单条（韩国，9-25 首投，12-03 仍在展示，素材名「Flova-韩语-图生-一键生成AI短剧-ZXX-0828」，广告主 FLOVA PTE. LTD.；今日扫描判定新开投）。 画面：24 秒方形，韩文字幕：「드라마 제작에 몇 주씩?」（做一部剧要花几周？）→ 眼睛特写「캐릭터와 얼굴이 끝까지 일관되게」（人物和脸从头到尾一致）→ 一排素材缩略图，字幕提到 Seedance 2.5 与「100+」→ 编辑界面「언제든 수정, 다시 만들 필요 없이」（随时修改，不用重做）→ 末世人物与机器人成片「지금 바로 제작 Flova × Seedance 2.5로 1080p」（现在就做，Flova × Seedance 2.5，1080p）→ 结尾 Flova.ai「Your Personal AI Video Agent Partner」。 可借鉴：直接在韩国用韩文打「AI 短剧」，痛点（几周）→ 一致性 → 可修改 → 1080p，节奏清楚，和韩国 AI 短剧的热度正好对上。对 Topview：韩国短剧是我们的主战场，可以拍「同一角色 3 集一致 + 可局部重来」的韩语对比素材，价格上 T1 3.8 折 + 30 天无限压过 Flova。",
-      "series_n": 1,
-      "advertiser": "FLOVA PTE. LTD.",
-      "platform": "google",
-      "link": "https://adstransparency.google.com/advertiser/AR12554248788425834497/creative/CR17757193095880900609?region=KR",
-      "gatc_link": "https://adstransparency.google.com/advertiser/AR12554248788425834497/creative/CR17757193095880900609?region=KR",
-      "cover": "media/ads_google_CR17757193095880900609.jpg",
-      "video": "media/ads_google_CR17757193095880900609.mp4",
-      "player": "local",
-      "video_orient": "sq",
-      "yt_id": "soIrT6YgmsM",
-      "yt_url": "https://www.youtube.com/watch?v=soIrT6YgmsM",
-      "yt_variants": [
-        "soIrT6YgmsM"
-      ],
-      "yt_title": "Flova-韩语-图生-一键生成AI短剧-ZXX-0828-方.mp4",
-      "yt_duration": 24,
-      "yt_availability": "unlisted",
-      "video_status": "ok",
-      "is_topview_impersonation": null,
-      "badge": "今日未扫到",
-      "is_new": false,
-      "stats": "首投 2026-09-25 · FLOVA PTE. LTD. · 末次展示 未在 12-05 扫描中出现",
-      "curated_key": "flova-drama-kr"
     },
     {
       "competitor": "CapCut",
@@ -1597,7 +1632,7 @@
       "is_topview_impersonation": null,
       "badge": "今日未扫到",
       "is_new": false,
-      "stats": "系列共 4 条 · 首投 2026-11-18 · WHATECH MOBILE CO., LIMITED · 末次展示 未在 12-05 扫描中出现",
+      "stats": "系列共 4 条 · 首投 2026-11-18 · WHATECH MOBILE CO., LIMITED · 末次展示 未在 12-06 扫描中出现",
       "curated_key": "kr-dreamina-canvas-tut"
     },
     {
@@ -1648,7 +1683,7 @@
       "is_topview_impersonation": null,
       "badge": "今日未扫到",
       "is_new": false,
-      "stats": "系列共 5 条 · 首投 2026-11-19 · 末次展示 未在 12-05 扫描中出现",
+      "stats": "系列共 5 条 · 首投 2026-11-19 · 末次展示 未在 12-06 扫描中出现",
       "curated_key": "kr-cc-english-creators"
     },
     {
@@ -1689,7 +1724,7 @@
       "is_topview_impersonation": null,
       "badge": "今日未扫到",
       "is_new": false,
-      "stats": "系列共 2 条 · 首投 2026-11-12 · 末次展示 未在 12-05 扫描中出现",
+      "stats": "系列共 2 条 · 首投 2026-11-12 · 末次展示 未在 12-06 扫描中出现",
       "curated_key": "kr-search-ads"
     },
     {
@@ -1736,7 +1771,7 @@
       "is_topview_impersonation": null,
       "badge": "今日未扫到",
       "is_new": false,
-      "stats": "系列共 3 条 · 首投 2026-11-16 · 末次展示 未在 12-05 扫描中出现",
+      "stats": "系列共 3 条 · 首投 2026-11-16 · 末次展示 未在 12-06 扫描中出现",
       "curated_key": "kr-cc-kissed"
     },
     {
@@ -1783,7 +1818,7 @@
       "is_topview_impersonation": null,
       "badge": "今日未扫到",
       "is_new": false,
-      "stats": "系列共 3 条 · 首投 2026-11-11 · 末次展示 未在 12-05 扫描中出现",
+      "stats": "系列共 3 条 · 首投 2026-11-11 · 末次展示 未在 12-06 扫描中出现",
       "curated_key": "kr-cc-joseon-bl"
     },
     {
@@ -1830,7 +1865,7 @@
       "is_topview_impersonation": null,
       "badge": "今日未扫到",
       "is_new": false,
-      "stats": "系列共 3 条 · 首投 2026-11-11 · 末次展示 未在 12-05 扫描中出现",
+      "stats": "系列共 3 条 · 首投 2026-11-11 · 末次展示 未在 12-06 扫描中出现",
       "curated_key": "kr-cc-newbl"
     }
   ]
