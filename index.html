@@ -78,36 +78,25 @@
   .chip-warn { background: var(--amber-soft); border-color: #fde68a; color: #b45309; }
   .card-chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 
-  /* ——— 今日要点（合并：今天的热点 / 今天结论 / 今天的新东西）——— */
-  .digest { margin-top: 24px; padding: 18px 22px 14px; background: #fff; border: 1px solid var(--border); border-left: 4px solid var(--primary); border-radius: 16px; box-shadow: var(--shadow); scroll-margin-top: calc(var(--nav-h) + 12px); }
+  /* ——— 今日要点 v4：纯结论，无封面；紧凑列表/两列，讲清「今天记住这几件事」——— */
+  .digest { margin-top: 24px; padding: 18px 22px 14px; background: #fff; border: 1px solid var(--border); border-left: 4px solid var(--primary); border-radius: 14px; box-shadow: var(--shadow); scroll-margin-top: calc(var(--nav-h) + 12px); }
   .dg-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-bottom: 6px; }
   .dg-head h2 { font-size: var(--fs-xl); font-weight: 800; letter-spacing: -.01em; }
   .dg-pill { font-size: var(--fs-sm); font-weight: 700; color: #1d4ed8; background: var(--primary-soft); border: 1px solid var(--primary-line); border-radius: 999px; padding: 2px 10px; }
-  .dg-row { display: flex; align-items: baseline; gap: 12px; padding: 9px 0; border-top: 1px solid var(--border); font-size: var(--fs-md); line-height: 1.6; }
-  .dg-head + .dg-item .dg-row, .dg-head + .dg-row { border-top: 0; }
-  .dg-tag { flex: none; min-width: 72px; text-align: center; font-size: var(--fs-sm); font-weight: 700; padding: 2px 9px; border-radius: 6px; background: var(--bg-elev); color: var(--text-muted); border: 1px solid var(--border); white-space: nowrap; }
-  .dg-tag.hot { background: #fff7ed; color: #c2410c; border-color: #fed7aa; }
-  .dg-tag.nov { background: var(--amber-soft); color: #b45309; border-color: #fde68a; }
-  .dg-text { flex: 1 1 0; min-width: 0; color: #1f2937; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .dg-text b { font-weight: 700; color: var(--text); }
-  .dg-post { flex: none; display: inline-flex; gap: 6px; align-items: center; }
-  .dg-chip { font-size: var(--fs-sm); font-weight: 700; padding: 1px 8px; border-radius: 999px; background: var(--amber-soft); border: 1px solid #fcd34d; color: #92400e; white-space: nowrap; text-decoration: none; }
-  a.dg-chip:hover { background: #fef3c7; }
-  .dg-subs, .dg-more { display: none; }
-  .digest.open .dg-more { display: block; }
-  .digest.open .dg-subs { display: block; }
-  .digest.open .dg-text { white-space: normal; overflow: visible; }
-  .dg-subs { margin: -2px 0 8px 84px; padding: 8px 12px; background: #f9fafb; border-radius: 8px; font-size: var(--fs-md); color: var(--text-muted); line-height: 1.65; }
-  .dg-subs p + p { margin-top: 6px; }
-  .dg-subs .lbl { display: inline-block; font-size: var(--fs-sm); font-weight: 700; color: var(--text-dim); margin-right: 6px; }
-  .dg-subs a, .dg-text a { margin-left: 6px; white-space: nowrap; text-decoration: none; }
-  .dg-subs a:hover, .dg-text a:hover { text-decoration: underline; }
-  .dg-meta { display: flex; flex-wrap: wrap; gap: 4px 18px; padding: 10px 0 2px; border-top: 1px solid var(--border); font-size: var(--fs-sm); color: var(--text-dim); }
-  .dg-meta strong { color: var(--text-muted); font-weight: 600; }
-  .dg-toggle { appearance: none; border: 0; background: none; cursor: pointer; font-size: var(--fs-md); font-weight: 600; color: var(--primary); padding: 8px 0 2px; }
-  .dg-toggle:hover { text-decoration: underline; }
-  .dg-toggle .t-close, .digest.open .dg-toggle .t-open { display: none; }
-  .digest.open .dg-toggle .t-close { display: inline; }
+  .dg-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; }
+  .dg-item { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 10px; align-items: start; padding: 11px 0; border-top: 1px solid var(--border); }
+  .dg-list .dg-item:nth-child(-n+2) { border-top: 0; padding-top: 6px; }
+  .dg-tag { grid-row: 1 / span 3; align-self: start; margin-top: 2px; font-size: 11px; font-weight: 700; color: #1d4ed8; background: var(--primary-soft); border: 1px solid var(--primary-line); border-radius: 6px; padding: 3px 8px; white-space: nowrap; line-height: 1.2; }
+  .dg-item.no-tag { grid-template-columns: minmax(0, 1fr); }
+  .dg-item h3 { font-size: var(--fs-md); font-weight: 800; line-height: 1.45; color: var(--text); margin: 0; }
+  .dg-facts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; min-width: 0; }
+  .dg-badge { display: inline-flex; align-items: center; font-size: var(--fs-sm); font-weight: 800; color: var(--text); background: var(--bg-elev); border: 1px solid var(--border); border-radius: 999px; padding: 1px 9px; white-space: nowrap; }
+  .dg-facts .src { font-size: var(--fs-sm); color: var(--text-dim); }
+  .dg-facts a { font-size: var(--fs-sm); color: var(--primary); text-decoration: none; }
+  .dg-facts a:hover { text-decoration: underline; }
+  .dg-use { font-size: var(--fs-sm); line-height: 1.55; color: #1e3a8a; margin: 0; }
+  .dg-use b { font-weight: 800; color: var(--primary); margin-right: 4px; }
+  .dg-meta { display: block; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--border); font-size: var(--fs-sm); color: #9ca3af; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
   /* ——— 题材分布（折叠）——— */
   .gbar-wrap { margin-top: 16px; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); }
@@ -142,99 +131,169 @@
   .wall-section { margin-top: 32px; }
   .filter-note { margin: 0 0 12px; font-size: var(--fs-md); color: var(--text-muted); }
   .filter-note button { appearance: none; border: 0; background: none; color: var(--primary); cursor: pointer; font-size: var(--fs-md); margin-left: 6px; }
-  .fold { margin-top: 20px; border: 1px dashed var(--border-strong); border-radius: var(--radius); background: rgba(255,255,255,.6); }
-  .fold > summary { cursor: pointer; padding: 11px 16px; font-size: var(--fs-md); color: var(--text-muted); list-style: none; }
-  .fold > summary::-webkit-details-marker { display: none; }
-  .fold > summary::before { content: "▸ "; }
-  .fold[open] > summary::before { content: "▾ "; }
-  .fold[open] > summary { border-bottom: 1px dashed var(--border-strong); }
-  .fold .wall { padding: 16px; }
+  .fold { margin-top: 36px; }
+  .fold-h, .trend-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 0 0 14px; }
+  .fold-h h3, .trend-h h3 { font-size: var(--fs-xl); font-weight: 800; letter-spacing: -.01em; }
+  .fold-h .theme-n, .trend-h .theme-n { font-size: var(--fs-sm); font-weight: 700; color: #1d4ed8; background: var(--primary-soft); border-radius: 999px; padding: 1px 9px; }
+  .fold-h .theme-sub, .trend-h .theme-sub { font-size: var(--fs-sm); color: var(--text-dim); }
+  .fold > .wall + .tblock, .trend-area > .tblock:first-of-type { margin-top: 0; }
+  .trend-area { margin-top: 36px; }
 
-  /* ——— 素材墙 / 竞品：所有卡片同一结构 = 封面 → 标题 → 数据 → 用法 ——— */
-  .wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; align-items: stretch; }
-  .wall-card { display: flex; flex-direction: column; min-width: 0; background: #fff; border: 1px solid var(--border); border-radius: var(--radius);
-    box-shadow: var(--shadow); overflow: hidden; cursor: pointer; outline: none; transition: transform .16s, box-shadow .16s, border-color .16s; }
-  .wall-card:hover { transform: translateY(-3px); border-color: var(--border-strong); box-shadow: var(--shadow-hover); }
+  .fold { margin-top: 28px; }
+  .fold-h, .trend-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 0 0 12px; }
+  .fold-h h3, .trend-h h3 { font-size: var(--fs-xl); font-weight: 800; letter-spacing: -.01em; }
+  .fold-h .theme-n, .trend-h .theme-n { font-size: var(--fs-sm); font-weight: 700; color: #1d4ed8; background: var(--primary-soft); border-radius: 999px; padding: 1px 9px; }
+  .fold-h .theme-sub, .trend-h .theme-sub { font-size: var(--fs-sm); color: var(--text-dim); }
+  .fold > .wall + .tblock, .trend-area > .tblock:first-of-type { margin-top: 0; }
+  .trend-area { margin-top: 28px; }
+
+  /* ——— 素材墙 v4：竖/横都只占 1 格；竖=封面叠字密卡，横=扁卡上图下文 ——— */
+  .wall { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; align-items: start; grid-auto-flow: dense; }
+  @media (max-width: 1280px) { .wall { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+  @media (max-width: 980px) { .wall { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .wall-card { display: flex; flex-direction: column; min-width: 0; background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    box-shadow: var(--shadow); overflow: hidden; cursor: pointer; outline: none; transition: transform .14s, box-shadow .14s, border-color .14s; grid-column: span 1; }
+  .wall-card:hover { transform: translateY(-2px); border-color: var(--border-strong); box-shadow: var(--shadow-hover); }
   .wall-card:focus-visible { box-shadow: 0 0 0 3px var(--primary-line); }
   .wall-card.no-cover { order: 9; }
+  .wall-card.is-portrait, .wall-card.is-land, .wall-card.is-square,
+  .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) { grid-column: span 1; flex-direction: column; min-height: 0; }
 
-  /* 封面：固定 4:3 取景框；横屏、竖屏都完整显示（contain），空出的两边用同一张图的虚化背景填满 */
-  .cover { position: relative; flex: none; width: 100%; aspect-ratio: 4 / 3; background: #111827; overflow: hidden; isolation: isolate; }
+  /* 竖屏：较小封面（约 3:4），标题/数据叠在封面底；下面最多一行 tip */
+  .wall-card.is-portrait .cover { width: 100%; aspect-ratio: 3 / 4; background: #0b1020; }
+  .wall-card.is-portrait .cover::before { display: none; }
+  .wall-card.is-portrait .cover img { object-fit: cover; }
+  .wall-card.is-portrait .cover-foot { display: flex; }
+  .wall-card.is-portrait .card-body { display: none; }
+  .wall-card.is-portrait .card-tip { display: block; }
+
+  /* 横屏：扁卡，16:9 在上，短标题+数据在下 */
+  .wall-card.is-land .cover, .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) .cover { width: 100%; max-width: none; aspect-ratio: 16 / 9; min-height: 0; }
+  .wall-card.is-land .cover::before, .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) .cover::before { display: none; }
+  .wall-card.is-land .cover img, .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) .cover img { object-fit: contain; background: #0b1020; }
+  .wall-card.is-land .cover-foot, .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) .cover-foot { display: none; }
+  .wall-card.is-land .card-body, .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) .card-body { display: flex; padding: 8px 10px 10px; gap: 4px; }
+  .wall-card.is-land .card-tip, .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) .card-tip { display: none; }
+
+  /* 方形 */
+  .wall-card.is-square .cover { width: 100%; aspect-ratio: 1 / 1; }
+  .wall-card.is-square .cover::before { display: none; }
+  .wall-card.is-square .cover img { object-fit: cover; }
+  .wall-card.is-square .cover-foot { display: flex; }
+  .wall-card.is-square .card-body { display: none; }
+  .wall-card.is-square .card-tip { display: block; }
+
+  .cover { position: relative; flex: none; width: 100%; aspect-ratio: 16 / 9; background: #111827; overflow: hidden; isolation: isolate; }
   .cover::before, .yt-ev-thumb::before { content: ""; position: absolute; inset: -24px; z-index: 0; background: var(--cv) center / cover no-repeat; filter: blur(18px) brightness(.8); }
   .cover img, .yt-ev-thumb img { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: contain; display: block; }
   .cover-placeholder { position: absolute; inset: 0; z-index: 1; display: flex; align-items: center; justify-content: center;
     background: linear-gradient(145deg, #eef0f4, #dfe3ea); color: var(--text-dim); font-size: var(--fs-xl); font-weight: 700; }
   .cover-placeholder span { opacity: .5; font-size: 48px; }
-  .cover-badges { position: absolute; top: 10px; left: 10px; z-index: 3; display: flex; gap: 6px; flex-wrap: wrap; max-width: calc(100% - 70px); }
+  .cover-badges { position: absolute; top: 8px; left: 8px; z-index: 3; display: flex; gap: 4px; flex-wrap: wrap; max-width: calc(100% - 48px); }
   .cover-badges .badge { box-shadow: 0 1px 4px rgba(15,23,42,.28); }
-  .rank { position: absolute; top: 10px; right: 10px; z-index: 3; min-width: 34px; height: 24px; padding: 0 9px; border-radius: 999px;
-    display: inline-flex; align-items: center; justify-content: center; background: rgba(15,23,42,.82); color: #fff; font-size: var(--fs-sm); font-weight: 800; }
+  .rank { position: absolute; top: 8px; right: 8px; z-index: 3; min-width: 28px; height: 22px; padding: 0 7px; border-radius: 999px;
+    display: inline-flex; align-items: center; justify-content: center; background: rgba(15,23,42,.82); color: #fff; font-size: 11px; font-weight: 800; }
+  .cover-foot { display: none; position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; flex-direction: column; gap: 3px; padding: 28px 10px 10px;
+    background: linear-gradient(to top, rgba(0,0,0,.78) 0%, rgba(0,0,0,.35) 55%, transparent 100%); color: #fff; }
+  .cover-foot .cf-title { font-size: var(--fs-sm); font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-shadow: 0 1px 2px rgba(0,0,0,.5); }
+  .cover-foot .cf-data { font-size: 11px; opacity: .92; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .cover-foot .cf-data b { font-weight: 800; }
 
-  .card-body { display: flex; flex-direction: column; gap: 8px; flex: 1 1 auto; min-width: 0; padding: 12px 14px 14px; }
-  .card-title { font-size: var(--fs-lg); font-weight: 700; line-height: 1.4; color: var(--text);
-    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: calc(1.4em * 2); }
-  .card-data { display: flex; align-items: center; gap: 6px; min-width: 0; font-size: var(--fs-sm); line-height: 1.4; color: var(--text-dim); white-space: nowrap; overflow: hidden; }
-  .card-data > span { flex: none; }
-  .card-data > .cd-fit { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
-  .card-data > span:not(:first-child)::before { content: "·"; margin-right: 6px; color: #9ca3af; }
+  .card-body { display: flex; flex-direction: column; gap: 4px; flex: 1 1 auto; min-width: 0; padding: 8px 10px 10px; }
+  .card-title { font-size: var(--fs-sm); font-weight: 700; line-height: 1.35; color: var(--text); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .card-data { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 4px; min-width: 0; font-size: 11px; line-height: 1.4; color: var(--text-dim); }
+  .card-data > span { flex: none; max-width: 100%; }
+  .card-data > span:not(:first-child)::before { content: "·"; margin-right: 4px; color: #9ca3af; }
   .card-data > .cd-plat + span::before { content: none; margin: 0; }
-  .card-data b { color: var(--text); font-weight: 800; font-size: var(--fs-md); margin-right: 2px; }
-  .card-data .cd-plat { font-weight: 700; color: #374151; background: var(--bg-elev); border: 1px solid var(--border); border-radius: 6px; padding: 0 7px; }
+  .card-data b { color: var(--text); font-weight: 800; font-size: var(--fs-sm); margin-right: 1px; }
+  .card-data .cd-plat { font-weight: 700; color: #374151; background: var(--bg-elev); border: 1px solid var(--border); border-radius: 5px; padding: 0 5px; }
   .card-data .cd-name { font-weight: 700; color: var(--text); }
-  .card-why { font-size: var(--fs-sm); line-height: 1.55; color: var(--text-muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-  .card-why em { font-style: normal; font-weight: 700; color: #b45309; margin-right: 4px; }
-  /* 用法：蓝色框固定在卡片底部，默认一行摘要，点它就地展开 */
-  .use-box { appearance: none; display: block; width: 100%; text-align: left; margin-top: auto; padding: 8px 10px; background: var(--primary-soft); border: 0; border-left: 3px solid var(--primary);
-    border-radius: 0 8px 8px 0; color: #1e3a8a; cursor: pointer; font-size: var(--fs-md); line-height: 1.5; }
-  .use-box:hover { background: #dbeafe; }
-  .use-box .ub-h { display: flex; align-items: center; justify-content: space-between; font-size: var(--fs-sm); font-weight: 800; color: var(--primary); }
-  .use-box .ub-h i { font-style: normal; transition: transform .15s; }
-  .use-box .ub-t { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
-  .use-box.open .ub-t { white-space: normal; overflow: visible; }
-  .use-box.open .ub-h i { transform: rotate(180deg); }
-  .card-body > .card-why + .use-box, .card-body > .card-data + .use-box { margin-top: auto; }
-  .card-body > .card-data { margin-bottom: 0; }
+  .card-list { list-style: none; display: flex; flex-direction: column; gap: 2px; font-size: 11px; line-height: 1.45; color: var(--text-muted); }
+  .card-list li { padding-left: 10px; position: relative; }
+  .card-list li::before { content: ""; position: absolute; left: 0; top: .55em; width: 4px; height: 4px; border-radius: 50%; background: #9ca3af; }
+  .card-why { display: none; }
+  .card-use { display: none; }
+  .card-tip { display: none; padding: 6px 10px 8px; font-size: 11px; line-height: 1.45; color: #1e3a8a; background: var(--primary-soft); border-top: 1px solid var(--primary-line); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .card-tip b { font-weight: 800; margin-right: 4px; }
 
-  /* ——— 竞品分组 ——— */
-  .compads-groups { display: flex; flex-direction: column; gap: 32px; }
-  .compads-theme-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-bottom: 12px; }
-  .compads-theme-head h3 { font-size: var(--fs-lg); font-weight: 800; }
-  .compads-theme-head .theme-n { font-size: var(--fs-sm); font-weight: 700; color: #1d4ed8; background: var(--primary-soft); border-radius: 999px; padding: 1px 9px; }
-  .compads-theme-head .theme-sub { font-size: var(--fs-sm); color: var(--text-dim); }
-  .compads-empty, .yt-hint { margin-top: 8px; font-size: var(--fs-md); color: var(--text-muted); }
+  /* ——— 纯文字卡（趋势等）：横跨整行 ——— */
+  .tblock { margin-top: 16px; padding: 16px 18px 18px; background: #fff; border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow); grid-column: 1 / -1; }
+  .wall > .tblock { margin-top: 0; }
+  .tblock-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 10px; }
+  .tblock-head .badge { transform: translateY(-2px); }
+  .tblock-head h3 { font-size: var(--fs-lg); font-weight: 800; line-height: 1.45; }
+  .tblock-head .tb-n { margin-left: auto; font-size: var(--fs-sm); color: var(--text-dim); white-space: nowrap; }
+  .tblock-body { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+  .tblock-body.single { grid-template-columns: minmax(0, 1fr); }
+  .tb-list { display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  .tb-row { display: grid; grid-template-columns: 140px minmax(0, 1fr) 110px; gap: 4px 12px; align-items: baseline; padding: 8px 12px; font-size: var(--fs-sm); line-height: 1.5; }
+  .tb-row + .tb-row { border-top: 1px solid var(--border); }
+  .tb-row:nth-child(even) { background: #fafbfc; }
+  .tb-acct { font-weight: 700; color: var(--text); overflow-wrap: anywhere; }
+  .tb-what { color: #1f2937; }
+  .tb-data { text-align: right; font-weight: 800; color: var(--text); white-space: nowrap; }
+  .tb-data small { display: block; font-size: 11px; font-weight: 400; color: var(--text-dim); white-space: normal; }
+  .tb-row.no-acct { grid-template-columns: minmax(0, 1fr) 110px; }
+  .tb-row.no-data { grid-template-columns: 140px minmax(0, 1fr); }
+  .tb-row.no-acct.no-data { grid-template-columns: minmax(0, 1fr); }
+  .tb-notes { font-size: var(--fs-md); line-height: 1.7; color: var(--text-muted); }
+  .tb-notes p + p { margin-top: 6px; }
+  .tb-notes .card-use { display: block; margin-top: 10px; padding: 8px 10px; border-radius: 8px; white-space: normal; overflow: visible; }
+  .tb-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tb-links a { font-size: var(--fs-sm); color: #1d4ed8; background: var(--primary-soft); border: 1px solid var(--primary-line); border-radius: 999px; padding: 2px 10px; text-decoration: none; }
+  .tb-links a:hover { background: #dbeafe; }
 
-  /* ——— YouTube 热点主题：一行大标题 + 一句结论，长段收起，下面横排视频封面 ——— */
-  .yt-themes { display: flex; flex-direction: column; gap: 20px; }
-  .yt-theme { padding: 18px 22px 20px; border-radius: 16px; background: #fff; border: 1px solid var(--border); box-shadow: var(--shadow); }
-  .yt-theme-head { display: flex; align-items: flex-start; gap: 12px; }
-  .yt-theme-head .badge { margin-top: 5px; }
-  .yt-title-wrap { flex: 1 1 auto; min-width: 0; }
-  .yt-theme-head h3 { font-size: var(--fs-xl); font-weight: 800; line-height: 1.35; letter-spacing: -.01em; }
-  .yt-concl { margin-top: 6px; font-size: var(--fs-md); line-height: 1.6; color: var(--text-muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-  .yt-chips { margin-top: 8px; }
-  .yt-more { margin-top: 8px; }
-  .yt-more > summary { cursor: pointer; list-style: none; display: inline-block; font-size: var(--fs-md); font-weight: 600; color: var(--primary); }
-  .yt-more > summary::-webkit-details-marker { display: none; }
-  .yt-more > summary::before { content: "▸ "; }
-  .yt-more[open] > summary::before { content: "▾ "; }
-  .yt-more > summary:hover { text-decoration: underline; }
-  .yt-more[open] > summary .s-open, .yt-more:not([open]) > summary .s-close { display: none; }
-  .yt-judgment { margin-top: 8px; font-size: var(--fs-md); line-height: 1.75; color: #374151; }
-  .yt-more .use-box { cursor: default; margin-top: 10px; }
-  .yt-more .use-box:hover { background: var(--primary-soft); }
-  .yt-more .use-box .ub-t { white-space: normal; overflow: visible; }
-  .yt-evidence { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; margin-top: 16px; }
-  .yt-ev { display: flex; flex-direction: column; gap: 8px; min-width: 0; text-decoration: none; color: inherit; }
-  .yt-ev-thumb { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #111827; border-radius: 10px; overflow: hidden; isolation: isolate; border: 1px solid var(--border); }
+
+  /* ——— 竞品投放：先按首次投放日期，稀疏日期并排；每天内按竞品 ——— */
+  .cg-pack { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 16px 20px; margin-top: 8px; padding-top: 18px; border-top: 2px solid var(--border); }
+  .cg-pack:first-child { border-top: 0; padding-top: 0; margin-top: 0; }
+  .cg-day { margin-top: 8px; padding-top: 18px; border-top: 2px solid var(--border); }
+  .cg-day:first-child { border-top: 0; padding-top: 0; margin-top: 0; }
+  .cg-pack .cg-day { margin-top: 0; padding-top: 0; border-top: 0; }
+  .cg-day-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-bottom: 12px; }
+  .cg-day-h h3 { font-size: var(--fs-xl); font-weight: 800; letter-spacing: -.01em; }
+  .cg-pack .cg-day-h h3 { font-size: var(--fs-lg); }
+  .cg-day-h .theme-n { font-size: var(--fs-sm); font-weight: 700; color: #1d4ed8; background: var(--primary-soft); border-radius: 999px; padding: 1px 9px; }
+  .cg-day-h .theme-sub { font-size: var(--fs-sm); color: var(--text-dim); }
+  .cg-sub { margin-bottom: 16px; }
+  .cg-sub-h { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin-bottom: 10px; }
+  .cg-sub-h b { font-size: var(--fs-lg); font-weight: 800; padding-left: 10px; border-left: 4px solid var(--primary); line-height: 1.2; }
+  .cg-sub-h .n { font-size: var(--fs-sm); font-weight: 700; color: var(--text-muted); background: var(--bg-elev); border-radius: 999px; padding: 1px 9px; }
+  .cg-sub-h .t { font-size: var(--fs-sm); color: var(--text-dim); }
+  /* 稀疏日合并成一排时，每天的列只有 ~400px：墙格改成固定小卡宽，避免单张卡被压成一条细缝 */
+  .cg-pack .wall { grid-template-columns: repeat(auto-fill, minmax(120px, 150px)); }
+
+
+  /* ——— YouTube 热点 v4：左文右视频；右侧用网格填满，少视频时放大占满，不留大空白 ——— */
+  .yt-theme { display: grid; grid-template-columns: minmax(240px, 34%) minmax(0, 1fr); gap: 18px 20px; align-items: start; padding: 18px 20px; border-radius: 16px; background: #fff; border: 1px solid var(--border); box-shadow: var(--shadow); }
+  .yt-theme.no-ev { grid-template-columns: minmax(0, 1fr); }
+  .yt-text { min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+  .yt-theme-head { display: flex; align-items: flex-start; gap: 10px; }
+  .yt-theme-head .badge { margin-top: 3px; }
+  .yt-theme-head h3 { font-size: var(--fs-lg); font-weight: 800; line-height: 1.4; letter-spacing: -.01em; }
+  .yt-chips { margin-top: -2px; }
+  .yt-text .an-lead, .yt-text .an-sec { font-size: var(--fs-md); line-height: 1.65; color: #374151; }
+  .yt-text .an-lead strong { color: var(--text); font-weight: 800; }
+  .an-sec b { color: var(--text); font-weight: 700; margin-right: 6px; }
+  .yt-evidence { display: flex; flex-direction: column; gap: 14px; width: 100%; min-width: 0; align-content: start; }
+  .yt-row { display: grid; gap: 10px; min-width: 0; align-items: start; }
+  .yt-row[data-n="1"] { grid-template-columns: minmax(0, 1fr); }
+  .yt-row[data-n="2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .yt-row[data-n="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .yt-row[data-n="4"] { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .yt-ev { display: flex; flex-direction: column; gap: 5px; min-width: 0; text-decoration: none; color: inherit; }
+  .yt-ev-thumb { position: relative; width: 100%; aspect-ratio: 9 / 16; background: #111827; border-radius: 10px; overflow: hidden; isolation: isolate; border: 1px solid var(--border); }
+  .yt-ev.is-land .yt-ev-thumb { aspect-ratio: 16 / 9; }
+  .yt-ev:not(.is-land) .yt-ev-thumb img { object-fit: cover; }
+  .yt-ev.is-land .yt-ev-thumb img { object-fit: cover; }
   .yt-ev:hover .yt-ev-thumb { border-color: #93c5fd; box-shadow: var(--shadow-hover); }
   .yt-ev-play { position: absolute; right: 6px; bottom: 6px; z-index: 3; font-size: var(--fs-sm); font-weight: 700; padding: 0 6px; border-radius: 4px; background: rgba(0,0,0,.75); color: #fff; }
-  .yt-ev-meta { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-  .yt-ev-title { font-size: var(--fs-md); font-weight: 650; line-height: 1.4; color: var(--text); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-  .yt-ev-views { font-size: var(--fs-sm); color: var(--text-dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .yt-ev-views b { color: var(--text); font-weight: 800; font-size: var(--fs-md); margin-right: 2px; }
-
-  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); font-size: var(--fs-sm); color: var(--text-dim); text-align: center; }
-
+  .yt-ev-meta { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .yt-ev-title { font-size: var(--fs-sm); font-weight: 650; line-height: 1.35; color: var(--text); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .yt-ev-views { font-size: 11px; color: var(--text-dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .yt-ev-views b { color: var(--text); font-weight: 800; margin-right: 2px; }
+  /* 右侧横屏行+竖屏行叠起来比较高时，左边文字跟着滚，不留一大块空白 */
+  @media (min-width: 721px) { .yt-theme:not(.no-ev) .yt-text { position: sticky; top: 64px; } }
 
   /* —— 详情弹窗（沿用原样式，仅字号改用 4 级）—— */
   /* —— 详情弹窗 —— */
@@ -327,20 +386,26 @@
     .segments button { padding: 6px 11px; }
     .anchors { order: 3; flex: 1 1 100%; margin: 0 -4px; }
     .anchors button { padding: 5px 11px; }
-    .digest { padding: 14px 14px 10px; margin-top: 16px; }
-    .dg-row { flex-wrap: wrap; gap: 4px 10px; }
-    .dg-tag { min-width: 0; }
-    .dg-text { flex: 1 1 calc(100% - 90px); white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-    .digest.open .dg-text { display: block; -webkit-line-clamp: unset; }
-    .dg-post { flex: 0 0 100%; }
-    .dg-subs { margin-left: 0; }
-    .wall { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-    .fold .wall { padding: 12px; }
-    .yt-theme { padding: 14px 14px 16px; }
-    .yt-theme-head { flex-direction: column; gap: 8px; }
+    .wall { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+    .wall-card.is-portrait .cover { aspect-ratio: 3 / 4; }
+    .wall-card.is-land .cover, .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) .cover { aspect-ratio: 16 / 9; }
+    .card-body { padding: 7px 8px 8px; }
+    .tblock { padding: 12px; }
+    .tblock-body { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+    .tb-row, .tb-row.no-acct, .tb-row.no-data { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+    .tb-data { text-align: left; }
+    .yt-theme { grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 14px; }
+    .yt-theme-head { flex-direction: column; gap: 6px; }
     .yt-theme-head .badge { margin-top: 0; }
-    .yt-evidence { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; margin-right: -14px; padding-right: 14px; padding-bottom: 6px; }
-    .yt-ev { flex: 0 0 72%; scroll-snap-align: start; }
+    .yt-row[data-n="2"], .yt-row[data-n="4"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .yt-row[data-n="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+    .yt-row[data-n="3"] .yt-ev-title, .yt-row[data-n="3"] .yt-ev-meta { font-size: 11px; }
+    .cg-pack { grid-template-columns: minmax(0, 1fr); }
+    .digest { padding: 14px 14px 10px; margin-top: 16px; }
+    .dg-list { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    .dg-list .dg-item:nth-child(-n+2) { border-top: 1px solid var(--border); padding-top: 11px; }
+    .dg-list .dg-item:first-child { border-top: 0; padding-top: 6px; }
+
     .sec-head h2, .yt-head h2, .compads-head h2 { font-size: var(--fs-xl); }
     .dlg { padding: 0; align-items: stretch; }
     .dlg-panel, .dlg-panel.land { width: 100%; max-height: none; height: 100dvh; border-radius: 0; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
@@ -395,7 +460,8 @@
       </div>
       <div class="filter-note hidden" id="filter-note"></div>
       <div class="wall" id="grid"></div>
-      <details class="fold hidden" id="fold-area"></details>
+      <div class="trend-area hidden" id="trend-area"></div>
+      <section class="fold hidden" id="fold-area"></section>
     </section>
 
     <section class="yt-section hidden" id="yt-section" aria-label="YouTube 热点更新">
@@ -733,19 +799,25 @@ function isPortraitThumb(t, links) {
 function markPortraitFromImg(img) {
   if (!img || !img.naturalWidth) return;
   const box = img.closest(".cover, .yt-ev-thumb") || img;
-  // 卡片层级（article.wall-card）也要标记：墙的列宽（竖屏 1 列 / 横屏 2 列）靠它切换
-  const art = box.classList.contains("cover") ? box.closest("article.wall-card") : null;
-  // YouTube Shorts 的 maxres 常是 16:9 带黑边，不能据此取消竖屏；只在图本身更高时补标竖屏
-  if (img.naturalHeight > img.naturalWidth * 1.08) {
-    box.classList.add("is-portrait");
-    img.classList.add("is-portrait");
-    if (art) { art.classList.add("is-portrait"); art.classList.remove("is-square"); }
+  const art = box.classList.contains("cover") ? box.closest("article.wall-card")
+    : (box.classList.contains("yt-ev-thumb") ? box.closest("a.yt-ev") : null);
+  const apply = (el, kind) => {
+    if (!el) return;
+    el.classList.remove("is-portrait", "is-square", "is-land");
+    el.classList.add(kind);
+  };
+  let kind = "is-land";
+  if (img.naturalHeight > img.naturalWidth * 1.08) kind = "is-portrait";
+  else if (box.classList.contains("cover") && img.naturalHeight >= img.naturalWidth * 0.92) kind = "is-square";
+  // Shorts / 已标竖屏的卡：maxres 常是 16:9 带黑边，不能因此改成横卡
+  if (kind === "is-land") {
+    if (art && art.classList.contains("is-portrait")) return;
+    if (art && art.classList.contains("yt-ev") && !art.classList.contains("is-land")) return;
+    if (art && /\/shorts\//i.test(art.getAttribute("href") || "")) return;
   }
-  else if (box.classList.contains("cover") && !box.classList.contains("is-portrait") && img.naturalHeight >= img.naturalWidth * 0.92) {
-    // 方形素材（如 1:1）按真实比例显示，不裁成横版
-    box.classList.add("is-square");
-    if (art && !art.classList.contains("is-portrait")) art.classList.add("is-square");
-  }
+  apply(box, kind);
+  if (kind === "is-portrait") img.classList.add("is-portrait"); else img.classList.remove("is-portrait");
+  if (art && !art.classList.contains("yt-ev")) apply(art, kind);
 }
 
 function esc(s) {
@@ -889,13 +961,13 @@ function renderCover(card, ctx) {
   const bd = ctx.bd;
   const inner = coverInner(card, letter, src);
   const guard = ctx.removeOnError ? inner.replace(/onerror="[^"]*"/, `onerror="this.closest('article')?.remove();"`) : inner;
-  /* 虚化背景用同一张图（YouTube 取 hqdefault，一定存在），横竖屏封面都在 4:3 取景框里完整显示 */
   const bg = src ? (src.fallback || src.primary) : "";
   return `
     <div class="cover${portrait ? " is-portrait" : ""}"${bg ? ` style="--cv:url('${esc(bg)}')"` : ""}>
       ${guard}
       ${bd.head ? `<div class="cover-badges"><span class="${badgeClass(card.badge)}">${esc(bd.head)}</span>${bd.rest.filter(t => /疑似投流/.test(t)).map(t => `<span class="badge badge-risk">${esc(t)}</span>`).join("")}</div>` : ""}
       ${ctx.rank ? `<span class="rank">#${ctx.rank}</span>` : ""}
+      ${ctx.foot || ""}
     </div>`;
 }
 
@@ -925,31 +997,99 @@ function renderCard(card, rank, opts) {
   const mt = pickMetrics(card);
   const plat = opts.plat !== undefined ? opts.plat : platOf(card.links);
   const bd = splitBadge(card.badge);
-  const portrait = isPortraitThumb((card.thumbs || [])[0], card.links);
+  const thumb0 = (card.thumbs || [])[0];
+  const portrait = isPortraitThumb(thumb0, card.links);
+  const landHint = !portrait && thumb0 && (thumb0.portrait === false || thumb0.orient === "landscape" || thumb0.ar === "16:9" || (opts && opts.land));
+  const orientCls = portrait ? " is-portrait" : (landHint ? " is-land" : "");
   const ci = ITEMS.push({ card, rank: rank || 0, parsed, mt, plat, bd, chips: opts.chips || [], portrait }) - 1;
-  const why = parsed.by.why ? `<em>为什么火</em>${esc(clip(stripLead(parsed.by.why.text), 64))}` : "";
-  let blurb = why;
-  if (!blurb) {
-    const alt = parsed.by.look ? parsed.by.look.text : parsed.lead;
-    if (alt) blurb = esc(clip(alt, 66));
-  }
   const useText = parsed.by.use ? String(parsed.by.use.text).replace(/\s+/g, " ").trim() : "";
-  const use = useText ? `<button type="button" class="use-box" aria-expanded="false"><span class="ub-h"><span>怎么用到 Topview</span><i>▾</i></span><span class="ub-t">${esc(useText)}</span></button>` : "";
-  const noCover = !thumbSrc((card.thumbs || [])[0]);
+  const tip = useText ? `<div class="card-tip"><b>Topview</b>${esc(clip(useText, 48))}</div>` : "";
+  const noCover = !thumbSrc(thumb0);
   const head = noCover ? `<div class="card-chips">${rank ? `<span class="d-rank">#${rank}</span>` : ""}${bd.head ? `<span class="${badgeClass(card.badge)}">${esc(bd.head)}</span>` : ""}</div>` : "";
-  const data = cardDataRow(card, mt, plat, opts.dataChips);
+  const listItems = (!opts.dataChips && /^仍在爆/.test(String(card.badge || "")) && String(card.stats || "").length > 70) ? splitTop(card.stats) : [];
+  const multi = listItems.length >= 2;
+  const data = multi ? "" : cardDataRow(card, mt, plat, opts.dataChips);
+  const dataPlain = multi ? listItems.slice(0, 2).join(" · ") : String(data || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  const foot = noCover ? "" : `<div class="cover-foot"><div class="cf-title">${esc(clip(card.title || "", 42))}</div>${dataPlain ? `<div class="cf-data">${esc(clip(dataPlain, 36))}</div>` : ""}</div>`;
+  const cover = noCover ? "" : renderCover(card, { bd, rank, removeOnError: opts.removeOnError, foot });
   return `
-    <article class="wall-card${portrait && !noCover ? " is-portrait" : ""}${noCover ? " no-cover" : ""}" data-ci="${ci}" tabindex="0" role="button" aria-label="${esc(card.title)}">
-      ${noCover ? "" : renderCover(card, { bd, rank, removeOnError: opts.removeOnError })}
+    <article class="wall-card${noCover ? " no-cover" : orientCls}" data-ci="${ci}" tabindex="0" role="button" aria-label="${esc(card.title)}">
+      ${cover}
       <div class="card-body">
         ${head}
         <h3 class="card-title">${esc(card.title)}</h3>
         ${data ? `<div class="card-data">${data}</div>` : ""}
-        ${use || (blurb ? `<div class="card-why">${blurb}</div>` : "")}
+        ${multi ? `<ul class="card-list">${listItems.slice(0, 4).map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
       </div>
+      ${tip}
     </article>`;
 }
 
+/* 分析文字/* 分析文字：概述 + 各小节全部直接铺开；「怎么用到 Topview」单独返回（普通文字块，不是折叠框） */
+function analysisHtml(parsed, boldFirst) {
+  const parts = [];
+  const lead = String(parsed.lead || "").trim();
+  if (lead) {
+    const m = boldFirst ? lead.match(/^([^。]+。?)([\s\S]*)$/) : null;
+    parts.push(m ? `<p class="an-lead"><strong>${esc(m[1])}</strong>${esc(m[2])}</p>` : `<p class="an-lead">${esc(lead)}</p>`);
+  }
+  (parsed.order || []).forEach(k => {
+    if (k === "use") return;
+    const s = parsed.by[k];
+    if (!s) return;
+    const lbl = (k === "why" || k === "diff") ? "" : (GROUP_TITLE[k] || s.label || "");
+    parts.push(`<p class="an-sec">${lbl ? `<b>${esc(lbl)}</b>` : ""}${esc(s.text)}</p>`);
+  });
+  const use = parsed.by.use ? `<div class="card-use"><span class="cu-h">怎么用到 Topview</span>${esc(parsed.by.use.text)}</div>` : "";
+  return { text: parts.join(""), use };
+}
+
+/* 纯文字卡的条目：有「｜」「；」就按它们切，否则按 “ · ” 切（括号里的不切），再拆成 账号 / 内容 / 数据 */
+function splitTop(s) {
+  s = String(s || "");
+  const strong = /[｜；]/.test(s.replace(/（[^）]*）/g, ""));
+  const out = []; let cur = "", depth = 0;
+  for (const ch of s) {
+    if (ch === "（" || ch === "(") depth++;
+    else if (ch === "）" || ch === ")") depth = Math.max(0, depth - 1);
+    if (depth === 0 && (strong ? (ch === "｜" || ch === "；") : ch === "·")) { out.push(cur); cur = ""; } else cur += ch;
+  }
+  out.push(cur);
+  return out.map(x => x.trim()).filter(Boolean);
+}
+function parseTrendItem(s) {
+  s = String(s || "").trim();
+  if (!s || /^\d+\s*条$/.test(s)) return null;
+  let data = "", note = "", what = s;
+  const m = s.match(/^(.*?)\s*(\d[\d.,]*\s?[万亿](?:\s?→\s?\d[\d.,]*\s?[万亿])?)(.*)$/);
+  if (m && !/×\d+$/.test(s)) {
+    what = m[1]; data = m[2].replace(/\s+/g, " ");
+    note = m[3].trim().replace(/^[（(]|[）)]$/g, "").replace(/^[，；·\s]+/, "").trim();
+  }
+  let acct = "", a = null;
+  if (!/×\d+$/.test(s)) a = what.match(/^(@[A-Za-z0-9_.]+)\s*(.*)$/);
+  if (a) { acct = a[1]; what = a[2]; }
+  else if (!/×\d+$/.test(s) && (a = what.match(/^([^\u4e00-\u9fa5（(“《]{2,}?)\s+(?=[\u4e00-\u9fa5])(.*)$/))) { acct = a[1].trim(); what = a[2]; }
+  return { acct, what: what.trim(), data, note };
+}
+function renderTextBlock(c) {
+  const parsed = parseAnalysis(c.analysis || c.copy || "");
+  const bd = splitBadge(c.badge);
+  const items = splitTop(c.stats).map(parseTrendItem).filter(Boolean);
+  const an = analysisHtml(parsed, false);
+  const rows = items.map(it => `<div class="tb-row${it.acct ? "" : " no-acct"}${it.data ? "" : " no-data"}">${it.acct ? `<span class="tb-acct">${esc(it.acct)}</span>` : ""}<span class="tb-what">${esc(it.what)}</span>${it.data ? `<span class="tb-data">${esc(it.data)}${it.note ? `<small>${esc(it.note)}</small>` : ""}</span>` : ""}</div>`).join("");
+  const links = (c.links || []).filter(l => l && l.href).map(l => `<a href="${esc(l.href)}" target="_blank" rel="noopener noreferrer">${esc(l.title || "链接")} ↗</a>`).join("");
+  const hasNotes = !!(an.text || an.use);
+  return `
+    <section class="tblock">
+      <div class="tblock-head">${bd.head ? `<span class="${badgeClass(c.badge)}">${esc(bd.head)}</span>` : ""}<h3>${esc(c.title)}</h3>${items.length > 1 ? `<span class="tb-n">${items.length} 条</span>` : ""}</div>
+      <div class="tblock-body${rows && hasNotes ? "" : " single"}">
+        ${rows ? `<div class="tb-list">${rows}</div>` : ""}
+        ${hasNotes ? `<div class="tb-notes">${an.text}${an.use}</div>` : ""}
+      </div>
+      ${links ? `<div class="tb-links">${links}</div>` : ""}
+    </section>`;
+}
 /* ——— 详情弹窗 ——— */
 function ensureDlg() {
   let d = document.getElementById("dlg");
@@ -1182,8 +1322,6 @@ function stepDlg(n) {
   openDlg(list[i + n]);
 }
 document.addEventListener("click", e => {
-  const ub = e.target.closest(".wall-card .use-box");
-  if (ub) { const on = ub.classList.toggle("open"); ub.setAttribute("aria-expanded", on ? "true" : "false"); return; }   // 蓝色框：就地展开 / 收起，不开弹窗
   const card = e.target.closest(".wall-card");
   if (card && card.dataset.ci !== undefined && !e.target.closest("a")) openDlg(card);
   const sc = e.target.closest("[data-scroll]");
@@ -1210,10 +1348,12 @@ function renderEvidence(ev) {
     ? `onerror="if(this.dataset.fb!=='1'){this.dataset.fb='1';this.src='${esc(fallback)}';}else{this.style.opacity='0.3';}"`
     : "";
   const bg = fallback || thumb;
+  const url = String(ev.url || "");
+  const isPort = evIsPort(ev);
   return `
-    <a class="yt-ev" href="${esc(ev.url || '#')}" target="_blank" rel="noopener noreferrer" title="${esc(ev.title || '')}">
+    <a class="yt-ev${isPort ? "" : " is-land"}" href="${esc(ev.url || '#')}" target="_blank" rel="noopener noreferrer" title="${esc(ev.title || '')}">
       <div class="yt-ev-thumb"${bg ? ` style="--cv:url('${esc(bg)}')"` : ""}>
-        <img src="${esc(thumb)}" alt="${esc(ev.title || '')}" loading="lazy" decoding="async" ${onerr} />
+        <img src="${esc(thumb)}" alt="${esc(ev.title || '')}" loading="lazy" decoding="async" onload="markPortraitFromImg(this)" ${onerr} />
         ${dur ? `<span class="yt-ev-play">${dur}</span>` : ""}
       </div>
       <div class="yt-ev-meta">
@@ -1224,33 +1364,34 @@ function renderEvidence(ev) {
     </a>`;
 }
 
+/* 视频竖/横判断（与 renderEvidence 共用）：数据字段优先，其次链接形态；渲染时就分行，不在加载后改 */
+function evIsPort(ev) {
+  const url = String((ev && ev.url) || "");
+  if (ev.portrait === false || ev.orient === "land" || ev.ar === "16:9") return false;
+  if (ev.portrait === true || ev.orient === "port" || ev.ar === "9:16" || /\/shorts\//i.test(url)) return true;
+  if (/youtube\.com\/watch/i.test(url)) return false;
+  return true;
+}
 function renderYtTheme(theme) {
-  const evidence = (theme.evidence || theme.videos || []).slice(0, 6);
+  const evidence = (theme.evidence || theme.videos || []).slice(0, 8);
   const p = parseAnalysis(theme.judgment || "");
-  const body = (p.lead || "").trim();
-  const rest = ["why", "look", "cmt", "diff"].map(k => p.by[k] ? p.by[k].text : "").filter(Boolean).join(" ");
-  const full = (body + " " + rest).trim();
-  const m1 = String(body || full).replace(/\s+/g, " ").trim().match(/^[^。]+/);
-  const concl = m1 ? clip(m1[0], 200) : "";
-  const use = p.by.use ? `<div class="use-box"><span class="ub-h"><span>怎么用到 Topview</span></span><span class="ub-t">${esc(p.by.use.text)}</span></div>` : "";
+  const an = analysisHtml(p, true);
   const sb = splitBadge(theme.badge);
   const chips = (sb.rest || []).map(t => `<span class="chip${/搬运|未知|未独立|未验证|可能|推广|投流|待核|存疑|风险/.test(t) ? " chip-warn" : ""}">${esc(t)}</span>`).join("");
+  /* 左文右视频；同一主题里横屏 16:9 和竖屏 9:16 分成两行，每行铺满整宽，不把不同高度的封面混在一行 */
+  const land = evidence.filter(e => !evIsPort(e)), port = evidence.filter(evIsPort);
+  const row = (list, cls) => list.length ? `<div class="yt-row ${cls}" data-n="${Math.min(4, list.length)}">${list.map(renderEvidence).join("")}</div>` : "";
+  const rows = row(land, "land") + row(port, "port");
   return `
-    <article class="yt-theme">
-      <div class="yt-theme-head">
-        <span class="${badgeClass(theme.badge)}">${esc(sb.head)}</span>
-        <div class="yt-title-wrap">
-          <h3>${esc(theme.title || "")}</h3>
-          ${concl ? `<p class="yt-concl">${esc(concl)}</p>` : ""}
-          ${chips ? `<div class="card-chips yt-chips">${chips}</div>` : ""}
-          ${(full || use) ? `<details class="yt-more"><summary><span class="s-open">展开分析</span><span class="s-close">收起分析</span></summary>
-            ${full ? `<p class="yt-judgment">${esc(full)}</p>` : ""}${use}</details>` : ""}
-        </div>
+    <article class="yt-theme${evidence.length ? "" : " no-ev"}">
+      <div class="yt-text">
+        <div class="yt-theme-head"><span class="${badgeClass(theme.badge)}">${esc(sb.head)}</span><h3>${esc(theme.title || "")}</h3></div>
+        ${chips ? `<div class="card-chips yt-chips">${chips}</div>` : ""}
+        ${an.text}${an.use}
       </div>
-      ${evidence.length ? `<div class="yt-evidence">${evidence.map(renderEvidence).join("")}</div>` : ""}
+      ${evidence.length ? `<div class="yt-evidence">${rows}</div>` : ""}
     </article>`;
 }
-
 function renderYtSection(viewKey) {
   const section = document.getElementById("yt-section");
   const hint = document.getElementById("yt-hint");
@@ -1346,6 +1487,68 @@ function compadsTheme(it) {
   if (it.theme === "influencer" || it.theme === "official") return it.theme;
   return /达人|植入/.test(String(it.title || "")) ? "influencer" : "official";
 }
+/* ——— 竞品投放分组：先按「首次投放日期」（最新在前）；≤2 张的相邻日期并排，避免半行空白；更早的按竞品分 ——— */
+const WKD = ["日", "一", "二", "三", "四", "五", "六"];
+function dayNum(d) { const m = String(d || "").match(/(\d{4})-(\d\d)-(\d\d)/); return m ? Date.UTC(+m[1], +m[2] - 1, +m[3]) / 864e5 : NaN; }
+function dayLabel(d) {
+  const m = String(d || "").match(/(\d{4})-(\d\d)-(\d\d)/);
+  return m ? `${m[2]}-${m[3]}（周${WKD[new Date(Date.UTC(+m[1], +m[2] - 1, +m[3])).getUTCDay()]}）` : "日期未知";
+}
+const COMPADS_TYPE = { influencer: "达人 / 红人植入", official: "竞品自己投的广告" };
+function compadsGroupsHtml(entries, ref) {
+  const refN = dayNum(ref), RECENT = 14;
+  const rows = entries.map(e => ({ e, d: String(e.it.first_shown || "").slice(0, 10), c: e.it.competitor || "其他" }));
+  const isRecent = r => { const n = dayNum(r.d); return !isNaN(n) && (isNaN(refN) || refN - n < RECENT); };
+  const recent = rows.filter(isRecent), older = rows.filter(r => !isRecent(r));
+  const byComp = list => {
+    const m = new Map();
+    list.forEach(r => { if (!m.has(r.c)) m.set(r.c, []); m.get(r.c).push(r); });
+    return [...m.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
+  };
+  const typeText = list => { const t = {}; list.forEach(r => { const k = compadsTheme(r.e.it); t[k] = (t[k] || 0) + 1; }); return Object.keys(t).map(k => `${COMPADS_TYPE[k]} ${t[k]}`).join(" · "); };
+  const sub = (name, list, extra) => `<div class="cg-sub"><div class="cg-sub-h"><b>${esc(name)}</b><span class="n">${list.length} 张</span><span class="t">${esc([typeText(list), extra].filter(Boolean).join(" · "))}</span></div><div class="wall">${list.map(r => r.e.html).join("")}</div></div>`;
+  const dayBlock = (d, list) => {
+    const cs = byComp(list);
+    return `<div class="cg-day"><div class="cg-day-h"><h3>${esc(dayLabel(d))} 首次投放</h3><span class="theme-n">${list.length} 张</span><span class="theme-sub">${esc(cs.map(([n, l]) => n + " " + l.length).join(" · "))}</span></div><div class="wall">${cs.map(([n, l]) => l).flat().map(r => r.e.html).join("")}</div></div>`;
+  };
+  const dates = [...new Set(recent.map(r => r.d))].sort().reverse();
+  const packs = [];
+  let i = 0;
+  while (i < dates.length) {
+    const d = dates[i], list = recent.filter(r => r.d === d);
+    if (list.length <= 2) {
+      const pack = [{ d, list }];
+      let j = i + 1, total = list.length;
+      while (j < dates.length && pack.length < 3) {
+        const l2 = recent.filter(r => r.d === dates[j]);
+        if (l2.length > 2 && total >= 2) break;
+        if (l2.length > 3) break;
+        pack.push({ d: dates[j], list: l2 });
+        total += l2.length;
+        j++;
+        if (total >= 4) break;
+      }
+      packs.push(pack);
+      i = j;
+    } else {
+      packs.push([{ d, list }]);
+      i++;
+    }
+  }
+  let html = packs.map(pack => {
+    if (pack.length === 1) return dayBlock(pack[0].d, pack[0].list);
+    return `<div class="cg-pack">${pack.map(p => dayBlock(p.d, p.list)).join("")}</div>`;
+  }).join("");
+  if (older.length) {
+    const cut = isNaN(refN) ? "" : dayLabel(new Date((refN - RECENT + 1) * 864e5).toISOString().slice(0, 10)).replace(/（.*/, "");
+    const fmt = d => (ref && d.slice(0, 4) !== String(ref).slice(0, 4)) ? d : d.slice(5);
+    html += `<div class="cg-day"><div class="cg-day-h"><h3>更早投放${cut ? `（${cut} 之前首次投放）` : ""}</h3><span class="theme-n">${older.length} 张</span><span class="theme-sub">还在投或已停；按竞品分组，每张卡标首投日期</span></div>${byComp(older).map(([n, l]) => {
+      const ds = l.map(r => r.d).filter(Boolean).sort();
+      return sub(n, l.slice().sort((a, b) => b.d.localeCompare(a.d)), ds.length ? `首投 ${fmt(ds[0])} ~ ${fmt(ds[ds.length - 1])}` : "");
+    }).join("")}</div>`;
+  }
+  return html;
+}
 function renderCompadsCard(it) {
   const badge = it.badge || (it.is_new ? "新开投" : "在投");
   const cover = it.cover || "";
@@ -1363,8 +1566,8 @@ function renderCompadsCard(it) {
   };
   const chips = [it.competitor, plat, regs && ("地区 " + regs), it.first_shown && ("首投 " + it.first_shown), it.series_n > 1 && ("同系列 " + it.series_n + " 条"), it.yt_id && ("▶ 视频 " + fmtDur(it.yt_duration))].filter(Boolean);
   /* 卡片上的数据行：竞品 · 平台 · 首投 · 同系列（地区、视频时长在详情弹窗里） */
-  const dataChips = [it.competitor, plat, it.first_shown && ("首投 " + String(it.first_shown).replace(/^\d{4}-/, "")), it.series_n > 1 && ("同系列 " + it.series_n + " 条")].filter(Boolean);
-  return renderCard(card, 0, { plat: "", chips, dataChips, removeOnError: true });
+  const dataChips = [it.competitor, plat, it.first_shown && ("首投 " + String(it.first_shown).replace(/^2026-/, "")), it.series_n > 1 && ("同系列 " + it.series_n + " 条")].filter(Boolean);
+  return renderCard(card, 0, { plat: "", chips, dataChips, removeOnError: true, land: it.video_orient !== "port" });
 }
 
 function renderCompads(viewKey) {
@@ -1385,7 +1588,7 @@ function renderCompads(viewKey) {
   const upd = viewKey === "weekly"
     ? ((typeof WEEKLY_COMPADS !== "undefined" && WEEKLY_COMPADS) ? WEEKLY_COMPADS.updated + " · 本周新开投（只放有本地封面的）" : "")
     : ((typeof COMPADS !== "undefined" && COMPADS && COMPADS.updated) ? COMPADS.updated : "");
-  updated.textContent = upd ? `更新 ${upd}` : "";
+  updated.textContent = (upd ? `更新 ${upd} · ` : "") + "按首次投放日期分组（新→旧），每天再按竞品分";
   if (!items.length) {
     grid.innerHTML = "";
     empty.classList.remove("hidden");
@@ -1407,15 +1610,9 @@ function renderCompads(viewKey) {
     updateAnchors();
     return;
   }
-  /* 竞品按主题上下分组：先「红人植入」，再「官方 / 品牌短广告」；组内所有卡同一结构、同一网格，不再按横/方/竖分行 */
-  const groups = { influencer: [], official: [] };
-  entries.forEach(e => groups[compadsTheme(e.it)].push(e.html));
-  const themeHtml = (key, name, sub) => groups[key].length ? `<div class="compads-theme is-${key}" data-theme="${key}">
-      <div class="compads-theme-head"><h3>${name}</h3><span class="theme-n">${groups[key].length} 张</span><span class="theme-sub">${sub}</span></div>
-      <div class="wall">${groups[key].join("")}</div></div>` : "";
-  grid.innerHTML = viewKey === "weekly" ? `<div class="wall">${entries.map(e => e.html).join("")}</div>`
-    : themeHtml("influencer", "红人植入", "达人替竞品做的教程 / 测评 / 植入，通常挂追踪或推广链接")
-    + themeHtml("official", "官方 / 品牌短广告", "竞品自己投的短广告、价格卡、功能卡和剧集式素材");
+  /* 先按首次投放日期分（最新在前），每天内再按竞品分；更早的合并成「更早投放」按竞品分 */
+  const refDate = viewKey === "weekly" ? ((typeof WEEKLY_COMPADS !== "undefined" && WEEKLY_COMPADS && WEEKLY_COMPADS.updated) || "") : ((typeof COMPADS !== "undefined" && COMPADS && COMPADS.updated) || "");
+  grid.innerHTML = compadsGroupsHtml(entries, refDate);
   updateAnchors();
 }
 
@@ -1425,67 +1622,141 @@ function updateAnchors() {
     b.classList.toggle("hidden", !!(t && t.classList.contains("hidden")));
   });
 }
-/* ——— 今日要点：把「今天的热点 / 今天结论 / 今天的新东西」合成一块。
-   最多 3 条、每条一行；「新入口 / 新题材」等标签挂在对应那条后面；其余内容放进默认收起的「展开全部」。
-   全部文字来自页面自己的数据（HOT_BLOCKS、view.lead、view.novel、view.meta），没有新增内容。 ——— */
+/* ——— 今日要点（整理版）——————————————————————————————————————————
+   最多 5 条；每条 = 一句中文结论 →（一个关键数据 + 灰色来源）→ 对 Topview 的意思；有封面的配小封面。标签最多一个，大白话。
+   优先用日报流程直接给的结构化字段 view.digest（见 README）；没有时，从 HOT_BLOCKS / view.novel / view.lead / view.cards 里
+   自动去重、提炼：文字都来自现有数据，只做截取、去韩文、换位置，不新增任何内容。 ——————————————————————————— */
 function dgNorm(s) { return String(s || "").replace(/[^\u4e00-\u9fa5A-Za-z0-9]/g, "").toLowerCase(); }
 function dgGrams(s) { const n = dgNorm(s), o = new Set(); for (let i = 0; i + 4 <= n.length; i++) o.add(n.slice(i, i + 4)); return o; }
 function dgOverlap(a, b) { let c = 0; a.forEach(g => { if (b.has(g)) c++; }); return c; }
-function dgLeadHtml(s) {
-  const m = s.match(/^([^：:，,]{1,16})[：:](.+)$/);
-  return m ? `<b>${esc(m[1])}：</b>${esc(m[2])}` : esc(s);
+function dgNums(s) { return (String(s || "").match(/\d[\d.,]*\s?[万亿]/g) || []).map(x => x.replace(/\s/g, "")); }
+const DG_GENERIC = new Set(["seedance", "dreamina", "topview", "youtube", "google", "shorts", "higgsfield", "capcut", "kling", "canvas", "video", "model", "shorts"]);
+function dgToks(s) { return new Set((String(s || "").toLowerCase().match(/[a-z][a-z0-9]{3,}/g) || []).filter(t => !DG_GENERIC.has(t) && !/^\d/.test(t))); }
+function dgShare(a, b) { const x = dgToks(a), y = dgToks(b); let n = 0; x.forEach(t => { if (y.has(t)) n++; }); return n; }
+/* 在 n 个字附近、按句末（。；）截断，不在句子中间加省略号 */
+function dgCut(s, n) {
+  s = String(s || "").replace(/\s+/g, " ").trim();
+  if (s.length <= n) return s;
+  const cut = s.slice(0, n);
+  let k = Math.max(cut.lastIndexOf("。"), cut.lastIndexOf("；"));
+  if (k > n * 0.45) return cut.slice(0, k + 1).replace(/；$/, "。");
+  k = Math.max(cut.lastIndexOf("，"), cut.lastIndexOf("、"));
+  return (k > n * 0.45 ? cut.slice(0, k) : cut).replace(/[，、；：]$/, "") + "…";
 }
-function dgLinks(n) {
-  return (n.links || (n.href ? [{ title: "链接", href: n.href }] : []))
-    .map(l => `<a href="${esc(l.href)}" target="_blank" rel="noopener noreferrer">${esc(l.title)}</a>`).join("");
+const DG_TAG = { "竞品动作": "竞品", "模型动态": "新模型", "题材": "热题材", "数字人": "数字人", "新题材": "新题材", "新形式": "新玩法", "新入口": "新渠道", "新平台": "新平台", "日报漏掉": "日报漏掉", "要点": "" };
+const DG_HG = "[A-Za-z0-9]*[\\uAC00-\\uD7A3][\\uAC00-\\uD7A3A-Za-z0-9]*";
+/* 去掉韩文 / @账号：韩文后面跟了中文解释的，只留中文（원테이크（“一镜到底”）→ “一镜到底”）；没有解释的直接去掉 */
+function dgZh(s) {
+  s = String(s || "");
+  s = s.replace(new RegExp("[\\uAC00-\\uD7A3][\\uAC00-\\uD7A3A-Za-z0-9 ]*（([^）]*[\\u4e00-\\u9fa5][^）]*)）", "g"), "$1");
+  s = s.replace(/（[^）]*[\uAC00-\uD7A3][^）]*）/g, "");
+  s = s.replace(new RegExp(DG_HG, "g"), "").replace(/@\w+\s*/g, "");
+  return s.replace(/\s{2,}/g, " ").replace(/[，、]\s*[，、]/g, "，").replace(/（\s*）/g, "").replace(/^[\s，、；：:·]+/, "").replace(/\s+([，。；：、])/g, "$1").trim();
+}
+/* 第一个分句（括号、引号里的标点不算） */
+function dgClause(s) {
+  s = String(s || "").replace(/^[①②③④⑤⑥⑦⑧⑨⑩]\s*/, "").replace(/^(非剧情|剧情)\s*·\s*/, "");
+  let depth = 0;
+  for (let i = 0; i < s.length; i++) {
+    const ch = s[i];
+    if (ch === "（" || ch === "“") depth++;
+    else if (ch === "）" || ch === "”") depth = Math.max(0, depth - 1);
+    else if (depth === 0 && (ch === "，" || ch === "；" || ch === "。") && i >= 8) return s.slice(0, i);
+  }
+  return s;
+}
+function dgMetric(raw, card) {
+  const s = String(raw || "");
+  let m = s.match(/(?:(\d+\s?天)[^，。；\d]{0,3})?(\d[\d.,]*\s?万)\s*(?:涨到|涨至|→)\s*(\d[\d.,]*\s?万)/);
+  if (m) return `${m[1] ? m[1].replace(/\s/g, "") + " " : ""}${m[2].replace(/\s/g, " ")} → ${m[3].replace(/\s/g, " ")}`;
+  m = s.match(/\d[\d.,]*\s?[万亿]\s?(?:视频播放|播放|条回复|回复|评论|订阅|赞|收藏)?|\d[\d,]*\s?(?:视频播放|播放|条回复|回复|评论|订阅|赞|收藏)/);
+  if (!m) return "";
+  let t = m[0].replace(/视频播放/, "播放").replace(/\s?(播放|条回复|回复|评论|订阅|赞|收藏)$/, " $1").replace(/\s{2,}/g, " ").trim();
+  if (!/[播放回复评论订阅赞收藏]$/.test(t) && card && new RegExp(t.replace(/\s/g, "\\s?").replace(/\./g, "\\.") + "\\s?播放").test(String(card.stats || ""))) t += " 播放";
+  return t;
+}
+function dgSource(raw) {
+  const s = String(raw || "");
+  const at = (s.match(/@\w+/g) || [])[0];
+  return [at].filter(Boolean);
+}
+function dgFindCard(c, cards) {
+  const txt = c.raw + " " + (c.ext || "");
+  const ns = new Set(dgNums(txt)), hs = txt.match(/@\w+/g) || [];
+  let best = null, bs = 0;
+  cards.forEach(cd => {
+    if (!cd || !cd.title) return;
+    const body = cd.title + " " + (cd.stats || "") + " " + String(cd.analysis || "").slice(0, 600);
+    let sc = 0;
+    dgNums(cd.title + " " + (cd.stats || "")).forEach(n => { if (ns.has(n)) sc += 8; });
+    hs.forEach(h => { if (body.indexOf(h) >= 0) sc += 8; });
+    sc += 4 * dgShare(txt, cd.title + " " + (cd.stats || ""));
+    if (sc > bs) { bs = sc; best = cd; }
+  });
+  return bs >= 8 ? best : null;
+}
+function dgBuild(key, view) {
+  const MAX = 5;
+  if (Array.isArray(view.digest) && view.digest.length) {
+    return view.digest.slice(0, MAX).map(d => ({ tag: d.tag || "", head: d.headline || "", metric: d.data || "", src: d.source ? [d.source] : [], href: d.href || "", use: d.topview ? { lbl: "对 Topview：", text: d.topview } : null, cover: d.cover || null }));
+  }
+  const cards = view.cards || [];
+  const blk = (typeof HOT_BLOCKS !== "undefined") ? HOT_BLOCKS[key] : null;
+  const items = (blk ? blk.items : []).map(i => ({ tag: DG_TAG[i.tag] !== undefined ? DG_TAG[i.tag] : i.tag, raw: i.text, ext: "", href: "", why: "" }));
+  const same = (a, b) => {
+    const ns = dgNums(a), nb = new Set(dgNums(b));
+    if (ns.some(n => nb.has(n))) return true;
+    return dgShare(a, b) >= 1 || dgOverlap(dgGrams(a), dgGrams(b)) >= 10;
+  };
+  const extra = [];
+  (Array.isArray(view.novel) ? view.novel : []).forEach(n => {
+    const txt = (n.title || "") + " " + (n.text || "");
+    const hit = items.find(it => same(txt, it.raw));
+    const tag = DG_TAG[n.tag] !== undefined ? DG_TAG[n.tag] : (n.tag || "");
+    if (hit) { if (!hit.novelTag) { hit.tag = tag || hit.tag; hit.novelTag = true; } hit.href = hit.href || n.href || ""; hit.why = hit.why || n.text || ""; }
+    else extra.push({ tag, raw: n.title || "", ext: n.text || "", href: n.href || "", why: n.text || "" });
+  });
+  const lead = String(view.lead || "").trim();
+  const sents = (lead.match(/[^。]+。?/g) || []).map(s => s.trim()).filter(Boolean)
+    .filter(s => !/^覆盖|主榜\s*\d+\s*条|主题卡\s*\d+\s*张|周末(?:两天)?没出|^仍在爆/.test(s));
+  const all = items.concat(extra);
+  sents.forEach(s => {
+    if (all.some(it => same(s, it.raw + " " + it.ext))) return;
+    all.push({ tag: /Dreamina|Kling|CapCut|Flova|Vidu|Higgsfield|竞品/.test(s) ? "竞品" : "", raw: s, ext: "", href: "", why: "" });
+  });
+  return all.slice(0, MAX).map(it => {
+    const cd = dgFindCard(it, cards);
+    let head = dgClause(it.raw.replace(/^@\w+\s*/, "博主"));
+    head = dgClause(dgZh(head));
+    head = head.replace(/\s?\d+\s?天从\s?\d[\d.,]*\s?万涨到\s?\d[\d.,]*\s?万/, "").replace(/\s?\d[\d.,]*\s?[万亿]$/, "").replace(/[：:，、]$/, "");
+    if (head.length > 56) { const cut = head.slice(0, 56), k = Math.max(cut.lastIndexOf("、"), cut.lastIndexOf("（")); head = k > 24 ? cut.slice(0, k) : cut; }
+    let use = null;
+    if (cd && cd.analysis) {
+      const pu = parseAnalysis(cd.analysis).by.use;
+      if (pu) use = { lbl: "对 Topview：", text: dgCut(dgZh(pu.text), 130) };
+    }
+    if (!use && it.why) use = { lbl: "为什么值得看：", text: dgCut(dgZh(it.why), 130) };
+    const cv = cd ? thumbSrc((cd.thumbs || [])[0]) : null;
+    return { tag: it.tag, head, metric: dgMetric(it.raw + " " + it.ext, cd), src: dgSource(it.raw), href: it.href, use, cover: cv };
+  });
 }
 function renderDigest(key, view) {
   const el = document.getElementById("digest");
   if (!el) return;
-  const MAX = 3;
-  /* 1) 候选：热点块 → 日报结论的句子 */
-  const blk = (typeof HOT_BLOCKS !== "undefined") ? HOT_BLOCKS[key] : null;
-  const raw = String(view.lead || "").trim();
-  let sents = (raw.match(/[^。]+。?/g) || []).map(s => s.trim()).filter(Boolean);
-  if (sents.length < 3) sents = sents.flatMap(s => s.split(/；/).map((x, i, a) => (x.trim() + (i < a.length - 1 ? "。" : ""))).filter(Boolean));
-  if (sents.length > 3) { const f = sents.filter(s => !/^(主榜|精选)\s*\d/.test(s)); if (f.length >= 3) sents = f; }
-  sents = sents.filter(x => !/^覆盖北京时间/.test(x));
-  const rows = [];      // { tag, kind, html, text, subs:[], post:[] }
-  const hot = blk ? blk.items.map(i => ({ tag: i.tag, kind: "hot", text: i.text, html: esc(i.text), subs: [], post: [] })) : [];
-  hot.forEach(h => rows.push(h));
-  /* 日报句子和热点条目说的是同一件事 → 当作该条的「日报原文」放进展开里，不重复占行 */
-  const leftover = [];
-  sents.forEach(s => {
-    const gs = dgGrams(s);
-    let best = null, bestN = 0;
-    hot.forEach(h => { const n = dgOverlap(gs, dgGrams(h.text)); if (n > bestN) { best = h; bestN = n; } });
-    if (best && bestN >= 6) best.subs.push({ lbl: "日报原文", html: dgLeadHtml(s) });
-    else leftover.push(s);
-  });
-  leftover.forEach(s => rows.push({ tag: "要点", kind: "", text: s, html: dgLeadHtml(s), subs: [], post: [] }));
-  const top = rows.slice(0, MAX), more = rows.slice(MAX);
-  /* 2) 新东西：能对上某一条的，把小标签挂在那条后面；对不上的放进展开 */
-  const novelMore = [];
-  (Array.isArray(view.novel) ? view.novel : []).forEach(n => {
-    const gt = dgGrams(n.title || "");
-    let best = null, bestN = 0;
-    top.forEach(r => { const c = dgOverlap(gt, dgGrams(r.text + " " + r.subs.map(x => x.html).join(" "))); if (c > bestN) { best = r; bestN = c; } });
-    if (best && bestN >= 2) {
-      best.post.push(`<span class="dg-chip" title="${esc(n.title || "")}">${esc(n.tag || "新")}</span>`);
-      best.subs.push({ lbl: n.tag || "新", html: `<strong>${esc(n.title || "")}</strong>　${esc(n.text || "")}${dgLinks(n)}` });
-    } else novelMore.push(n);
-  });
-  const rowHtml = (r, withSubs) => `<div class="dg-item"><div class="dg-row"><span class="dg-tag${r.kind ? " " + r.kind : ""}">${esc(r.tag)}</span><span class="dg-text">${r.html}</span>${r.post.length ? `<span class="dg-post">${r.post.join("")}</span>` : ""}</div>${withSubs && r.subs.length ? `<div class="dg-subs">${r.subs.map(x => `<p><span class="lbl">${esc(x.lbl)}</span>${x.html}</p>`).join("")}</div>` : ""}</div>`;
-  const moreHtml = more.map(r => rowHtml(r, true)).join("") + novelMore.map(n =>
-    `<div class="dg-item"><div class="dg-row"><span class="dg-tag nov">${esc(n.tag || "新")}</span><span class="dg-text"><strong>${esc(n.title || "")}</strong>　${esc(n.text || "")}${dgLinks(n)}</span></div></div>`).join("");
-  const meta = (view.meta || []).map(m => `<span><strong>${esc(m.k)}</strong> ${esc(m.v)}</span>`).join("");
-  const hasMore = !!(moreHtml || meta || top.some(r => r.subs.length));
+  const list = dgBuild(key, view);
   const title = key === "weekly" ? "本周要点" : "今日要点";
-  el.classList.remove("open");
-  el.innerHTML = `<div class="dg-head"><h2>${title}</h2><span class="dg-pill">${esc(view.label || "")}</span></div>
-    ${top.map(r => rowHtml(r, true)).join("")}
-    ${hasMore ? `<div class="dg-more">${moreHtml}${meta ? `<div class="dg-meta">${meta}</div>` : ""}</div>
-    <button type="button" class="dg-toggle" aria-expanded="false" onclick="const d=this.closest('.digest');d.classList.toggle('open');this.setAttribute('aria-expanded',d.classList.contains('open'))"><span class="t-open">展开全部 ▾</span><span class="t-close">收起 ▴</span></button>` : ""}`;
+  /* 纯结论排版：小标签 + 加粗结论 + 数据徽章 + 一行对 Topview；不要封面 */
+  const rows = list.map(r => {
+    const tag = r.tag ? `<span class="dg-tag">${esc(r.tag)}</span>` : "";
+    const facts = [];
+    if (r.metric) facts.push(`<span class="dg-badge">${esc(r.metric)}</span>`);
+    if (r.src && r.src.length) facts.push(`<span class="src">${esc(r.src.join(" · "))}</span>`);
+    if (r.href) facts.push(`<a href="${esc(r.href)}" target="_blank" rel="noopener noreferrer">原帖 ↗</a>`);
+    const use = r.use ? `<p class="dg-use"><b>${esc(r.use.lbl)}</b>${esc(r.use.text)}</p>` : "";
+    return `<article class="dg-item${r.tag ? "" : " no-tag"}">${tag}<h3>${esc(r.head)}</h3>${facts.length ? `<div class="dg-facts">${facts.join("")}</div>` : ""}${use}</article>`;
+  }).join("");
+  const meta = (view.meta || []).filter(m => m.k !== "报告").map(m => `${m.k} ${m.v}`).join(" · ");
+  el.innerHTML = `<div class="dg-head"><h2>${title}</h2><span class="dg-pill">${esc(view.label || "")}</span></div><div class="dg-list">${rows}</div>${meta ? `<div class="dg-meta" title="${esc(meta)}">${esc(meta)}</div>` : ""}`;
   const btn = document.querySelector('#anchors [data-scroll="digest"]');
   if (btn) btn.textContent = title;
   updateAnchors();
@@ -1604,15 +1875,23 @@ function renderCardsArea(key, view) {
   const vis = list => f ? list.filter(x => x.g === f) : list;
   const rankOf = new Map(); let _rk = 0;
   shown.forEach(x => { if (isMainCard(key, x.c)) rankOf.set(x.c, ++_rk); });
-  document.getElementById("grid").innerHTML = vis(shown).map(x => renderCard(x.c, rankOf.get(x.c) || 0)).join("");
+  const hasCov = c => !!thumbSrc((c.thumbs || [])[0]);
+  const isText = c => /^(主题|趋势|同类还在火|仍在爆)/.test(String(c.badge || "")) || (!hasCov(c) && !String(c.badge || "").startsWith("主榜"));   // 趋势 / 同类还在火 / 不收 等纯文字卡
+  const sv = vis(shown), fv = vis(folded);
+  document.getElementById("grid").innerHTML = sv.filter(x => !isText(x.c)).map(x => renderCard(x.c, rankOf.get(x.c) || 0)).join("");
+  const sText = sv.filter(x => isText(x.c));
+  const ta = document.getElementById("trend-area");
+  if (sText.length) {
+    ta.innerHTML = `<div class="trend-h"><h3>趋势与观察</h3><span class="theme-n">${sText.length} 条</span><span class="theme-sub">不进主榜，只看手法 / 方向 / 风险；内容直接列出</span></div>${sText.map(x => renderTextBlock(x.c)).join("")}`;
+    ta.classList.remove("hidden");
+  } else { ta.classList.add("hidden"); ta.innerHTML = ""; }
   const fold = document.getElementById("fold-area");
-  const fv = vis(folded);
   if (fv.length) {
     const cnt = countBy(folded.map(x => x.g));
     const parts = Object.entries(cnt).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${(GENRE_BY_KEY[k] || { short: k }).short} ${n}`).join(" · ");
-    fold.innerHTML = `<summary>同类还在火 · 已折叠 ${folded.length} 条（${esc(parts)}）——点开看</summary><div class="wall">${fv.map(x => renderCard(x.c, 0)).join("")}</div>`;
+    const fm = fv.filter(x => !isText(x.c)), ft = fv.filter(x => isText(x.c));
+    fold.innerHTML = `<div class="fold-h"><h3>同类还在火</h3><span class="theme-n">${folded.length} 条</span><span class="theme-sub">${esc(parts)} · 同题材主榜已有，不再占主榜，直接列在这里</span></div>${fm.length ? `<div class="wall">${fm.map(x => renderCard(x.c, 0)).join("")}</div>` : ""}${ft.map(x => renderTextBlock(x.c)).join("")}`;
     fold.classList.remove("hidden");
-    fold.open = !!f;
   } else { fold.classList.add("hidden"); fold.innerHTML = ""; }
   const note = document.getElementById("filter-note");
   if (f) {
