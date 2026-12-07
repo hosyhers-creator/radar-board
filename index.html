@@ -332,6 +332,7 @@ h1, h2, .dg-item h3, .yt-theme-head h3, .d-title, .fold-h h3, .trend-h h3, .cg-d
 .card-list li { padding-left: 11px; position: relative; }
 .card-list li::before { content: ""; position: absolute; left: 0; top: .55em; width: 4px; height: 4px; border-radius: 50%; background: #b3aa9e; }
 .card-why, .card-use { display: none; }
+.card-read { display: none; }
 .card-tip {
   display: none; padding: 8px 12px 10px; font-size: var(--fs-xs); line-height: 1.55; color: #6a332c;
   background: var(--accent-soft); border-top: 1px solid var(--accent-line);
@@ -538,8 +539,8 @@ footer {
 
 /* ——— 桌面阅读版：要点通栏、素材一行一条、正文按句读 ——— */
 @media (min-width: 1100px) {
-  .wrap { max-width: 1120px; padding: 0 40px 88px; }
-  .topbar { margin: 0 -40px; padding: 0 40px; }
+  .wrap { max-width: 920px; padding: 0 36px 96px; }
+  .topbar { margin: 0 -36px; padding: 0 36px; }
 
   .digest { margin-top: 28px; padding: 36px 44px 28px; border-radius: 20px; }
   .dg-head { margin-bottom: 8px; }
@@ -568,41 +569,50 @@ footer {
   .sec-head h2, .yt-head h2, .compads-head h2, .fold-h h3, .trend-h h3, .cg-day-h h3 { font-size: 30px; }
   .sec-head, .yt-head, .compads-head { margin-bottom: 16px; }
 
-  .wall { display: flex; flex-direction: column; gap: 14px; }
+  .wall { display: flex; flex-direction: column; gap: 22px; }
   .wall-card,
   .wall-card.is-portrait, .wall-card.is-land, .wall-card.is-square,
   .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) {
-    flex-direction: row; align-items: stretch; height: auto; min-height: 168px;
+    display: grid; grid-template-columns: 168px minmax(0, 1fr);
+    column-gap: 22px; row-gap: 4px; align-items: start;
+    height: auto; min-height: 0; padding: 18px 22px 8px;
   }
+  .wall-card.no-cover { grid-template-columns: minmax(0, 1fr); }
   .wall-card .cover,
   .wall-card.is-portrait .cover,
   .wall-card.is-land .cover,
   .wall-card.is-square .cover,
   .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) .cover {
-    width: 280px; height: 168px; aspect-ratio: auto; flex: none;
+    grid-column: 1; grid-row: 1; width: 168px; height: 112px; aspect-ratio: auto; border-radius: 10px;
   }
-  .wall-card.is-portrait .cover { width: 126px; }
-  .wall-card.is-square .cover { width: 168px; }
+  .wall-card.is-portrait .cover { width: 132px; height: 176px; }
+  .wall-card.is-square .cover { width: 148px; height: 148px; }
   .wall-card .card-body,
   .wall-card.is-portrait .card-body,
   .wall-card.is-land .card-body,
   .wall-card.is-square .card-body,
   .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) .card-body {
-    padding: 18px 22px; gap: 8px; justify-content: center;
+    grid-column: 2; grid-row: 1; padding: 2px 0 0; gap: 8px; justify-content: center;
   }
-  .card-title { font-family: var(--serif); font-size: 20px; line-height: 1.45; font-weight: 700; }
-  .card-data { font-size: 14px; gap: 4px 8px; }
-  .card-data b { font-size: 15px; }
+  .wall-card.no-cover .card-body { grid-column: 1; }
+  .card-title { font-family: var(--serif); font-size: 22px; line-height: 1.45; font-weight: 700; }
+  .card-data { font-size: 15px; gap: 4px 8px; }
+  .card-data b { font-size: 16px; }
+  .card-read {
+    display: block; grid-column: 1 / -1; padding: 8px 2px 16px;
+  }
+  .card-read p { font-size: 17px; line-height: 1.9; color: #2a2622; max-width: 66ch; margin: 0 0 0.75em; }
+  .card-read .an-sec b { font-weight: 700; margin-right: 6px; }
+  .card-read .card-use {
+    display: block; max-width: 66ch; margin-top: 4px; padding: 12px 16px;
+    background: var(--accent-soft); border-radius: 12px; font-size: 16px; line-height: 1.85; color: #3a2824;
+  }
+  .card-read .cu-h { display: block; font-size: 13px; font-weight: 700; color: var(--accent); margin-bottom: 4px; }
   .wall-card .card-tip,
   .wall-card.is-portrait .card-tip,
   .wall-card.is-land .card-tip,
   .wall-card.is-square .card-tip,
-  .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) .card-tip,
-  .wall-card.no-cover .card-tip {
-    display: block; width: 300px; flex: none;
-    border-top: 0; border-left: 3px solid var(--accent);
-    padding: 16px 18px; font-size: 14px; line-height: 1.7;
-  }
+  .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) .card-tip { display: none; }
 
   .tc-grid { grid-template-columns: 1fr 1fr; gap: 16px; }
   .tcard { padding: 20px 22px; }
@@ -612,12 +622,14 @@ footer {
   .yt-themes { gap: 18px; }
   .yt-theme { --yh: 156px; padding: 28px 32px 24px; gap: 16px; }
   .yt-theme-head h3 { font-size: 24px; line-height: 1.4; }
-  .yt-body { font-size: 16px; line-height: 1.9; max-width: 68ch; color: #2a2622; }
+  .yt-body { font-size: 17px; line-height: 1.9; max-width: 66ch; color: #2a2622; }
+  .yt-p { display: block; margin: 0 0 0.85em; }
+  .yt-p:last-child { margin-bottom: 0; }
   .yt-evidence, .yt-theme.is-side .yt-evidence { flex-wrap: wrap; overflow: visible; }
   .yt-ev-title { font-size: 13px; line-height: 1.45; }
   .yt-ev-views { font-size: 13px; }
 
-  .ca-grid { gap: 16px; }
+  .ca-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .ca-card { padding: 14px 16px; gap: 16px; }
   .ca-card.is-land .ca-thumb { width: 210px; height: 118px; }
   .ca-title { font-size: 17px; line-height: 1.5; }
@@ -1262,6 +1274,8 @@ function renderCard(card, rank, opts) {
   const ci = ITEMS.push({ card, rank: rank || 0, parsed, mt, plat, bd, chips: opts.chips || [], portrait }) - 1;
   const useText = parsed.by.use ? String(parsed.by.use.text).replace(/\s+/g, " ").trim() : "";
   const tip = useText ? `<div class="card-tip"><b>Topview</b>${esc(useText)}</div>` : "";
+  const read = analysisHtml(parsed);
+  const readBlock = (read.text || read.use) ? `<div class="card-read">${read.text}${read.use}</div>` : "";
   const noCover = !thumbSrc(thumb0);
   const head = noCover ? `<div class="card-chips">${rank ? `<span class="d-rank">#${rank}</span>` : ""}${bd.head ? `<span class="${badgeClass(card.badge)}">${esc(bd.head)}</span>` : ""}</div>` : "";
   const listItems = (!opts.dataChips && /^仍在爆/.test(String(card.badge || "")) && String(card.stats || "").length > 70) ? splitTop(card.stats) : [];
@@ -1279,6 +1293,7 @@ function renderCard(card, rank, opts) {
         ${data ? `<div class="card-data">${data}</div>` : ""}
         ${multi ? `<ul class="card-list">${listItems.slice(0, 4).map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
       </div>
+      ${readBlock}
       ${tip}
     </article>`;
 }
@@ -1640,7 +1655,13 @@ function evIsPort(ev) {
 function ytBodyHtml(judgment) {
   const t = String(judgment || "").trim();
   if (!t) return "";
-  return esc(t).replace(/\n/g, "<br>");
+  const bits = t.split(/\n+/).flatMap(block => {
+    const sents = block.split(/(?<=。)/).map(s => s.trim()).filter(Boolean);
+    return sents.length ? sents : [block];
+  });
+  const paras = [];
+  for (let i = 0; i < bits.length; i += 2) paras.push(bits.slice(i, i + 2).join(""));
+  return paras.map(p => `<span class="yt-p">${esc(p)}</span>`).join("");
 }
 function renderYtTheme(theme) {
   const evidence = (theme.evidence || theme.videos || []).slice(0, 8);
