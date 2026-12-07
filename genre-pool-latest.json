@@ -71,20 +71,20 @@
     "days": 7,
     "total": 30,
     "counts": {
-     "drama": 3,
-     "mv": 3,
-     "build": 1,
-     "animal": 2,
-     "bl": 2,
-     "reveal": 4,
+     "reveal": 5,
      "family": 5,
+     "bl": 1,
      "other": 2,
      "cinema": 4,
      "senior": 2,
-     "baby": 1,
-     "meme": 1
+     "animal": 2,
+     "baby": 2,
+     "drama": 3,
+     "mv": 2,
+     "meme": 1,
+     "build": 1
     },
-    "range": "11-25～12-04"
+    "range": "11-26～12-07"
    }
   }
  }
