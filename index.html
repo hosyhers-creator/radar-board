@@ -292,6 +292,10 @@
   .yt-ev-title { font-size: var(--fs-sm); font-weight: 650; line-height: 1.35; color: var(--text); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .yt-ev-views { font-size: 11px; color: var(--text-dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .yt-ev-views b { color: var(--text); font-weight: 800; margin-right: 2px; }
+  /* 单条横屏不超过两列宽（约右侧一半），左对齐；避免 16:9 铺满整宽变得过大 */
+  @media (min-width: 721px) {
+    .yt-row.land[data-n="1"] { grid-template-columns: minmax(0, calc((100% - 10px) / 2)); }
+  }
   /* 右侧横屏行+竖屏行叠起来比较高时，左边文字跟着滚，不留一大块空白 */
   @media (min-width: 721px) { .yt-theme:not(.no-ev) .yt-text { position: sticky; top: 64px; } }
 
