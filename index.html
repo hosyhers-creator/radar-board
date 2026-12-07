@@ -552,9 +552,14 @@ footer {
   }
   .dg-list .dg-item:first-child { border-top: 0; padding-top: 16px; }
   .dg-list .dg-item:last-child:nth-child(odd) { grid-column: auto; }
-  .dg-item h3, .dg-list .dg-item:first-child h3 { font-size: 18px; line-height: 1.45; }
-  .dg-tag { margin-top: 3px; }
-  .dg-use { font-size: 15px; line-height: 1.75; max-width: none; margin-top: 4px; }
+  .dg-item h3, .dg-list .dg-item:first-child h3 { font-size: 20px; line-height: 1.4; }
+  .dg-tag { margin-top: 4px; }
+  .dg-badge {
+    font-family: var(--serif); font-size: 20px; font-weight: 700; color: var(--accent);
+    background: transparent; border: 0; padding: 0; border-radius: 0;
+  }
+  .dg-use { font-size: 15px; line-height: 1.75; max-width: none; margin-top: 6px; border-left-width: 3px; }
+  .dg-use b { font-size: 13px; letter-spacing: .04em; }
   .dg-meta { margin-top: 16px; font-size: 13px; line-height: 1.7; max-width: none; }
 
   .gbar-wrap {
@@ -572,13 +577,24 @@ footer {
   .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) {
     display: flex; flex-direction: column; height: 100%; min-height: 0; padding: 0;
   }
-  .wall-card .cover,
-  .wall-card.is-portrait .cover,
-  .wall-card.is-land .cover,
-  .wall-card.is-square .cover,
-  .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) .cover {
-    width: 100%; height: 232px; aspect-ratio: auto; flex: none; border-radius: 0;
+  .wall-card.is-portrait {
+    display: grid; grid-template-columns: 188px minmax(0, 1fr); align-items: stretch;
   }
+  .wall-card.is-square {
+    display: grid; grid-template-columns: 220px minmax(0, 1fr); align-items: stretch;
+  }
+  .wall-card.is-portrait .cover { grid-column: 1; grid-row: 1 / span 2; }
+  .wall-card.is-square .cover { grid-column: 1; grid-row: 1 / span 2; }
+  .wall-card.is-portrait .card-body, .wall-card.is-square .card-body { grid-column: 2; grid-row: 1; }
+  .wall-card.is-portrait .card-tip, .wall-card.is-square .card-tip { grid-column: 2; grid-row: 2; align-self: end; }
+  .wall-card .cover,
+  .wall-card.is-land .cover,
+  .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) .cover {
+    width: 100%; height: auto; aspect-ratio: 16 / 9; flex: none; border-radius: 0;
+  }
+  .wall-card.is-portrait .cover { width: 188px; height: auto; aspect-ratio: 9 / 16; flex: none; align-self: start; }
+  .wall-card.is-square .cover { width: 220px; height: auto; aspect-ratio: 1 / 1; flex: none; }
+  .wall-card.is-portrait .card-body, .wall-card.is-square .card-body { flex: 1 1 240px; }
   .wall-card .cover img,
   .wall-card.is-portrait .cover img,
   .wall-card.is-land .cover img,
@@ -593,7 +609,7 @@ footer {
   }
   .card-title { font-family: var(--serif); font-size: 18px; line-height: 1.45; font-weight: 700; }
   .card-data { font-size: 14px; }
-  .card-data b { font-size: 15px; }
+  .card-data b { font-family: var(--serif); font-size: 18px; color: var(--accent); }
   .card-read { display: none; }
   .wall-card .card-tip,
   .wall-card.is-portrait .card-tip,
