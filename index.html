@@ -79,7 +79,7 @@
   .card-chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 
   /* ——— 今日要点 v4：纯结论，无封面；紧凑列表/两列，讲清「今天记住这几件事」——— */
-  .digest { margin-top: 24px; padding: 18px 22px 14px; background: #fff; border: 1px solid var(--border); border-left: 4px solid var(--primary); border-radius: 14px; box-shadow: var(--shadow); scroll-margin-top: calc(var(--nav-h) + 12px); }
+  .digest { margin-top: 24px; padding: 18px 22px 14px; background: #fff; border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow); scroll-margin-top: calc(var(--nav-h) + 12px); }
   .dg-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-bottom: 6px; }
   .dg-head h2 { font-size: var(--fs-xl); font-weight: 800; letter-spacing: -.01em; }
   .dg-pill { font-size: var(--fs-sm); font-weight: 700; color: #1d4ed8; background: var(--primary-soft); border: 1px solid var(--primary-line); border-radius: 999px; padding: 2px 10px; }
@@ -96,14 +96,18 @@
   .dg-facts a:hover { text-decoration: underline; }
   .dg-use { font-size: var(--fs-sm); line-height: 1.55; color: #1e3a8a; margin: 0; }
   .dg-use b { font-weight: 800; color: var(--primary); margin-right: 4px; }
-  .dg-meta { display: block; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--border); font-size: var(--fs-sm); color: #9ca3af; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .dg-meta { display: block; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--border); font-size: var(--fs-sm); line-height: 1.55; color: #6b7280; }
+  .dg-list .dg-item:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
+  /* 日报面只保留筛选芯片，多样性长条图不占扫描位置 */
+  .gbar-wrap .gbar-head, .gbar-wrap .gbar-row { display: none; }
+  .gbar-wrap .gchips { margin: 0; }
 
   /* ——— 题材分布（折叠）——— */
   .gbar-wrap { margin-top: 16px; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); }
-  .gbar-wrap > summary { cursor: pointer; padding: 11px 16px; font-size: var(--fs-md); color: var(--text-muted); list-style: none; }
-  .gbar-wrap > summary::-webkit-details-marker { display: none; }
-  .gbar-wrap > summary::before { content: "▸ "; }
-  .gbar-wrap[open] > summary::before { content: "▾ "; }
+  .gbar-wrap { padding: 10px 16px 12px; }
+  .gbar-h { font-size: var(--fs-sm); color: #6b7280; margin: 0 0 8px; }
+  .gbar-section { padding: 0; border: 0; }
   .gbar-section { padding: 12px 16px; border-top: 1px dashed var(--border-strong); }
   .gbar-head { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: baseline; justify-content: space-between; margin-bottom: 6px; }
   .gbar-head h2 { font-size: var(--fs-md); font-weight: 700; }
@@ -144,7 +148,7 @@
   .fold-h h3, .trend-h h3 { font-size: var(--fs-xl); font-weight: 800; letter-spacing: -.01em; }
   .fold-h .theme-n, .trend-h .theme-n { font-size: var(--fs-sm); font-weight: 700; color: #1d4ed8; background: var(--primary-soft); border-radius: 999px; padding: 1px 9px; }
   .fold-h .theme-sub, .trend-h .theme-sub { font-size: var(--fs-sm); color: var(--text-dim); }
-  .fold > .wall + .tblock, .trend-area > .tblock:first-of-type { margin-top: 0; }
+  .fold > .wall + .tc-grid { margin-top: 12px; }
   .trend-area { margin-top: 28px; }
 
   /* ——— 素材墙 v4：竖/横都只占 1 格；竖=封面叠字密卡，横=扁卡上图下文 ——— */
@@ -163,8 +167,8 @@
   .wall-card.is-portrait .cover { width: 100%; aspect-ratio: 3 / 4; background: #0b1020; }
   .wall-card.is-portrait .cover::before { display: none; }
   .wall-card.is-portrait .cover img { object-fit: cover; }
-  .wall-card.is-portrait .cover-foot { display: flex; }
-  .wall-card.is-portrait .card-body { display: none; }
+  .wall-card.is-portrait .cover-foot { display: none; }
+  .wall-card.is-portrait .card-body { display: flex; padding: 8px 10px 10px; gap: 4px; }
   .wall-card.is-portrait .card-tip { display: block; }
 
   /* 横屏：扁卡，16:9 在上，短标题+数据在下 */
@@ -179,8 +183,8 @@
   .wall-card.is-square .cover { width: 100%; aspect-ratio: 1 / 1; }
   .wall-card.is-square .cover::before { display: none; }
   .wall-card.is-square .cover img { object-fit: cover; }
-  .wall-card.is-square .cover-foot { display: flex; }
-  .wall-card.is-square .card-body { display: none; }
+  .wall-card.is-square .cover-foot { display: none; }
+  .wall-card.is-square .card-body { display: flex; padding: 8px 10px 10px; gap: 4px; }
   .wall-card.is-square .card-tip { display: block; }
 
   .cover { position: relative; flex: none; width: 100%; aspect-ratio: 16 / 9; background: #111827; overflow: hidden; isolation: isolate; }
@@ -200,7 +204,7 @@
   .cover-foot .cf-data b { font-weight: 800; }
 
   .card-body { display: flex; flex-direction: column; gap: 4px; flex: 1 1 auto; min-width: 0; padding: 8px 10px 10px; }
-  .card-title { font-size: var(--fs-sm); font-weight: 700; line-height: 1.35; color: var(--text); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .card-title { font-size: var(--fs-sm); font-weight: 700; line-height: 1.4; color: var(--text); overflow-wrap: anywhere; }
   .card-data { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 4px; min-width: 0; font-size: 11px; line-height: 1.4; color: var(--text-dim); }
   .card-data > span { flex: none; max-width: 100%; }
   .card-data > span:not(:first-child)::before { content: "·"; margin-right: 4px; color: #9ca3af; }
@@ -213,91 +217,78 @@
   .card-list li::before { content: ""; position: absolute; left: 0; top: .55em; width: 4px; height: 4px; border-radius: 50%; background: #9ca3af; }
   .card-why { display: none; }
   .card-use { display: none; }
-  .card-tip { display: none; padding: 6px 10px 8px; font-size: 11px; line-height: 1.45; color: #1e3a8a; background: var(--primary-soft); border-top: 1px solid var(--primary-line); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .card-tip { display: none; padding: 6px 10px 8px; font-size: 11px; line-height: 1.45; color: #1e3a8a; background: var(--primary-soft); border-top: 1px solid var(--primary-line); }
   .card-tip b { font-weight: 800; margin-right: 4px; }
 
   /* ——— 纯文字卡（趋势等）：横跨整行 ——— */
-  .tblock { margin-top: 16px; padding: 16px 18px 18px; background: #fff; border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow); grid-column: 1 / -1; }
-  .wall > .tblock { margin-top: 0; }
-  .tblock-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 10px; }
-  .tblock-head .badge { transform: translateY(-2px); }
-  .tblock-head h3 { font-size: var(--fs-lg); font-weight: 800; line-height: 1.45; }
-  .tblock-head .tb-n { margin-left: auto; font-size: var(--fs-sm); color: var(--text-dim); white-space: nowrap; }
-  .tblock-body { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 18px; align-items: start; }
-  .tblock-body.single { grid-template-columns: minmax(0, 1fr); }
-  .tb-list { display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
-  .tb-row { display: grid; grid-template-columns: 140px minmax(0, 1fr) 110px; gap: 4px 12px; align-items: baseline; padding: 8px 12px; font-size: var(--fs-sm); line-height: 1.5; }
-  .tb-row + .tb-row { border-top: 1px solid var(--border); }
-  .tb-row:nth-child(even) { background: #fafbfc; }
-  .tb-acct { font-weight: 700; color: var(--text); overflow-wrap: anywhere; }
-  .tb-what { color: #1f2937; }
-  .tb-data { text-align: right; font-weight: 800; color: var(--text); white-space: nowrap; }
-  .tb-data small { display: block; font-size: 11px; font-weight: 400; color: var(--text-dim); white-space: normal; }
-  .tb-row.no-acct { grid-template-columns: minmax(0, 1fr) 110px; }
-  .tb-row.no-data { grid-template-columns: 140px minmax(0, 1fr); }
-  .tb-row.no-acct.no-data { grid-template-columns: minmax(0, 1fr); }
-  .tb-notes { font-size: var(--fs-md); line-height: 1.7; color: var(--text-muted); }
-  .tb-notes p + p { margin-top: 6px; }
-  .tb-notes .card-use { display: block; margin-top: 10px; padding: 8px 10px; border-radius: 8px; white-space: normal; overflow: visible; }
-  .tb-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
-  .tb-links a { font-size: var(--fs-sm); color: #1d4ed8; background: var(--primary-soft); border: 1px solid var(--primary-line); border-radius: 999px; padding: 2px 10px; text-decoration: none; }
-  .tb-links a:hover { background: #dbeafe; }
+  /* 趋势与观察 / 同类还在火：紧凑小卡，桌面 3 列、手机 1 列 */
+  .tc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .tcard { display: flex; flex-direction: column; gap: 8px; min-width: 0; padding: 12px 14px; background: #fff; border: 1px solid var(--border); border-radius: 12px; box-shadow: var(--shadow); }
+  .tc-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .tc-num { font-size: var(--fs-md); font-weight: 800; color: #1d4ed8; background: var(--primary-soft); border: 1px solid var(--primary-line); border-radius: 999px; padding: 1px 10px; white-space: nowrap; }
+  .tc-title { font-size: var(--fs-md); font-weight: 800; line-height: 1.45; color: var(--text); overflow-wrap: anywhere; }
+  .tc-sum { font-size: var(--fs-sm); line-height: 1.5; color: var(--text-muted); overflow-wrap: anywhere; }
+  .tc-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
+  .tc-chip { max-width: 100%; font-size: var(--fs-sm); color: #1d4ed8; background: #fff; border: 1px solid var(--primary-line); border-radius: 999px; padding: 1px 9px; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  a.tc-chip:hover { background: var(--primary-soft); }
+  .tc-chip.plain { color: var(--text-muted); border-color: var(--border); background: var(--bg-elev); }
 
 
-  /* ——— 竞品投放：先按首次投放日期，稀疏日期并排；每天内按竞品 ——— */
-  .cg-pack { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 16px 20px; margin-top: 8px; padding-top: 18px; border-top: 2px solid var(--border); }
-  .cg-pack:first-child { border-top: 0; padding-top: 0; margin-top: 0; }
+  /* ——— 竞品投放：横卡 2 列连续排，日期/竞品写在卡上；单日单卡不再独占一列 ——— */
   .cg-day { margin-top: 8px; padding-top: 18px; border-top: 2px solid var(--border); }
   .cg-day:first-child { border-top: 0; padding-top: 0; margin-top: 0; }
-  .cg-pack .cg-day { margin-top: 0; padding-top: 0; border-top: 0; }
   .cg-day-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-bottom: 12px; }
   .cg-day-h h3 { font-size: var(--fs-xl); font-weight: 800; letter-spacing: -.01em; }
-  .cg-pack .cg-day-h h3 { font-size: var(--fs-lg); }
   .cg-day-h .theme-n { font-size: var(--fs-sm); font-weight: 700; color: #1d4ed8; background: var(--primary-soft); border-radius: 999px; padding: 1px 9px; }
   .cg-day-h .theme-sub { font-size: var(--fs-sm); color: var(--text-dim); }
   .cg-sub { margin-bottom: 16px; }
   .cg-sub-h { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin-bottom: 10px; }
-  .cg-sub-h b { font-size: var(--fs-lg); font-weight: 800; padding-left: 10px; border-left: 4px solid var(--primary); line-height: 1.2; }
+  .cg-sub-h b { font-size: var(--fs-lg); font-weight: 800; color: var(--text); line-height: 1.2; }
   .cg-sub-h .n { font-size: var(--fs-sm); font-weight: 700; color: var(--text-muted); background: var(--bg-elev); border-radius: 999px; padding: 1px 9px; }
   .cg-sub-h .t { font-size: var(--fs-sm); color: var(--text-dim); }
-  /* 稀疏日合并成一排时，每天的列只有 ~400px：墙格改成固定小卡宽，避免单张卡被压成一条细缝 */
-  .cg-pack .wall { grid-template-columns: repeat(auto-fill, minmax(120px, 150px)); }
+
+  .ca-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
+  .ca-card { display: flex; align-items: flex-start; gap: 12px; min-width: 0; padding: 10px 14px 10px 10px; background: #fff; border: 1px solid var(--border); border-radius: 12px; box-shadow: var(--shadow); cursor: pointer; outline: none; transition: box-shadow .14s, border-color .14s; }
+  .ca-card:hover { border-color: var(--border-strong); box-shadow: var(--shadow-hover); }
+  .ca-card:focus-visible { box-shadow: 0 0 0 3px var(--primary-line); }
+  .ca-thumb { position: relative; flex: none; height: 96px; border-radius: 8px; overflow: hidden; background: #0b1020; isolation: isolate; }
+  .ca-card.is-land .ca-thumb { width: 170px; }
+  .ca-card.is-square .ca-thumb { width: 96px; }
+  .ca-card.is-portrait .ca-thumb { width: 54px; }
+  .ca-thumb::before { content: ""; position: absolute; inset: -24px; z-index: 0; background: var(--cv) center / cover no-repeat; filter: blur(18px) brightness(.8); }
+  .ca-thumb img { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: contain; display: block; }
+  .ca-thumb .cover-placeholder { position: absolute; inset: 0; z-index: 1; display: flex; align-items: center; justify-content: center; background: linear-gradient(145deg, #eef0f4, #dfe3ea); color: var(--text-dim); font-size: var(--fs-xl); font-weight: 700; }
+  .ca-body { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px; padding: 1px 0 0; }
+  .ca-kicker { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 8px; }
+  .ca-date { font-size: var(--fs-sm); font-weight: 800; color: var(--text); }
+  .ca-comp { font-size: var(--fs-sm); font-weight: 700; color: #374151; background: var(--bg-elev); border: 1px solid var(--border); border-radius: 5px; padding: 0 6px; }
+  .ca-title { margin: 0; font-size: var(--fs-md); font-weight: 700; line-height: 1.45; color: var(--text); overflow-wrap: anywhere; }
+  .ca-meta { font-size: var(--fs-sm); line-height: 1.45; color: var(--text-dim); overflow-wrap: anywhere; }
 
 
-  /* ——— YouTube 热点 v4：左文右视频；右侧用网格填满，少视频时放大占满，不留大空白 ——— */
-  .yt-theme { display: grid; grid-template-columns: minmax(240px, 34%) minmax(0, 1fr); gap: 18px 20px; align-items: start; padding: 18px 20px; border-radius: 16px; background: #fff; border: 1px solid var(--border); box-shadow: var(--shadow); }
-  .yt-theme.no-ev { grid-template-columns: minmax(0, 1fr); }
-  .yt-text { min-width: 0; display: flex; flex-direction: column; gap: 8px; }
-  .yt-theme-head { display: flex; align-items: flex-start; gap: 10px; }
-  .yt-theme-head .badge { margin-top: 3px; }
-  .yt-theme-head h3 { font-size: var(--fs-lg); font-weight: 800; line-height: 1.4; letter-spacing: -.01em; }
-  .yt-chips { margin-top: -2px; }
-  .yt-text .an-lead, .yt-text .an-sec { font-size: var(--fs-md); line-height: 1.65; color: #374151; }
-  .yt-text .an-lead strong { color: var(--text); font-weight: 800; }
-  .an-sec b { color: var(--text); font-weight: 700; margin-right: 6px; }
-  .yt-evidence { display: flex; flex-direction: column; gap: 14px; width: 100%; min-width: 0; align-content: start; }
-  .yt-row { display: grid; gap: 10px; min-width: 0; align-items: start; }
-  .yt-row[data-n="1"] { grid-template-columns: minmax(0, 1fr); }
-  .yt-row[data-n="2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .yt-row[data-n="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .yt-row[data-n="4"] { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .yt-ev { display: flex; flex-direction: column; gap: 5px; min-width: 0; text-decoration: none; color: inherit; }
-  .yt-ev-thumb { position: relative; width: 100%; aspect-ratio: 9 / 16; background: #111827; border-radius: 10px; overflow: hidden; isolation: isolate; border: 1px solid var(--border); }
-  .yt-ev.is-land .yt-ev-thumb { aspect-ratio: 16 / 9; }
-  .yt-ev:not(.is-land) .yt-ev-thumb img { object-fit: cover; }
-  .yt-ev.is-land .yt-ev-thumb img { object-fit: cover; }
+  /* ——— YouTube 热点：标题+完整正文通栏，下面一行等高小缩略图（横宽竖窄），放不下横向滚动 ——— */
+  .yt-themes { display: flex; flex-direction: column; gap: 10px; }
+  .yt-theme { --yh: 120px; display: flex; flex-direction: column; gap: 10px; padding: 14px 16px 12px; border-radius: 14px; background: #fff; border: 1px solid var(--border); box-shadow: var(--shadow); }
+  .yt-theme-head { display: flex; align-items: flex-start; gap: 8px; }
+  .yt-theme-head .badge { margin-top: 2px; flex: none; }
+  .yt-theme-head h3 { font-size: var(--fs-md); font-weight: 800; line-height: 1.4; letter-spacing: -.01em; }
+  .yt-body { margin: 0; font-size: var(--fs-md); line-height: 1.7; color: #374151; overflow-wrap: anywhere; }
+  .yt-evidence { display: flex; flex-wrap: nowrap; gap: 10px; align-items: flex-start; min-width: 0; overflow-x: auto; overflow-y: hidden; padding-bottom: 2px; scrollbar-width: thin; }
+  .yt-ev { flex: none; display: flex; flex-direction: column; gap: 4px; min-width: 88px; text-decoration: none; color: inherit; }
+  .yt-ev-thumb { position: relative; flex: none; height: var(--yh); width: calc(var(--yh) * 9 / 16); background: #111827; border-radius: 8px; overflow: hidden; isolation: isolate; border: 1px solid var(--border); }
+  .yt-ev.is-land .yt-ev-thumb { width: calc(var(--yh) * 16 / 9); }
+  .yt-ev-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .yt-ev:hover .yt-ev-thumb { border-color: #93c5fd; box-shadow: var(--shadow-hover); }
-  .yt-ev-play { position: absolute; right: 6px; bottom: 6px; z-index: 3; font-size: var(--fs-sm); font-weight: 700; padding: 0 6px; border-radius: 4px; background: rgba(0,0,0,.75); color: #fff; }
-  .yt-ev-meta { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-  .yt-ev-title { font-size: var(--fs-sm); font-weight: 650; line-height: 1.35; color: var(--text); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .yt-ev-play { position: absolute; right: 4px; bottom: 4px; z-index: 3; font-size: 10px; font-weight: 700; padding: 0 5px; border-radius: 4px; background: rgba(0,0,0,.75); color: #fff; }
+  .yt-ev-ad { position: absolute; left: 4px; top: 4px; z-index: 3; font-size: 10px; font-weight: 700; padding: 0 5px; border-radius: 4px; background: #fef3c7; color: #92400e; }
+  .yt-ev-meta { display: flex; flex-direction: column; gap: 1px; width: 0; min-width: 100%; }
+  .yt-ev-title { font-size: 12px; font-weight: 650; line-height: 1.35; color: var(--text); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; white-space: normal; }
   .yt-ev-views { font-size: 11px; color: var(--text-dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .yt-ev-views b { color: var(--text); font-weight: 800; margin-right: 2px; }
-  /* 单条横屏不超过两列宽（约右侧一半），左对齐；避免 16:9 铺满整宽变得过大 */
-  @media (min-width: 721px) {
-    .yt-row.land[data-n="1"] { grid-template-columns: minmax(0, calc((100% - 10px) / 2)); }
-  }
-  /* 右侧横屏行+竖屏行叠起来比较高时，左边文字跟着滚，不留一大块空白 */
-  @media (min-width: 721px) { .yt-theme:not(.no-ev) .yt-text { position: sticky; top: 64px; } }
+  /* 竖屏为主的短胶片：标题通栏，正文左、胶片右 */
+  .yt-theme.is-side { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 20px; row-gap: 10px; align-items: start; }
+  .yt-theme.is-side .yt-theme-head { grid-column: 1 / -1; }
+  .yt-theme.is-side .yt-evidence { overflow: visible; }
 
   /* —— 详情弹窗（沿用原样式，仅字号改用 4 级）—— */
   /* —— 详情弹窗 —— */
@@ -394,17 +385,16 @@
     .wall-card.is-portrait .cover { aspect-ratio: 3 / 4; }
     .wall-card.is-land .cover, .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) .cover { aspect-ratio: 16 / 9; }
     .card-body { padding: 7px 8px 8px; }
-    .tblock { padding: 12px; }
-    .tblock-body { grid-template-columns: minmax(0, 1fr); gap: 12px; }
-    .tb-row, .tb-row.no-acct, .tb-row.no-data { grid-template-columns: minmax(0, 1fr); gap: 2px; }
-    .tb-data { text-align: left; }
-    .yt-theme { grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 14px; }
-    .yt-theme-head { flex-direction: column; gap: 6px; }
-    .yt-theme-head .badge { margin-top: 0; }
-    .yt-row[data-n="2"], .yt-row[data-n="4"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .yt-row[data-n="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-    .yt-row[data-n="3"] .yt-ev-title, .yt-row[data-n="3"] .yt-ev-meta { font-size: 11px; }
-    .cg-pack { grid-template-columns: minmax(0, 1fr); }
+    .tc-grid { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+    .yt-theme { --yh: 92px; padding: 12px; }
+    .yt-theme.is-side { display: flex; flex-direction: column; }
+    .yt-evidence { flex-wrap: wrap; overflow: visible; gap: 8px; }
+    .yt-ev.is-land { width: calc((100% - 8px) / 2); min-width: 0; }
+    .yt-ev.is-land .yt-ev-thumb { width: 100%; }
+    .yt-ev:not(.is-land) { min-width: 64px; }
+    .ca-grid { grid-template-columns: minmax(0, 1fr); }
+    .ca-card.is-land .ca-thumb { width: 150px; }
+    .ca-card { padding: 8px 10px 8px 8px; gap: 10px; }
     .digest { padding: 14px 14px 10px; margin-top: 16px; }
     .dg-list { grid-template-columns: minmax(0, 1fr); gap: 0; }
     .dg-list .dg-item:nth-child(-n+2) { border-top: 1px solid var(--border); padding-top: 11px; }
@@ -452,10 +442,10 @@
 
     <section class="digest" id="digest" aria-label="今日要点"></section>
 
-    <details class="gbar-wrap hidden" id="gbar-wrap">
-      <summary>题材分布 · 多样性检查（点开可按题材筛选素材墙）</summary>
+    <div class="gbar-wrap hidden" id="gbar-wrap">
+      <div class="gbar-h">按题材看今日主榜，点选可筛选素材墙</div>
       <section class="gbar-section hidden" id="gbar-section" aria-label="题材分布"></section>
-    </details>
+    </div>
 
     <section class="wall-section" id="sec-wall" aria-label="素材墙">
       <div class="sec-head" id="cards-label">
@@ -1007,7 +997,7 @@ function renderCard(card, rank, opts) {
   const orientCls = portrait ? " is-portrait" : (landHint ? " is-land" : "");
   const ci = ITEMS.push({ card, rank: rank || 0, parsed, mt, plat, bd, chips: opts.chips || [], portrait }) - 1;
   const useText = parsed.by.use ? String(parsed.by.use.text).replace(/\s+/g, " ").trim() : "";
-  const tip = useText ? `<div class="card-tip"><b>Topview</b>${esc(clip(useText, 48))}</div>` : "";
+  const tip = useText ? `<div class="card-tip"><b>Topview</b>${esc(useText)}</div>` : "";
   const noCover = !thumbSrc(thumb0);
   const head = noCover ? `<div class="card-chips">${rank ? `<span class="d-rank">#${rank}</span>` : ""}${bd.head ? `<span class="${badgeClass(card.badge)}">${esc(bd.head)}</span>` : ""}</div>` : "";
   const listItems = (!opts.dataChips && /^仍在爆/.test(String(card.badge || "")) && String(card.stats || "").length > 70) ? splitTop(card.stats) : [];
@@ -1076,23 +1066,30 @@ function parseTrendItem(s) {
   else if (!/×\d+$/.test(s) && (a = what.match(/^([^\u4e00-\u9fa5（(“《]{2,}?)\s+(?=[\u4e00-\u9fa5])(.*)$/))) { acct = a[1].trim(); what = a[2]; }
   return { acct, what: what.trim(), data, note };
 }
+/* v5 紧凑卡：标签 + 2 行结论 + 1 个关键数字 + 1-2 个代表账号；不放表格、长段落、折叠 */
+function tcNum(it) { return it && it.data ? it.data.replace(/\s*→\s*/g, " → ") : ""; }
 function renderTextBlock(c) {
-  const parsed = parseAnalysis(c.analysis || c.copy || "");
   const bd = splitBadge(c.badge);
   const items = splitTop(c.stats).map(parseTrendItem).filter(Boolean);
-  const an = analysisHtml(parsed, false);
-  const rows = items.map(it => `<div class="tb-row${it.acct ? "" : " no-acct"}${it.data ? "" : " no-data"}">${it.acct ? `<span class="tb-acct">${esc(it.acct)}</span>` : ""}<span class="tb-what">${esc(it.what)}</span>${it.data ? `<span class="tb-data">${esc(it.data)}${it.note ? `<small>${esc(it.note)}</small>` : ""}</span>` : ""}</div>`).join("");
-  const links = (c.links || []).filter(l => l && l.href).map(l => `<a href="${esc(l.href)}" target="_blank" rel="noopener noreferrer">${esc(l.title || "链接")} ↗</a>`).join("");
-  const hasNotes = !!(an.text || an.use);
+  const key = items.find(it => it.data) || null;
+  const links = (c.links || []).filter(l => l && l.href);
+  let chips = links.slice(0, 2).map(l => {
+    const nm = String(l.title || "链接").split(" · ")[0].trim();
+    return `<a class="tc-chip" href="${esc(l.href)}" target="_blank" rel="noopener noreferrer" title="${esc(l.title || "")}">${esc(nm)} ↗</a>`;
+  }).join("");
+  if (!chips) {
+    const seen = [];
+    items.forEach(it => { if (it.acct && !seen.includes(it.acct) && seen.length < 2) seen.push(it.acct); });
+    chips = seen.map(a => `<span class="tc-chip plain">${esc(a)}</span>`).join("");
+  }
+  const sum = key ? "" : String(c.stats || "").trim();
   return `
-    <section class="tblock">
-      <div class="tblock-head">${bd.head ? `<span class="${badgeClass(c.badge)}">${esc(bd.head)}</span>` : ""}<h3>${esc(c.title)}</h3>${items.length > 1 ? `<span class="tb-n">${items.length} 条</span>` : ""}</div>
-      <div class="tblock-body${rows && hasNotes ? "" : " single"}">
-        ${rows ? `<div class="tb-list">${rows}</div>` : ""}
-        ${hasNotes ? `<div class="tb-notes">${an.text}${an.use}</div>` : ""}
-      </div>
-      ${links ? `<div class="tb-links">${links}</div>` : ""}
-    </section>`;
+    <article class="tcard">
+      <div class="tc-top">${bd.head ? `<span class="${badgeClass(c.badge)}">${esc(bd.head)}</span>` : ""}${key ? `<span class="tc-num" title="${esc(key.what || "")}">${esc(tcNum(key))}</span>` : ""}</div>
+      <h3 class="tc-title">${esc(c.title)}</h3>
+      ${sum ? `<div class="tc-sum">${esc(sum)}</div>` : ""}
+      ${chips ? `<div class="tc-chips">${chips}</div>` : ""}
+    </article>`;
 }
 /* ——— 详情弹窗 ——— */
 function ensureDlg() {
@@ -1118,7 +1115,7 @@ let DLG_EL = null, DLG_LAST = null;
 function dlgItems() {
   if (!DLG_EL) return [];
   const wall = DLG_EL.closest("#compads-grid") || DLG_EL.closest(".wall");
-  return wall ? Array.from(wall.querySelectorAll(".wall-card")) : [];
+  return wall ? Array.from(wall.querySelectorAll(".wall-card, .ca-card")) : [];
 }
 function detailHtml(it) {
   const c = it.card, mt = it.mt, parsed = it.parsed, bd = it.bd;
@@ -1326,7 +1323,7 @@ function stepDlg(n) {
   openDlg(list[i + n]);
 }
 document.addEventListener("click", e => {
-  const card = e.target.closest(".wall-card");
+  const card = e.target.closest(".wall-card, .ca-card");
   if (card && card.dataset.ci !== undefined && !e.target.closest("a")) openDlg(card);
   const sc = e.target.closest("[data-scroll]");
   if (sc) { const t = document.getElementById(sc.dataset.scroll); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); }
@@ -1337,7 +1334,7 @@ document.addEventListener("keydown", e => {
     if (e.key === "Escape") { e.preventDefault(); closeDlg(); }
     else if (e.key === "ArrowLeft") stepDlg(-1);
     else if (e.key === "ArrowRight") stepDlg(1);
-  } else if ((e.key === "Enter" || e.key === " ") && e.target.classList && e.target.classList.contains("wall-card")) {
+  } else if ((e.key === "Enter" || e.key === " ") && e.target.classList && (e.target.classList.contains("wall-card") || e.target.classList.contains("ca-card"))) {
     e.preventDefault(); openDlg(e.target);
   }
 });
@@ -1359,16 +1356,16 @@ function renderEvidence(ev) {
       <div class="yt-ev-thumb"${bg ? ` style="--cv:url('${esc(bg)}')"` : ""}>
         <img src="${esc(thumb)}" alt="${esc(ev.title || '')}" loading="lazy" decoding="async" onload="markPortraitFromImg(this)" ${onerr} />
         ${dur ? `<span class="yt-ev-play">${dur}</span>` : ""}
+        ${ev.sponsored ? `<span class="yt-ev-ad" title="推广 / 活动链接">推广</span>` : ""}
       </div>
       <div class="yt-ev-meta">
         <div class="yt-ev-title">${esc(ev.title || "")}</div>
         <div class="yt-ev-views">${vm ? `<b>${esc(vm)}</b>播放` : ""}${ev.channel ? (vm ? " · " : "") + esc(ev.channel) : ""}</div>
-        ${ev.sponsored ? `<div class="card-chips"><span class="chip chip-warn">推广 / 活动链接</span></div>` : ""}
       </div>
     </a>`;
 }
 
-/* 视频竖/横判断（与 renderEvidence 共用）：数据字段优先，其次链接形态；渲染时就分行，不在加载后改 */
+/* 视频竖/横判断（与 renderEvidence 共用）：数据字段优先，其次链接形态 */
 function evIsPort(ev) {
   const url = String((ev && ev.url) || "");
   if (ev.portrait === false || ev.orient === "land" || ev.ar === "16:9") return false;
@@ -1376,24 +1373,23 @@ function evIsPort(ev) {
   if (/youtube\.com\/watch/i.test(url)) return false;
   return true;
 }
+function ytBodyHtml(judgment) {
+  const t = String(judgment || "").trim();
+  if (!t) return "";
+  return esc(t).replace(/\n/g, "<br>");
+}
 function renderYtTheme(theme) {
   const evidence = (theme.evidence || theme.videos || []).slice(0, 8);
-  const p = parseAnalysis(theme.judgment || "");
-  const an = analysisHtml(p, true);
   const sb = splitBadge(theme.badge);
-  const chips = (sb.rest || []).map(t => `<span class="chip${/搬运|未知|未独立|未验证|可能|推广|投流|待核|存疑|风险/.test(t) ? " chip-warn" : ""}">${esc(t)}</span>`).join("");
-  /* 左文右视频；同一主题里横屏 16:9 和竖屏 9:16 分成两行，每行铺满整宽，不把不同高度的封面混在一行 */
-  const land = evidence.filter(e => !evIsPort(e)), port = evidence.filter(evIsPort);
-  const row = (list, cls) => list.length ? `<div class="yt-row ${cls}" data-n="${Math.min(4, list.length)}">${list.map(renderEvidence).join("")}</div>` : "";
-  const rows = row(land, "land") + row(port, "port");
+  const body = ytBodyHtml(theme.judgment);
+  /* 胶片宽度估算（缩略图高 120px：横屏≈213px、竖屏项≈88px、间距 10px）；不到卡片一半宽就放正文右侧，避免文下短胶片留白 */
+  const stripW = evidence.reduce((w, e) => w + (evIsPort(e) ? 88 : 214), 0) + Math.max(0, evidence.length - 1) * 10;
+  const side = evidence.length && body && stripW < 640;
   return `
-    <article class="yt-theme${evidence.length ? "" : " no-ev"}">
-      <div class="yt-text">
-        <div class="yt-theme-head"><span class="${badgeClass(theme.badge)}">${esc(sb.head)}</span><h3>${esc(theme.title || "")}</h3></div>
-        ${chips ? `<div class="card-chips yt-chips">${chips}</div>` : ""}
-        ${an.text}${an.use}
-      </div>
-      ${evidence.length ? `<div class="yt-evidence">${rows}</div>` : ""}
+    <article class="yt-theme${evidence.length ? "" : " no-ev"}${side ? " is-side" : ""}">
+      <div class="yt-theme-head"><span class="${badgeClass(theme.badge)}">${esc(sb.head)}</span><h3>${esc(theme.title || "")}</h3></div>
+      ${body ? `<p class="yt-body">${body}</p>` : ""}
+      ${evidence.length ? `<div class="yt-evidence">${evidence.map(renderEvidence).join("")}</div>` : ""}
     </article>`;
 }
 function renderYtSection(viewKey) {
@@ -1491,7 +1487,7 @@ function compadsTheme(it) {
   if (it.theme === "influencer" || it.theme === "official") return it.theme;
   return /达人|植入/.test(String(it.title || "")) ? "influencer" : "official";
 }
-/* ——— 竞品投放分组：先按「首次投放日期」（最新在前）；≤2 张的相邻日期并排，避免半行空白；更早的按竞品分 ——— */
+/* ——— 竞品投放分组：近 14 天按首投日期排成横卡网格（跨日期连续排，避免单日单卡占整列）；更早的按竞品分 ——— */
 const WKD = ["日", "一", "二", "三", "四", "五", "六"];
 function dayNum(d) { const m = String(d || "").match(/(\d{4})-(\d\d)-(\d\d)/); return m ? Date.UTC(+m[1], +m[2] - 1, +m[3]) / 864e5 : NaN; }
 function dayLabel(d) {
@@ -1510,45 +1506,19 @@ function compadsGroupsHtml(entries, ref) {
     return [...m.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
   };
   const typeText = list => { const t = {}; list.forEach(r => { const k = compadsTheme(r.e.it); t[k] = (t[k] || 0) + 1; }); return Object.keys(t).map(k => `${COMPADS_TYPE[k]} ${t[k]}`).join(" · "); };
-  const sub = (name, list, extra) => `<div class="cg-sub"><div class="cg-sub-h"><b>${esc(name)}</b><span class="n">${list.length} 张</span><span class="t">${esc([typeText(list), extra].filter(Boolean).join(" · "))}</span></div><div class="wall">${list.map(r => r.e.html).join("")}</div></div>`;
-  const dayBlock = (d, list) => {
-    const cs = byComp(list);
-    return `<div class="cg-day"><div class="cg-day-h"><h3>${esc(dayLabel(d))} 首次投放</h3><span class="theme-n">${list.length} 张</span><span class="theme-sub">${esc(cs.map(([n, l]) => n + " " + l.length).join(" · "))}</span></div><div class="wall">${cs.map(([n, l]) => l).flat().map(r => r.e.html).join("")}</div></div>`;
-  };
-  const dates = [...new Set(recent.map(r => r.d))].sort().reverse();
-  const packs = [];
-  let i = 0;
-  while (i < dates.length) {
-    const d = dates[i], list = recent.filter(r => r.d === d);
-    if (list.length <= 2) {
-      const pack = [{ d, list }];
-      let j = i + 1, total = list.length;
-      while (j < dates.length && pack.length < 3) {
-        const l2 = recent.filter(r => r.d === dates[j]);
-        if (l2.length > 2 && total >= 2) break;
-        if (l2.length > 3) break;
-        pack.push({ d: dates[j], list: l2 });
-        total += l2.length;
-        j++;
-        if (total >= 4) break;
-      }
-      packs.push(pack);
-      i = j;
-    } else {
-      packs.push([{ d, list }]);
-      i++;
-    }
+  const grid = list => `<div class="ca-grid">${list.map(r => r.e.html).join("")}</div>`;
+  const sortRecent = list => list.slice().sort((a, b) => b.d.localeCompare(a.d) || a.c.localeCompare(b.c));
+  let html = "";
+  if (recent.length) {
+    html += `<div class="cg-day"><div class="cg-day-h"><h3>近 14 天首次投放</h3><span class="theme-n">${recent.length} 张</span><span class="theme-sub">按日期新→旧排列，卡片上标日期和竞品</span></div>${grid(sortRecent(recent))}</div>`;
   }
-  let html = packs.map(pack => {
-    if (pack.length === 1) return dayBlock(pack[0].d, pack[0].list);
-    return `<div class="cg-pack">${pack.map(p => dayBlock(p.d, p.list)).join("")}</div>`;
-  }).join("");
   if (older.length) {
     const cut = isNaN(refN) ? "" : dayLabel(new Date((refN - RECENT + 1) * 864e5).toISOString().slice(0, 10)).replace(/（.*/, "");
     const fmt = d => (ref && d.slice(0, 4) !== String(ref).slice(0, 4)) ? d : d.slice(5);
     html += `<div class="cg-day"><div class="cg-day-h"><h3>更早投放${cut ? `（${cut} 之前首次投放）` : ""}</h3><span class="theme-n">${older.length} 张</span><span class="theme-sub">还在投或已停；按竞品分组，每张卡标首投日期</span></div>${byComp(older).map(([n, l]) => {
       const ds = l.map(r => r.d).filter(Boolean).sort();
-      return sub(n, l.slice().sort((a, b) => b.d.localeCompare(a.d)), ds.length ? `首投 ${fmt(ds[0])} ~ ${fmt(ds[ds.length - 1])}` : "");
+      const extra = ds.length ? `首投 ${fmt(ds[0])} ~ ${fmt(ds[ds.length - 1])}` : "";
+      return `<div class="cg-sub"><div class="cg-sub-h"><b>${esc(n)}</b><span class="n">${l.length} 张</span><span class="t">${esc([typeText(l), extra].filter(Boolean).join(" · "))}</span></div>${grid(l.slice().sort((a, b) => b.d.localeCompare(a.d)))}</div>`;
     }).join("")}</div>`;
   }
   return html;
@@ -1569,9 +1539,30 @@ function renderCompadsCard(it) {
     thumbs: [{ type: "local", src: cover, portrait: it.video_orient === "port" ? true : (it.video_orient ? false : undefined) }]
   };
   const chips = [it.competitor, plat, regs && ("地区 " + regs), it.first_shown && ("首投 " + it.first_shown), it.series_n > 1 && ("同系列 " + it.series_n + " 条"), it.yt_id && ("▶ 视频 " + fmtDur(it.yt_duration))].filter(Boolean);
-  /* 卡片上的数据行：竞品 · 平台 · 首投 · 同系列（地区、视频时长在详情弹窗里） */
-  const dataChips = [it.competitor, plat, it.first_shown && ("首投 " + String(it.first_shown).replace(/^2026-/, "")), it.series_n > 1 && ("同系列 " + it.series_n + " 条")].filter(Boolean);
-  return renderCard(card, 0, { plat: "", chips, dataChips, removeOnError: true, land: it.video_orient !== "port" });
+  const parsed = parseAnalysis(card.analysis || card.copy || "");
+  const mt = pickMetrics(card);
+  const bd = splitBadge(card.badge);
+  const portrait = it.video_orient === "port";
+  const square = it.video_orient === "sq";
+  const ci = ITEMS.push({ card, rank: 0, parsed, mt, plat, bd, chips, portrait }) - 1;
+  const thumb0 = card.thumbs[0];
+  const src = thumbSrc(thumb0);
+  const bg = src ? (src.fallback || src.primary) : "";
+  const letter = (card.title || "?").trim().charAt(0);
+  const inner = coverInner(card, letter, src).replace(/onerror="[^"]*"/, `onerror="this.closest('article')?.remove();"`);
+  const first = String(it.first_shown || "").slice(0, 10);
+  const dateLab = first ? dayLabel(first) : "";
+  const series = it.series_n > 1 ? ("同系列 " + it.series_n + " 条") : "";
+  const meta = [plat, first && ("首投 " + (first.startsWith("2026-") ? first.slice(5) : first)), series].filter(Boolean).join(" · ");
+  const orient = portrait ? "is-portrait" : (square ? "is-square" : "is-land");
+  return `<article class="ca-card ${orient}" data-ci="${ci}" tabindex="0" role="button" aria-label="${esc(card.title)}">
+    <div class="ca-thumb"${bg ? ` style="--cv:url('${esc(bg)}')"` : ""}>${inner}</div>
+    <div class="ca-body">
+      <div class="ca-kicker">${dateLab ? `<span class="ca-date">${esc(dateLab)}</span>` : ""}${it.competitor ? `<span class="ca-comp">${esc(it.competitor)}</span>` : ""}${bd.head ? `<span class="${badgeClass(card.badge)}">${esc(bd.head)}</span>` : ""}</div>
+      <h3 class="ca-title">${esc(card.title)}</h3>
+      ${meta ? `<div class="ca-meta">${esc(meta)}</div>` : ""}
+    </div>
+  </article>`;
 }
 
 function renderCompads(viewKey) {
@@ -1592,7 +1583,7 @@ function renderCompads(viewKey) {
   const upd = viewKey === "weekly"
     ? ((typeof WEEKLY_COMPADS !== "undefined" && WEEKLY_COMPADS) ? WEEKLY_COMPADS.updated + " · 本周新开投（只放有本地封面的）" : "")
     : ((typeof COMPADS !== "undefined" && COMPADS && COMPADS.updated) ? COMPADS.updated : "");
-  updated.textContent = (upd ? `更新 ${upd} · ` : "") + "按首次投放日期分组（新→旧），每天再按竞品分";
+  updated.textContent = (upd ? `更新 ${upd} · ` : "") + "按首次投放日期排列（新→旧），卡片上标日期和竞品；更早的按竞品分组";
   if (!items.length) {
     grid.innerHTML = "";
     empty.classList.remove("hidden");
@@ -1886,7 +1877,7 @@ function renderCardsArea(key, view) {
   const sText = sv.filter(x => isText(x.c));
   const ta = document.getElementById("trend-area");
   if (sText.length) {
-    ta.innerHTML = `<div class="trend-h"><h3>趋势与观察</h3><span class="theme-n">${sText.length} 条</span><span class="theme-sub">不进主榜，只看手法 / 方向 / 风险；内容直接列出</span></div>${sText.map(x => renderTextBlock(x.c)).join("")}`;
+    ta.innerHTML = `<div class="trend-h"><h3>趋势与观察</h3><span class="theme-n">${sText.length} 条</span><span class="theme-sub">不进主榜，只看手法 / 方向 / 风险；内容直接列出</span></div><div class="tc-grid">${sText.map(x => renderTextBlock(x.c)).join("")}</div>`;
     ta.classList.remove("hidden");
   } else { ta.classList.add("hidden"); ta.innerHTML = ""; }
   const fold = document.getElementById("fold-area");
@@ -1894,7 +1885,7 @@ function renderCardsArea(key, view) {
     const cnt = countBy(folded.map(x => x.g));
     const parts = Object.entries(cnt).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${(GENRE_BY_KEY[k] || { short: k }).short} ${n}`).join(" · ");
     const fm = fv.filter(x => !isText(x.c)), ft = fv.filter(x => isText(x.c));
-    fold.innerHTML = `<div class="fold-h"><h3>同类还在火</h3><span class="theme-n">${folded.length} 条</span><span class="theme-sub">${esc(parts)} · 同题材主榜已有，不再占主榜，直接列在这里</span></div>${fm.length ? `<div class="wall">${fm.map(x => renderCard(x.c, 0)).join("")}</div>` : ""}${ft.map(x => renderTextBlock(x.c)).join("")}`;
+    fold.innerHTML = `<div class="fold-h"><h3>同类还在火</h3><span class="theme-n">${folded.length} 条</span><span class="theme-sub">${esc(parts)} · 同题材主榜已有，不再占主榜，直接列在这里</span></div>${fm.length ? `<div class="wall">${fm.map(x => renderCard(x.c, 0)).join("")}</div>` : ""}${ft.length ? `<div class="tc-grid">${ft.map(x => renderTextBlock(x.c)).join("")}</div>` : ""}`;
     fold.classList.remove("hidden");
   } else { fold.classList.add("hidden"); fold.innerHTML = ""; }
   const note = document.getElementById("filter-note");
