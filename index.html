@@ -659,50 +659,44 @@ footer {
   .tc-sum { font-size: 13px; line-height: 1.65; }
 
   .yt-themes { gap: 18px; }
-  .yt-theme {
+  .yt-theme, .yt-theme.is-side {
     --yh: 112px;
-    display: flex; flex-direction: column; gap: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    align-items: stretch;
     padding: 22px 24px 18px; background: #fff; border: 1px solid var(--border);
     border-radius: 18px; box-shadow: var(--shadow);
   }
-  .yt-theme.is-side {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(300px, 40%);
-    grid-template-rows: auto auto;
-    column-gap: 28px;
-    row-gap: 12px;
-    align-items: start;
-    gap: unset;
-  }
-  .yt-theme.no-ev { grid-template-columns: minmax(0, 1fr); }
-  .yt-theme-head, .yt-theme.is-side .yt-theme-head {
-    grid-column: 1 / -1; margin: 0;
-  }
+  .yt-theme-head, .yt-theme.is-side .yt-theme-head { order: 0; margin: 0; }
   .yt-theme-head h3 { font-size: 17px; line-height: 1.45; }
+  .yt-evidence, .yt-theme.is-side .yt-evidence {
+    order: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 12px 14px;
+    overflow: visible; flex-wrap: unset; padding: 0; margin: 0;
+    border-top: 0;
+    align-items: start;
+  }
   .yt-body {
-    grid-column: 1; max-width: none; margin: 0; padding: 0;
+    order: 2;
+    max-width: none; margin: 0; padding: 12px 0 0;
     font-size: 14px; line-height: 1.7; color: #2a3142;
     background: transparent; border: 0; box-shadow: none;
+    border-top: 1px solid var(--border);
     column-count: 1;
   }
   .yt-p { display: block; margin: 0 0 0.7em; break-inside: avoid; }
   .yt-p:last-child { margin-bottom: 0; }
-  .yt-evidence, .yt-theme.is-side .yt-evidence {
-    display: grid;
-    grid-column: 2; grid-row: 2;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px 12px; overflow: visible; flex-wrap: unset; padding: 0; margin: 0;
-    border-top: 0;
-    align-items: start;
-  }
   .yt-ev, .yt-ev.is-land { width: auto; min-width: 0; }
   .yt-ev .yt-ev-thumb,
   .yt-ev.is-land .yt-ev-thumb {
     width: 100%; height: auto; aspect-ratio: 16 / 9;
   }
-  .yt-ev:not(.is-land) { max-width: 132px; }
+  .yt-ev:not(.is-land) { max-width: 140px; }
   .yt-ev:not(.is-land) .yt-ev-thumb {
-    width: 100%; height: auto; aspect-ratio: 9 / 16; max-width: 132px;
+    width: 100%; height: auto; aspect-ratio: 9 / 16; max-width: 140px;
   }
   .yt-ev-thumb img { object-fit: contain; }
   .yt-ev-title { font-size: 13px; }
@@ -1746,9 +1740,8 @@ function renderYtTheme(theme) {
   const evidence = (theme.evidence || theme.videos || []).slice(0, 8);
   const sb = splitBadge(theme.badge);
   const body = ytBodyHtml(theme.judgment);
-  const side = evidence.length && body;
   return `
-    <article class="yt-theme${evidence.length ? "" : " no-ev"}${side ? " is-side" : ""}">
+    <article class="yt-theme${evidence.length ? "" : " no-ev"}">
       <div class="yt-theme-head"><span class="${badgeClass(theme.badge)}">${esc(sb.head)}</span><h3>${esc(theme.title || "")}</h3></div>
       ${body ? `<p class="yt-body">${body}</p>` : ""}
       ${evidence.length ? `<div class="yt-evidence">${evidence.map(renderEvidence).join("")}</div>` : ""}
