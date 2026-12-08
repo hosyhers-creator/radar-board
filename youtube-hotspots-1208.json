@@ -1,0 +1,278 @@
+{
+ "updated": "2026-12-08",
+ "market": "overseas",
+ "timezone": "Asia/Shanghai",
+ "collected_at": "2026-12-08 07:02–08:40（北京时间）",
+ "window": "YouTube 采集 bot 486 条（海外新收 139）+ 主管补搜 happywan（本周）+ 元数据复核",
+ "source": "overseas-daily-1208",
+ "themes": [
+  {
+   "id": "t1",
+   "badge": "新出路",
+   "title": "HappyWan 正式发布：Black Falcon 揭晓，一次 45 秒，多家平台同日上线",
+   "judgment": "阿里在北京时间 12-08 凌晨发布 HappyWan，前几天在 Higgsfield 盲测榜排第一的 Black Falcon 就是它；官方宣传点是一次最长 45 秒、1080p、最多 70 个参考、可以只改其中几秒。Higgsfield、CapCut、Runway、Flova、Dreamina、Pika、Dzine 都在当天上线。YouTube 测评一天就出了十几条，标题集中在“比 Seedance 2.5 便宜 2.5 倍”“干掉 Seedance 了吗”；Rourke、Dan Kieft、Higgsfield Animation 等至少 3 条简介挂 Higgsfield 链接，属于 Higgsfield 的付费/返佣推广。Flash Cash 用一条提示词做了 45 秒矿泉水广告，再只改客户要改的那几秒，是离广告最近的一条。对 Topview：Topview 也已上线 HappyWan；比价话术照旧——T1“Seedance 2.5 一样的效果，3.8折的价格”，Wan 3.0“30 秒 720p 只要 $1.20，365 天无限”。",
+   "evidence": [
+    {
+     "id": "u5Yb-ekL3hw",
+     "title": "This Newest AI Model Makes 45-Second Videos in One Shot (HappyWan)",
+     "channel": "Higgsfield AI",
+     "url": "https://www.youtube.com/watch?v=u5Yb-ekL3hw",
+     "views": 72156,
+     "views_label": "7.2万",
+     "duration": "24:24",
+     "uploaded": "12-07",
+     "stats": "7.2万播放 · 24:24 · 12-07 · Higgsfield AI",
+     "thumb": "https://i.ytimg.com/vi/u5Yb-ekL3hw/hqdefault.jpg",
+     "why": "Higgsfield 官方频道（57 万订阅）；评论 104",
+     "sponsored": true
+    },
+    {
+     "id": "hDcMWE0FtTU",
+     "title": "The AI Video Race Has a New Leader (HappyWan)",
+     "channel": "Rourke",
+     "url": "https://www.youtube.com/watch?v=hDcMWE0FtTU",
+     "views": 28890,
+     "views_label": "2.9万",
+     "duration": "10:22",
+     "uploaded": "12-07",
+     "stats": "2.9万播放 · 10:22 · 12-07 · Rourke",
+     "thumb": "https://i.ytimg.com/vi/hDcMWE0FtTU/hqdefault.jpg",
+     "why": "10.9 万订阅；评论 95；简介挂 Higgsfield 返佣链接",
+     "sponsored": true
+    },
+    {
+     "id": "99Y9-68AKQY",
+     "title": "I Made a Full AI Commercial With HappyWan (Alibaba AI Video)",
+     "channel": "Flash Cash",
+     "url": "https://www.youtube.com/watch?v=99Y9-68AKQY",
+     "views": 16035,
+     "views_label": "1.6万",
+     "duration": "4:25",
+     "uploaded": "12-07",
+     "stats": "1.6万播放 · 4:25 · 12-07 · Flash Cash",
+     "thumb": "https://i.ytimg.com/vi/99Y9-68AKQY/hqdefault.jpg",
+     "why": "15.7 万订阅；评论 160；一条提示词做 45 秒矿泉水广告，再局部改",
+     "sponsored": false
+    },
+    {
+     "id": "ipL474G8HrY",
+     "title": "HappyWan is 2.5x Cheaper Than Seedance 2.5 - Is It Better?",
+     "channel": "Dan Kieft",
+     "url": "https://www.youtube.com/watch?v=ipL474G8HrY",
+     "views": 13423,
+     "views_label": "1.3万",
+     "duration": "35:27",
+     "uploaded": "12-07",
+     "stats": "1.3万播放 · 35:27 · 12-07 · Dan Kieft",
+     "thumb": "https://i.ytimg.com/vi/ipL474G8HrY/hqdefault.jpg",
+     "why": "34.2 万订阅；评论 21；简介挂 Higgsfield 链接",
+     "sponsored": true
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "badge": "持续",
+   "title": "圣诞 AI 情景剧：90 年代风还在刷，工具商开始用“圣诞预告片”带货",
+   "judgment": "90 年代圣诞爱情喜剧仍是量最大的一类：Nostalgic 18.6 万（评论 34）、BlueHourss“第一次见妈妈”22.3 万（评论 5，疑似投流），画面和台词结构都很像，已经饱和。新变化是“家庭小笑话”版，Mujo AI“妈妈说去问你爸”1.6 万；以及工具商借圣诞带货，Athena Ai 用 Cheso 的 Seedance 2.5 做 30 秒圣诞电影预告（简介挂 Cheso 返佣码）。节点日历里圣诞是大节点，现在是借势期。对 Topview：圣诞题材避开 90 年代恋爱套路，做“家庭 + 产品”的短笑话，Seedance 2.5 30 天无限一次做一组。",
+   "evidence": [
+    {
+     "id": "wnUmBWMv60c",
+     "title": "EVERY SINGLE BIT 🎀🎄90's Christmas RomCom",
+     "channel": "Nostalgic Series by Anastasia",
+     "url": "https://www.youtube.com/shorts/wnUmBWMv60c",
+     "views": 185715,
+     "views_label": "18.6万",
+     "duration": "0:27",
+     "uploaded": "12-07",
+     "stats": "18.6万播放 · 0:27 · 12-07 · Nostalgic Series by Anastasia",
+     "thumb": "https://i.ytimg.com/vi/wnUmBWMv60c/hqdefault.jpg",
+     "why": "2.1 万订阅；评论 34",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    },
+    {
+     "id": "RJuA5i753Ys",
+     "title": "Awkward First Meeting with Mom🫢🎄",
+     "channel": "BlueHourss",
+     "url": "https://www.youtube.com/shorts/RJuA5i753Ys",
+     "views": 222688,
+     "views_label": "22.3万",
+     "duration": "0:25",
+     "uploaded": "12-06",
+     "stats": "22.3万播放 · 0:25 · 12-06 · BlueHourss · ⚠️疑似投流（评论/播放 0.0022%）",
+     "thumb": "https://i.ytimg.com/vi/RJuA5i753Ys/hqdefault.jpg",
+     "why": "2.6 万订阅；评论 5",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    },
+    {
+     "id": "uzyXbMkmpBc",
+     "title": "When Mom Says Ask Your Dad | AI Christmas Comedy",
+     "channel": "Mujo AI",
+     "url": "https://www.youtube.com/shorts/uzyXbMkmpBc",
+     "views": 15521,
+     "views_label": "1.6万",
+     "duration": "0:27",
+     "uploaded": "12-08",
+     "stats": "1.6万播放 · 0:27 · 12-08 · Mujo AI",
+     "thumb": "https://i.ytimg.com/vi/uzyXbMkmpBc/hqdefault.jpg",
+     "why": "4,870 订阅；评论 1",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    },
+    {
+     "id": "4rYoZ8WkyBM",
+     "title": "I Made a Christmas Movie Trailer With AI (Cheso Seedance 2.5 + Vibe Motion)",
+     "channel": "Athena Ai",
+     "url": "https://www.youtube.com/watch?v=4rYoZ8WkyBM",
+     "views": 17186,
+     "views_label": "1.7万",
+     "duration": "6:13",
+     "uploaded": "12-07",
+     "stats": "1.7万播放 · 6:13 · 12-07 · Athena Ai",
+     "thumb": "https://i.ytimg.com/vi/4rYoZ8WkyBM/hqdefault.jpg",
+     "why": "32.6 万订阅；评论 60；简介挂 Cheso 返佣码",
+     "sponsored": true
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "badge": "上升速",
+   "title": "“AI 美食滑梯 + 宝宝笑”：多个频道同标题、同时长批量发",
+   "judgment": "今天至少 3 个频道发了同一个标题《Ultimate Oddly Satisfying AI Food Slide | Baby Giggles & Eating》，时长都是 4:53，播放 2.2 万到 7.0 万，看起来是同一批素材分发到多个号（未逐条比对画面）。同一类还有 CrunchFiction“吃不可能吃的东西”ASMR（金属牛油果切片器，10 秒 3.0 万，标题写明 100% 虚构 AI）。这类内容靠儿童和解压流量，借鉴价值低，只说明“AI 食物 + 宝宝”在 YouTube 有稳定播放。对 Topview：零食、饮品品牌可以借“彩色食物滑梯”的画面做 10 秒解压镜头，不用宝宝。",
+   "evidence": [
+    {
+     "id": "N3e2Qwk7nhY",
+     "title": "Ultimate Oddly Satisfying AI Food Slide | Baby Giggles & Eating",
+     "channel": "Zolotune Toons",
+     "url": "https://www.youtube.com/watch?v=N3e2Qwk7nhY",
+     "views": 70319,
+     "views_label": "7.0万",
+     "duration": "4:53",
+     "uploaded": "12-07",
+     "stats": "7.0万播放 · 4:53 · 12-07 · Zolotune Toons",
+     "thumb": "https://i.ytimg.com/vi/N3e2Qwk7nhY/hqdefault.jpg",
+     "why": "8.4 万订阅；同标题同时长",
+     "sponsored": false
+    },
+    {
+     "id": "MyGPTnYrn2I",
+     "title": "Ultimate Oddly Satisfying AI Food Slide | Baby Giggles & Eating",
+     "channel": "Rhymes World Kids",
+     "url": "https://www.youtube.com/watch?v=MyGPTnYrn2I",
+     "views": 68838,
+     "views_label": "6.9万",
+     "duration": "4:53",
+     "uploaded": "12-07",
+     "stats": "6.9万播放 · 4:53 · 12-07 · Rhymes World Kids",
+     "thumb": "https://i.ytimg.com/vi/MyGPTnYrn2I/hqdefault.jpg",
+     "why": "1.5 万订阅；同标题同时长",
+     "sponsored": false
+    },
+    {
+     "id": "Qllpa32dBxU",
+     "title": "Ultimate Oddly Satisfying AI Food Slide | Baby Giggles & Eating",
+     "channel": "Sanvi Shree Darshan",
+     "url": "https://www.youtube.com/watch?v=Qllpa32dBxU",
+     "views": 21614,
+     "views_label": "2.2万",
+     "duration": "4:53",
+     "uploaded": "12-07",
+     "stats": "2.2万播放 · 4:53 · 12-07 · Sanvi Shree Darshan",
+     "thumb": "https://i.ytimg.com/vi/Qllpa32dBxU/hqdefault.jpg",
+     "why": "1.2 万订阅；同标题同时长",
+     "sponsored": false
+    },
+    {
+     "id": "hTuapKX-ExY",
+     "title": "He Ate a METAL AVOCADO SLICER?! 😱 Crunchy ASMR | 100% Fictional AI",
+     "channel": "CrunchFiction",
+     "url": "https://www.youtube.com/watch?v=hTuapKX-ExY",
+     "views": 29925,
+     "views_label": "3.0万",
+     "duration": "0:10",
+     "uploaded": "12-06",
+     "stats": "3.0万播放 · 0:10 · 12-06 · CrunchFiction",
+     "thumb": "https://i.ytimg.com/vi/hTuapKX-ExY/hqdefault.jpg",
+     "why": "321 订阅；评论 5；标题写明 AI 虚构",
+     "sponsored": false
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "badge": "持续",
+   "title": "“我用 AI 做了个游戏”：300 万订阅的游戏博主也开始试玩 AI 游戏",
+   "judgment": "这个题材从小号矩阵扩到大号：ProBoii（303 万订阅）《我玩了用 AI 做的游戏》30.5 万、评论 927，是真人试玩反应视频。做游戏的工具推广还在：Get365AI 用阿里云 Qwen 4 Max 做 3D 游戏（简介挂阿里云推广链接）、Cole 让 Claude 24 小时把 GTA 6 搬进 Roblox（简介挂 ForgeGUI）、MrSauron“用 Claude Code 5.2 做游戏”2.0 万。对 Topview：“我用 AI 做了 XX”的标题模板继续可用，换成“我用 Topview 一张图做了支 XX 广告”。",
+   "evidence": [
+    {
+     "id": "HUeCIQGO3Jg",
+     "title": "I PLAYED GAMES THAT ARE MADE WITH AI...",
+     "channel": "ProBoii",
+     "url": "https://www.youtube.com/watch?v=HUeCIQGO3Jg",
+     "views": 305225,
+     "views_label": "30.5万",
+     "duration": "19:05",
+     "uploaded": "12-07",
+     "stats": "30.5万播放 · 19:05 · 12-07 · ProBoii",
+     "thumb": "https://i.ytimg.com/vi/HUeCIQGO3Jg/hqdefault.jpg",
+     "why": "303 万订阅；评论 927；真人试玩",
+     "sponsored": false
+    },
+    {
+     "id": "jIxgtr8mne4",
+     "title": "I Built a 3D Video Game With AI Using Qwen 4 Max!",
+     "channel": "Get365AI",
+     "url": "https://www.youtube.com/watch?v=jIxgtr8mne4",
+     "views": 24020,
+     "views_label": "2.4万",
+     "duration": "8:15",
+     "uploaded": "12-06",
+     "stats": "2.4万播放 · 8:15 · 12-06 · Get365AI",
+     "thumb": "https://i.ytimg.com/vi/jIxgtr8mne4/hqdefault.jpg",
+     "why": "56.4 万订阅；简介挂阿里云推广链接",
+     "sponsored": true
+    },
+    {
+     "id": "ay5_8pNWRBI",
+     "title": "I Created a Game with Claude Code 5.2! 🤯",
+     "channel": "MrSauron",
+     "url": "https://www.youtube.com/shorts/ay5_8pNWRBI",
+     "views": 20471,
+     "views_label": "2.0万",
+     "duration": "0:58",
+     "uploaded": "12-07",
+     "stats": "2.0万播放 · 0:58 · 12-07 · MrSauron",
+     "thumb": "https://i.ytimg.com/vi/ay5_8pNWRBI/hqdefault.jpg",
+     "why": "266 订阅；评论 50",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    },
+    {
+     "id": "k6C3KuGE5IM",
+     "title": "Claude Brought GTA 6 to Roblox...",
+     "channel": "Cole",
+     "url": "https://www.youtube.com/watch?v=k6C3KuGE5IM",
+     "views": 14413,
+     "views_label": "1.4万",
+     "duration": "12:20",
+     "uploaded": "12-08",
+     "stats": "1.4万播放 · 12:20 · 12-08 · Cole",
+     "thumb": "https://i.ytimg.com/vi/k6C3KuGE5IM/hqdefault.jpg",
+     "why": "2.3 万订阅；简介挂 ForgeGUI 链接",
+     "sponsored": true
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "theme_cards": 4,
+  "evidence_videos": 16
+ }
+}
