@@ -11,8 +11,8 @@
 <title>素材雷达 · 11-05</title>
 <style>
 /* ===== 素材雷达 · 排版改版 =====
-   看板式：冷静灰底 + 一条强调色。桌面素材墙两列横排，竖封面够大能看清画面，
-   播放量当数字，分析进弹窗。不改结构类名。字号最小 12px。 */
+   冷静灰底 + 一条强调色。PC 铺满：素材墙四列瀑布流（竖 9:16 / 横 16:9 完整封面），
+   YouTube 标题→一行 16:9→正文通栏，竞品同样完整封面。分析进弹窗。字号最小 12px。 */
 :root {
   --bg: #f8f8f6;
   --bg-elev: #f1f1ef;
@@ -533,7 +533,7 @@ footer {
   .wall-card, .ca-card, .segments button { transition: none; }
 }
 
-/* ——— 桌面：素材墙两列横排。竖封面保持 9:16，字不绕图，分析进弹窗 ——— */
+/* ——— 桌面：素材墙四列瀑布流，封面完整 9:16 / 16:9；YouTube 标题→封面→正文 ——— */
 @media (min-width: 1100px) {
   .wrap { max-width: 1440px; padding: 0 32px 80px; }
   .topbar { margin: 0 -32px; padding: 0 32px; }
@@ -549,7 +549,7 @@ footer {
     padding: 12px 14px 10px; gap: 6px 12px; align-content: start;
   }
   .dg-list .dg-item:first-child { border-top: 0; padding-top: 12px; }
-  .dg-list .dg-item:last-child:nth-child(odd) { grid-column: auto; }
+  .dg-list .dg-item:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .dg-item h3, .dg-list .dg-item:first-child h3 { font-size: 15px; line-height: 1.4; }
   .dg-tag { margin-top: 3px; }
   .dg-badge {
@@ -570,11 +570,12 @@ footer {
   .sec-head h2, .yt-head h2, .compads-head h2, .fold-h h3, .trend-h h3, .cg-day-h h3 { font-size: 20px; }
   .wall-section { margin-top: 28px; }
 
-  /* 封面是主视觉：三列瀑布流，竖图 9:16 铺满卡片宽，字在封面下，互不撑高 */
+  /* 四列瀑布流：竖图完整 9:16，横图完整 16:9，互不撑高 */
   .wall {
     display: block;
-    column-count: 3;
-    column-gap: 16px;
+    column-count: 4;
+    column-gap: 14px;
+    column-fill: balance;
   }
   .wall-card,
   .wall-card.is-portrait, .wall-card.is-land, .wall-card.is-square,
@@ -585,12 +586,13 @@ footer {
     width: 100%;
     height: auto;
     min-height: 0;
-    margin: 0 0 16px;
+    margin: 0 0 14px;
     padding: 0;
     overflow: hidden;
     border-radius: 12px;
     break-inside: avoid;
     page-break-inside: avoid;
+    -webkit-column-break-inside: avoid;
     grid-template-columns: none;
     grid-template-rows: none;
   }
@@ -634,7 +636,7 @@ footer {
   }
   .card-data { font-size: 12px; gap: 2px 8px; }
   .card-data b {
-    font-family: var(--sans); font-size: 16px; font-weight: 700; color: var(--ink);
+    font-family: var(--sans); font-size: 16px; font-weight: 700; color: var(--accent);
     letter-spacing: -.02em; margin-right: 2px;
   }
   .card-read { display: none; }
@@ -653,8 +655,9 @@ footer {
   .wall-card.no-cover .card-tip { margin: 8px 0 0; }
   .card-tip b { color: var(--accent); font-weight: 650; }
 
-  .tc-grid { grid-template-columns: 1fr 1fr; gap: 18px; }
-  .tcard { padding: 18px 18px 16px; }
+  .tc-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
+  .tc-grid .tcard:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .tcard { padding: 14px 16px 12px; }
   .tc-title { font-size: 15px; }
   .tc-sum { font-size: 13px; line-height: 1.65; }
 
@@ -701,13 +704,31 @@ footer {
   .yt-ev-thumb img { object-fit: contain; }
   .yt-ev-title { font-size: 13px; }
 
-  .ca-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
-  .ca-card { padding: 12px; gap: 14px; }
-  .ca-card.is-land .ca-thumb { width: 220px; height: 124px; }
-  .ca-card.is-portrait .ca-thumb { width: 90px; height: 160px; }
-  .ca-card.is-square .ca-thumb { width: 124px; height: 124px; }
-  .ca-title { font-size: 14px; line-height: 1.5; }
-  .ca-meta { font-size: 13px; line-height: 1.55; }
+  /* 竞品：三列完整封面（横 16:9 / 竖 9:16）。广告几乎都是横图，用 grid 避免 4 张时瀑布流收成两列 */
+  .ca-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    align-items: start;
+  }
+  .ca-card {
+    display: flex; flex-direction: column; align-items: stretch;
+    width: auto; height: auto; margin: 0; padding: 0 0 12px; gap: 0;
+    overflow: hidden; transform: none;
+  }
+  .ca-card:hover { transform: none; }
+  .ca-thumb,
+  .ca-card.is-land .ca-thumb,
+  .ca-card.is-portrait .ca-thumb,
+  .ca-card.is-square .ca-thumb {
+    width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 0; flex: none;
+  }
+  .ca-card.is-portrait .ca-thumb { aspect-ratio: 9 / 16; max-width: none; margin: 0; }
+  .ca-card.is-square .ca-thumb { aspect-ratio: 1 / 1; }
+  .ca-thumb img { object-fit: cover; }
+  .ca-body { padding: 10px 12px 0; }
+  .ca-title { font-size: 14px; line-height: 1.45; }
+  .ca-meta { font-size: 12px; line-height: 1.5; }
 }
 
 @media (max-width: 980px) {
