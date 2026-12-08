@@ -533,7 +533,7 @@ footer {
   .wall-card, .ca-card, .segments button { transition: none; }
 }
 
-/* ——— 桌面：素材墙四列瀑布流，封面完整 9:16 / 16:9；YouTube 标题→封面→正文 ——— */
+/* ——— 桌面：素材墙一行 4 个，封面完整 9:16 / 16:9；YouTube 标题→封面→正文 ——— */
 @media (min-width: 1100px) {
   .wrap { max-width: 1440px; padding: 0 32px 80px; }
   .topbar { margin: 0 -32px; padding: 0 32px; }
@@ -570,12 +570,12 @@ footer {
   .sec-head h2, .yt-head h2, .compads-head h2, .fold-h h3, .trend-h h3, .cg-day-h h3 { font-size: 20px; }
   .wall-section { margin-top: 28px; }
 
-  /* 四列瀑布流：竖图完整 9:16，横图完整 16:9，互不撑高 */
+  /* 一行 4 个：竖图完整 9:16，横图完整 16:9，从左到右排，互不撑高 */
   .wall {
-    display: block;
-    column-count: 4;
-    column-gap: 14px;
-    column-fill: balance;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    align-items: start;
   }
   .wall-card,
   .wall-card.is-portrait, .wall-card.is-land, .wall-card.is-square,
@@ -583,16 +583,14 @@ footer {
   .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) {
     display: flex;
     flex-direction: column;
-    width: 100%;
+    width: auto;
     height: auto;
     min-height: 0;
-    margin: 0 0 14px;
+    margin: 0;
     padding: 0;
     overflow: hidden;
     border-radius: 12px;
-    break-inside: avoid;
-    page-break-inside: avoid;
-    -webkit-column-break-inside: avoid;
+    grid-column: span 1;
     grid-template-columns: none;
     grid-template-rows: none;
   }
@@ -704,16 +702,16 @@ footer {
   .yt-ev-thumb img { object-fit: contain; }
   .yt-ev-title { font-size: 13px; }
 
-  /* 竞品：三列完整封面（横 16:9 / 竖 9:16）。广告几乎都是横图，用 grid 避免 4 张时瀑布流收成两列 */
+  /* 竞品：一行 4 个、统一矮 16:9，封面完整不裁、不再撑满半屏 */
   .ca-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 14px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
     align-items: start;
   }
   .ca-card {
     display: flex; flex-direction: column; align-items: stretch;
-    width: auto; height: auto; margin: 0; padding: 0 0 12px; gap: 0;
+    width: auto; height: auto; margin: 0; padding: 0 0 10px; gap: 0;
     overflow: hidden; transform: none;
   }
   .ca-card:hover { transform: none; }
@@ -721,14 +719,13 @@ footer {
   .ca-card.is-land .ca-thumb,
   .ca-card.is-portrait .ca-thumb,
   .ca-card.is-square .ca-thumb {
-    width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 0; flex: none;
+    width: 100%; height: auto; max-height: 168px; aspect-ratio: 16 / 9;
+    border-radius: 0; flex: none;
   }
-  .ca-card.is-portrait .ca-thumb { aspect-ratio: 9 / 16; max-width: none; margin: 0; }
-  .ca-card.is-square .ca-thumb { aspect-ratio: 1 / 1; }
-  .ca-thumb img { object-fit: cover; }
-  .ca-body { padding: 10px 12px 0; }
-  .ca-title { font-size: 14px; line-height: 1.45; }
-  .ca-meta { font-size: 12px; line-height: 1.5; }
+  .ca-thumb img { object-fit: contain; }
+  .ca-body { padding: 8px 10px 0; }
+  .ca-title { font-size: 13px; line-height: 1.4; }
+  .ca-meta { font-size: 12px; line-height: 1.45; }
 }
 
 @media (max-width: 980px) {
