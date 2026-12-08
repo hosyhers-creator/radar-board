@@ -570,12 +570,11 @@ footer {
   .sec-head h2, .yt-head h2, .compads-head h2, .fold-h h3, .trend-h h3, .cg-day-h h3 { font-size: 20px; }
   .wall-section { margin-top: 28px; }
 
-  /* 一行 4 个：竖图完整 9:16，横图完整 16:9，从左到右排，互不撑高 */
+  /* 四列瀑布流：竖 9:16 / 横 16:9 按真实比例，矮的横图下面还能接下一张 */
   .wall {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 14px;
-    align-items: start;
+    display: block;
+    column-count: 4;
+    column-gap: 14px;
   }
   .wall-card,
   .wall-card.is-portrait, .wall-card.is-land, .wall-card.is-square,
@@ -583,14 +582,17 @@ footer {
   .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) {
     display: flex;
     flex-direction: column;
-    width: auto;
+    width: 100%;
     height: auto;
     min-height: 0;
-    margin: 0;
+    margin: 0 0 14px;
     padding: 0;
     overflow: hidden;
     border-radius: 12px;
-    grid-column: span 1;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    -webkit-column-break-inside: avoid;
+    grid-column: auto;
     grid-template-columns: none;
     grid-template-rows: none;
   }
@@ -646,7 +648,7 @@ footer {
   .wall-card:not(.is-portrait):not(.is-square):not(.no-cover) .card-tip {
     display: -webkit-box; width: auto; grid-column: auto; grid-row: auto;
     margin: 0 12px 12px; padding: 0;
-    -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden;
     border: 0; border-radius: 0; background: transparent;
     font-size: 12px; line-height: 1.5; color: var(--text-muted);
   }
@@ -674,7 +676,7 @@ footer {
   .yt-evidence, .yt-theme.is-side .yt-evidence {
     order: 1;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
     gap: 12px 14px;
     overflow: visible; flex-wrap: unset; padding: 0; margin: 0;
     border-top: 0;
@@ -702,16 +704,17 @@ footer {
   .yt-ev-thumb img { object-fit: contain; }
   .yt-ev-title { font-size: 13px; }
 
-  /* 竞品：一行 4 个、统一矮 16:9，封面完整不裁、不再撑满半屏 */
+  /* 竞品：四列真 16:9（约 330×186），日期叠在封面上，标题两行，行高对齐 */
   .ca-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 12px;
-    align-items: start;
+    align-items: stretch;
   }
   .ca-card {
+    position: relative;
     display: flex; flex-direction: column; align-items: stretch;
-    width: auto; height: auto; margin: 0; padding: 0 0 10px; gap: 0;
+    width: auto; height: 100%; margin: 0; padding: 0 0 10px; gap: 0;
     overflow: hidden; transform: none;
   }
   .ca-card:hover { transform: none; }
@@ -719,13 +722,20 @@ footer {
   .ca-card.is-land .ca-thumb,
   .ca-card.is-portrait .ca-thumb,
   .ca-card.is-square .ca-thumb {
-    width: 100%; height: auto; max-height: 168px; aspect-ratio: 16 / 9;
+    width: 100%; height: auto; max-height: none; aspect-ratio: 16 / 9;
     border-radius: 0; flex: none;
   }
   .ca-thumb img { object-fit: contain; }
-  .ca-body { padding: 8px 10px 0; }
-  .ca-title { font-size: 13px; line-height: 1.4; }
-  .ca-meta { font-size: 12px; line-height: 1.45; }
+  .ca-body { padding: 8px 10px 0; flex: 1; }
+  .ca-kicker { position: static; }
+  .ca-title {
+    font-size: 13px; line-height: 1.4;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .ca-meta {
+    font-size: 12px; line-height: 1.4;
+    display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden;
+  }
 }
 
 @media (max-width: 980px) {
