@@ -72,21 +72,20 @@
    },
    "hist": {
     "days": 7,
-    "total": 29,
+    "total": 27,
     "counts": {
      "family": 5,
-     "reveal": 5,
-     "cinema": 4,
-     "other": 1,
      "senior": 2,
-     "animal": 2,
+     "cinema": 3,
+     "animal": 3,
      "baby": 2,
      "drama": 3,
+     "reveal": 4,
      "mv": 2,
      "meme": 1,
      "build": 2
     },
-    "range": "11-27～12-08"
+    "range": "12-01～12-09"
    }
   }
  }
