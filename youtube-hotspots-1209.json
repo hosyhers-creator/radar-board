@@ -1,0 +1,282 @@
+{
+ "updated": "2026-12-09",
+ "market": "overseas",
+ "timezone": "Asia/Shanghai",
+ "collected_at": "2026-12-09 07:00–08:30（北京时间）",
+ "window": "YouTube 采集 bot 406 条（海外新收 107）+ 主管补搜 happywan / nano banana 3（本周）+ 元数据复核",
+ "source": "overseas-daily-1209",
+ "themes": [
+  {
+   "id": "t1",
+   "badge": "上升速",
+   "title": "HappyWan 第二天：测评转向“一条提示词做 45 秒广告/预告”，Higgsfield 统一发码推达人",
+   "judgment": "发布第二天，YouTube 测评从“比 Seedance 便宜吗”转向“一条提示词能不能直接出一支广告或预告片”：拉面广告、VR 眼镜广告、80 年代电影预告都有。推广很集中：WorldofAI（5.6 万）、Atomic Gains（3.4 万）简介直接写同一个促销码 HIGGSGIFT_75（“前 1000 人最高 75% off”），Sanji、Thomas Lundström 挂 Higgsfield 链接或博客促销码，好几条附送“免费 Claude Skill”，属于 Higgsfield 的付费/返佣推广。对 Topview：Topview 也有 HappyWan（Topview 上的价格未核实，先不写）；比价照旧打 T1“Seedance 2.5 一样的效果，3.8折的价格”（$0.22/秒 vs 官方 $0.585/秒）。",
+   "evidence": [
+    {
+     "id": "ELwBuZq2dbo",
+     "title": "The Wildest AI Film Trailer You'll See Today: Terminator Dragon (HappyWan)",
+     "channel": "Theoretically Media",
+     "url": "https://www.youtube.com/watch?v=ELwBuZq2dbo",
+     "views": 118628,
+     "views_label": "11.9万",
+     "duration": "2:34",
+     "uploaded": "12-08",
+     "stats": "11.9万播放 · 2:34 · 12-08 · Theoretically Media",
+     "thumb": "https://i.ytimg.com/vi/ELwBuZq2dbo/hqdefault.jpg",
+     "why": "20.3 万订阅；评论 612；⚠用李小龙形象，只看手法",
+     "sponsored": false
+    },
+    {
+     "id": "KXhF8cRbMhw",
+     "title": "This NEW AI Video Model Just Killed Seedance (HappyWAN Full Comparison)",
+     "channel": "Tao Prompts",
+     "url": "https://www.youtube.com/watch?v=KXhF8cRbMhw",
+     "views": 44428,
+     "views_label": "4.4万",
+     "duration": "18:40",
+     "uploaded": "12-08",
+     "stats": "4.4万播放 · 18:40 · 12-08 · Tao Prompts",
+     "thumb": "https://i.ytimg.com/vi/KXhF8cRbMhw/hqdefault.jpg",
+     "why": "19.9 万订阅；评论 121；简介卖提示词 + 免费 Claude Skill",
+     "sponsored": false
+    },
+    {
+     "id": "BPklsxIzp14",
+     "title": "HappyWan vs Seedance: I Made a $500 Commercial in 45 Seconds (New AI King?)",
+     "channel": "Sanji Nai-Chien",
+     "url": "https://www.youtube.com/watch?v=BPklsxIzp14",
+     "views": 18938,
+     "views_label": "1.9万",
+     "duration": "20:43",
+     "uploaded": "12-08",
+     "stats": "1.9万播放 · 20:43 · 12-08 · Sanji Nai-Chien",
+     "thumb": "https://i.ytimg.com/vi/BPklsxIzp14/hqdefault.jpg",
+     "why": "12.3 万订阅；一条提示词做拉面广告；简介挂 Higgsfield 链接",
+     "sponsored": true
+    },
+    {
+     "id": "23b0ufnq3lo",
+     "title": "HappyWan + Blender Is Now The Best Way To Make AI Commercials?",
+     "channel": "Thomas Lundström",
+     "url": "https://www.youtube.com/watch?v=23b0ufnq3lo",
+     "views": 18630,
+     "views_label": "1.9万",
+     "duration": "11:27",
+     "uploaded": "12-08",
+     "stats": "1.9万播放 · 11:27 · 12-08 · Thomas Lundström",
+     "thumb": "https://i.ytimg.com/vi/23b0ufnq3lo/hqdefault.jpg",
+     "why": "3.5 万订阅；VR 眼镜广告；简介挂 Higgsfield 博客 + 促销码",
+     "sponsored": true
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "badge": "新出路",
+   "title": "Nano Banana 3 发布：图可以局部改、角色前后一致，成了做视频前的一步",
+   "judgment": "Google 在北京时间 12-09 凌晨（美国时间 12-08）发布 Nano Banana 3，Gemini、AI Studio 等同步上线；官方宣传点是点选图里的单个物体单独改、其余不动，多次修改角色保持一致，还能导出透明背景、8K 放大（来自 X 热点新闻摘要和官方简介）。Runway 当天接入，Dreamina 也在 TikTok 宣布上线。X 上马上有人把它和 HappyWan 串起来用：先用 Nano Banana 3 出图，再用 HappyWan 出视频。对 Topview：Topview 现在有 Nano Banana 2 / 2.1 / Pro（Ultra 365 天无限），Nano Banana 3 是否上线未核实；广告可以演示“先出一致角色图，再用 Seedance 2.5 30 天无限出片”。",
+   "evidence": [
+    {
+     "id": "Np09kWcQXzU",
+     "title": "Nano Banana 3: Built for creative work",
+     "channel": "Google DeepMind",
+     "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+     "views": 102694,
+     "views_label": "10.3万",
+     "duration": "1:30",
+     "uploaded": "12-09",
+     "stats": "10.3万播放 · 1:30 · 12-09 · Google DeepMind",
+     "thumb": "https://i.ytimg.com/vi/Np09kWcQXzU/hqdefault.jpg",
+     "why": "官方频道（95.4 万订阅）；评论 138",
+     "sponsored": false
+    },
+    {
+     "id": "DJL4sFZQNUg",
+     "title": "Nano Banana 3 Is Here (Fully Tested)",
+     "channel": "Paul J Lipsky",
+     "url": "https://www.youtube.com/watch?v=DJL4sFZQNUg",
+     "views": 60957,
+     "views_label": "6.1万",
+     "duration": "18:26",
+     "uploaded": "12-09",
+     "stats": "6.1万播放 · 18:26 · 12-09 · Paul J Lipsky",
+     "thumb": "https://i.ytimg.com/vi/DJL4sFZQNUg/hqdefault.jpg",
+     "why": "54.1 万订阅；评论 183；提前一周测试",
+     "sponsored": false
+    },
+    {
+     "id": "ash4fgzWrQw",
+     "title": "Nano Banana 3 just raised the bar for AI images",
+     "channel": "Runway",
+     "url": "https://www.youtube.com/watch?v=ash4fgzWrQw",
+     "views": 22329,
+     "views_label": "2.2万",
+     "duration": "6:21",
+     "uploaded": "12-09",
+     "stats": "2.2万播放 · 6:21 · 12-09 · Runway",
+     "thumb": "https://i.ytimg.com/vi/ash4fgzWrQw/hqdefault.jpg",
+     "why": "竞品官方频道；当天接入并和 GPT Image 2.6、Seedream 5.5 对比",
+     "sponsored": true
+    },
+    {
+     "id": "JSRLwVJgjSk",
+     "title": "NANO BANANA 3: Google por fin ARREGLA lo que más odiábamos 🍌",
+     "channel": "Raúl Ordóñez",
+     "url": "https://www.youtube.com/watch?v=JSRLwVJgjSk",
+     "views": 19733,
+     "views_label": "2.0万",
+     "duration": "25:00",
+     "uploaded": "12-09",
+     "stats": "2.0万播放 · 25:00 · 12-09 · Raúl Ordóñez",
+     "thumb": "https://i.ytimg.com/vi/JSRLwVJgjSk/hqdefault.jpg",
+     "why": "10.7 万订阅（西语）；称 Gemini 18 岁以上免费、有次数限制（未独立验证）",
+     "sponsored": false
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "badge": "持续",
+   "title": "“我用 AI 做游戏”：ForgeGUI 还在批量找达人",
+   "judgment": "这个题材连续多天有新片：One Prompt 让 Claude 做“AI 都过不了的关卡”再让另一个 AI 去闯，40 秒 2.9 万；Potter 48 小时做 Roblox 游戏、MayaRants“AI 让我的 Roblox 点子成真”都挂 ForgeGUI（后者标 #forgeguipartner）；Vexlos 把《GTA 圣安地列斯》角色变成真人比穿搭。对 Topview：“我用 AI 做了 XX”的标题模板继续可用，换成“我用 Topview 一张图做了支 XX 广告”。",
+   "evidence": [
+    {
+     "id": "Jpd_Ook3DuY",
+     "title": "I Told AI to Build a Level No AI Can Beat",
+     "channel": "One Prompt",
+     "url": "https://www.youtube.com/shorts/Jpd_Ook3DuY",
+     "views": 28918,
+     "views_label": "2.9万",
+     "duration": "0:40",
+     "uploaded": "12-08",
+     "stats": "2.9万播放 · 0:40 · 12-08 · One Prompt",
+     "thumb": "https://i.ytimg.com/vi/Jpd_Ook3DuY/hqdefault.jpg",
+     "why": "13 订阅；评论 3；Claude 做关卡、AI 闯关",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    },
+    {
+     "id": "18GER02aE4g",
+     "title": "I Built A VIRAL ROBLOX GAME With AI In 48 Hours...",
+     "channel": "Potter",
+     "url": "https://www.youtube.com/watch?v=18GER02aE4g",
+     "views": 19007,
+     "views_label": "1.9万",
+     "duration": "14:08",
+     "uploaded": "12-08",
+     "stats": "1.9万播放 · 14:08 · 12-08 · Potter",
+     "thumb": "https://i.ytimg.com/vi/18GER02aE4g/hqdefault.jpg",
+     "why": "1,830 订阅；评论 67；简介挂 ForgeGUI",
+     "sponsored": true
+    },
+    {
+     "id": "udpYXT2GaQ8",
+     "title": "I turned 5 GTA San Andreas characters into real people with AI 🤯",
+     "channel": "Vexlos Official",
+     "url": "https://www.youtube.com/shorts/udpYXT2GaQ8",
+     "views": 13831,
+     "views_label": "1.4万",
+     "duration": "0:20",
+     "uploaded": "12-07",
+     "stats": "1.4万播放 · 0:20 · 12-07 · Vexlos Official",
+     "thumb": "https://i.ytimg.com/vi/udpYXT2GaQ8/hqdefault.jpg",
+     "why": "69 订阅；游戏角色真人化 + 评论区投票",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    },
+    {
+     "id": "1T2Vb5G9YsQ",
+     "title": "AI Made My Roblox Idea Come Alive😳 #forgeguipartner",
+     "channel": "MayaRants",
+     "url": "https://www.youtube.com/shorts/1T2Vb5G9YsQ",
+     "views": 13498,
+     "views_label": "1.3万",
+     "duration": "0:24",
+     "uploaded": "12-07",
+     "stats": "1.3万播放 · 0:24 · 12-07 · MayaRants",
+     "thumb": "https://i.ytimg.com/vi/1T2Vb5G9YsQ/hqdefault.jpg",
+     "why": "679 订阅；#forgeguipartner 付费合作",
+     "sponsored": true,
+     "portrait": true,
+     "format": "shorts"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "badge": "持续",
+   "title": "卡通 / 2D 风 AI 短片：写实之外也有稳定播放",
+   "judgment": "今天播放最高的 AI 短片之一是 Flying Bird 的 2D 日漫风恋爱小梗（18 秒 76.4 万，但评论 9 条，疑似投流）；Failure Mode 用 3D 卡通讲第二人称真实历史（偷古巴战机，5.3 万）；印度的 AI Dhamaka、Arsh AI Cartoon 做卡通家庭喜剧，长直播回放也有 10 万级播放。卡通风不用担心真人肖像问题，角色一致性要求更高。对 Topview：可以用卡通风做“同一角色 3 集小连载”，演示角色一致。",
+   "evidence": [
+    {
+     "id": "7ZIYqspJOB8",
+     "title": "When Height Is an Issue So You Bring a Ladder.",
+     "channel": "Flying Bird",
+     "url": "https://www.youtube.com/shorts/7ZIYqspJOB8",
+     "views": 763619,
+     "views_label": "76.4万",
+     "duration": "0:18",
+     "uploaded": "12-08",
+     "stats": "76.4万播放 · 0:18 · 12-08 · Flying Bird · ⚠️疑似投流（评论/播放 0.0012%）",
+     "thumb": "https://i.ytimg.com/vi/7ZIYqspJOB8/hqdefault.jpg",
+     "why": "18 万订阅；评论 9；简介写明 AI 2D 动画",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    },
+    {
+     "id": "mNwiq9pc9cs",
+     "title": "You Stole Cuba's Fighter Jet 😳",
+     "channel": "Failure Mode",
+     "url": "https://www.youtube.com/shorts/mNwiq9pc9cs",
+     "views": 52963,
+     "views_label": "5.3万",
+     "duration": "1:01",
+     "uploaded": "12-08",
+     "stats": "5.3万播放 · 1:01 · 12-08 · Failure Mode",
+     "thumb": "https://i.ytimg.com/vi/mNwiq9pc9cs/hqdefault.jpg",
+     "why": "1,350 订阅；评论 10；第二人称真实历史 + 3D 卡通",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    },
+    {
+     "id": "hENXUEMsU_A",
+     "title": "10 Minute Shopping Challenge 💜😂 | Funny Sisters Shopping Challenge | AI Animation",
+     "channel": "AI Dhamaka_246",
+     "url": "https://www.youtube.com/shorts/hENXUEMsU_A",
+     "views": 30456,
+     "views_label": "3.0万",
+     "duration": "0:44",
+     "uploaded": "12-08",
+     "stats": "3.0万播放 · 0:44 · 12-08 · AI Dhamaka_246",
+     "thumb": "https://i.ytimg.com/vi/hENXUEMsU_A/hqdefault.jpg",
+     "why": "2,120 订阅；评论 1；标题写明 AI 动画",
+     "sponsored": false,
+     "portrait": true,
+     "format": "shorts"
+    },
+    {
+     "id": "8_LbQyV_WUk",
+     "title": "Live streaming New Comedy Video | Arsh AI Cartoon",
+     "channel": "Arsh AI Cartoon",
+     "url": "https://www.youtube.com/watch?v=8_LbQyV_WUk",
+     "views": 108549,
+     "views_label": "10.9万",
+     "duration": "35:59",
+     "uploaded": "12-09",
+     "stats": "10.9万播放 · 35:59 · 12-09 · Arsh AI Cartoon",
+     "thumb": "https://i.ytimg.com/vi/8_LbQyV_WUk/hqdefault.jpg",
+     "why": "印地语 AI 卡通喜剧直播回放",
+     "sponsored": false
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "theme_cards": 4,
+  "evidence_videos": 16
+ }
+}
