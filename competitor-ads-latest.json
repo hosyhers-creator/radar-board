@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "timezone": "Asia/Shanghai",
   "baseline": false,
   "platform_status": {
     "Google": "部分可行（Playwright 调公开 SearchCreatives RPC，format=VIDEO）；今日取到 875 条视频创意",
-    "Meta": "部分可行（无 API token；Playwright 公开页）；今日取到 442 条。官方 API 待 token。",
+    "Meta": "部分可行（无 API token；Playwright 公开页）；今日取到 1062 条。官方 API 待 token。",
     "TikTok": "部分可行（Playwright 拦截 Top Ads 列表；未登录无品牌关键词搜）；列表素材 {'US': 20, 'KR': 9}，命中竞品 0 条"
   },
   "items": [],
@@ -20,87 +20,45 @@
   ],
   "hidden_older": [
     {
-      "key": "meta-pollo-story-drama",
-      "title": "Pollo AI Story Video · US：「评论 STORY 拍你的第一集短剧」官方口播系列 52 秒",
-      "first_shown": "2026-11-25",
-      "competitor": "Pollo AI",
-      "platform": "meta"
-    },
-    {
-      "key": "meta-runway-seedance-vs-kling",
-      "title": "Runway · US：「同一件商品，Seedance 2.5 vs Kling 4 每个镜头上下对比」系列 15 秒",
-      "first_shown": "2026-10-26",
-      "competitor": "Runway",
-      "platform": "meta"
-    },
-    {
-      "key": "meta-kling-4-us",
-      "title": "Kling 4.0 · US：「别刷爆款了，自己翻拍一个」动作迁移演示 21 秒（Kling 4.0 发布）",
-      "first_shown": "2026-11-25",
-      "competitor": "Kling",
-      "platform": "meta"
-    },
-    {
-      "key": "meta-heygen-avatar6",
-      "title": "HeyGen Avatar 6 达人 · US：「录一次，无限出视频」律师妈妈、Growithrobin 等（12-07、12-08 新开投）",
-      "first_shown": "2026-11-30",
-      "competitor": "HeyGen",
-      "platform": "meta"
-    },
-    {
-      "key": "meta-arcads-chatgpt",
-      "title": "Arcads in ChatGPT · US：「输入 @Arcads，聊天里直接出 UGC 视频广告」口播拼剪 1:49（同素材 17 个广告 ID）",
-      "first_shown": "2026-12-01",
-      "competitor": "Arcads",
-      "platform": "meta"
-    },
-    {
-      "key": "meta-invideo-mcp",
-      "title": "invideo MCP · US：「在 Claude / ChatGPT 里一句话做解说片、品牌片、UGC 广告」官方系列（12-07 新开投）",
-      "first_shown": "2026-11-20",
-      "competitor": "InVideo",
-      "platform": "meta"
-    },
-    {
-      "key": "meta-pollo-story-creators",
-      "title": "Pollo AI 达人矩阵 · US：多语种达人「一句话做一部动画/短剧」（土耳其语、德语、西语、阿语、法语）",
-      "first_shown": "2026-11-17",
-      "competitor": "Pollo AI",
-      "platform": "meta"
-    },
-    {
       "key": "dreamina-haven-us",
-      "title": "Dreamina · US：品牌案例横屏「商家无限用 Seedance 2.5」系列（HAVEN 护肤 + JoJo Siwa，共 5 条，27–30 秒）",
+      "title": "Dreamina · US：品牌案例横屏「商家无限用 Seedance 2.5」系列（HAVEN、JoJo Siwa、LINA 等，26–32 秒）",
       "first_shown": "2026-12-02",
       "competitor": "CapCut",
       "platform": "google"
     },
     {
-      "key": "meta-runway-chat-product-ads",
-      "title": "Runway in ChatGPT / Claude · US：「一张产品图 + 一句话 = 一整套广告」系列（眼镜、水壶、围巾、相机等）",
-      "first_shown": "2026-11-09",
-      "competitor": "Runway",
+      "key": "vidu-q4-preview-kr",
+      "title": "Vidu Q4 Preview · KR：英文横版系列（共 4 条，23–26 秒：动漫打斗、电影级混剪、萌宠播客、游戏风短片）",
+      "first_shown": "2026-12-03",
+      "competitor": "Vidu",
+      "platform": "google"
+    },
+    {
+      "key": "single-CR10284962788489035777",
+      "title": "Higgsfield · KR：拿达人 Chris Machowski 的 AI 短片当广告投（《Two Ravens》动画 7:12 + 惊悚短片《SKIM》1:38）",
+      "first_shown": "2026-12-03",
+      "competitor": "Higgsfield",
+      "platform": "google"
+    },
+    {
+      "key": "meta-dreamina-bf-kr",
+      "title": "Dreamina 黑五达人矩阵 · KR：「$5 七天无限用 Seedance 2.0，CapCut Pro 最多 10 次免费」（韩语达人各做一条作品）",
+      "first_shown": "2026-12-03",
+      "competitor": "CapCut",
       "platform": "meta"
     },
     {
-      "key": "meta-kling-4-kr",
-      "title": "Kling 4.0 · KR：韩语「30 秒视频一次生成」3D 动画演示 24 秒（Kling 4.0 发布，韩国区）",
-      "first_shown": "2026-11-23",
-      "competitor": "Kling",
+      "key": "meta-dreamina-kdrama-canvas-kr",
+      "title": "Dreamina 达人 · KR：「用 Codex / Canvas 一次做出一集 K-drama」系列（《오락실의 그녀》、썸 타는 겨울 등，横屏为主）",
+      "first_shown": "2026-12-03",
+      "competitor": "CapCut",
       "platform": "meta"
     },
     {
-      "key": "meta-creatify-metaads",
-      "title": "Creatify 达人 · US：「客户 11 点要广告，我 10:59 才醒」Ad Agent 一键出美妆广告 20 秒（12-08 新开投）",
-      "first_shown": "2026-11-23",
-      "competitor": "Creatify",
-      "platform": "meta"
-    },
-    {
-      "key": "meta-pollo-mcp-gta",
-      "title": "Pollo MCP × Claude 达人 · US：「GTA VI 在迪拜」「告别 GTA V 三主角」等游戏风短片 + 九五折码",
-      "first_shown": "2026-11-17",
-      "competitor": "Pollo AI",
+      "key": "meta-dreamina-motion-kr",
+      "title": "Dreamina 达人 · KR：「播放过亿的螃蟹舞，让西装男照跳」Motion Capture 动作迁移系列（另有 GTA 首尔版、高中小丑等）",
+      "first_shown": "2026-12-03",
+      "competitor": "CapCut",
       "platform": "meta"
     },
     {
@@ -118,6 +76,13 @@
       "platform": "google"
     },
     {
+      "key": "single-CR04875260026714849281",
+      "title": "Pollo AI · US：达人 Blog With Ben「Pollo AI 变成一站式视频工作室」测评（10:10）",
+      "first_shown": "2026-12-03",
+      "competitor": "Pollo AI",
+      "platform": "google"
+    },
+    {
       "key": "flova-sd25-us",
       "title": "Flova × Seedance 2.5 · US：「最高 20,000 积分免费」16 秒",
       "first_shown": "2026-08-19",
@@ -132,11 +97,11 @@
       "platform": "google"
     },
     {
-      "key": "higgsfield-pelton",
-      "title": "Higgsfield × James Pelton · US：达人植入系列（共 5 条，8–15 分钟）",
-      "first_shown": "2026-11-19",
-      "competitor": "Higgsfield",
-      "platform": "google"
+      "key": "meta-runway-seedance-vs-kling",
+      "title": "Runway · US：「同一件商品，Seedance 2.5 vs Kling 4 每个镜头上下对比」系列 15 秒",
+      "first_shown": "2026-10-26",
+      "competitor": "Runway",
+      "platform": "meta"
     },
     {
       "key": "creatify-boreal-creators",
@@ -146,23 +111,30 @@
       "platform": "google"
     },
     {
-      "key": "meta-runway-creators",
-      "title": "Runway 达人合作 · US：「评论 RUNWAY 领首月五折」达人矩阵（Awa K.、AI Savvy、stephaniechungxh、jthalmann_）",
-      "first_shown": "2026-11-23",
-      "competitor": "Runway",
+      "key": "meta-arcads-chatgpt",
+      "title": "Arcads in ChatGPT · US：「输入 @Arcads，聊天里直接出 UGC 视频广告」口播拼剪 1:49（同素材 17 个广告 ID）",
+      "first_shown": "2026-12-01",
+      "competitor": "Arcads",
       "platform": "meta"
     },
     {
-      "key": "meta-invideo-annual-50",
-      "title": "invideo · US：「年付最高五折，评论 INVIDEO 领链接」横屏促销 23 秒",
-      "first_shown": "2026-11-23",
+      "key": "meta-invideo-mcp",
+      "title": "invideo MCP · US：「在 Claude / ChatGPT 里一句话做解说片、品牌片、UGC 广告」官方系列（12-07 新开投）",
+      "first_shown": "2026-11-20",
       "competitor": "InVideo",
       "platform": "meta"
     },
     {
-      "key": "cc-dreamina-canvas-us",
-      "title": "Dreamina Canvas · US：达人「用新画布做 AI 广告」教程系列（共 10 条）",
-      "first_shown": "2026-11-27",
+      "key": "higgsfield-pelton",
+      "title": "Higgsfield × James Pelton · US：达人植入系列（共 5 条，8–15 分钟）",
+      "first_shown": "2026-11-19",
+      "competitor": "Higgsfield",
+      "platform": "google"
+    },
+    {
+      "key": "cc-voice-us",
+      "title": "CapCut 语音功能文字卡 · US：Voice Editing / 配音系列（共 4 条，12–27 秒）",
+      "first_shown": "2025-12-27",
       "competitor": "CapCut",
       "platform": "google"
     },
@@ -172,6 +144,13 @@
       "first_shown": "2026-11-17",
       "competitor": "Kling",
       "platform": "google"
+    },
+    {
+      "key": "meta-pollo-story-drama",
+      "title": "Pollo AI Story Video · US：「评论 STORY 拍你的第一集短剧」官方口播系列 52 秒",
+      "first_shown": "2026-11-25",
+      "competitor": "Pollo AI",
+      "platform": "meta"
     },
     {
       "key": "flova-cli",
@@ -188,6 +167,20 @@
       "platform": "meta"
     },
     {
+      "key": "meta-runway-chat-product-ads",
+      "title": "Runway in ChatGPT / Claude · US：「一张产品图 + 一句话 = 一整套广告」系列（眼镜、水壶、围巾、相机等）",
+      "first_shown": "2026-11-09",
+      "competitor": "Runway",
+      "platform": "meta"
+    },
+    {
+      "key": "meta-invideo-annual-50",
+      "title": "invideo · US：「年付最高五折，评论 INVIDEO 领链接」横屏促销 23 秒",
+      "first_shown": "2026-11-23",
+      "competitor": "InVideo",
+      "platform": "meta"
+    },
+    {
       "key": "meta-pika-studio",
       "title": "Pika · US：「不信 AI 视频？试一次就做出健身 vlog、谍战片、时装片」+ Video Studio / Short Film / Camera Director 系列",
       "first_shown": "2026-11-23",
@@ -195,9 +188,9 @@
       "platform": "meta"
     },
     {
-      "key": "cc-voice-us",
-      "title": "CapCut 语音功能文字卡 · US：Voice Editing / 配音系列（共 4 条，12–27 秒）",
-      "first_shown": "2025-12-27",
+      "key": "cc-worldcup-us",
+      "title": "CapCut · US：「World Cup 风格足球视频，一句话生成」18 秒（桌面版）",
+      "first_shown": "2026-10-27",
       "competitor": "CapCut",
       "platform": "google"
     },
@@ -209,6 +202,13 @@
       "platform": "google"
     },
     {
+      "key": "meta-pollo-story-creators",
+      "title": "Pollo AI 达人矩阵 · US：多语种达人「一句话做一部动画/短剧」（土耳其语、德语、西语、阿语、法语）",
+      "first_shown": "2026-11-17",
+      "competitor": "Pollo AI",
+      "platform": "meta"
+    },
+    {
       "key": "flova-script-kr",
       "title": "Flova · KR：「剧本生视频 + 一站式功能展示」校园短剧示例 29 秒（韩文横版）",
       "first_shown": "2026-11-05",
@@ -216,16 +216,23 @@
       "platform": "google"
     },
     {
-      "key": "meta-heygen-agent",
-      "title": "HeyGen 官方 · US：「在任何 AI Agent 里要一条视频，原对话里就给你做好」生活化口播 47 秒",
-      "first_shown": "2026-11-25",
+      "key": "meta-heygen-avatar6",
+      "title": "HeyGen Avatar 6 达人 · US：「录一次，无限出视频」律师妈妈、Growithrobin 等（12-07、12-08 新开投）",
+      "first_shown": "2026-11-30",
       "competitor": "HeyGen",
       "platform": "meta"
     },
     {
-      "key": "cc-worldcup-us",
-      "title": "CapCut · US：「World Cup 风格足球视频，一句话生成」18 秒（桌面版）",
-      "first_shown": "2026-10-27",
+      "key": "meta-creatify-metaads",
+      "title": "Creatify 达人 · US：「客户 11 点要广告，我 10:59 才醒」Ad Agent 一键出美妆广告 20 秒（12-08 新开投）",
+      "first_shown": "2026-11-23",
+      "competitor": "Creatify",
+      "platform": "meta"
+    },
+    {
+      "key": "cc-tnt-seedance-us",
+      "title": "CapCut × Seedance 2.5 · US：TNT 横屏短广告系列（共 3 条，17 秒）",
+      "first_shown": "2026-08-24",
       "competitor": "CapCut",
       "platform": "google"
     },
@@ -237,6 +244,13 @@
       "platform": "google"
     },
     {
+      "key": "meta-pollo-mcp-gta",
+      "title": "Pollo MCP × Claude 达人 · US：「GTA VI 在迪拜」「告别 GTA V 三主角」等游戏风短片 + 九五折码",
+      "first_shown": "2026-11-17",
+      "competitor": "Pollo AI",
+      "platform": "meta"
+    },
+    {
       "key": "flova-headphone-kr",
       "title": "Flova · KR：白色头戴耳机产品片系列（共 2 条，29–36 秒）",
       "first_shown": "2026-09-11",
@@ -244,9 +258,23 @@
       "platform": "google"
     },
     {
-      "key": "cc-tnt-seedance-us",
-      "title": "CapCut × Seedance 2.5 · US：TNT 横屏短广告系列（共 3 条，17 秒）",
-      "first_shown": "2026-08-24",
+      "key": "meta-heygen-agent",
+      "title": "HeyGen 官方 · US：「在任何 AI Agent 里要一条视频，原对话里就给你做好」生活化口播 47 秒",
+      "first_shown": "2026-11-25",
+      "competitor": "HeyGen",
+      "platform": "meta"
+    },
+    {
+      "key": "meta-runway-creators",
+      "title": "Runway 达人合作 · US：「评论 RUNWAY 领首月五折」达人矩阵（Awa K.、AI Savvy、stephaniechungxh、jthalmann_）",
+      "first_shown": "2026-11-23",
+      "competitor": "Runway",
+      "platform": "meta"
+    },
+    {
+      "key": "cc-pc-bf60-us",
+      "title": "CapCut PC · US：「用 CapCut PC 做 AI 广告，最高 6 折」26 秒（桌面版营销）",
+      "first_shown": "2026-10-21",
       "competitor": "CapCut",
       "platform": "google"
     },
@@ -265,9 +293,9 @@
       "platform": "google"
     },
     {
-      "key": "cc-pc-bf60-us",
-      "title": "CapCut PC · US：「用 CapCut PC 做 AI 广告，最高 6 折」26 秒（桌面版营销）",
-      "first_shown": "2026-10-21",
+      "key": "dreamina-price-cards-us",
+      "title": "Dreamina · US：静态价格 banner 动效系列（共 2 条，10–12 秒）",
+      "first_shown": "2026-09-23",
       "competitor": "CapCut",
       "platform": "google"
     },
@@ -286,9 +314,9 @@
       "platform": "google"
     },
     {
-      "key": "dreamina-price-cards-us",
-      "title": "Dreamina · US：静态价格 banner 动效系列（共 2 条，10–12 秒）",
-      "first_shown": "2026-09-23",
+      "key": "kr-cc-desktop-bf",
+      "title": "CapCut · KR：桌面版黑五「首月 90% OFF、2,000 韩元」达人演示系列（共 10 条）",
+      "first_shown": "2026-11-18",
       "competitor": "CapCut",
       "platform": "google"
     },
@@ -307,9 +335,9 @@
       "platform": "google"
     },
     {
-      "key": "kr-cc-desktop-bf",
-      "title": "CapCut · KR：桌面版黑五「首月 90% OFF、2,000 韩元」达人演示系列（共 10 条）",
-      "first_shown": "2026-11-18",
+      "key": "kr-cc-feature-cards",
+      "title": "CapCut · KR：「AI Remove / 一键抠除 / Make your video cinematic」剪辑功能卡系列（共 4 条）",
+      "first_shown": "2025-11-23",
       "competitor": "CapCut",
       "platform": "google"
     },
@@ -321,9 +349,9 @@
       "platform": "google"
     },
     {
-      "key": "kr-cc-feature-cards",
-      "title": "CapCut · KR：「AI Remove / 一键抠除 / Make your video cinematic」剪辑功能卡系列（共 4 条）",
-      "first_shown": "2025-11-23",
+      "key": "kr-dreamina-seedance-price",
+      "title": "Dreamina · KR：「Seedance 2.5 이용하기」₩2,150 月费 + 单价对比 12 秒",
+      "first_shown": "2026-09-23",
       "competitor": "CapCut",
       "platform": "google"
     },
@@ -335,9 +363,9 @@
       "platform": "google"
     },
     {
-      "key": "kr-dreamina-seedance-price",
-      "title": "Dreamina · KR：「Seedance 2.5 이용하기」₩2,150 月费 + 单价对比 12 秒",
-      "first_shown": "2026-09-23",
+      "key": "kr-cc-21s",
+      "title": "CapCut · KR：Seedance 2.5 同一模特多场景「Credit discount」21 秒",
+      "first_shown": "2026-10-19",
       "competitor": "CapCut",
       "platform": "google"
     },
@@ -349,9 +377,9 @@
       "platform": "google"
     },
     {
-      "key": "kr-cc-21s",
-      "title": "CapCut · KR：Seedance 2.5 同一模特多场景「Credit discount」21 秒",
-      "first_shown": "2026-10-19",
+      "key": "kr-dreamina-0credit-creators",
+      "title": "CapCut（Dreamina）· KR：韩国达人「0 积分无限用」竖屏短教程系列（共 7 条，30–73 秒）",
+      "first_shown": "2026-12-03",
       "competitor": "CapCut",
       "platform": "google"
     },
@@ -363,6 +391,13 @@
       "platform": "google"
     },
     {
+      "key": "meta-kling-4-us",
+      "title": "Kling 4.0 · US：「别刷爆款了，自己翻拍一个」动作迁移演示 21 秒（Kling 4.0 发布）",
+      "first_shown": "2026-11-25",
+      "competitor": "Kling",
+      "platform": "meta"
+    },
+    {
       "key": "meta-kling-mcp-us",
       "title": "Kling MCP & CLI · US：「在任何 Agent 里用 Kling」29 秒",
       "first_shown": "2026-11-23",
@@ -370,15 +405,22 @@
       "platform": "meta"
     },
     {
-      "key": "meta-kling-hdr-kr",
-      "title": "Kling 4.0 10-bit HDR 达人 · KR：「哭到每一滴眼泪都清楚」恋爱小剧 + SDR/HDR 对比（Aivitaminc、from.vincan 等）",
-      "first_shown": "2026-11-30",
+      "key": "meta-kling-4-kr",
+      "title": "Kling 4.0 · KR：韩语「30 秒视频一次生成」3D 动画演示 24 秒（Kling 4.0 发布，韩国区）",
+      "first_shown": "2026-11-23",
       "competitor": "Kling",
       "platform": "meta"
     },
     {
-      "key": "meta-kling-dombak-kr",
-      "title": "Kling 4.0 达人 주아이（ZOOI）· KR：AI 虚构品牌「DOMBAK 济州山茶花面油」品牌片 58 秒",
+      "key": "meta-dreamina-gta-us",
+      "title": "Dreamina 达人 · US：「我用 Dreamina Canvas 翻拍了爆火的 GTA 视频」系列（Miami、Vice City、米兰版等）",
+      "first_shown": "2026-12-03",
+      "competitor": "CapCut",
+      "platform": "meta"
+    },
+    {
+      "key": "meta-kling-hdr-kr",
+      "title": "Kling 4.0 10-bit HDR 达人 · KR：「哭到每一滴眼泪都清楚」恋爱小剧 + SDR/HDR 对比（Aivitaminc、from.vincan 等）",
       "first_shown": "2026-11-30",
       "competitor": "Kling",
       "platform": "meta"
@@ -391,9 +433,16 @@
       "platform": "meta"
     },
     {
-      "key": "cc-bf-admaker-us",
-      "title": "CapCut PC × Dreamina Marketing Studio · US：黑五「AI 广告制作器」达人系列（共 3 条）",
-      "first_shown": "2026-11-28",
+      "key": "meta-kling-dombak-kr",
+      "title": "Kling 4.0 达人 주아이（ZOOI）· KR：AI 虚构品牌「DOMBAK 济州山茶花面油」品牌片 58 秒",
+      "first_shown": "2026-11-30",
+      "competitor": "Kling",
+      "platform": "meta"
+    },
+    {
+      "key": "cc-dreamina-canvas-us",
+      "title": "Dreamina Canvas · US：达人「用新画布做 AI 广告」教程系列（共 10 条）",
+      "first_shown": "2026-11-27",
       "competitor": "CapCut",
       "platform": "google"
     },
@@ -402,6 +451,13 @@
       "title": "Flova · KR：「드라마 제작에 몇 주씩?」（做剧要几周？）图生 AI 短剧 24 秒 · 新开投",
       "first_shown": "2026-09-25",
       "competitor": "Flova",
+      "platform": "google"
+    },
+    {
+      "key": "cc-bf-admaker-us",
+      "title": "CapCut PC × Dreamina Marketing Studio · US：黑五「AI 广告制作器」达人系列（共 3 条）",
+      "first_shown": "2026-11-28",
+      "competitor": "CapCut",
       "platform": "google"
     },
     {
@@ -475,6 +531,13 @@
       "platform": "google"
     },
     {
+      "key": "meta-capcut-world-london",
+      "title": "CapCut World London · US：伦敦线下创作者空间开幕「Meet the faces」创作者群像 40 秒",
+      "first_shown": "2026-12-03",
+      "competitor": "CapCut",
+      "platform": "meta"
+    },
+    {
       "key": "meta-topview-3p-jordan",
       "title": "⚠️ Topview 名义第三方 · US：Jordan Buchanan Toy 用 Topview 演示片投「去 Topview-ai.com 免费生成 10 条广告」",
       "first_shown": "2025-04-21",
@@ -490,6 +553,24 @@
     }
   ],
   "hidden_no_video": [
+    {
+      "link": null,
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
+      "title": "Arcads 达人 · US：「AI 拍片必会的 25–28 种布光」清单口播（英语 / 西语 / 土耳其语三位达人，22–43 秒竖屏）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
+      "title": "Arcads 达人 deniz.akkabak · US：「AI 达人拿球鞋口播」+「降世神通 Aang 逛伊斯坦布尔」两条（65–79 秒竖屏）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
     {
       "link": null,
       "competitor": "HeyGen",
@@ -519,15 +600,6 @@
     },
     {
       "link": null,
-      "competitor": "CapCut",
-      "regions": [
-        "US"
-      ],
-      "title": "CapCut Design Studio · US：「让任何照片摆出新姿势」Poses 功能 22 秒",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
       "competitor": "Higgsfield",
       "regions": [
         "US"
@@ -543,11 +615,190 @@
       ],
       "title": "Higgsfield 达人 Gordon Ly · US：「评论 HIGGS 领优惠」最高 7 折 + Seedance 2.5 积分 100% 返现 38 秒（2 条同片）",
       "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "title": "CapCut Design Studio · US：「让任何照片摆出新姿势」Poses 功能 22 秒",
+      "reason": "no_video:Meta 没有本地视频"
     }
   ],
-  "note_kr": "韩国日报：KR 条目取自 2026-12-10 08:11 竞品扫描（KR 共 373 条：Google 317、Meta 56，比 12-09 多出的 82 个多为 Framia 5–10 月旧首投和 Kling Meta 旧素材）。7:30 网页摘要 4 条全是 US，KR 0 条。今天 KR 新出现、首投在 48 小时内的只有 Vidu「Vidu S3 is now open source」（Google US/KR，首投 12-08，YouTube 原片 87 秒，下载今天要求登录、没有本地视频，按规则不上卡）。Dreamina「kch_honey92 · 0 积分无限用」换了新创意 ID（CR17664758940040167425，和系列卡主视频是同一个 YouTube 原片）继续投，已记进「0 积分无限用」系列卡成员，不另开卡。其余沿用 12-09 上页的条目，按今天扫描更新“末次展示”（今天仍扫到 35 条）。Topview 不投 Meta，今天 Meta KR 没有“Topview”名义广告。",
-  "note": "网页仅展示有可用本地封面的条目；跳过 6 条；网页仅展示有可用本地封面的条目；跳过 6 条",
+  "note": "网页仅展示有可用本地封面的条目；跳过 6 条；网页仅展示有可用本地封面的条目；跳过 9 条",
   "days": [
+    {
+      "date": "2026-12-11",
+      "regions": {
+        "overseas": {
+          "n": 18,
+          "blocks": [
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Dreamina（Google）把「商家无限用 Seedance 2.5」品牌案例片重剪成 10 条（7 支不同片），同一套素材（时代广场大屏、三女孩舞台、HAVEN 护肤瓶）各换一个卖点：不用拍摄、0 积分随便重试、一张产品图出全套、守住品牌风格、跨时代场景、跨品类、100+ 数字人，结尾都是「最长 30 天无限 Seedance 2.5」，有几版还打「半价」「78% OFF」。",
+              "cards": [
+                {
+                  "key": "dreamina-haven-us",
+                  "n": 10,
+                  "ids": [
+                    "CR13584339347968098305",
+                    "CR06393498117940969473",
+                    "CR08358193455381348353",
+                    "CR06847235780398546945",
+                    "CR14467326349909426177",
+                    "CR08836700915789463553",
+                    "CR11433377944689442817",
+                    "CR09653893141924675585",
+                    "CR10899701388846039041",
+                    "CR07058975331629137921"
+                  ]
+                }
+              ],
+              "n": 10,
+              "brands": [
+                "Dreamina"
+              ]
+            },
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Pollo 在 Google 上了 3 条新片：官方片「Pollo AI 进了 ChatGPT 和 Codex」1 条（一句「给汽水做动画广告」直接出片）；MAGI-2 上线主宣 1 条（49 秒飙车动作戏，中途从写实切成 3D）；iMessage 聊天梗 1 条（忘了给女友做视频，用 Seedance 2.5 补了一条巴黎视频，结果「我们从没去过巴黎」）。",
+              "cards": [
+                {
+                  "key": "google-pollo-chatgpt-codex",
+                  "n": 1,
+                  "ids": [
+                    "CR16951032957101932545"
+                  ]
+                },
+                {
+                  "key": "google-pollo-magi2",
+                  "n": 1,
+                  "ids": [
+                    "CR13252451763123912705"
+                  ]
+                },
+                {
+                  "key": "google-pollo-imessage-meme",
+                  "n": 1,
+                  "ids": [
+                    "CR12148225429488009217"
+                  ]
+                }
+              ],
+              "n": 3,
+              "brands": [
+                "Pollo AI"
+              ]
+            },
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Arcads 在 Meta 加了 5 条达人片：「AI 拍片必会的 25–28 种布光」清单口播 3 条（英语、西语、土耳其语三位达人同一个格式，评论「AI」领提示词）；土耳其达人 deniz.akkabak 2 条（AI 演员拿球鞋口播 + 节点框演示，另一条是「降世神通」Aang 逛伊斯坦布尔街头）。",
+              "cards": [
+                {
+                  "key": "meta-arcads-lighting-list",
+                  "n": 3,
+                  "ids": [
+                    "1047639201043501",
+                    "2774763876259590",
+                    "1661665498770504"
+                  ]
+                },
+                {
+                  "key": "meta-arcads-deniz",
+                  "n": 2,
+                  "ids": [
+                    "1110291832036945",
+                    "3003315786704743"
+                  ]
+                }
+              ],
+              "n": 5,
+              "brands": [
+                "Arcads"
+              ]
+            }
+          ],
+          "topview": "今天海外没有两家撞同一类：Dreamina 用一套素材换 7 个卖点重剪来测话术，Pollo 在补「ChatGPT 里出片」和新模型 MAGI-2，Arcads 在铺多语种干货口播。Topview 先跟两件事：① 学 Dreamina，用同一组 Seedance 2.5 成片按「不用拍摄 / 随便重试 / 一张商品图出全套」各剪一版测，只说 Seedance 2.5、T1「30 天无限」，T1 加「Seedance 2.5 一样的效果，3.8折的价格」，不跟它比「半价」；② 学 Arcads 出「电商广告必会的 10 种镜头」清单口播，结尾评论关键词领提示词。",
+          "no_video": [],
+          "excluded_n": 0,
+          "excluded": []
+        },
+        "korea": {
+          "n": 7,
+          "blocks": [
+            {
+              "kind": "same",
+              "label": "拿 AI 短剧 / 短片当广告",
+              "text": "Dreamina、Higgsfield、Vidu 都拿「一段完整的 AI 剧情」当广告：Dreamina 达人 2 条韩剧（「奶奶把蒙面小偷错认成孙子」家庭喜剧、连续剧《우산의 주인》（雨伞的主人）第 3 集圣诞树倒塌救人），后半段教 Canvas 怎么做；Higgsfield 1 条是同一位作者的 90 秒写实惊悚短片《SKIM》，全片没有产品和价格；Vidu 1 条 GTA 风「交换手提箱」短片，讲「一组参考图、多镜头、角色一致」。",
+              "cards": [
+                {
+                  "key": "meta-dreamina-kdrama-canvas-kr",
+                  "n": 2,
+                  "ids": [
+                    "3092552641080894",
+                    "1678755380422504"
+                  ]
+                },
+                {
+                  "key": "single-CR10284962788489035777",
+                  "n": 1,
+                  "ids": [
+                    "CR02894172620171771905"
+                  ]
+                },
+                {
+                  "key": "vidu-q4-preview-kr",
+                  "n": 1,
+                  "ids": [
+                    "CR16796511990980804609"
+                  ]
+                }
+              ],
+              "n": 4,
+              "brands": [
+                "Dreamina",
+                "Higgsfield",
+                "Vidu"
+              ]
+            },
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Dreamina 另有 3 条达人教程：「上传爆款视频 → Analyze this video 拆提示词 → Motion capture 抽动作 → 重拍」2 条（粉发版《100일의 거짓말》（100 天的谎言）、葡语达人的「公主嫌犯照」）；水豚开快艇闯 GTA 6 罪恶都市 1 条，都挂黑五「5 美元 Seedance 2.0 七天无限」。",
+              "cards": [
+                {
+                  "key": "meta-dreamina-motion-kr",
+                  "n": 2,
+                  "ids": [
+                    "2267033107556165",
+                    "1518783320098500"
+                  ]
+                },
+                {
+                  "key": "meta-dreamina-bf-kr",
+                  "n": 1,
+                  "ids": [
+                    "1720637936074164"
+                  ]
+                }
+              ],
+              "n": 3,
+              "brands": [
+                "Dreamina"
+              ]
+            }
+          ],
+          "topview": "韩国区最多的是「AI 短剧 / 短片当广告」（3 家），Dreamina 还在用达人矩阵打「Seedance 2.0 七天无限」。Topview 先跟韩剧短剧：做「一张人物照 + 一段台词 → 一集家庭反转韩剧」，第一屏放 Seedance 2.5「30 天无限」，对比时讲 T1「Seedance 2.5 一样的效果，3.8折的价格」。",
+          "no_video": [],
+          "excluded_n": 0,
+          "excluded": []
+        }
+      }
+    },
     {
       "date": "2026-12-10",
       "regions": {
@@ -2212,103 +2463,1261 @@
           ]
         }
       }
-    },
-    {
-      "date": "2026-12-04",
-      "regions": {
-        "overseas": {
-          "n": 2,
-          "blocks": [
-            {
-              "kind": "single",
-              "label": "",
-              "text": "CapCut × ChatGPT 插件达人教程又多 2 条（YouTube 长视频，在 ChatGPT 里调用 CapCut 剪带货广告）。",
-              "cards": [
-                {
-                  "key": "cc-chatgpt-plugin",
-                  "n": 2,
-                  "ids": [
-                    "CR16685444274145198081",
-                    "CR11697426211855663105"
-                  ]
-                }
-              ],
-              "n": 2,
-              "brands": [
-                "CapCut"
-              ]
-            }
-          ],
-          "topview": "海外这天只有 CapCut 插件教程加量。Topview 可以做同款「一个产品素材 → 竖屏带货广告」教程。",
-          "no_video": [],
-          "excluded_n": 3,
-          "excluded": [
-            {
-              "id": "1181491717650083",
-              "brand": "Flova",
-              "regions": [
-                "US"
-              ],
-              "adv": "DrinkFlova",
-              "reason": "误匹配：DrinkFlova 是能量饮料品牌，不是 Flova AI"
-            },
-            {
-              "id": "1439895694249992",
-              "brand": "Runway",
-              "regions": [
-                "US"
-              ],
-              "reason": "首投 11-02，距当天 32 天，超出 7 天窗口（Google 透明度中心晚收录）"
-            },
-            {
-              "id": "1819122925954356",
-              "brand": "Arcads",
-              "regions": [
-                "US"
-              ],
-              "reason": "首投 11-02，距当天 32 天，超出 7 天窗口（Google 透明度中心晚收录）"
-            }
-          ]
-        },
-        "korea": {
-          "n": 0,
-          "blocks": [],
-          "topview": "",
-          "no_video": [],
-          "excluded_n": 3,
-          "excluded": [
-            {
-              "id": "CR17757193095880900609",
-              "brand": "Flova",
-              "regions": [
-                "KR"
-              ],
-              "reason": "首投 09-25，距当天 70 天，超出 7 天窗口（Google 透明度中心晚收录）"
-            },
-            {
-              "id": "1185526834000399",
-              "brand": "VerseIn",
-              "regions": [
-                "KR"
-              ],
-              "adv": "Word of Truth for You",
-              "reason": "误匹配：圣经经文主页，不是 VerseIn"
-            },
-            {
-              "id": "3271352436407933",
-              "brand": "VerseIn",
-              "regions": [
-                "KR"
-              ],
-              "adv": "Sutara",
-              "reason": "误匹配：Sutara 德语睡前故事 App，不是 VerseIn"
-            }
-          ]
-        }
-      }
     }
   ],
   "cards": {
+    "dreamina-haven-us": {
+      "key": "dreamina-haven-us",
+      "brand": "Dreamina",
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "价格战/促销",
+      "short_title": "品牌案例 + 30 天无限 Seedance 2.5",
+      "title": "Dreamina · US：品牌案例横屏「商家无限用 Seedance 2.5」系列（HAVEN、JoJo Siwa、LINA 等，26–32 秒）",
+      "analysis": "系列共 5 条（前 3 条 HAVEN，后 2 条 JoJo Siwa）（美国，广告主 陈世俣，Dreamina 官方横屏，12-02、12-03 首投，素材名都带「商家无限用 haven」），都拿同一个绿色瓶身的护肤品 HAVEN 当商家案例，讲「品牌用 Dreamina 做广告 + 黑五无限用 Seedance 2.5」，结尾 Dreamina AI 标 + dreamina.capcut.com。各条差别——①「三大品类合集·从百万播放到时代广场」0:30（本卡主视频，12-03 首投）：顶部大字依次是「SKINCARE · BEAUTY · FASHION」（护肤·美妆·时尚），画面有达人口播、HAVEN 绿瓶、粉色唇釉、粉色蝴蝶结 →「REAL FOUNDERS · MILLION-VIEW ADS」（真实品牌创始人做出百万播放广告），舞台上三个女孩 + 「JoJo Siwa」字样 →「FROM IDEA TO TIMES SQUARE BILLBOARD」（从点子到时代广场大屏），纽约时代广场大屏画面 →「NO STUDIO · NO CREW · ZERO CREDIT LIMITS」（不用影棚、不用剧组、不限积分），粉色闪亮产品墙「More Sparkle. More You」（更闪耀，更像你）→「UP TO 30 DAYS UNLIMITED SEEDANCE 2.5」（最长 30 天无限 Seedance 2.5）+ 黑五倒计时弹窗 →「0 CREDITS · HALF THE PRICE OF RIVALS」（0 积分·对手一半的价格）→ HAVEN 绿瓶放在浴室台面。②「跨时代电影级好评大片」0:27（12-03 首投）：「1300 BC」古埃及、「1700s」宫廷画室，字幕「ancient Egypt to 1920s Paris」（从古埃及到 1920 年代巴黎），时代广场大屏播「A Haven Skin… through every era」（穿越每个时代的好肌肤），大字「1M+ VIEWS · MOVIE-GRADE…」（百万+播放·电影级），字幕「one AI brand ad hit over a million views, with viewers calling it a movie」（一条 AI 品牌广告破百万播放，观众说像电影）；「NO COSTUMES · NO SETS · NO CREW」（不用戏服、布景、剧组）→ Dreamina Marketing Studio 录屏「builds multi scene campaigns」（做多场景广告）→ 博物馆红色激光盗宝戏配「UP TO 30 DAYS UNLIMITED SEEDANCE 2.5」「365 DAYS UNLIMITED IMAGES · 0 CREDITS」（365 天无限出图·0 积分），结尾「Test your next ad idea on Dreamina AI today」（今天就在 Dreamina 试你的下一个广告点子）。③「不怕好创意无法实现」0:28（12-02 首投）：同一个人物在「1300 BC」「1920s」里「Take 1」「Take 3」反复重拍，字幕「Brand ads rarely nail the first cut」（品牌广告很少一条过）→ 红字「OTHER AI TOOLS PAY PER RETRY」（别的 AI 工具每重试一次都要付钱）→ 黑五弹窗「0 Credits Unlimited」+ 字幕「here retry freely at 0 credits」（这里 0 积分随便重试）→ 达人小窗口播「bring bold big-budget concepts to life while keeping your brand's true style」（大制作创意也能保住品牌调性），配 HAVEN 绿瓶 → 黑五价格页倒计时 → 对比图「Rivals · 2× the Price」vs「Dreamina Seedance 2.5 · ½ the Price」（对手两倍价、Dreamina 半价）→「UNLIMITED TOP MODELS · Seedance Series UP TO 30 DAYS」（顶级模型无限用，Seedance 系列最长 30 天）。其余 2 条本地视频见下方「相关视频」。 可借鉴：①拿同一个商家案例（同一瓶护肤品）串起 3 条素材，分别讲「百万播放、上时代广场」「穿越时代的电影感」「随便重试不扣积分」；②「Take 1 / Take 3」反复重拍 + 「别家每次重试都要钱」是很直观的无限生成钩子；③时代广场大屏画面给 AI 广告做背书。对 Topview：可以拍同结构的 30 秒横屏：同一个商品在 3 个时代/场景里反复重拍，第一屏打「Seedance 2.5、T1 30 天无限」配「随便重试」的画面，另一版用「T1 3.8折」收尾；Topview 不投 Meta，这类素材放 Google/YouTube。不跟它比「对手半价」。 12-10 新扫到同系列 2 条「商家无限用 jojo」（12-02、12-03 首投），把案例换成 JoJo Siwa 等品牌：④「守护品牌灵魂」jojo 4 · 0:27（12-03 首投）：开场男女达人分屏「turn your brand into a template」（把你的品牌变成模板）→ 胶片带串起 HAVEN、JoJo Siwa、黑人女歌手三张案例卡（各标 1.7M / 4.1M / 1M 播放），大字「Where Brand Stories Come to Life」（让品牌故事活起来），字幕「with Dreamina AI your story stays 100% yours」（故事 100% 是你的）→ 舞台「100% YOUR BRAND STYLE」+ JoJo Siwa 三女孩走秀 →「UP TO 30 DAYS UNLIMITED FULL-POWER SEEDANCE 2.5」（最长 30 天满血无限 Seedance 2.5）→「365 DAYS UNLIMITED IMAGES · SEEDREAM 5.0 FLASH · 0 CREDITS」（365 天无限出图）→ 手机看样片 + 三个 3D 卡通女孩，收尾「try your next brand concept freely on Dreamina AI」。⑤「百万播放降维打击」jojo 2 · 0:29（12-02 首投）：同一条胶片带开场「one AI ad hit over a million views」（一条 AI 广告破百万播放）→ 黑衣女歌手 MV 镜头 + 评论弹窗「with viewers praising the production」（观众夸制作）→ 红色走廊动作戏 → 录屏「Create anything you imagine」、产品图转海报、横幅/视频/数字人 →黑五价格页（Basic $0.29 起、倒计时）「unlock up to 30 days of unlimited Seedance 2.5」→ 「365 Days of Seedream 5.0 Flash · 0 Points to Start」蓝发女孩 banner → 弹窗「0 Credits Unlimited」，收尾「Test your next ad idea on Dreamina AI today」。可借鉴（新增）：把「已经爆过的品牌案例 + 播放数」做成胶片带开场，比空讲功能更有说服力。对 Topview：可以用自己客户里跑出量的案例（经授权）做同款胶片带开场，接「Seedance 2.5、T1 30 天无限」，不跟它比价。 12-11 新开投同系列「1204 商家无限用 v2」重剪 10 个创意 ID（12-07 首投，7 支不同片，其中 3 支各开了 2 个 ID），每支 26–32 秒横屏，都是同一套素材（时代广场大屏、JoJo Siwa 风三女孩舞台、HAVEN 护肤瓶、黑白复古男演员、红色展厅）换一个卖点重剪：①「时代广场级 AI 商业大片」jojo 1：「zero studio shoot」「commercial was made entirely with AI」→ 时代广场大屏 →「UP TO 30 DAYS UNLIMITED SEEDANCE 2.5 · 0 CREDITS」→「billboard-ready ads, no agency bill」（能上大屏的广告，不用付广告公司钱）；②「0 积分无限试错」haven 3：开场「RETRY FREELY AT 0 CREDITS」，字幕「brand ads rarely nail the first cut, other AI tools charge per retry」（品牌广告很少一次成，别家每重试一次都收钱）→ 价格页「Seedance 2.5 for half the price of rivals」（半价）；③「一张产品图生成整套物料」lina 2：「one AI ad hit over 1 million views」+ 评论弹窗 → Marketing Studio「turns product photos into posters」+ 自定义数字人 → 年付价格页 →「30 DAYS VIDEO + 365 DAYS IMAGES · 0 CREDITS」；④「拒绝模板化，守住品牌灵魂」haven 4：「stop letting generic AI…」「your story stays 100% yours」→「Dreamina Seedance 2.5 is here」→「Seedream 5.0」365 天出图；⑤「跨越时代的多场景电影级广告」6：「Ancient Egypt to 1920s Paris」→ 多套造型 → 「Up to 78% OFF · $5/month」→ 30 天无限 Seedance 2.5；⑥「护肤、美妆、配饰跨品类」5：口红 + 女达人小窗「beauty」→「founders are turning bold ideas into million-view ads」→「no studio, no crew, zero credit limits」→「at 0 credits, for half the price of rivals」；⑦「100+ AI 形象与专属代言人」7：「pick from over 100 AI avatars or build a custom brand character」→ 黑五倒计时 → 365 天 Seedream 5.0。可借鉴（新增）：一套素材按「不用拍摄 / 不怕重试 / 一图出全套 / 守住品牌风格 / 跨时代场景 / 跨品类 / 数字人代言」7 个卖点各剪一版，同时测哪条话术跑量，成本极低。对 Topview：可以用同一组 Seedance 2.5 成片，按「不用拍摄」「随便重试」「一张商品图出全套」各剪 20–30 秒一版来测，权益只说 Seedance 2.5、T1「30 天无限」，T1 再加「Seedance 2.5 一样的效果，3.8折的价格」；不要跟它的「半价」「78% OFF」去比数字。",
+      "cover": "media/ads_google_CR14467326349909426177.jpg",
+      "versions": [
+        {
+          "id": "CR14467326349909426177",
+          "plat": "google",
+          "fs": "2026-12-07",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR14467326349909426177?region=US",
+          "cover": "media/ads_google_CR14467326349909426177.jpg",
+          "video": "media/ads_google_CR14467326349909426177.mp4",
+          "yt_id": "VYg_JBGl6Tg",
+          "dur": 32,
+          "orient": "land"
+        },
+        {
+          "id": "CR13584339347968098305",
+          "plat": "google",
+          "fs": "2026-12-07",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR13584339347968098305?region=US",
+          "cover": "media/ads_google_CR13584339347968098305.jpg",
+          "video": "media/ads_google_CR13584339347968098305.mp4",
+          "yt_id": "U_1oSdrOIuE",
+          "dur": 28,
+          "orient": "land"
+        },
+        {
+          "id": "CR11433377944689442817",
+          "plat": "google",
+          "fs": "2026-12-07",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR11433377944689442817?region=US",
+          "cover": "media/ads_google_CR11433377944689442817.jpg",
+          "video": "media/ads_google_CR11433377944689442817.mp4",
+          "yt_id": "HGWGGS9sS2Q",
+          "dur": 30,
+          "orient": "land"
+        },
+        {
+          "id": "CR10899701388846039041",
+          "plat": "google",
+          "fs": "2026-12-07",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR10899701388846039041?region=US",
+          "cover": "media/ads_google_CR10899701388846039041.jpg",
+          "video": "media/ads_google_CR10899701388846039041.mp4",
+          "yt_id": "BQ0AgY5nNTE",
+          "dur": 28,
+          "orient": "land"
+        },
+        {
+          "id": "CR09653893141924675585",
+          "plat": "google",
+          "fs": "2026-12-07",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR09653893141924675585?region=US",
+          "cover": "media/ads_google_CR09653893141924675585.jpg",
+          "video": "media/ads_google_CR09653893141924675585.mp4",
+          "yt_id": "VYg_JBGl6Tg",
+          "dur": 32,
+          "orient": "land"
+        },
+        {
+          "id": "CR08836700915789463553",
+          "plat": "google",
+          "fs": "2026-12-07",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR08836700915789463553?region=US",
+          "cover": "media/ads_google_CR08836700915789463553.jpg",
+          "video": "media/ads_google_CR08836700915789463553.mp4",
+          "yt_id": "sb2cxRIC5OI",
+          "dur": 29,
+          "orient": "land"
+        },
+        {
+          "id": "CR08358193455381348353",
+          "plat": "google",
+          "fs": "2026-12-07",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR08358193455381348353?region=US",
+          "cover": "media/ads_google_CR08358193455381348353.jpg",
+          "video": "media/ads_google_CR08358193455381348353.mp4",
+          "yt_id": "JtceRegmhoU",
+          "dur": 31,
+          "orient": "land"
+        },
+        {
+          "id": "CR07058975331629137921",
+          "plat": "google",
+          "fs": "2026-12-07",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR07058975331629137921?region=US",
+          "cover": "media/ads_google_CR07058975331629137921.jpg",
+          "video": "media/ads_google_CR07058975331629137921.mp4",
+          "yt_id": "JtceRegmhoU",
+          "dur": 31,
+          "orient": "land"
+        },
+        {
+          "id": "CR06847235780398546945",
+          "plat": "google",
+          "fs": "2026-12-07",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR06847235780398546945?region=US",
+          "cover": "media/ads_google_CR06847235780398546945.jpg",
+          "video": "media/ads_google_CR06847235780398546945.mp4",
+          "yt_id": "BQ0AgY5nNTE",
+          "dur": 28,
+          "orient": "land"
+        },
+        {
+          "id": "CR06393498117940969473",
+          "plat": "google",
+          "fs": "2026-12-07",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR06393498117940969473?region=US",
+          "cover": "media/ads_google_CR06393498117940969473.jpg",
+          "video": "media/ads_google_CR06393498117940969473.mp4",
+          "yt_id": "saUMRPUx3zo",
+          "dur": 26,
+          "orient": "land"
+        },
+        {
+          "id": "CR13420330146255077377",
+          "plat": "google",
+          "fs": "2026-12-03",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR13420330146255077377?region=US",
+          "cover": "media/ads_google_CR13420330146255077377.jpg",
+          "video": "media/ads_google_CR13420330146255077377.mp4",
+          "yt_id": "5JYMoLzmsTg",
+          "dur": 29,
+          "orient": "land"
+        },
+        {
+          "id": "CR09271388989540007937",
+          "plat": "google",
+          "fs": "2026-12-03",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR09271388989540007937?region=US",
+          "cover": "media/ads_google_CR09271388989540007937.jpg",
+          "video": "media/ads_google_CR09271388989540007937.mp4",
+          "yt_id": "4U1X5ozXeeU",
+          "dur": 27,
+          "orient": "land"
+        },
+        {
+          "id": "CR06978212354278293505",
+          "plat": "google",
+          "fs": "2026-12-03",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR06978212354278293505?region=US",
+          "cover": "media/ads_google_CR06978212354278293505.jpg",
+          "video": "media/ads_google_CR06978212354278293505.mp4",
+          "yt_id": "WuDKxurmyAQ",
+          "dur": 30,
+          "orient": "land"
+        },
+        {
+          "id": "CR05268744451970301953",
+          "plat": "google",
+          "fs": "2026-12-03",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR05268744451970301953?region=US",
+          "cover": "media/ads_google_CR05268744451970301953.jpg",
+          "video": "media/ads_google_CR05268744451970301953.mp4",
+          "yt_id": "AJV2GWUn0R0",
+          "dur": 33,
+          "orient": "land"
+        },
+        {
+          "id": "CR02868624917744582657",
+          "plat": "google",
+          "fs": "2026-12-03",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR02868624917744582657?region=US",
+          "cover": "media/ads_google_CR02868624917744582657.jpg",
+          "video": "media/ads_google_CR02868624917744582657.mp4",
+          "yt_id": "4U1X5ozXeeU",
+          "dur": 27,
+          "orient": "land"
+        },
+        {
+          "id": "CR02360492216037670913",
+          "plat": "google",
+          "fs": "2026-12-03",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR02360492216037670913?region=US",
+          "cover": "media/ads_google_CR02360492216037670913.jpg",
+          "video": "media/ads_google_CR02360492216037670913.mp4",
+          "yt_id": "2JhpK0oNQos",
+          "dur": 27,
+          "orient": "land"
+        },
+        {
+          "id": "CR00363480032833699841",
+          "plat": "google",
+          "fs": "2026-12-03",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR00363480032833699841?region=US",
+          "cover": "media/ads_google_CR00363480032833699841.jpg",
+          "video": "media/ads_google_CR00363480032833699841.mp4",
+          "yt_id": "AJV2GWUn0R0",
+          "dur": 33,
+          "orient": "land"
+        },
+        {
+          "id": "CR15969178419346800641",
+          "plat": "google",
+          "fs": "2026-12-02",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR15969178419346800641?region=US",
+          "cover": "media/ads_google_CR15969178419346800641.jpg",
+          "video": "media/ads_google_CR15969178419346800641.mp4",
+          "yt_id": "pSQyUhGtEiE",
+          "dur": 28,
+          "orient": "land"
+        }
+      ],
+      "series_n": 21,
+      "window_n": 18
+    },
+    "google-pollo-chatgpt-codex": {
+      "key": "google-pollo-chatgpt-codex",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "产品功能演示",
+      "short_title": "Pollo 进 ChatGPT / Codex 官方片",
+      "title": "Pollo AI · US：官方片「Pollo AI 进了 ChatGPT 和 Codex」32 秒（横屏，素材名 MCP_GPT6）",
+      "analysis": "为什么做：Pollo 跟进「在 ChatGPT 里出片」这波，把自己的插件做成官方品牌片投 YouTube，同时强调插件里能调多个模型。画面：开场是商场中庭有人从栏杆跳下、俯拍落到蹦床（AI 生成的爽镜头）→ 黑底橙色光球 →「Pollo AI is now in ChatGPT and Codex」→ 模型名轮换「Pollo 3.0 / Kling 3.0 / WAN 3.0」→ ChatGPT「Plugins」页搜到 Pollo AI（Create AI images and videos）→ 输入框「I want to make an animated commercial for soda」（我想给汽水做一支动画广告）→ 橙色 Pollo 汽水罐爆开的动画成片 → 收尾「MEET POLLO AI IN CHATGPT AND CODEX」。可借鉴：一句需求 → 直接看成片，32 秒讲清楚「在哪用、能做什么」；开头先放 3 秒高能镜头抓眼球。对 Topview：昨天已有 Arcads、Runway、InVideo、Pollo 达人在推「聊天里出片」，Pollo 今天又补了官方片，说明这是各家共同方向。Topview 如果有对话式入口，可以拍同款「一句话 → 商品广告成片」，生成用 Seedance 2.5（30 天无限）。",
+      "cover": "media/ads_google_CR16951032957101932545.jpg",
+      "versions": [
+        {
+          "id": "CR16951032957101932545",
+          "plat": "google",
+          "fs": "2026-12-08",
+          "adv": "NEXGENAI LIMITED",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR16951032957101932545?region=US",
+          "cover": "media/ads_google_CR16951032957101932545.jpg",
+          "video": "media/ads_google_CR16951032957101932545.mp4",
+          "yt_id": "5gwLvl49lzk",
+          "dur": 32,
+          "orient": "land"
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1
+    },
+    "google-pollo-magi2": {
+      "key": "google-pollo-magi2",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "模型或效果对比",
+      "short_title": "MAGI-2 上线 Pollo：飙车大片",
+      "title": "Pollo AI · US：MAGI-2 主宣片「多镜头脚本、毫秒级剪切」49 秒（横屏，素材名 magi_2_主宣正片）",
+      "analysis": "为什么做：MAGI-2 是近期热度上来的新模型，Pollo 抢先做「MAGI-2 现已上线 Pollo」的主宣片，用一段完整动作戏证明多镜头能力。画面：迈阿密风海滨大道，空中爆炸、飞马掠过 → 橙色大字「MAGI-2」→ 红绿灯特写叠字「MULTI-SHOT SCRIPTS」「CUT TO THE MILLISECOND」（多镜头脚本、剪到毫秒）、角落是提示词小窗 → 后视镜里白胡子老头咬牙 → 山路漂移扬尘 → 橙色宝马跑车正面甩尾 → 卷发女孩开车惊叫 → 同一台橙色车换成 3D 动画风继续飙（「Now 3D」）→ 收尾「MAGI-2 · NOW ON POLLO AI · CREATE ANYWHERE | ON WEB & APP」。可借鉴：新模型上线不讲参数，直接放一段 40 秒以上的连续动作戏，中间切一次画风（写实 → 3D），一眼看出镜头连贯和风格切换。对 Topview：Topview 上新模型时也可以剪一段 30–45 秒「同一个角色、同一辆车、多镜头」的动作戏当主宣，片尾挂 Seedance 2.5「30 天无限」；Wan 3.0 可以说「30 秒 720p 只要 $1.20，365 天无限」。",
+      "cover": "media/ads_google_CR13252451763123912705.jpg",
+      "versions": [
+        {
+          "id": "CR13252451763123912705",
+          "plat": "google",
+          "fs": "2026-12-08",
+          "adv": "NEXGENAI LIMITED",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR13252451763123912705?region=US",
+          "cover": "media/ads_google_CR13252451763123912705.jpg",
+          "video": "media/ads_google_CR13252451763123912705.mp4",
+          "yt_id": "bDrAmyWCRaw",
+          "dur": 49,
+          "orient": "land"
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1
+    },
+    "google-pollo-imessage-meme": {
+      "key": "google-pollo-imessage-meme",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "短剧/故事",
+      "short_title": "聊天截图梗：给女友补做巴黎视频",
+      "title": "Pollo AI · US：iMessage 聊天梗「忘了给女朋友做视频，Seedance 2.5 补救结果翻车」20 秒（竖屏，素材名 Jev_meme_Imessage聊天）",
+      "analysis": "为什么做：用聊天截图梗做原生感广告，不像广告，适合 Shorts 信息流。画面：iPhone iMessage 界面，女友「my everything ❤️」问「Babe, did you make that video I asked for?」（宝贝，我让你做的视频做了吗？），每条消息下面弹一个「JEV Analysis」危险等级小框（真实意图：她记得；最佳回应：别说忘了；危险等级 87%）→ 女友「It's okay, take your time :)」，危险升到 96%（「其实不 OK，马上做完」）→ 男生打字「I forgot to h…」删掉、改「Almost done ❤️」→ 切 Pollo App：选 Seedance 2.5、上传两人合照、提示词「Turn us into a cinematic romantic video in Paris at sunset」（把我们变成巴黎日落浪漫电影）→ 发出埃菲尔铁塔前接吻的视频 → 女友「This is literally us in Paris」→ 转折「We've never been to Paris」（我们从没去过巴黎），危险等级 100%，画面变红出警告三角。可借鉴：①情侣聊天 + 「危险等级」弹框是现成的梗格式，结尾反转好笑；②中间 3 秒录屏就把「合照 + 一句提示词 + Seedance 2.5」交代完。对 Topview：可以照搬「聊天截图梗」：节日前「答应给对象/老板的视频还没做」→ Topview 30 秒搞定 → 反转笑点，录屏里亮出 Seedance 2.5「30 天无限」。",
+      "cover": "media/ads_google_CR12148225429488009217.jpg",
+      "versions": [
+        {
+          "id": "CR12148225429488009217",
+          "plat": "google",
+          "fs": "2026-12-08",
+          "adv": "NEXGENAI LIMITED",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR12148225429488009217?region=US",
+          "cover": "media/ads_google_CR12148225429488009217.jpg",
+          "video": "media/ads_google_CR12148225429488009217.mp4",
+          "yt_id": "Cy4QdjYlZDA",
+          "dur": 20,
+          "orient": "port"
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1
+    },
+    "meta-arcads-lighting-list": {
+      "key": "meta-arcads-lighting-list",
+      "brand": "Arcads",
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "UGC 口播与真人",
+      "short_title": "达人口播：AI 拍片 28 种布光",
+      "title": "Arcads 达人 · US：「AI 拍片必会的 25–28 种布光」清单口播（英语 / 西语 / 土耳其语三位达人，22–43 秒竖屏）",
+      "analysis": "为什么做：Arcads 用「干货清单」类达人口播引流，内容是 AI 视频提示词知识，广告文案统一是「Try Arcads AI free for 3 days」（免费试用 3 天）。系列共 3 条，三位达人同一个格式、各用自己的语言。画面：①Kayvon Jafarzadeh（英语，24 秒，12-10 首投）：男生在家对镜头说，顶部「28 lighting styles every AI filmmaker should know」（AI 拍片人必会的 28 种布光），右侧清单逐条点亮（High key、Low key、Rembrandt、Butterfly、Golden hour、Neon light……），每讲一种他身后的房间灯光就跟着变，同时手前小窗放一段标「video generated with arcads」的示例片，结尾「Comment \"AI\" for a guide with all of these + the prompts」（评论 AI 领全部提示词）；②Ana Tejedor（西语，43 秒，12-09 首投）：「25 tipos de iluminación que puedes crear con IA」（用 AI 能做的 25 种布光），沙发上口播，小窗示例标号（2. 低调光、5. 环形光、8. 轮廓光、12. 顶光、18. 窗光、19. 百叶窗光、22. 屏幕光、25. 剧场光），后半段对镜头讲「你没有借口了」；③aicatalks（土耳其语，22 秒，12-10 首投）：「Ai ile üretiyorsan bilmen gereken ışık stilleri」（用 AI 做视频必须知道的布光），同样清单逐条累加到 24 种，每种都换真实灯光 + Arcads 示例片。可借鉴：「清单 + 真人示范 + AI 示例小窗」三层同屏，干货感强、完播高；「评论关键词领提示词」拿互动。同一脚本给多语种达人各拍一版，低成本覆盖多个市场。对 Topview：可以出「电商广告必会的 10 种镜头 / 布光」清单口播，小窗放 Topview 生成的示例，结尾「评论 TOPVIEW 领提示词」，生成用 Seedance 2.5（30 天无限）。",
+      "cover": "media/ads_meta_1661665498770504.jpg",
+      "versions": [
+        {
+          "id": "1661665498770504",
+          "plat": "meta",
+          "fs": "2026-12-10",
+          "adv": "aicatalks with Arcads AI",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1661665498770504",
+          "cover": "media/ads_meta_1661665498770504.jpg",
+          "video": "media/ads_meta_1661665498770504.mp4",
+          "orient": "port",
+          "dur": 22
+        },
+        {
+          "id": "1047639201043501",
+          "plat": "meta",
+          "fs": "2026-12-10",
+          "adv": "Kayvon Jafarzadeh with Arcads AI",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1047639201043501",
+          "cover": "media/ads_meta_1047639201043501.jpg",
+          "video": "media/ads_meta_1047639201043501.mp4",
+          "orient": "port",
+          "dur": 24
+        },
+        {
+          "id": "2774763876259590",
+          "plat": "meta",
+          "fs": "2026-12-09",
+          "adv": "Ana Tejedor with Arcads AI",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2774763876259590",
+          "cover": "media/ads_meta_2774763876259590.jpg",
+          "video": "media/ads_meta_2774763876259590.mp4",
+          "orient": "port",
+          "dur": 43
+        }
+      ],
+      "series_n": 3,
+      "window_n": 3
+    },
+    "meta-arcads-deniz": {
+      "key": "meta-arcads-deniz",
+      "brand": "Arcads",
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "UGC 口播与真人",
+      "short_title": "土耳其达人：AI 角色街头 vlog",
+      "title": "Arcads 达人 deniz.akkabak · US：「AI 达人拿球鞋口播」+「降世神通 Aang 逛伊斯坦布尔」两条（65–79 秒竖屏）",
+      "analysis": "为什么做：Arcads 找土耳其创作者 deniz.akkabak 拍两条作品，展示「AI 演员 + 产品参考图」和「AI 角色放进真实街景」，文案同样是「免费试用 3 天」。系列共 2 条（都是 12-09 首投）。画面：①3003315（65 秒）：橙色背景前短发女生拿一双酒红色 New Balance 跑鞋口播、翻看鞋舌，嘴唇颜色中途一变（暗示是 AI 生成的演员）→ 拉远成全身，她手边弹出「PROMPT」「PRODUCT」「REFERENCE」节点框，演示「提示词 + 商品图 + 人物参考」怎么连 → 换到写着阿拉伯文招牌的街景继续口播 → 举起「arcads」牌子收尾；②1110291（79 秒）：「降世神通」里的光头僧人 Aang（黄围巾）在伊斯坦布尔街头：钓鱼、水果摊、清真寺广场用气流扫地、劈石头、掌心托火球、在博斯普鲁斯海峡渡轮上，最后飞天野牛 Appa 出现在路边，路人举手机拍——像一条街头 vlog。可借鉴：①节点框把「提示词 + 商品 + 人物参考」直接画在画面里，教学一目了然；②经典动漫角色进真实城市街景，猎奇感强、易传播（注意版权风险）。对 Topview：Topview 的「商品图 + 数字人」可以拍同款 60 秒：真人拿商品 → 屏幕里同一商品的 AI 口播版，结尾挂 Seedance 2.5「30 天无限」；动漫 IP 角色题材有版权风险，不跟。",
+      "cover": "media/ads_meta_3003315786704743.jpg",
+      "versions": [
+        {
+          "id": "3003315786704743",
+          "plat": "meta",
+          "fs": "2026-12-09",
+          "adv": "deniz.akkabak with Arcads AI",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=3003315786704743",
+          "cover": "media/ads_meta_3003315786704743.jpg",
+          "video": "media/ads_meta_3003315786704743.mp4",
+          "orient": "port",
+          "dur": 65
+        },
+        {
+          "id": "1110291832036945",
+          "plat": "meta",
+          "fs": "2026-12-09",
+          "adv": "deniz.akkabak with Arcads AI",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1110291832036945",
+          "cover": "media/ads_meta_1110291832036945.jpg",
+          "video": "media/ads_meta_1110291832036945.mp4",
+          "orient": "land",
+          "dur": 79
+        }
+      ],
+      "series_n": 2,
+      "window_n": 2
+    },
+    "meta-dreamina-kdrama-canvas-kr": {
+      "key": "meta-dreamina-kdrama-canvas-kr",
+      "brand": "Dreamina",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "短剧/故事",
+      "short_title": "Canvas 一次做出一集韩剧",
+      "title": "Dreamina 达人 · KR：「用 Codex / Canvas 一次做出一集 K-drama」系列（《오락실의 그녀》、썸 타는 겨울 등，横屏为主）",
+      "analysis": "为什么做：一批达人演示「把人物、服装、地点照片连进 Dreamina Canvas，写好分镜和台词，用 Seedance 出一集韩剧」，有的接 Codex（编程 Agent）自动跑，每条都挂黑五 $5 七天无限。画面：主视频 51 秒（김마요，《오락실의 그녀》中文意思「电玩厅的她」第 2 话）：横屏，夜晚路边大排档，女主和男主喝酒、大妈端菜，台词字幕（剧情是「约会去大排档结果被宰了几十万韩元」）→ Canvas 录屏：两张人物照连到视频节点、在台词旁写「喝一口、愣一下」这样的动作提示 → 黑底大字「$5 · 7일 무제한」（5 美元 7 天无限）→「혜택은 프로필 링크에서」（福利在主页链接）。可借鉴：横屏韩剧质感 + 「台词旁写一句动作」的细节教学，很好学。对 Topview：韩国区可以做「一张人物照 + 一段台词 → 一集韩剧」的教程，第一屏放 Seedance 2.5「30 天无限」，对比时讲 T1「Seedance 2.5 一样的效果，3.8折的价格」。 12-11 新开投 2 条（12-09 首投）：①Leizi 56 秒「할머니가 도둑을 손주로 착각했다」（奶奶把小偷错认成孙子）：女达人先讲福利「최대 10번 무료 추첨」（最多 10 次免费抽奖）→ 农村老屋里蒙面黑衣小偷被奶奶捏脸、塞饭碗，小偷只好「…네 할머니」（……是，奶奶），奶奶喊「엄마 왔다~」（妈妈回来了）→ Canvas 录屏：人物、场景照片节点，「색상 조정」（调色）→「Seedance 2.0 최대 10번 무료」→「링크랑 캔버스 DM 드려요」（链接和 Canvas 私信给你）；②The Strange Tale 80 秒《우산의 주인》（雨伞的主人）EP.3「무너지는 트리」（倒塌的圣诞树）：横屏，圣诞集市大树倒下、女主抱孩子跳上屋顶、最后一跃手滑被男主抓住手腕、给他伤手缠红围巾 → 后半段 Canvas 录屏教怎么做，「신규 사용자 무료 보상」（新用户免费奖励）→ 评论「Dreamina」领链接。可借鉴（新增）：「连续剧 EP.3」让观众追更，比单集教程更容易涨粉；家庭反转喜剧（奶奶 × 小偷）对韩国中老年题材很对口。",
+      "cover": "media/ads_meta_3092552641080894.jpg",
+      "versions": [
+        {
+          "id": "3092552641080894",
+          "plat": "meta",
+          "fs": "2026-12-09",
+          "adv": "Leizi with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=3092552641080894",
+          "cover": "media/ads_meta_3092552641080894.jpg",
+          "video": "media/ads_meta_3092552641080894.mp4",
+          "orient": "port",
+          "dur": 56
+        },
+        {
+          "id": "1678755380422504",
+          "plat": "meta",
+          "fs": "2026-12-09",
+          "adv": "The Strange Tale with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1678755380422504",
+          "cover": "media/ads_meta_1678755380422504.jpg",
+          "video": "media/ads_meta_1678755380422504.mp4",
+          "orient": "land",
+          "dur": 80
+        },
+        {
+          "id": "4660996150885324",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "Spellcraft with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=4660996150885324",
+          "cover": "media/ads_meta_4660996150885324.jpg",
+          "video": "media/ads_meta_4660996150885324.mp4",
+          "orient": "port",
+          "dur": 58
+        },
+        {
+          "id": "4106228019743244",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "멘헤라 오사카 with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=4106228019743244",
+          "cover": "media/ads_meta_4106228019743244.jpg",
+          "video": "media/ads_meta_4106228019743244.mp4",
+          "orient": "port",
+          "dur": 66
+        },
+        {
+          "id": "3042436696096294",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "Byul.scene with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=3042436696096294",
+          "cover": "media/ads_meta_3042436696096294.jpg",
+          "video": "media/ads_meta_3042436696096294.mp4",
+          "orient": "port",
+          "dur": 63
+        },
+        {
+          "id": "2376101569911859",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "김마요 with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2376101569911859",
+          "cover": "media/ads_meta_2376101569911859.jpg",
+          "video": "media/ads_meta_2376101569911859.mp4",
+          "orient": "land",
+          "dur": 56
+        },
+        {
+          "id": "2074859759889320",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "Spellcraft with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2074859759889320",
+          "cover": "media/ads_meta_2074859759889320.jpg",
+          "video": "media/ads_meta_2074859759889320.mp4",
+          "orient": "port",
+          "dur": 54
+        },
+        {
+          "id": "1852202402483205",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "Spellcraft with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1852202402483205",
+          "cover": "media/ads_meta_1852202402483205.jpg",
+          "video": "media/ads_meta_1852202402483205.mp4",
+          "orient": "port",
+          "dur": 68
+        },
+        {
+          "id": "1782306536198492",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "uns_hit_lab with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1782306536198492",
+          "cover": "media/ads_meta_1782306536198492.jpg",
+          "video": "media/ads_meta_1782306536198492.mp4",
+          "orient": "port",
+          "dur": 67
+        },
+        {
+          "id": "1729775062493093",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "김마요 with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1729775062493093",
+          "cover": "media/ads_meta_1729775062493093.jpg",
+          "video": "media/ads_meta_1729775062493093.mp4",
+          "orient": "land",
+          "dur": 51
+        },
+        {
+          "id": "1504249018310172",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "after10room with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1504249018310172",
+          "cover": "media/ads_meta_1504249018310172.jpg",
+          "video": "media/ads_meta_1504249018310172.mp4",
+          "orient": "port",
+          "dur": 104
+        },
+        {
+          "id": "1142132085129459",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "3d.min.e with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1142132085129459",
+          "cover": "media/ads_meta_1142132085129459.jpg",
+          "video": "media/ads_meta_1142132085129459.mp4",
+          "orient": "port",
+          "dur": 58
+        }
+      ],
+      "series_n": 37,
+      "window_n": 12
+    },
+    "single-CR10284962788489035777": {
+      "key": "single-CR10284962788489035777",
+      "brand": "Higgsfield",
+      "competitor": "Higgsfield",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "短剧/故事",
+      "short_title": "达人 AI 短片当广告（2 部）",
+      "title": "Higgsfield · KR：拿达人 Chris Machowski 的 AI 短片当广告投（《Two Ravens》动画 7:12 + 惊悚短片《SKIM》1:38）",
+      "analysis": "画面：Chris Machowski 的 7 分钟黑暗奇幻动画短片（简介写入选 DMOFF 2026 官方单元，是「小团队用 AI 辅助做动画能做到多远」的测试）。整片统一成厚涂油画质感：开场木门上「TWO RAVENS」片名 → 铁匠锻剑、火花特写 → 卫兵把铁匠从铁匠铺拖走、神父特写 → 紫袍巫师在刻满符文的石室里施法、紫色雷光 → 雪山远景、乌鸦掠过城堡庭院。全片没有教程和口播，也没有价格信息，就是一部完整作品。 可借鉴：Higgsfield 在韩国区直接拿「达人的完整 AI 动画作品」当品牌片投，卖的是「画风统一、角色前后一致」的上限，而不是功能清单。对 Topview：可以挑 1 部用 Seedance 2.5 做的统一画风短剧/动画（韩国观众吃古装、奇幻），剪 30–60 秒精华版投放，片尾一句「用 Topview 做的」，权益口径用「Seedance 2.5 30 天无限」。 12-11 新开投第 2 条（12-09 首投，同一广告主 RANSOMWEAR LLC、同一作者）：YouTube《SKIM | 90 Second Short Film | Thriller》1:38 横屏惊悚短片：一个满脸淤青、嘴被布勒住的男人在昏暗客厅里流泪 → 蒙面黑衣人在房里走动、地上摔碎的全家福相框 → 墙上破洞、男人跪在地上 → 片尾「Written | Directed | Edited by Chris Machowski」。同样没有教程、价格和产品画面，只是一部完整作品。可借鉴（新增）：Higgsfield 连续两周在韩国区投同一位作者的 AI 短片（动画 → 写实惊悚），等于用「作者作品集」做品牌形象投放。",
+      "cover": "media/ads_google_CR02894172620171771905.jpg",
+      "versions": [
+        {
+          "id": "CR02894172620171771905",
+          "plat": "google",
+          "fs": "2026-12-09",
+          "adv": "RANSOMWEAR LLC",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR00383321132473778177/creative/CR02894172620171771905?region=KR",
+          "cover": "media/ads_google_CR02894172620171771905.jpg",
+          "video": "media/ads_google_CR02894172620171771905.mp4",
+          "yt_id": "dXoSYdpLYcI",
+          "dur": 98,
+          "orient": "land"
+        },
+        {
+          "id": "CR10284962788489035777",
+          "plat": "google",
+          "fs": "2026-12-03",
+          "adv": "RANSOMWEAR LLC",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR00383321132473778177/creative/CR10284962788489035777?region=KR",
+          "cover": "media/ads_google_CR10284962788489035777.jpg",
+          "video": "",
+          "yt_id": "4V56VkR0OvA",
+          "dur": 432,
+          "orient": "land"
+        }
+      ],
+      "series_n": 2,
+      "window_n": 2
+    },
+    "vidu-q4-preview-kr": {
+      "key": "vidu-q4-preview-kr",
+      "brand": "Vidu",
+      "competitor": "Vidu",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "模型或效果对比",
+      "short_title": "Vidu Q4 预告系列（英文横版）",
+      "title": "Vidu Q4 Preview · KR：英文横版系列（共 4 条，23–26 秒：动漫打斗、电影级混剪、萌宠播客、游戏风短片）",
+      "analysis": "系列共 3 条（广告主 ShengShu AI HK Limited，12-03 同日首投，投韩国区但全是英文横版），同一次 Vidu Q4 Preview 上线的三个卖点各拍一条：①动漫短剧「一张立绘 → 多镜头角色一致」0:23（本卡主视频）：23 秒横屏英文，顶部一直挂着标题「Vidu Q4 Preview · One Image, Multi-Shot, Consistent Video」（一张图、多镜头、角色一致），左下角常驻一张黑衣少年的全身立绘（角色参考图），下面是 Vidu 提示词框。正片是雨夜霓虹街头的日漫风打斗：黑发少年持刀对战白发长风衣剑士，台词字幕「Too slow.」「Your shadow belongs to me」「Then I'll burn it away!」，蓝色雷电特效、刀光、冲刺，多个机位来回切，少年的脸和衣服始终一致；结尾 Vidu 标志压在动漫海报墙上 + vidu.com。素材名写「动漫短剧_角色一致性与多镜头_立绘到剧情」，投韩国区但用英文。 ②「电影级视觉」大片混剪 0:23：23 秒横屏英文混剪，宣传 Vidu Q4 Preview。每个镜头下方都叠着一个 Vidu 提示词输入框，大字依次是「Cinematic visuals」「all in one seamless flow」「image-to-video」「complex scenes connect smoothly」「lighting」「camera movement」「every frame is full of cinematic feel」「straight to the final cut」：太空战舰、巨兽从海里伸手抓航母、瞳孔里倒映火箭发射、火箭升空、太空站、城市楼群间涌来的巨浪；结尾 Vidu 标志压在影视海报墙上 + vidu.com。素材名写「影视短片_电影级视觉表现_二创」，投韩国区但用英文。 ③萌宠播客小剧场「戴耳机的猫狗抢主人薯片」0:24：24 秒横屏英文。戴耳机的橘猫和柯基坐在播客麦克风前像主播一样对话，男主人拿着一袋薯片走进来（字幕「Just one chip」「into a hilarious comedy」）；中间切 Vidu 网页录屏「Create Anything You Imagine」，字幕「just describe the scene and dialogue」「It generates video and sound together」（写好场景和台词，视频和声音一起生成）；再回到猫狗说话「bringing every character and every punchline to life」，结尾「Try Vidu Q4 Preview today!」+ Vidu 标志。素材名写「萌宠短剧音画同步拟人对白反转」。 可借鉴：一次上线拆成「角色一致 / 电影感 / 音画同步」三条各讲一个卖点；提示词框或角色参考图和成片同屏，不用解说就看懂；萌宠拟人播客、日漫打斗都是正火题材。对 Topview：照这个结构给 Seedance 2.5 / T1 拍一组 3 条 20 秒左右的卖点片（角色一致对照片、提示词框 + 大片混剪、同一对宠物的拟人对白小剧场，原创角色系列格式可借但不用 Swordcat），结尾统一一句「Seedance 2.5、T1 30 天无限」。 12-11 新开投第 4 条（12-09 首投，素材名「Vidu Q4-视频-游戏电影」，投韩国区、英文横屏 26 秒）：GTA 风海滨小镇雨后黄昏，黑色跑车停下、皮衣男下车，与另一男人交换手提箱 → 字幕「One set of references. Multiple shots. One cinematic story.」（一组参考图、多个镜头、一个电影故事）→ 录屏「Open Vidu, upload your reference images, select Vidu Q4 Preview」→「generate a complete short film in one click」（一键生成完整短片）→ 握手特写、男主近景「the characters stay consistent」（角色保持一致）→「Create your next game-inspired story with Vidu」。",
+      "cover": "media/ads_google_CR16796511990980804609.jpg",
+      "versions": [
+        {
+          "id": "CR16796511990980804609",
+          "plat": "google",
+          "fs": "2026-12-09",
+          "adv": "ShengShu AI HK Limited",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR13500956930192965633/creative/CR16796511990980804609?region=KR",
+          "cover": "media/ads_google_CR16796511990980804609.jpg",
+          "video": "media/ads_google_CR16796511990980804609.mp4",
+          "yt_id": "ZZLksJWnsW8",
+          "dur": 26,
+          "orient": "land"
+        },
+        {
+          "id": "CR13697917249849917441",
+          "plat": "google",
+          "fs": "2026-12-03",
+          "adv": "ShengShu AI HK Limited",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR13500956930192965633/creative/CR13697917249849917441?region=KR",
+          "cover": "media/ads_google_CR13697917249849917441.jpg",
+          "video": "media/ads_google_CR13697917249849917441.mp4",
+          "yt_id": "Up9aQjW1MJI",
+          "dur": 24,
+          "orient": "land"
+        },
+        {
+          "id": "CR13431360446904926209",
+          "plat": "google",
+          "fs": "2026-12-03",
+          "adv": "ShengShu AI HK Limited",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR13500956930192965633/creative/CR13431360446904926209?region=KR",
+          "cover": "media/ads_google_CR13431360446904926209.jpg",
+          "video": "media/ads_google_CR13431360446904926209.mp4",
+          "yt_id": "2T5j1v1hfq8",
+          "dur": 23,
+          "orient": "land"
+        },
+        {
+          "id": "CR09175740274016518145",
+          "plat": "google",
+          "fs": "2026-12-03",
+          "adv": "ShengShu AI HK Limited",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR13500956930192965633/creative/CR09175740274016518145?region=KR",
+          "cover": "media/ads_google_CR09175740274016518145.jpg",
+          "video": "media/ads_google_CR09175740274016518145.mp4",
+          "yt_id": "h6BJom3pMSI",
+          "dur": 23,
+          "orient": "land"
+        }
+      ],
+      "series_n": 4,
+      "window_n": 4
+    },
+    "meta-dreamina-motion-kr": {
+      "key": "meta-dreamina-motion-kr",
+      "brand": "Dreamina",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "螃蟹舞动作迁移，西装男照跳",
+      "title": "Dreamina 达人 · KR：「播放过亿的螃蟹舞，让西装男照跳」Motion Capture 动作迁移系列（另有 GTA 首尔版、高中小丑等）",
+      "analysis": "为什么做：主推 Dreamina Canvas 新功能「Motion capture（0 积分）」——从爆款舞蹈里只抽出动作，接一张照片就能让任何人跳同一段；文案「조회수 1억 넘은 그 꽃게춤」（中文意思：播放破亿的那支螃蟹舞）。画面：主视频 38 秒（gpt_haterz）：教室里左边女生、右边西装男同步跳螃蟹舞，字幕「원본과 똑같이 시켜 봤습니다」（让他跟原版一模一样跳）→ 插入黑五海报「$5 · Basic 7일 무제한 · Seedance 2.0」→ Canvas 录屏「Motion capture」抽动作 → 连上西装男照片 → 结尾教程字幕「프롬프트까지 알려 드리는 가이드」（连提示词都告诉你的教程）。可借鉴：「原版 vs AI 版并排跳」是最直观的动作迁移展示，蹭的是韩国已爆的舞蹈梗。对 Topview：可以拍「热门舞蹈 → 让你的品牌吉祥物/代言人照跳」，结尾挂 Seedance 2.5「30 天无限」。 12-11 新开投 2 条（12-09 首投），都是「上传爆款视频 → Ask agent『Analyze this video』拆成提示词 → Motion capture 只抽动作 → Seedance 2.5 重做」：①The Strange Tale 114 秒：把 @Dreamina_AI 自己出的短剧《100일의 거짓말》（100 天的谎言）最终话「黑白变彩色」那场戏，换成粉发女生 × 枪的版本重拍；粉发女主对镜头介绍黑五「단 5달러로 Seedance 2.0 라인업 7일 무제한」（只要 5 美元 Seedance 2.0 全系列 7 天无限），然后 STEP 01–06 分步录屏，最后「LINK IN BIO」；②Geracaotechs 96 秒（葡萄牙语巴西达人，但投放地区是韩国，可能是定向设置问题）：灰姑娘、白雪公主、长发公主举牌拍警局嫌犯照「PRINCESAS FICHADAS」（公主被立案）→ 男博主口播「独家优惠，走我的链接最多 10 条免费视频」→「O NOVO DREAMINA REDESENHADO」（新版 Dreamina）→ 第 1 步上传爆款视频、Analyze this video →「Agente + Seedance」→ 第 2 步 Motion capture（标「BARRADO 被拦：太像电影」「MÃOS PRO ALTO 举起手」）→ 结尾三位公主并排，评论「DREAMINA」领三个提示词。可借鉴（新增）：把「拆解爆款 → 抽动作 → 换角色重拍」做成固定 2 步教程，任何爆款都能套。",
+      "cover": "media/ads_meta_2267033107556165.jpg",
+      "versions": [
+        {
+          "id": "2267033107556165",
+          "plat": "meta",
+          "fs": "2026-12-09",
+          "adv": "Geracaotechs with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2267033107556165",
+          "cover": "media/ads_meta_2267033107556165.jpg",
+          "video": "media/ads_meta_2267033107556165.mp4",
+          "orient": "port",
+          "dur": 96
+        },
+        {
+          "id": "1518783320098500",
+          "plat": "meta",
+          "fs": "2026-12-09",
+          "adv": "The Strange Tale with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1518783320098500",
+          "cover": "media/ads_meta_1518783320098500.jpg",
+          "video": "media/ads_meta_1518783320098500.mp4",
+          "orient": "land",
+          "dur": 114
+        },
+        {
+          "id": "976391895297944",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "gpt_haterz with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=976391895297944",
+          "cover": "media/ads_meta_976391895297944.jpg",
+          "video": "media/ads_meta_976391895297944.mp4",
+          "orient": "port",
+          "dur": 38
+        },
+        {
+          "id": "1588016756692458",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "kim.manyak with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1588016756692458",
+          "cover": "media/ads_meta_1588016756692458.jpg",
+          "video": "media/ads_meta_1588016756692458.mp4",
+          "orient": "port",
+          "dur": 49
+        },
+        {
+          "id": "1466792142245477",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "uns_hit_lab with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1466792142245477",
+          "cover": "media/ads_meta_1466792142245477.jpg",
+          "video": "media/ads_meta_1466792142245477.mp4",
+          "orient": "land",
+          "dur": 44
+        },
+        {
+          "id": "1461305802820325",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "Wil.U82 with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1461305802820325",
+          "cover": "media/ads_meta_1461305802820325.jpg",
+          "video": "media/ads_meta_1461305802820325.mp4",
+          "orient": "port",
+          "dur": 44
+        }
+      ],
+      "series_n": 17,
+      "window_n": 6
+    },
+    "meta-dreamina-bf-kr": {
+      "key": "meta-dreamina-bf-kr",
+      "brand": "Dreamina",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "价格战/促销",
+      "short_title": "黑五 $5 七天无限用 Seedance",
+      "title": "Dreamina 黑五达人矩阵 · KR：「$5 七天无限用 Seedance 2.0，CapCut Pro 最多 10 次免费」（韩语达人各做一条作品）",
+      "analysis": "为什么做：Dreamina 在韩国区铺了大量韩语达人，统一促销话术「단 5달러로 Seedance 2.0 전체 라인업 7일 무제한」（中文意思：只要 5 美元，Seedance 2.0 全系列 7 天无限）+「CapCut Pro 이용자는 최대 10회 무료」（CapCut Pro 用户最多 10 次免费），每个达人各做一条情景剧、美甲店广告、宫殿写真等作品，评论「Dreamina」领链接。画面：主视频 41 秒（차차콩 Chacha.kongg，「现实姐妹情景剧」）：女生躺沙发玩手机、突然惊讶张嘴 → 短发女生站在门口（字幕大意「说好 30 分钟后洗澡……」）→ 切 Dreamina Canvas 录屏：角色照片节点、生成面板、黑五价格页（Seedance 2.0 7 天无限标亮）→ 生成的门口片段 → 结尾黑五福利字卡。右上角常驻「SEEDANCE 무제한」（Seedance 无限）。可借鉴：①「达人作品 + 同一段促销」的矩阵打法，作品题材各不相同，覆盖面大；②角标常驻「无限」。对 Topview：Dreamina 在韩国是「Seedance 2.0、7 天」，我们是「Seedance 2.5、30 天无限」，韩国区广告可以直接把这两点放第一屏，再加 T1「Seedance 2.5 一样的效果，3.8折的价格」。 12-11 新开投 1 条（12-09 首投）：Byul.scene 48 秒「GTA 6 바이스 시티에 카피바라 넣어봤어요」（把水豚放进 GTA 6 罪恶都市）：头顶柚子、穿花衬衫的水豚开快艇在迈阿密风海面飞跃、警船追，柚子飞起来 →「드리미나 캔버스로 따라 만드는 법」（用 Dreamina Canvas 跟着做的方法）：多角度水豚设定图、Canvas 节点 → 水豚戴金链子特写「댓글에 'Dreamina' 남기면 프롬프트 + 링크 보내드려요」（评论 Dreamina 发提示词 + 链接）；文案挂「블프 한정 $5로 Seedance 2.0 7일 무제한」（黑五限定 5 美元 7 天无限）。",
+      "cover": "media/ads_meta_1720637936074164.jpg",
+      "versions": [
+        {
+          "id": "1720637936074164",
+          "plat": "meta",
+          "fs": "2026-12-09",
+          "adv": "Byul.scene with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1720637936074164",
+          "cover": "media/ads_meta_1720637936074164.jpg",
+          "video": "media/ads_meta_1720637936074164.mp4",
+          "orient": "port",
+          "dur": 48
+        },
+        {
+          "id": "987889804043694",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "Chacha.kongg with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=987889804043694",
+          "cover": "media/ads_meta_987889804043694.jpg",
+          "video": "media/ads_meta_987889804043694.mp4",
+          "orient": "port",
+          "dur": 40
+        },
+        {
+          "id": "4722331014678056",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "2mingbg with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=4722331014678056",
+          "cover": "media/ads_meta_4722331014678056.jpg",
+          "video": "media/ads_meta_4722331014678056.mp4",
+          "orient": "port",
+          "dur": 67
+        },
+        {
+          "id": "4403605433264719",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "PARK_foto with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=4403605433264719",
+          "cover": "media/ads_meta_4403605433264719.jpg",
+          "video": "media/ads_meta_4403605433264719.mp4",
+          "orient": "port",
+          "dur": 77
+        },
+        {
+          "id": "29603033732665032",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "Moodmode.ai with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=29603033732665032",
+          "cover": "media/ads_meta_29603033732665032.jpg",
+          "video": "media/ads_meta_29603033732665032.mp4",
+          "orient": "port",
+          "dur": 49
+        },
+        {
+          "id": "2390140311824843",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "tiaz.dev with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2390140311824843",
+          "cover": "media/ads_meta_2390140311824843.jpg",
+          "video": "media/ads_meta_2390140311824843.mp4",
+          "orient": "port",
+          "dur": 58
+        },
+        {
+          "id": "2357344658361621",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "HBY with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2357344658361621",
+          "cover": "media/ads_meta_2357344658361621.jpg",
+          "video": "media/ads_meta_2357344658361621.mp4",
+          "orient": "port",
+          "dur": 90
+        },
+        {
+          "id": "2287286528795048",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "eotte with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2287286528795048",
+          "cover": "media/ads_meta_2287286528795048.jpg",
+          "video": "media/ads_meta_2287286528795048.mp4",
+          "orient": "port",
+          "dur": 65
+        },
+        {
+          "id": "2255644295012053",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "kwakhao with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2255644295012053",
+          "cover": "media/ads_meta_2255644295012053.jpg",
+          "video": "media/ads_meta_2255644295012053.mp4",
+          "orient": "port",
+          "dur": 48
+        },
+        {
+          "id": "1916373306477094",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "seoa.superverse with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1916373306477094",
+          "cover": "media/ads_meta_1916373306477094.jpg",
+          "video": "media/ads_meta_1916373306477094.mp4",
+          "orient": "port",
+          "dur": 122
+        },
+        {
+          "id": "1823527795606516",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "태림전파 with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1823527795606516",
+          "cover": "media/ads_meta_1823527795606516.jpg",
+          "video": "media/ads_meta_1823527795606516.mp4",
+          "orient": "port",
+          "dur": 49
+        },
+        {
+          "id": "1688992086010899",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "AI.sangkyun with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1688992086010899",
+          "cover": "media/ads_meta_1688992086010899.jpg",
+          "video": "media/ads_meta_1688992086010899.mp4",
+          "orient": "port",
+          "dur": 47
+        },
+        {
+          "id": "1589773912989939",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "Tohdut with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1589773912989939",
+          "cover": "media/ads_meta_1589773912989939.jpg",
+          "video": "media/ads_meta_1589773912989939.mp4",
+          "orient": "port",
+          "dur": 37
+        },
+        {
+          "id": "1509360844415825",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "_visio.ai with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1509360844415825",
+          "cover": "media/ads_meta_1509360844415825.jpg",
+          "video": "media/ads_meta_1509360844415825.mp4",
+          "orient": "port",
+          "dur": 57
+        },
+        {
+          "id": "1499542502334562",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "seoa.superverse with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1499542502334562",
+          "cover": "media/ads_meta_1499542502334562.jpg",
+          "video": "media/ads_meta_1499542502334562.mp4",
+          "orient": "port",
+          "dur": 114
+        },
+        {
+          "id": "1457767629889547",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "태림전파 with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1457767629889547",
+          "cover": "media/ads_meta_1457767629889547.jpg",
+          "video": "media/ads_meta_1457767629889547.mp4",
+          "orient": "port",
+          "dur": 44
+        },
+        {
+          "id": "1451525463810095",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "무한엄양 with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1451525463810095",
+          "cover": "media/ads_meta_1451525463810095.jpg",
+          "video": "media/ads_meta_1451525463810095.mp4",
+          "orient": "port",
+          "dur": 43
+        },
+        {
+          "id": "1451103557003940",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "clauder.kr with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1451103557003940",
+          "cover": "media/ads_meta_1451103557003940.jpg",
+          "video": "media/ads_meta_1451103557003940.mp4",
+          "orient": "port",
+          "dur": 55
+        },
+        {
+          "id": "1171053375299953",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "Moodmode.ai with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1171053375299953",
+          "cover": "media/ads_meta_1171053375299953.jpg",
+          "video": "media/ads_meta_1171053375299953.mp4",
+          "orient": "port",
+          "dur": 49
+        },
+        {
+          "id": "1103112112781157",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "hannnalap with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1103112112781157",
+          "cover": "media/ads_meta_1103112112781157.jpg",
+          "video": "media/ads_meta_1103112112781157.mp4",
+          "orient": "port",
+          "dur": 56
+        },
+        {
+          "id": "1007539465242582",
+          "plat": "meta",
+          "fs": "2026-12-04",
+          "adv": "Minjis with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1007539465242582",
+          "cover": "media/ads_meta_1007539465242582.jpg",
+          "video": "media/ads_meta_1007539465242582.mp4",
+          "orient": "port",
+          "dur": 121
+        }
+      ],
+      "series_n": 61,
+      "window_n": 21
+    },
     "meta-arcads-chatgpt": {
       "key": "meta-arcads-chatgpt",
       "brand": "Arcads",
@@ -2759,52 +4168,10 @@
           "video": "media/ads_meta_1172388218703898.mp4",
           "orient": "port",
           "dur": 14
-        },
-        {
-          "id": "1473313978262602",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "invideo",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1473313978262602",
-          "cover": "media/ads_meta_1473313978262602.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1162917562774680",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "invideo",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1162917562774680",
-          "cover": "media/ads_meta_1162917562774680.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1135581565772714",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "invideo",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1135581565772714",
-          "cover": "media/ads_meta_1135581565772714.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
         }
       ],
       "series_n": 9,
-      "window_n": 8
+      "window_n": 5
     },
     "meta-pollo-mcp-gta": {
       "key": "meta-pollo-mcp-gta",
@@ -2903,9 +4270,9 @@
           ],
           "link": "https://www.facebook.com/ads/library/?id=1702695428247928",
           "cover": "media/ads_meta_1702695428247928.jpg",
-          "video": "",
+          "video": "media/ads_meta_1702695428247928.mp4",
           "orient": "port",
-          "dur": 0
+          "dur": 66
         }
       ],
       "series_n": 10,
@@ -3022,9 +4389,9 @@
           ],
           "link": "https://www.facebook.com/ads/library/?id=1727485418769605",
           "cover": "media/ads_meta_1727485418769605.jpg",
-          "video": "",
+          "video": "media/ads_meta_1727485418769605.mp4",
           "orient": "port",
-          "dur": 0
+          "dur": 21
         }
       ],
       "series_n": 7,
@@ -3190,147 +4557,6 @@
       ],
       "series_n": 10,
       "window_n": 10
-    },
-    "dreamina-haven-us": {
-      "key": "dreamina-haven-us",
-      "brand": "Dreamina",
-      "competitor": "CapCut",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "google"
-      ],
-      "platform": "google",
-      "tactic": "价格战/促销",
-      "short_title": "品牌案例 + 30 天无限 Seedance 2.5",
-      "title": "Dreamina · US：品牌案例横屏「商家无限用 Seedance 2.5」系列（HAVEN 护肤 + JoJo Siwa，共 5 条，27–30 秒）",
-      "analysis": "系列共 5 条（前 3 条 HAVEN，后 2 条 JoJo Siwa）（美国，广告主 陈世俣，Dreamina 官方横屏，12-02、12-03 首投，素材名都带「商家无限用 haven」），都拿同一个绿色瓶身的护肤品 HAVEN 当商家案例，讲「品牌用 Dreamina 做广告 + 黑五无限用 Seedance 2.5」，结尾 Dreamina AI 标 + dreamina.capcut.com。各条差别——①「三大品类合集·从百万播放到时代广场」0:30（本卡主视频，12-03 首投）：顶部大字依次是「SKINCARE · BEAUTY · FASHION」（护肤·美妆·时尚），画面有达人口播、HAVEN 绿瓶、粉色唇釉、粉色蝴蝶结 →「REAL FOUNDERS · MILLION-VIEW ADS」（真实品牌创始人做出百万播放广告），舞台上三个女孩 + 「JoJo Siwa」字样 →「FROM IDEA TO TIMES SQUARE BILLBOARD」（从点子到时代广场大屏），纽约时代广场大屏画面 →「NO STUDIO · NO CREW · ZERO CREDIT LIMITS」（不用影棚、不用剧组、不限积分），粉色闪亮产品墙「More Sparkle. More You」（更闪耀，更像你）→「UP TO 30 DAYS UNLIMITED SEEDANCE 2.5」（最长 30 天无限 Seedance 2.5）+ 黑五倒计时弹窗 →「0 CREDITS · HALF THE PRICE OF RIVALS」（0 积分·对手一半的价格）→ HAVEN 绿瓶放在浴室台面。②「跨时代电影级好评大片」0:27（12-03 首投）：「1300 BC」古埃及、「1700s」宫廷画室，字幕「ancient Egypt to 1920s Paris」（从古埃及到 1920 年代巴黎），时代广场大屏播「A Haven Skin… through every era」（穿越每个时代的好肌肤），大字「1M+ VIEWS · MOVIE-GRADE…」（百万+播放·电影级），字幕「one AI brand ad hit over a million views, with viewers calling it a movie」（一条 AI 品牌广告破百万播放，观众说像电影）；「NO COSTUMES · NO SETS · NO CREW」（不用戏服、布景、剧组）→ Dreamina Marketing Studio 录屏「builds multi scene campaigns」（做多场景广告）→ 博物馆红色激光盗宝戏配「UP TO 30 DAYS UNLIMITED SEEDANCE 2.5」「365 DAYS UNLIMITED IMAGES · 0 CREDITS」（365 天无限出图·0 积分），结尾「Test your next ad idea on Dreamina AI today」（今天就在 Dreamina 试你的下一个广告点子）。③「不怕好创意无法实现」0:28（12-02 首投）：同一个人物在「1300 BC」「1920s」里「Take 1」「Take 3」反复重拍，字幕「Brand ads rarely nail the first cut」（品牌广告很少一条过）→ 红字「OTHER AI TOOLS PAY PER RETRY」（别的 AI 工具每重试一次都要付钱）→ 黑五弹窗「0 Credits Unlimited」+ 字幕「here retry freely at 0 credits」（这里 0 积分随便重试）→ 达人小窗口播「bring bold big-budget concepts to life while keeping your brand's true style」（大制作创意也能保住品牌调性），配 HAVEN 绿瓶 → 黑五价格页倒计时 → 对比图「Rivals · 2× the Price」vs「Dreamina Seedance 2.5 · ½ the Price」（对手两倍价、Dreamina 半价）→「UNLIMITED TOP MODELS · Seedance Series UP TO 30 DAYS」（顶级模型无限用，Seedance 系列最长 30 天）。其余 2 条本地视频见下方「相关视频」。 可借鉴：①拿同一个商家案例（同一瓶护肤品）串起 3 条素材，分别讲「百万播放、上时代广场」「穿越时代的电影感」「随便重试不扣积分」；②「Take 1 / Take 3」反复重拍 + 「别家每次重试都要钱」是很直观的无限生成钩子；③时代广场大屏画面给 AI 广告做背书。对 Topview：可以拍同结构的 30 秒横屏：同一个商品在 3 个时代/场景里反复重拍，第一屏打「Seedance 2.5、T1 30 天无限」配「随便重试」的画面，另一版用「T1 3.8折」收尾；Topview 不投 Meta，这类素材放 Google/YouTube。不跟它比「对手半价」。 12-10 新扫到同系列 2 条「商家无限用 jojo」（12-02、12-03 首投），把案例换成 JoJo Siwa 等品牌：④「守护品牌灵魂」jojo 4 · 0:27（12-03 首投）：开场男女达人分屏「turn your brand into a template」（把你的品牌变成模板）→ 胶片带串起 HAVEN、JoJo Siwa、黑人女歌手三张案例卡（各标 1.7M / 4.1M / 1M 播放），大字「Where Brand Stories Come to Life」（让品牌故事活起来），字幕「with Dreamina AI your story stays 100% yours」（故事 100% 是你的）→ 舞台「100% YOUR BRAND STYLE」+ JoJo Siwa 三女孩走秀 →「UP TO 30 DAYS UNLIMITED FULL-POWER SEEDANCE 2.5」（最长 30 天满血无限 Seedance 2.5）→「365 DAYS UNLIMITED IMAGES · SEEDREAM 5.0 FLASH · 0 CREDITS」（365 天无限出图）→ 手机看样片 + 三个 3D 卡通女孩，收尾「try your next brand concept freely on Dreamina AI」。⑤「百万播放降维打击」jojo 2 · 0:29（12-02 首投）：同一条胶片带开场「one AI ad hit over a million views」（一条 AI 广告破百万播放）→ 黑衣女歌手 MV 镜头 + 评论弹窗「with viewers praising the production」（观众夸制作）→ 红色走廊动作戏 → 录屏「Create anything you imagine」、产品图转海报、横幅/视频/数字人 →黑五价格页（Basic $0.29 起、倒计时）「unlock up to 30 days of unlimited Seedance 2.5」→ 「365 Days of Seedream 5.0 Flash · 0 Points to Start」蓝发女孩 banner → 弹窗「0 Credits Unlimited」，收尾「Test your next ad idea on Dreamina AI today」。可借鉴（新增）：把「已经爆过的品牌案例 + 播放数」做成胶片带开场，比空讲功能更有说服力。对 Topview：可以用自己客户里跑出量的案例（经授权）做同款胶片带开场，接「Seedance 2.5、T1 30 天无限」，不跟它比价。",
-      "cover": "media/ads_google_CR13420330146255077377.jpg",
-      "versions": [
-        {
-          "id": "CR13420330146255077377",
-          "plat": "google",
-          "fs": "2026-12-03",
-          "adv": "陈世俣",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR13420330146255077377?region=US",
-          "cover": "media/ads_google_CR13420330146255077377.jpg",
-          "video": "media/ads_google_CR13420330146255077377.mp4",
-          "yt_id": "5JYMoLzmsTg",
-          "dur": 29,
-          "orient": "land"
-        },
-        {
-          "id": "CR09271388989540007937",
-          "plat": "google",
-          "fs": "2026-12-03",
-          "adv": "陈世俣",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR09271388989540007937?region=US",
-          "cover": "media/ads_google_CR09271388989540007937.jpg",
-          "video": "media/ads_google_CR09271388989540007937.mp4",
-          "yt_id": "4U1X5ozXeeU",
-          "dur": 27,
-          "orient": "land"
-        },
-        {
-          "id": "CR06978212354278293505",
-          "plat": "google",
-          "fs": "2026-12-03",
-          "adv": "陈世俣",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR06978212354278293505?region=US",
-          "cover": "media/ads_google_CR06978212354278293505.jpg",
-          "video": "media/ads_google_CR06978212354278293505.mp4",
-          "yt_id": "WuDKxurmyAQ",
-          "dur": 30,
-          "orient": "land"
-        },
-        {
-          "id": "CR05268744451970301953",
-          "plat": "google",
-          "fs": "2026-12-03",
-          "adv": "陈世俣",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR05268744451970301953?region=US",
-          "cover": "media/ads_google_CR05268744451970301953.jpg",
-          "video": "media/ads_google_CR05268744451970301953.mp4",
-          "yt_id": "AJV2GWUn0R0",
-          "dur": 33,
-          "orient": "land"
-        },
-        {
-          "id": "CR02868624917744582657",
-          "plat": "google",
-          "fs": "2026-12-03",
-          "adv": "陈世俣",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR02868624917744582657?region=US",
-          "cover": "media/ads_google_CR02868624917744582657.jpg",
-          "video": "media/ads_google_CR02868624917744582657.mp4",
-          "yt_id": "4U1X5ozXeeU",
-          "dur": 27,
-          "orient": "land"
-        },
-        {
-          "id": "CR02360492216037670913",
-          "plat": "google",
-          "fs": "2026-12-03",
-          "adv": "陈世俣",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR02360492216037670913?region=US",
-          "cover": "media/ads_google_CR02360492216037670913.jpg",
-          "video": "media/ads_google_CR02360492216037670913.mp4",
-          "yt_id": "2JhpK0oNQos",
-          "dur": 27,
-          "orient": "land"
-        },
-        {
-          "id": "CR00363480032833699841",
-          "plat": "google",
-          "fs": "2026-12-03",
-          "adv": "陈世俣",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR00363480032833699841?region=US",
-          "cover": "media/ads_google_CR00363480032833699841.jpg",
-          "video": "media/ads_google_CR00363480032833699841.mp4",
-          "yt_id": "AJV2GWUn0R0",
-          "dur": 33,
-          "orient": "land"
-        },
-        {
-          "id": "CR15969178419346800641",
-          "plat": "google",
-          "fs": "2026-12-02",
-          "adv": "陈世俣",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR15969178419346800641?region=US",
-          "cover": "media/ads_google_CR15969178419346800641.jpg",
-          "video": "media/ads_google_CR15969178419346800641.mp4",
-          "yt_id": "pSQyUhGtEiE",
-          "dur": 28,
-          "orient": "land"
-        }
-      ],
-      "series_n": 11,
-      "window_n": 8
     },
     "meta-creatify-sidehustle": {
       "key": "meta-creatify-sidehustle",
@@ -3967,38 +5193,10 @@
           "video": "media/ads_meta_1183634507679006.mp4",
           "orient": "port",
           "dur": 42
-        },
-        {
-          "id": "1708478150876794",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "hasretsimsek.ai with Polloai APP",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1708478150876794",
-          "cover": "media/ads_meta_1708478150876794.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1605018298060764",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "hasretsimsek.ai with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1605018298060764",
-          "cover": "media/ads_meta_1605018298060764.jpg",
-          "video": "media/ads_meta_1605018298060764.mp4",
-          "orient": "port",
-          "dur": 80
         }
       ],
       "series_n": 30,
-      "window_n": 8
+      "window_n": 6
     },
     "google-pollo-story": {
       "key": "google-pollo-story",
@@ -4297,52 +5495,10 @@
           "video": "media/ads_meta_2575574619590739.mp4",
           "orient": "land",
           "dur": 90
-        },
-        {
-          "id": "892130900648417",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "CapCut",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=892130900648417",
-          "cover": "media/ads_meta_892130900648417.jpg",
-          "video": "media/ads_meta_892130900648417.mp4",
-          "orient": "port",
-          "dur": 67
-        },
-        {
-          "id": "2638524643309600",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "CapCut",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2638524643309600",
-          "cover": "media/ads_meta_2638524643309600.jpg",
-          "video": "media/ads_meta_2638524643309600.mp4",
-          "orient": "port",
-          "dur": 30
-        },
-        {
-          "id": "2068542220519900",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "CapCut",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2068542220519900",
-          "cover": "media/ads_meta_2068542220519900.jpg",
-          "video": "media/ads_meta_2068542220519900.mp4",
-          "orient": "port",
-          "dur": 40
         }
       ],
       "series_n": 5,
-      "window_n": 5
+      "window_n": 2
     },
     "meta-capcut-poses": {
       "key": "meta-capcut-poses",
@@ -5604,933 +6760,6 @@
       "series_n": 2,
       "window_n": 2
     },
-    "meta-dreamina-bf-kr": {
-      "key": "meta-dreamina-bf-kr",
-      "brand": "Dreamina",
-      "competitor": "CapCut",
-      "regions": [
-        "KR"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "价格战/促销",
-      "short_title": "黑五 $5 七天无限用 Seedance",
-      "title": "Dreamina 黑五达人矩阵 · KR：「$5 七天无限用 Seedance 2.0，CapCut Pro 最多 10 次免费」（韩语达人各做一条作品）",
-      "analysis": "为什么做：Dreamina 在韩国区铺了大量韩语达人，统一促销话术「단 5달러로 Seedance 2.0 전체 라인업 7일 무제한」（中文意思：只要 5 美元，Seedance 2.0 全系列 7 天无限）+「CapCut Pro 이용자는 최대 10회 무료」（CapCut Pro 用户最多 10 次免费），每个达人各做一条情景剧、美甲店广告、宫殿写真等作品，评论「Dreamina」领链接。画面：主视频 41 秒（차차콩 Chacha.kongg，「现实姐妹情景剧」）：女生躺沙发玩手机、突然惊讶张嘴 → 短发女生站在门口（字幕大意「说好 30 分钟后洗澡……」）→ 切 Dreamina Canvas 录屏：角色照片节点、生成面板、黑五价格页（Seedance 2.0 7 天无限标亮）→ 生成的门口片段 → 结尾黑五福利字卡。右上角常驻「SEEDANCE 무제한」（Seedance 无限）。可借鉴：①「达人作品 + 同一段促销」的矩阵打法，作品题材各不相同，覆盖面大；②角标常驻「无限」。对 Topview：Dreamina 在韩国是「Seedance 2.0、7 天」，我们是「Seedance 2.5、30 天无限」，韩国区广告可以直接把这两点放第一屏，再加 T1「Seedance 2.5 一样的效果，3.8折的价格」。",
-      "cover": "media/ads_meta_987889804043694.jpg",
-      "versions": [
-        {
-          "id": "987889804043694",
-          "plat": "meta",
-          "fs": "2026-12-04",
-          "adv": "Chacha.kongg with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=987889804043694",
-          "cover": "media/ads_meta_987889804043694.jpg",
-          "video": "media/ads_meta_987889804043694.mp4",
-          "orient": "port",
-          "dur": 40
-        },
-        {
-          "id": "4722331014678056",
-          "plat": "meta",
-          "fs": "2026-12-04",
-          "adv": "2mingbg with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=4722331014678056",
-          "cover": "media/ads_meta_4722331014678056.jpg",
-          "video": "media/ads_meta_4722331014678056.mp4",
-          "orient": "port",
-          "dur": 67
-        },
-        {
-          "id": "4403605433264719",
-          "plat": "meta",
-          "fs": "2026-12-04",
-          "adv": "PARK_foto with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=4403605433264719",
-          "cover": "media/ads_meta_4403605433264719.jpg",
-          "video": "media/ads_meta_4403605433264719.mp4",
-          "orient": "port",
-          "dur": 77
-        },
-        {
-          "id": "29603033732665032",
-          "plat": "meta",
-          "fs": "2026-12-04",
-          "adv": "Moodmode.ai with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=29603033732665032",
-          "cover": "media/ads_meta_29603033732665032.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "2390140311824843",
-          "plat": "meta",
-          "fs": "2026-12-04",
-          "adv": "tiaz.dev with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2390140311824843",
-          "cover": "media/ads_meta_2390140311824843.jpg",
-          "video": "media/ads_meta_2390140311824843.mp4",
-          "orient": "port",
-          "dur": 58
-        },
-        {
-          "id": "2357344658361621",
-          "plat": "meta",
-          "fs": "2026-12-04",
-          "adv": "HBY with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2357344658361621",
-          "cover": "media/ads_meta_2357344658361621.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "2287286528795048",
-          "plat": "meta",
-          "fs": "2026-12-04",
-          "adv": "eotte with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2287286528795048",
-          "cover": "media/ads_meta_2287286528795048.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "2255644295012053",
-          "plat": "meta",
-          "fs": "2026-12-04",
-          "adv": "kwakhao with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2255644295012053",
-          "cover": "media/ads_meta_2255644295012053.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1916373306477094",
-          "plat": "meta",
-          "fs": "2026-12-04",
-          "adv": "seoa.superverse with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1916373306477094",
-          "cover": "media/ads_meta_1916373306477094.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1823527795606516",
-          "plat": "meta",
-          "fs": "2026-12-04",
-          "adv": "태림전파 with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1823527795606516",
-          "cover": "media/ads_meta_1823527795606516.jpg",
-          "video": "media/ads_meta_1823527795606516.mp4",
-          "orient": "port",
-          "dur": 49
-        },
-        {
-          "id": "1688992086010899",
-          "plat": "meta",
-          "fs": "2026-12-04",
-          "adv": "AI.sangkyun with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1688992086010899",
-          "cover": "media/ads_meta_1688992086010899.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1589773912989939",
-          "plat": "meta",
-          "fs": "2026-12-04",
-          "adv": "Tohdut with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1589773912989939",
-          "cover": "media/ads_meta_1589773912989939.jpg",
-          "video": "media/ads_meta_1589773912989939.mp4",
-          "orient": "port",
-          "dur": 37
-        },
-        {
-          "id": "1509360844415825",
-          "plat": "meta",
-          "fs": "2026-12-04",
-          "adv": "_visio.ai with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1509360844415825",
-          "cover": "media/ads_meta_1509360844415825.jpg",
-          "video": "media/ads_meta_1509360844415825.mp4",
-          "orient": "port",
-          "dur": 57
-        },
-        {
-          "id": "1499542502334562",
-          "plat": "meta",
-          "fs": "2026-12-04",
-          "adv": "seoa.superverse with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1499542502334562",
-          "cover": "media/ads_meta_1499542502334562.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1457767629889547",
-          "plat": "meta",
-          "fs": "2026-12-04",
-          "adv": "태림전파 with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1457767629889547",
-          "cover": "media/ads_meta_1457767629889547.jpg",
-          "video": "media/ads_meta_1457767629889547.mp4",
-          "orient": "port",
-          "dur": 44
-        },
-        {
-          "id": "1451525463810095",
-          "plat": "meta",
-          "fs": "2026-12-04",
-          "adv": "무한엄양 with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1451525463810095",
-          "cover": "media/ads_meta_1451525463810095.jpg",
-          "video": "media/ads_meta_1451525463810095.mp4",
-          "orient": "port",
-          "dur": 43
-        },
-        {
-          "id": "1451103557003940",
-          "plat": "meta",
-          "fs": "2026-12-04",
-          "adv": "clauder.kr with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1451103557003940",
-          "cover": "media/ads_meta_1451103557003940.jpg",
-          "video": "media/ads_meta_1451103557003940.mp4",
-          "orient": "port",
-          "dur": 55
-        },
-        {
-          "id": "1171053375299953",
-          "plat": "meta",
-          "fs": "2026-12-04",
-          "adv": "Moodmode.ai with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1171053375299953",
-          "cover": "media/ads_meta_1171053375299953.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1103112112781157",
-          "plat": "meta",
-          "fs": "2026-12-04",
-          "adv": "hannnalap with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1103112112781157",
-          "cover": "media/ads_meta_1103112112781157.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1007539465242582",
-          "plat": "meta",
-          "fs": "2026-12-04",
-          "adv": "Minjis with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1007539465242582",
-          "cover": "media/ads_meta_1007539465242582.jpg",
-          "video": "media/ads_meta_1007539465242582.mp4",
-          "orient": "port",
-          "dur": 121
-        },
-        {
-          "id": "4748351575434792",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "Seoah.tv with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=4748351575434792",
-          "cover": "media/ads_meta_4748351575434792.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "30051659687752455",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "빌더스소셜클럽 with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=30051659687752455",
-          "cover": "media/ads_meta_30051659687752455.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "30049532007987950",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "hanseol.zip with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=30049532007987950",
-          "cover": "media/ads_meta_30049532007987950.jpg",
-          "video": "media/ads_meta_30049532007987950.mp4",
-          "orient": "port",
-          "dur": 75
-        },
-        {
-          "id": "29966202162984848",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "kim.manyak with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=29966202162984848",
-          "cover": "media/ads_meta_29966202162984848.jpg",
-          "video": "media/ads_meta_29966202162984848.mp4",
-          "orient": "port",
-          "dur": 51
-        },
-        {
-          "id": "2953527978337695",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "Peach Prompt with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2953527978337695",
-          "cover": "media/ads_meta_2953527978337695.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "2861701830913957",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "모든 꿀팁 모음집 with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2861701830913957",
-          "cover": "media/ads_meta_2861701830913957.jpg",
-          "video": "media/ads_meta_2861701830913957.mp4",
-          "orient": "port",
-          "dur": 58
-        },
-        {
-          "id": "2567440003766689",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "Peach Prompt with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2567440003766689",
-          "cover": "media/ads_meta_2567440003766689.jpg",
-          "video": "media/ads_meta_2567440003766689.mp4",
-          "orient": "port",
-          "dur": 50
-        },
-        {
-          "id": "2212943349294348",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "Folderming Connected Page with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2212943349294348",
-          "cover": "media/ads_meta_2212943349294348.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "2117296062245848",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "multi_ai_creator with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2117296062245848",
-          "cover": "media/ads_meta_2117296062245848.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1902666844251987",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "_visio.ai with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1902666844251987",
-          "cover": "media/ads_meta_1902666844251987.jpg",
-          "video": "media/ads_meta_1902666844251987.mp4",
-          "orient": "port",
-          "dur": 53
-        },
-        {
-          "id": "1866433707916744",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "건빵닷컴 with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1866433707916744",
-          "cover": "media/ads_meta_1866433707916744.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1861902358334984",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "eotte with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1861902358334984",
-          "cover": "media/ads_meta_1861902358334984.jpg",
-          "video": "media/ads_meta_1861902358334984.mp4",
-          "orient": "port",
-          "dur": 50
-        },
-        {
-          "id": "1848579159751630",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "hand._.movie with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1848579159751630",
-          "cover": "media/ads_meta_1848579159751630.jpg",
-          "video": "media/ads_meta_1848579159751630.mp4",
-          "orient": "port",
-          "dur": 80
-        },
-        {
-          "id": "1815337809528736",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "Ianjaeyoon with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1815337809528736",
-          "cover": "media/ads_meta_1815337809528736.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1795524734893779",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "eotte with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1795524734893779",
-          "cover": "media/ads_meta_1795524734893779.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1732771128285137",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "multi_ai_creator with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1732771128285137",
-          "cover": "media/ads_meta_1732771128285137.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1725025086026383",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "xamcreatesai with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1725025086026383",
-          "cover": "media/ads_meta_1725025086026383.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1712821953683227",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "Byul.scene with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1712821953683227",
-          "cover": "media/ads_meta_1712821953683227.jpg",
-          "video": "media/ads_meta_1712821953683227.mp4",
-          "orient": "port",
-          "dur": 63
-        },
-        {
-          "id": "1662656542269246",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "hand._.movie with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1662656542269246",
-          "cover": "media/ads_meta_1662656542269246.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1622079805831525",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "멘헤라 오사카 with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1622079805831525",
-          "cover": "media/ads_meta_1622079805831525.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1552181536750969",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "이영호 with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1552181536750969",
-          "cover": "media/ads_meta_1552181536750969.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1530765592448060",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "태림전파 with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1530765592448060",
-          "cover": "media/ads_meta_1530765592448060.jpg",
-          "video": "media/ads_meta_1530765592448060.mp4",
-          "orient": "port",
-          "dur": 47
-        },
-        {
-          "id": "1522723286429734",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "무한엄양 with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1522723286429734",
-          "cover": "media/ads_meta_1522723286429734.jpg",
-          "video": "media/ads_meta_1522723286429734.mp4",
-          "orient": "port",
-          "dur": 51
-        },
-        {
-          "id": "1498571810008262",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "Seoah.tv with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1498571810008262",
-          "cover": "media/ads_meta_1498571810008262.jpg",
-          "video": "media/ads_meta_1498571810008262.mp4",
-          "orient": "port",
-          "dur": 66
-        },
-        {
-          "id": "1465098009042463",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "3d.min.e with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1465098009042463",
-          "cover": "media/ads_meta_1465098009042463.jpg",
-          "video": "media/ads_meta_1465098009042463.mp4",
-          "orient": "port",
-          "dur": 41
-        },
-        {
-          "id": "1456542506068979",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "태림전파 with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1456542506068979",
-          "cover": "media/ads_meta_1456542506068979.jpg",
-          "video": "media/ads_meta_1456542506068979.mp4",
-          "orient": "port",
-          "dur": 39
-        },
-        {
-          "id": "1446338481041143",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "Plan_B Project with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1446338481041143",
-          "cover": "media/ads_meta_1446338481041143.jpg",
-          "video": "media/ads_meta_1446338481041143.mp4",
-          "orient": "port",
-          "dur": 76
-        },
-        {
-          "id": "1402582958419289",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "3d.min.e with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1402582958419289",
-          "cover": "media/ads_meta_1402582958419289.jpg",
-          "video": "media/ads_meta_1402582958419289.mp4",
-          "orient": "port",
-          "dur": 36
-        },
-        {
-          "id": "1342565097946141",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "Peach Prompt with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1342565097946141",
-          "cover": "media/ads_meta_1342565097946141.jpg",
-          "video": "media/ads_meta_1342565097946141.mp4",
-          "orient": "port",
-          "dur": 56
-        },
-        {
-          "id": "1202099112390502",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "uns_hit_lab with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1202099112390502",
-          "cover": "media/ads_meta_1202099112390502.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1189429553591604",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "uns_hit_lab with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1189429553591604",
-          "cover": "media/ads_meta_1189429553591604.jpg",
-          "video": "media/ads_meta_1189429553591604.mp4",
-          "orient": "port",
-          "dur": 52
-        },
-        {
-          "id": "1185590320790056",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "kim.manyak with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1185590320790056",
-          "cover": "media/ads_meta_1185590320790056.jpg",
-          "video": "media/ads_meta_1185590320790056.mp4",
-          "orient": "port",
-          "dur": 65
-        },
-        {
-          "id": "1154554880767412",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "Chacha.kongg with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1154554880767412",
-          "cover": "media/ads_meta_1154554880767412.jpg",
-          "video": "media/ads_meta_1154554880767412.mp4",
-          "orient": "port",
-          "dur": 43
-        },
-        {
-          "id": "1151559777459529",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "건빵닷컴 with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1151559777459529",
-          "cover": "media/ads_meta_1151559777459529.jpg",
-          "video": "media/ads_meta_1151559777459529.mp4",
-          "orient": "port",
-          "dur": 57
-        },
-        {
-          "id": "1135897206023855",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "xamcreatesai with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1135897206023855",
-          "cover": "media/ads_meta_1135897206023855.jpg",
-          "video": "media/ads_meta_1135897206023855.mp4",
-          "orient": "port",
-          "dur": 56
-        },
-        {
-          "id": "1131811449734033",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "AI Plus Korea with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1131811449734033",
-          "cover": "media/ads_meta_1131811449734033.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1131419286432093",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "hand._.movie with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1131419286432093",
-          "cover": "media/ads_meta_1131419286432093.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1088621254194062",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "_visio.ai with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1088621254194062",
-          "cover": "media/ads_meta_1088621254194062.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1078482115212145",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "GlassBell with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1078482115212145",
-          "cover": "media/ads_meta_1078482115212145.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1005956212578720",
-          "plat": "meta",
-          "fs": "2026-12-03",
-          "adv": "태림전파 with Dreamina",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1005956212578720",
-          "cover": "media/ads_meta_1005956212578720.jpg",
-          "video": "media/ads_meta_1005956212578720.mp4",
-          "orient": "port",
-          "dur": 42
-        }
-      ],
-      "series_n": 60,
-      "window_n": 60
-    },
-    "vidu-q4-preview-kr": {
-      "key": "vidu-q4-preview-kr",
-      "brand": "Vidu",
-      "competitor": "Vidu",
-      "regions": [
-        "KR"
-      ],
-      "platforms": [
-        "google"
-      ],
-      "platform": "google",
-      "tactic": "模型或效果对比",
-      "short_title": "Vidu Q4 预告三连（英文横版）",
-      "title": "Vidu Q4 Preview · KR：英文横版预告系列（共 3 条，23–24 秒）",
-      "analysis": "系列共 3 条（广告主 ShengShu AI HK Limited，12-03 同日首投，投韩国区但全是英文横版），同一次 Vidu Q4 Preview 上线的三个卖点各拍一条：①动漫短剧「一张立绘 → 多镜头角色一致」0:23（本卡主视频）：23 秒横屏英文，顶部一直挂着标题「Vidu Q4 Preview · One Image, Multi-Shot, Consistent Video」（一张图、多镜头、角色一致），左下角常驻一张黑衣少年的全身立绘（角色参考图），下面是 Vidu 提示词框。正片是雨夜霓虹街头的日漫风打斗：黑发少年持刀对战白发长风衣剑士，台词字幕「Too slow.」「Your shadow belongs to me」「Then I'll burn it away!」，蓝色雷电特效、刀光、冲刺，多个机位来回切，少年的脸和衣服始终一致；结尾 Vidu 标志压在动漫海报墙上 + vidu.com。素材名写「动漫短剧_角色一致性与多镜头_立绘到剧情」，投韩国区但用英文。 ②「电影级视觉」大片混剪 0:23：23 秒横屏英文混剪，宣传 Vidu Q4 Preview。每个镜头下方都叠着一个 Vidu 提示词输入框，大字依次是「Cinematic visuals」「all in one seamless flow」「image-to-video」「complex scenes connect smoothly」「lighting」「camera movement」「every frame is full of cinematic feel」「straight to the final cut」：太空战舰、巨兽从海里伸手抓航母、瞳孔里倒映火箭发射、火箭升空、太空站、城市楼群间涌来的巨浪；结尾 Vidu 标志压在影视海报墙上 + vidu.com。素材名写「影视短片_电影级视觉表现_二创」，投韩国区但用英文。 ③萌宠播客小剧场「戴耳机的猫狗抢主人薯片」0:24：24 秒横屏英文。戴耳机的橘猫和柯基坐在播客麦克风前像主播一样对话，男主人拿着一袋薯片走进来（字幕「Just one chip」「into a hilarious comedy」）；中间切 Vidu 网页录屏「Create Anything You Imagine」，字幕「just describe the scene and dialogue」「It generates video and sound together」（写好场景和台词，视频和声音一起生成）；再回到猫狗说话「bringing every character and every punchline to life」，结尾「Try Vidu Q4 Preview today!」+ Vidu 标志。素材名写「萌宠短剧音画同步拟人对白反转」。 可借鉴：一次上线拆成「角色一致 / 电影感 / 音画同步」三条各讲一个卖点；提示词框或角色参考图和成片同屏，不用解说就看懂；萌宠拟人播客、日漫打斗都是正火题材。对 Topview：照这个结构给 Seedance 2.5 / T1 拍一组 3 条 20 秒左右的卖点片（角色一致对照片、提示词框 + 大片混剪、同一对宠物的拟人对白小剧场，原创角色系列格式可借但不用 Swordcat），结尾统一一句「Seedance 2.5、T1 30 天无限」。",
-      "cover": "media/ads_google_CR13697917249849917441.jpg",
-      "versions": [
-        {
-          "id": "CR13697917249849917441",
-          "plat": "google",
-          "fs": "2026-12-03",
-          "adv": "ShengShu AI HK Limited",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR13500956930192965633/creative/CR13697917249849917441?region=KR",
-          "cover": "media/ads_google_CR13697917249849917441.jpg",
-          "video": "media/ads_google_CR13697917249849917441.mp4",
-          "yt_id": "Up9aQjW1MJI",
-          "dur": 24,
-          "orient": "land"
-        },
-        {
-          "id": "CR13431360446904926209",
-          "plat": "google",
-          "fs": "2026-12-03",
-          "adv": "ShengShu AI HK Limited",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR13500956930192965633/creative/CR13431360446904926209?region=KR",
-          "cover": "media/ads_google_CR13431360446904926209.jpg",
-          "video": "media/ads_google_CR13431360446904926209.mp4",
-          "yt_id": "2T5j1v1hfq8",
-          "dur": 23,
-          "orient": "land"
-        },
-        {
-          "id": "CR09175740274016518145",
-          "plat": "google",
-          "fs": "2026-12-03",
-          "adv": "ShengShu AI HK Limited",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR13500956930192965633/creative/CR09175740274016518145?region=KR",
-          "cover": "media/ads_google_CR09175740274016518145.jpg",
-          "video": "media/ads_google_CR09175740274016518145.mp4",
-          "yt_id": "h6BJom3pMSI",
-          "dur": 23,
-          "orient": "land"
-        }
-      ],
-      "series_n": 3,
-      "window_n": 3
-    },
     "cc-chatgpt-plugin": {
       "key": "cc-chatgpt-plugin",
       "brand": "CapCut",
@@ -6547,38 +6776,8 @@
       "short_title": "ChatGPT 里装 CapCut 插件剪片",
       "title": "CapCut × ChatGPT 插件 · US/KR：达人教程系列（共 16 条）",
       "analysis": "系列共 16 条（美国 12 条、韩国 4 条；11-23 至 12-02 陆续投，12-02 新开投 2 条，末次展示 12-01 至 12-03），都是 CapCut 请达人做的「在 ChatGPT / Codex 里装 CapCut 插件，用对话剪视频」植入，多数简介挂 capcut-x-codex 落地页（少数用 bit.ly 短链），只换各自的追踪参数。各条差别在角度——①Alex Nord Ai 6:55（本卡主视频）：联盟营销，把理线器素材剪成 45 秒竖屏带货广告；②jordan orme 2 10:03：「人剪 vs ChatGPT+CapCut」四项打分对决，结果 2:2 打平；③Mighelle 7:19：三张产品图做 30 秒黑五广告；④Approved AI 8:29：CapCut World 与 OpenAI 的创作者早期体验；⑤ADDY'S WORLD 6:24、⑥BlockVerse AI 11:09：「一句提示词做电影感视频」；⑦Techno Qasim 5:29：从装插件到出片的完整教程；⑧AI with Lilly 8:08：「ChatGPT 现在能剪视频了」；⑨TeckLord Ai 6:33：电影感产品广告；⑩Chronos Code 7:35：两张照片（便携音箱+模特）做 30 秒产品广告；⑪Zaynetic AI World 5:40：对话式剪辑演示；⑫MiladiCode 11:11：把插件接进 Codex，做虚构 VR 头显 VYRA One 的 40 秒黑五广告；韩国区 4 条（原片是英文）：⑬TryThisAI 5:28 把旅行素材剪成 45 秒 vlog、⑭Crypto Dreams 4:55 清理口播素材、⑮Crypto SJ 7:21 用原创点子做电影感微故事、⑯Liqui AI 7:44 当「视频广告制作器」来测。除本卡主视频外，另外 15 条的 YouTube 原片都在下方「相关视频」里。 画面：主视频是约 7 分钟达人植入（Alex Nord Ai）：开头先放成片——竖屏理线器产品广告，黄底标题「TIRED OF CABLES FALLING BEHIND YOUR DESK?」+「LINK IN BIO」；再切男博主坐镜头前口播；中段录屏在 ChatGPT 里调用 CapCut 插件：选品类、列内容计划表、生成初稿，用对话改「产品亮相」那一段，最后在 CapCut 桌面版时间线微调字幕、导出。其余各条结构基本一致：先放成片、再录屏演示「ChatGPT 对话 → CapCut 项目 → 手动微调」。 可借鉴：①「先放成片 → 再演示怎么来的」的结构；②「用聊天改广告」的低门槛卖点；③一周内铺十几个中小达人、每人一个追踪参数，是一次集中放量的达人矩阵打法，但内容高度同质，观众看第二条就腻。对 Topview：做同款「一个产品链接/素材 → 45 秒竖屏带货广告」教程，突出 Topview 一键成片不用自己剪，生成用 Seedance 2.5（30 天无限）；达人包可以学它「统一话术 + 各自角度（联盟营销、打分对决、黑五）」，找联盟营销类 YouTuber 合作，每人配独立追踪链接。",
-      "cover": "media/ads_google_CR16685444274145198081.jpg",
+      "cover": "media/ads_google_CR04692358466457567233.jpg",
       "versions": [
-        {
-          "id": "CR16685444274145198081",
-          "plat": "google",
-          "fs": "2026-12-02",
-          "adv": "Tiktok Pte. Ltd.",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR09122903337233022977/creative/CR16685444274145198081?region=US",
-          "cover": "media/ads_google_CR16685444274145198081.jpg",
-          "video": "",
-          "yt_id": "MzwkK9CfQdk",
-          "dur": 415,
-          "orient": "land"
-        },
-        {
-          "id": "CR11697426211855663105",
-          "plat": "google",
-          "fs": "2026-12-02",
-          "adv": "Tiktok Pte. Ltd.",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR09122903337233022977/creative/CR11697426211855663105?region=US",
-          "cover": "media/ads_google_CR11697426211855663105.jpg",
-          "video": "",
-          "yt_id": "i9tg3xH-Oho",
-          "dur": 603,
-          "orient": "land"
-        },
         {
           "id": "CR04692358466457567233",
           "plat": "google",
@@ -6596,7 +6795,7 @@
         }
       ],
       "series_n": 17,
-      "window_n": 3
+      "window_n": 1
     },
     "single-CR04875260026714849281": {
       "key": "single-CR04875260026714849281",
@@ -6736,42 +6935,6 @@
           "video": "media/ads_meta_2969022373455713.mp4",
           "orient": "port",
           "dur": 23
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1
-    },
-    "single-CR10284962788489035777": {
-      "key": "single-CR10284962788489035777",
-      "brand": "Higgsfield",
-      "competitor": "Higgsfield",
-      "regions": [
-        "KR"
-      ],
-      "platforms": [
-        "google"
-      ],
-      "platform": "google",
-      "tactic": "短剧/故事",
-      "short_title": "手绘动画《Two Ravens》当广告",
-      "title": "Higgsfield · KR：拿达人的 AI 手绘风动画短片《Two Ravens》当广告投（7:12）",
-      "analysis": "画面：Chris Machowski 的 7 分钟黑暗奇幻动画短片（简介写入选 DMOFF 2026 官方单元，是「小团队用 AI 辅助做动画能做到多远」的测试）。整片统一成厚涂油画质感：开场木门上「TWO RAVENS」片名 → 铁匠锻剑、火花特写 → 卫兵把铁匠从铁匠铺拖走、神父特写 → 紫袍巫师在刻满符文的石室里施法、紫色雷光 → 雪山远景、乌鸦掠过城堡庭院。全片没有教程和口播，也没有价格信息，就是一部完整作品。 可借鉴：Higgsfield 在韩国区直接拿「达人的完整 AI 动画作品」当品牌片投，卖的是「画风统一、角色前后一致」的上限，而不是功能清单。对 Topview：可以挑 1 部用 Seedance 2.5 做的统一画风短剧/动画（韩国观众吃古装、奇幻），剪 30–60 秒精华版投放，片尾一句「用 Topview 做的」，权益口径用「Seedance 2.5 30 天无限」。",
-      "cover": "media/ads_google_CR10284962788489035777.jpg",
-      "versions": [
-        {
-          "id": "CR10284962788489035777",
-          "plat": "google",
-          "fs": "2026-12-03",
-          "adv": "RANSOMWEAR LLC",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR00383321132473778177/creative/CR10284962788489035777?region=KR",
-          "cover": "media/ads_google_CR10284962788489035777.jpg",
-          "video": "",
-          "yt_id": "4V56VkR0OvA",
-          "dur": 432,
-          "orient": "land"
         }
       ],
       "series_n": 1,
