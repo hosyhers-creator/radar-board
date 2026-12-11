@@ -1,0 +1,270 @@
+{
+ "updated": "2026-12-11",
+ "market": "overseas",
+ "timezone": "Asia/Shanghai",
+ "collected_at": "2026-12-11 07:00–08:50（北京时间）",
+ "window": "YouTube 采集 bot 371 条（海外新收 88）+ 主管补搜 12 词（本周筛选：ai ugc ad / ai influencer / seedance 2.5 / happywan / ai music video / ai anime / ai commercial / nano banana 3 video / ai product video / kling 3.0 / ai game trailer / seedance 2.6）+ 元数据复核 26 条",
+ "source": "overseas-daily-1211",
+ "themes": [
+  {
+   "id": "t1",
+   "badge": "上升速",
+   "title": "CapCut 付费请达人教“一张产品图出电影感广告”（Seedance 2.5 Flash + AI Edit）",
+   "judgment": "一周内至少 4 条同题教程：上传一张产品图（台灯、球鞋、香水），用 Seedance 2.5 Flash 生成 20 秒左右的电影感广告，再用 AI Edit 只改某一段、不用整条重来。其中 3 条简介挂同一种 capcut.com/my-edit 活动链接（utm_campaign 带达人名），按付费创作者活动看。对 Topview：这就是 Topview 的主场景（产品图生视频），而且用的是同一个 Seedance 2.5；广告可以直接对打“同样一张产品图，Topview 上 Seedance 2.5 30 天无限，随便重试”，T1 再补一句“Seedance 2.5 一样的效果，3.8折的价格”。",
+   "evidence": [
+    {
+     "id": "jhw_CJxw2rA",
+     "title": "Turn ONE Photo into an AI Product Ad | CapCut Web + Seedance 2.5 Flash",
+     "channel": "Queenverse AI",
+     "url": "https://www.youtube.com/watch?v=jhw_CJxw2rA",
+     "views": 45123,
+     "views_label": "4.5万",
+     "duration": "6:14",
+     "uploaded": "12-04",
+     "stats": "4.5万播放 · 6:14 · 12-04 · Queenverse AI",
+     "thumb": "https://i.ytimg.com/vi/jhw_CJxw2rA/hqdefault.jpg",
+     "why": "69.7 万订阅；评论 128；台灯广告 20 秒，简介前 500 字没看到活动链接",
+     "sponsored": false
+    },
+    {
+     "id": "vlqMOaORAtQ",
+     "title": "CapCut AI Video Tutorial: Create Product Commercials with Seedance 2.5 Flash?",
+     "channel": "NFT TIGERS SPOTON",
+     "url": "https://www.youtube.com/watch?v=vlqMOaORAtQ",
+     "views": 41310,
+     "views_label": "4.1万",
+     "duration": "7:19",
+     "uploaded": "12-10",
+     "stats": "4.1万播放 · 7:19 · 12-10 · NFT TIGERS SPOTON",
+     "thumb": "https://i.ytimg.com/vi/vlqMOaORAtQ/hqdefault.jpg",
+     "why": "39.1 万订阅；简介挂 CapCut 活动链接（utm_campaign=cryptonfttigers_spoton）",
+     "sponsored": true
+    },
+    {
+     "id": "3GrZB5J_R5Q",
+     "title": "I Turned a Simple Product Photo Into a Cinematic Commercial Using AI",
+     "channel": "AI with Nicole",
+     "url": "https://www.youtube.com/watch?v=3GrZB5J_R5Q",
+     "views": 38525,
+     "views_label": "3.9万",
+     "duration": "12:05",
+     "uploaded": "12-04",
+     "stats": "3.9万播放 · 12:05 · 12-04 · AI with Nicole",
+     "thumb": "https://i.ytimg.com/vi/3GrZB5J_R5Q/hqdefault.jpg",
+     "why": "12.1 万订阅；香水广告；简介挂 CapCut 活动链接",
+     "sponsored": true
+    },
+    {
+     "id": "a7KjMmFvqQU",
+     "title": "I Turned ONE Product Photo Into a CINEMATIC AI Commercial! (CapCut Web + Seedance 2.5 Flash)",
+     "channel": "JACK AI & TECH",
+     "url": "https://www.youtube.com/watch?v=a7KjMmFvqQU",
+     "views": 27688,
+     "views_label": "2.8万",
+     "duration": "5:43",
+     "uploaded": "12-09",
+     "stats": "2.8万播放 · 5:43 · 12-09 · JACK AI & TECH",
+     "thumb": "https://i.ytimg.com/vi/a7KjMmFvqQU/hqdefault.jpg",
+     "why": "104 万订阅；球鞋广告；简介挂 CapCut 活动链接",
+     "sponsored": true
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "badge": "持续",
+   "title": "让 Claude 写代码当导演：Three.js / Blender 出 3D 镜头，再交给视频模型",
+   "judgment": "11 月下旬“Claude + Blender 做动画”火过一轮，这周换了说法：Chase AI 说同一个 25 秒怪兽片，Blender 要 94 分钟、Three.js 只要 54 分钟；Nafay 3D 送免费“技能包”让 Claude 直接渲出 MP4；X 上 @camperaigg 一句话做出世界龟穿越（主榜 #1）。多数视频最后还是接一个视频模型（HappyWan、Seedance 2.5）出成片。对 Topview：Topview 不用讲 3D，可以讲“大模型写分镜、Topview 用 Seedance 2.5 出成片”，把 Topview 放在“最后一步出片最省”的位置。",
+   "evidence": [
+    {
+     "id": "dXZrEuPyjiE",
+     "title": "Turn Your Ideas into 2D Animation Videos for FREE with Claude AI",
+     "channel": "WsCube Tech",
+     "url": "https://www.youtube.com/watch?v=dXZrEuPyjiE",
+     "views": 89190,
+     "views_label": "8.9万",
+     "duration": "11:13",
+     "uploaded": "12-06",
+     "stats": "8.9万播放 · 11:13 · 12-06 · WsCube Tech",
+     "thumb": "https://i.ytimg.com/vi/dXZrEuPyjiE/hqdefault.jpg",
+     "why": "451 万订阅；评论 83；印度教育频道，2D 动画",
+     "sponsored": false
+    },
+    {
+     "id": "a23gfI0mVqw",
+     "title": "Forget Blender. ThreeJS + Claude Is The NEW AI Video Meta",
+     "channel": "Chase AI",
+     "url": "https://www.youtube.com/watch?v=a23gfI0mVqw",
+     "views": 72396,
+     "views_label": "7.2万",
+     "duration": "12:46",
+     "uploaded": "12-10",
+     "stats": "7.2万播放 · 12:46 · 12-10 · Chase AI",
+     "thumb": "https://i.ytimg.com/vi/a23gfI0mVqw/hqdefault.jpg",
+     "why": "19.5 万订阅；用 HappyWan 出成片；简介挂 higgsfield.ai/ab/ 链接",
+     "sponsored": true
+    },
+    {
+     "id": "WD1SF9tdEsQ",
+     "title": "Claude + Blender Is The Best Way To Make AI Shorts (Free Skill)",
+     "channel": "Nafay 3D",
+     "url": "https://www.youtube.com/watch?v=WD1SF9tdEsQ",
+     "views": 51757,
+     "views_label": "5.2万",
+     "duration": "15:11",
+     "uploaded": "12-09",
+     "stats": "5.2万播放 · 15:11 · 12-09 · Nafay 3D",
+     "thumb": "https://i.ytimg.com/vi/WD1SF9tdEsQ/hqdefault.jpg",
+     "why": "32.1 万订阅；简介推 ForgeGUI（合作，未独立验证）",
+     "sponsored": true
+    },
+    {
+     "id": "pnsqMF5eUKg",
+     "title": "Make AI Influencer Videos \"almost\" FREE (Free Claude Skill)",
+     "channel": "Json",
+     "url": "https://www.youtube.com/watch?v=pnsqMF5eUKg",
+     "views": 21460,
+     "views_label": "2.1万",
+     "duration": "9:18",
+     "uploaded": "12-05",
+     "stats": "2.1万播放 · 9:18 · 12-05 · Json",
+     "thumb": "https://i.ytimg.com/vi/pnsqMF5eUKg/hqdefault.jpg",
+     "why": "4,250 订阅（播放是订阅 5 倍）；用 Claude 写提示词，对比 MAGI-2 / Seedance 2.5 / Wan 3.0 做 AI 网红",
+     "sponsored": false
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "badge": "上升速",
+   "title": "“教你识破 AI 广告”破百万：观众开始专门挑 AI 广告的毛病",
+   "judgment": "这周有 2 条百万级视频专讲 AI 广告：Proper DIY（工具测评频道）说 AI 让产品演示“看起来比实物好”，教观众怎么看出来，157.5 万；Law By Mike 买遍各国 AI 广告里的商品看是不是骗局，135.4 万；印度 Nikita Thakur 追查谁在做假 AI 视频，71.0 万。对 Topview：大众对“AI 演示夸大效果”越来越敏感。广告里少做“完美成片”，多放真实操作过程（上传了什么、点了什么、几分钟出来），可信度更高。",
+   "evidence": [
+    {
+     "id": "GQu6jygFjB8",
+     "title": "AI Advertising - You Need to Be Able to Spot This!",
+     "channel": "Proper DIY - Tools & Effect",
+     "url": "https://www.youtube.com/watch?v=GQu6jygFjB8",
+     "views": 1575232,
+     "views_label": "157.5万",
+     "duration": "11:57",
+     "uploaded": "12-06",
+     "stats": "157.5万播放 · 11:57 · 12-06 · Proper DIY - Tools & Effect",
+     "thumb": "https://i.ytimg.com/vi/GQu6jygFjB8/hqdefault.jpg",
+     "why": "19.6 万订阅；评论 3,400；播放是订阅的 8 倍",
+     "sponsored": false
+    },
+    {
+     "id": "vwW_s_qCS3E",
+     "title": "I Bought AI Scam Ads From Every Country",
+     "channel": "Law By Mike",
+     "url": "https://www.youtube.com/watch?v=vwW_s_qCS3E",
+     "views": 1353621,
+     "views_label": "135.4万",
+     "duration": "18:59",
+     "uploaded": "12-06",
+     "stats": "135.4万播放 · 18:59 · 12-06 · Law By Mike",
+     "thumb": "https://i.ytimg.com/vi/vwW_s_qCS3E/hqdefault.jpg",
+     "why": "2,010 万订阅；评论 726",
+     "sponsored": false
+    },
+    {
+     "id": "_aRCd3VxJqs",
+     "title": "I Tracked Down Who Is Making India’s Fake AI Videos",
+     "channel": "Nikita Thakur",
+     "url": "https://www.youtube.com/watch?v=_aRCd3VxJqs",
+     "views": 709586,
+     "views_label": "71.0万",
+     "duration": "14:24",
+     "uploaded": "12-05",
+     "stats": "71.0万播放 · 14:24 · 12-05 · Nikita Thakur",
+     "thumb": "https://i.ytimg.com/vi/_aRCd3VxJqs/hqdefault.jpg",
+     "why": "199 万订阅；评论 1,700",
+     "sponsored": false
+    },
+    {
+     "id": "5dgMC1o1uiY",
+     "title": "AI Ads Are Out of Control And It’s Getting Scary",
+     "channel": "Jay Reed",
+     "url": "https://www.youtube.com/watch?v=5dgMC1o1uiY",
+     "views": 51050,
+     "views_label": "5.1万",
+     "duration": "15:18",
+     "uploaded": "12-06",
+     "stats": "5.1万播放 · 15:18 · 12-06 · Jay Reed",
+     "thumb": "https://i.ytimg.com/vi/5dgMC1o1uiY/hqdefault.jpg",
+     "why": "32.5 万订阅；讲 AI 数字人带货和假好评",
+     "sponsored": false
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "badge": "持续",
+   "title": "HappyWan 第四天：热度回落，测评全拿 Seedance 2.5 当标杆，返佣链接扎堆",
+   "judgment": "采集文本里 HappyWan 一天出现 51 次（前一天 66 次），开始回落；但新测评标题都是“HappyWan 对 Seedance 2.5”“能不能干掉 Seedance 2.5”，3 条简介挂 Higgsfield 返佣（fpr=）。X 上 Renoise 预告 Seedance 2.6（说能一镜 45 秒、70 个参考，未独立验证）。对 Topview：大家都拿 Seedance 2.5 当标准答案，Topview 直接打“大家拿来比的 Seedance 2.5，Topview 30 天无限”；比价用 T1“Seedance 2.5 一样的效果，3.8折的价格”（$0.22/秒 vs 官方 $0.585/秒）。",
+   "evidence": [
+    {
+     "id": "9SfjkbU8EUM",
+     "title": "HappyWan AI Video Test: Five Challenges Beyond a Pretty First Shot",
+     "channel": "AI BROS",
+     "url": "https://www.youtube.com/watch?v=9SfjkbU8EUM",
+     "views": 83081,
+     "views_label": "8.3万",
+     "duration": "10:36",
+     "uploaded": "12-08",
+     "stats": "8.3万播放 · 10:36 · 12-08 · AI BROS",
+     "thumb": "https://i.ytimg.com/vi/9SfjkbU8EUM/hqdefault.jpg",
+     "why": "122 万订阅；5 个挑战里有一条“超市手推车广告”；挂 happywan.com",
+     "sponsored": false
+    },
+    {
+     "id": "RRUSW7IOwfE",
+     "title": "Seedance 2.5 vs HappyWan (Black Falcon) - Best AI Video Generator?",
+     "channel": "Dom the AI Tutor",
+     "url": "https://www.youtube.com/watch?v=RRUSW7IOwfE",
+     "views": 35373,
+     "views_label": "3.5万",
+     "duration": "6:51",
+     "uploaded": "12-07",
+     "stats": "3.5万播放 · 6:51 · 12-07 · Dom the AI Tutor",
+     "thumb": "https://i.ytimg.com/vi/RRUSW7IOwfE/hqdefault.jpg",
+     "why": "2.45 万订阅；同 7 个提示词各生成一次；Higgsfield 返佣",
+     "sponsored": true
+    },
+    {
+     "id": "5hRExhQZ1I0",
+     "title": "HappyWan Shocked The AI Video Industry (Seedance 2.5 Killer?)",
+     "channel": "Zinho Automates",
+     "url": "https://www.youtube.com/watch?v=5hRExhQZ1I0",
+     "views": 34635,
+     "views_label": "3.5万",
+     "duration": "16:57",
+     "uploaded": "12-08",
+     "stats": "3.5万播放 · 16:57 · 12-08 · Zinho Automates",
+     "thumb": "https://i.ytimg.com/vi/5hRExhQZ1I0/hqdefault.jpg",
+     "why": "9.06 万订阅；评论 27；Higgsfield 返佣 + “7 折”",
+     "sponsored": true
+    },
+    {
+     "id": "O1_gc-VUoDQ",
+     "title": "Seedance 2.5 vs HappyWan vs MAGI-2 - Best AI Video Generator?",
+     "channel": "Dom the AI Tutor",
+     "url": "https://www.youtube.com/watch?v=O1_gc-VUoDQ",
+     "views": 20142,
+     "views_label": "2.0万",
+     "duration": "9:59",
+     "uploaded": "12-07",
+     "stats": "2.0万播放 · 9:59 · 12-07 · Dom the AI Tutor",
+     "thumb": "https://i.ytimg.com/vi/O1_gc-VUoDQ/hqdefault.jpg",
+     "why": "三方对比，简介写 MAGI-2 比 Seedance 2.5 便宜 84%（未独立验证）；Higgsfield 返佣",
+     "sponsored": true
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "theme_cards": 4,
+  "evidence_videos": 16
+ }
+}
