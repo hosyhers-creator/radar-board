@@ -20,13 +20,6 @@
   ],
   "hidden_older": [
     {
-      "key": null,
-      "title": "CapCut · US：How to Make Entire Marketing Campaigns on ONE Canvas (Dreamina Canvas)",
-      "first_shown": "2026-12-03",
-      "competitor": "CapCut",
-      "platform": "google"
-    },
-    {
       "key": "cc-chatgpt-plugin",
       "title": "CapCut × ChatGPT 插件 · US/KR：达人教程系列（共 16 条）",
       "first_shown": "2026-11-23",
@@ -675,7 +668,7 @@
       "reason": "no_video:Meta 没有本地视频"
     }
   ],
-  "note": "网页仅展示有可用本地封面的条目；跳过 9 条",
+  "note": "网页仅展示有可用本地封面的条目；跳过 9 条；网页仅展示有可用本地封面的条目；跳过 9 条；网页仅展示有可用本地封面的条目；跳过 9 条；网页仅展示有可用本地封面的条目；跳过 9 条",
   "days": [
     {
       "date": "2026-12-14",
@@ -683,6 +676,42 @@
         "overseas": {
           "n": 23,
           "blocks": [
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-CR13181286972527738881",
+                  "n": 1,
+                  "ids": [
+                    "CR13181286972527738881"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "Pollo AI：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-CR15714790461342220289",
+                  "n": 1,
+                  "ids": [
+                    "CR15714790461342220289"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "Pollo AI"
+              ]
+            },
             {
               "kind": "auto",
               "label": "",
@@ -1063,16 +1092,7 @@
             }
           ],
           "topview": "",
-          "no_video": [
-            {
-              "brand": "CapCut",
-              "n": 1
-            },
-            {
-              "brand": "Pollo AI",
-              "n": 1
-            }
-          ],
+          "no_video": [],
           "excluded_n": 5,
           "excluded": [
             {
@@ -1121,12 +1141,12 @@
           "n": 2,
           "blocks": [
             {
-              "kind": "auto",
+              "kind": "single",
               "label": "",
-              "text": "Higgsfield：新素材（待补看片）",
+              "text": "Higgsfield 在韩国 Google 上投了 1 条达人付费评测（频道 feeel.d，7 分 31 秒）：同一个题目「45 秒室内建筑漫游」，用 HappyWan 和 Seedance 2.5 各做一条并排比哪边更自然，再比生成时间和费用，结尾给 75% 折扣码。",
               "cards": [
                 {
-                  "key": "auto-CR18272213825618968577",
+                  "key": "single-CR18272213825618968577",
                   "n": 1,
                   "ids": [
                     "CR18272213825618968577"
@@ -1139,12 +1159,12 @@
               ]
             },
             {
-              "kind": "auto",
+              "kind": "single",
               "label": "",
-              "text": "Vidu：新素材（待补看片）",
+              "text": "Vidu 在韩国 Google 上投了 1 条圣诞短片（22 秒）：戴圣诞帽的橘猫在雪夜礼盒堆里，先露一下「照片 + 提示词」界面，结尾「用 Vidu 做你的圣诞视频」，不讲价格。首投 12-09，透明度中心今天才收录。",
               "cards": [
                 {
-                  "key": "auto-CR02936965612724813825",
+                  "key": "single-CR02936965612724813825",
                   "n": 1,
                   "ids": [
                     "CR02936965612724813825"
@@ -1157,7 +1177,7 @@
               ]
             }
           ],
-          "topview": "",
+          "topview": "韩国区今天只有 2 条新素材，两家路子不同：Higgsfield 用达人长评测「同题对比两个模型」，Vidu 用节日成片「圣诞短片」。Topview 两头都能接：① 学对比但换成自家两个模型——同一句提示词在 Topview 里用 Seedance 2.5 和 T1 各出一条，画面一样，结尾「Seedance 2.5 一样的效果，3.8折的价格（T1）」；② 圣诞前做韩语「一张宠物照 / 商品图 → 圣诞短片」，结尾「Seedance 2.5 30 天无限」。",
           "no_video": [],
           "excluded_n": 0,
           "excluded": []
@@ -2059,6 +2079,80 @@
     }
   ],
   "cards": {
+    "auto-CR13181286972527738881": {
+      "key": "auto-CR13181286972527738881",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "产品功能演示",
+      "short_title": "未看片",
+      "title": "",
+      "analysis": "（还没看片、没写分析）",
+      "cover": "media/ads_google_CR13181286972527738881.jpg",
+      "versions": [
+        {
+          "id": "CR13181286972527738881",
+          "plat": "google",
+          "fs": "2026-12-11",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR13181286972527738881?region=US",
+          "cover": "media/ads_google_CR13181286972527738881.jpg",
+          "video": "media/ads_google_CR13181286972527738881.mp4",
+          "yt_id": "leFXrraUFBA",
+          "dur": 32,
+          "orient": "land"
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-CR15714790461342220289": {
+      "key": "auto-CR15714790461342220289",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "产品功能演示",
+      "short_title": "未看片",
+      "title": "",
+      "analysis": "（还没看片、没写分析）",
+      "cover": "media/ads_google_CR15714790461342220289.jpg",
+      "versions": [
+        {
+          "id": "CR15714790461342220289",
+          "plat": "google",
+          "fs": "2026-12-10",
+          "adv": "NEXGENAI LIMITED",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR15714790461342220289?region=US",
+          "cover": "media/ads_google_CR15714790461342220289.jpg",
+          "video": "media/ads_google_CR15714790461342220289.mp4",
+          "yt_id": "Qdd_6ntLtl4",
+          "dur": 60,
+          "orient": "land"
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
     "auto-CR02260664806572818433": {
       "key": "auto-CR02260664806572818433",
       "brand": "Pollo AI",
@@ -2817,8 +2911,8 @@
       "window_n": 1,
       "auto": true
     },
-    "auto-CR18272213825618968577": {
-      "key": "auto-CR18272213825618968577",
+    "single-CR18272213825618968577": {
+      "key": "single-CR18272213825618968577",
       "brand": "Higgsfield",
       "competitor": "Higgsfield",
       "regions": [
@@ -2828,10 +2922,10 @@
         "google"
       ],
       "platform": "google",
-      "tactic": "产品功能演示",
-      "short_title": "未看片",
-      "title": "",
-      "analysis": "（还没看片、没写分析）",
+      "tactic": "模型或效果对比",
+      "short_title": "达人评测：HappyWan 对比 Seedance 2.5",
+      "title": "Higgsfield · KR：韩国达人付费评测「新 AI 视频模型测试」· HappyWan 对比 Seedance 2.5 做 45 秒室内建筑片（韩语横版，7 分 31 秒）",
+      "analysis": "画面：7 分 31 秒横屏韩语评测，标题「새 AI 영상 모델을 테스트 해봤습니다!」（我测试了新的 AI 视频模型！），简介写明「이 영상은 힉스필드(Higgsfield)의 유료광고를 포함합니다」（本视频含 Higgsfield 付费广告）。开头是建筑模型沙盘和一栋房子的室内漫游；中间讲工作流（Workflow 界面）、「동선·프롬프트 설정」（动线、提示词设置）的场景提示词；然后分别用 HappyWan（해피완）和 Seedance 2.5（씨댄스 2.5）各做一条 45 秒的面包店 / 室内建筑漫游视频，并排对比「어느 쪽이 더 자연스러울까?」（哪边更自然？），再比生成时间和费用表；结尾是优惠码 HIGGSGIFT_75（75% 折扣，限前 1,000 名）。广告主 주식회사 에프에스랩，首投 12-11，YouTube 频道 feeel.d。注意：这是 7 分半的长评测，不是 60 秒以内的广告片。可借鉴：用「同一个题目（45 秒室内漫游）两个模型并排比」做证据，比单说“效果好”更可信；流程截图 + 对比表 + 限量优惠码。对 Topview：Topview 在同一平台同时有 Seedance 2.5 和 T1，可以做韩语「同一句提示词，Seedance 2.5 和 T1 并排」的对比片：画面一样，价格不一样，结尾「Seedance 2.5 一样的效果，3.8折的价格（T1）」，再加「Seedance 2.5、T1 30 天无限」，不跟它比折扣百分比。",
       "cover": "media/ads_google_CR18272213825618968577.jpg",
       "versions": [
         {
@@ -2851,11 +2945,10 @@
         }
       ],
       "series_n": 1,
-      "window_n": 1,
-      "auto": true
+      "window_n": 1
     },
-    "auto-CR02936965612724813825": {
-      "key": "auto-CR02936965612724813825",
+    "single-CR02936965612724813825": {
+      "key": "single-CR02936965612724813825",
       "brand": "Vidu",
       "competitor": "Vidu",
       "regions": [
@@ -2865,10 +2958,10 @@
         "google"
       ],
       "platform": "google",
-      "tactic": "产品功能演示",
-      "short_title": "未看片",
-      "title": "",
-      "analysis": "（还没看片、没写分析）",
+      "tactic": "节日/节点",
+      "short_title": "圣诞短片：猫和圣诞礼物",
+      "title": "Vidu · KR：圣诞短片「用 Vidu 做你的圣诞视频」· 戴圣诞帽的猫和圣诞礼物（英文横版，22 秒）",
+      "analysis": "画面：22 秒横屏英文。开头女孩抱着猫的照片 + 视频提示词框，界面字幕「Create Anything You Imagine」（想象什么都能做）；接着雪夜小屋前，一只戴圣诞帽的橘猫在一堆红色礼盒中间张望，礼盒特写；猫盯着礼物；镜头拉远到雪夜；结尾女孩站在温暖的室内抱着礼盒，字幕「Create your Christmas video with Vidu」（用 Vidu 做你的圣诞视频），最后 Vidu 标志 + www.vidu.com。素材名「Vidu Q4-视频-圣诞短片-MY-261203-GG-横」。首投 12-09，Google 透明度中心 12-14 才收录。可借鉴：用节日题材的成片本身当广告，前半段露一下“照片 + 提示词”界面说明是 AI 做的，结尾一句节日号召，不讲价格。对 Topview：圣诞前做韩语「一张宠物照 / 商品图 → 一条圣诞短片」：同一张照片在 Topview 里出圣诞版、跨年版各一条，结尾「Seedance 2.5 30 天无限」，价格版加「Seedance 2.5 一样的效果，3.8折的价格（T1）」。",
       "cover": "media/ads_google_CR02936965612724813825.jpg",
       "versions": [
         {
@@ -2888,8 +2981,7 @@
         }
       ],
       "series_n": 1,
-      "window_n": 1,
-      "auto": true
+      "window_n": 1
     },
     "dreamina-haven-us": {
       "key": "dreamina-haven-us",
