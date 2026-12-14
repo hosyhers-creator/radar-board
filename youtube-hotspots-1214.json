@@ -1,0 +1,242 @@
+{
+ "updated": "2026-12-14",
+ "market": "overseas",
+ "timezone": "Asia/Shanghai",
+ "collected_at": "2026-12-14 07:00–08:30（北京时间）",
+ "window": "YouTube 采集 bot 390 条（海外 109）+ 主管补搜 9 词（kling 4.5 / seedance 2.5 / gpt-6.3 astra video / ai commercial / ai ugc ad / ai music video / ai influencer / happywan / ai product video）+ 元数据复核",
+ "source": "overseas-daily-1214",
+ "themes": [
+  {
+   "id": "t1",
+   "badge": "上升速",
+   "title": "Kling 4.5 Preview 抢先体验：一镜 45 秒，测评都拿 Seedance 2.5 当对手",
+   "judgment": "Kling 4.5 Preview 这两天开始给创作者抢先体验，采集文本里提到它的次数从 12-12 的 2 次涨到今天 20 次。测评标题几乎都在问“比 Seedance 2.5 和 HappyWan 强吗”，卖点是一镜最长 45 秒。X 上也有一批带 #KlingAICPP 合作标注的动画测试。对 Topview：新模型一出，大家第一件事是拿 Seedance 2.5 比；广告可以打“大家拿来当标杆的 Seedance 2.5，Topview 上 30 天无限”。",
+   "evidence": [
+    {
+     "id": "ug7DNaQ-3gQ",
+     "title": "Kling Geri Döndü mü? 4.5'i Herkesten Önce Test Ettim (45 Saniye)",
+     "channel": "Ozan Sihay",
+     "url": "https://www.youtube.com/watch?v=ug7DNaQ-3gQ",
+     "views": 25284,
+     "views_label": "2.5万",
+     "duration": "13:12",
+     "uploaded": "12-12",
+     "stats": "2.5万播放 · 13:12 · 12-12 · Ozan Sihay",
+     "thumb": "https://i.ytimg.com/vi/ug7DNaQ-3gQ/hqdefault.jpg",
+     "why": "58.3 万订阅；土耳其语；一次生成 45 秒，含打斗、土耳其语对话",
+     "sponsored": false
+    },
+    {
+     "id": "pfCa53u3tdc",
+     "title": "Kling 4.5 Is Here: Better Than Seedance & HappyWan?",
+     "channel": "Dom the AI Tutor",
+     "url": "https://www.youtube.com/watch?v=pfCa53u3tdc",
+     "views": 21636,
+     "views_label": "2.2万",
+     "duration": "8:23",
+     "uploaded": "12-13",
+     "stats": "2.2万播放 · 8:23 · 12-13 · Dom the AI Tutor",
+     "thumb": "https://i.ytimg.com/vi/pfCa53u3tdc/hqdefault.jpg",
+     "why": "2.46 万订阅；评论 121；直接和 Seedance 2.5、HappyWan 比",
+     "sponsored": false
+    },
+    {
+     "id": "7Yk347ge-Ac",
+     "title": "【神モデル！】動画生成AIの王様「Kling」の4.5 Previewがとんでもない進化なので全員使ってくれ！",
+     "channel": "AI様の下僕",
+     "url": "https://www.youtube.com/watch?v=7Yk347ge-Ac",
+     "views": 10452,
+     "views_label": "1.0万",
+     "duration": "15:31",
+     "uploaded": "12-13",
+     "stats": "1.0万播放 · 15:31 · 12-13 · AI様の下僕",
+     "thumb": "https://i.ytimg.com/vi/7Yk347ge-Ac/hqdefault.jpg",
+     "why": "6.1 万订阅；日语",
+     "sponsored": false
+    },
+    {
+     "id": "SRZrjBl3BTs",
+     "title": "These Kling 4.5 Scenes Look Like Real Movies 🤯",
+     "channel": "Reality Glitched",
+     "url": "https://www.youtube.com/watch?v=SRZrjBl3BTs",
+     "views": 8642,
+     "views_label": "8,642",
+     "duration": "4:42",
+     "uploaded": "12-13",
+     "stats": "8,642播放 · 4:42 · 12-13 · Reality Glitched",
+     "thumb": "https://i.ytimg.com/vi/SRZrjBl3BTs/hqdefault.jpg",
+     "why": "31 订阅；Kling 4.5 场景合集",
+     "sponsored": false
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "badge": "上升速",
+   "title": "GPT-6.3 Astra 第二天：让大模型写代码出 3D 动画和动态图形",
+   "judgment": "OpenAI 12-12 发布 GPT-6.3 Astra 后，第二天 YouTube 上大量测评，重点是它能写代码做 3D 场景、动态图形和动画。采集文本里提到 Astra 的次数从 17 次涨到 32 次。X 上 @EHuanglu 说用它 7 小时建出整个火影村（28.0 万视频播放，IP）。对 Topview：12-11 主榜的“Claude 写代码出世界龟”是同一路；可以讲“大模型负责想法和代码，成片交给 Topview 的 Seedance 2.5”。",
+   "evidence": [
+    {
+     "id": "DqJv5m-Tr6s",
+     "title": "Introducing GPT-6.3 Astra",
+     "channel": "OpenAI",
+     "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+     "views": 1453387,
+     "views_label": "145.3万",
+     "duration": "2:09",
+     "uploaded": "12-12",
+     "stats": "145.3万播放 · 2:09 · 12-12 · OpenAI",
+     "thumb": "https://i.ytimg.com/vi/DqJv5m-Tr6s/hqdefault.jpg",
+     "why": "215 万订阅；官方发布片，评论 2,300",
+     "sponsored": false
+    },
+    {
+     "id": "i-dwTuumiPA",
+     "title": "GPT-6.3 Astra made this entire video",
+     "channel": "OpenAI",
+     "url": "https://www.youtube.com/watch?v=i-dwTuumiPA",
+     "views": 506146,
+     "views_label": "50.6万",
+     "duration": "1:16",
+     "uploaded": "12-12",
+     "stats": "50.6万播放 · 1:16 · 12-12 · OpenAI",
+     "thumb": "https://i.ytimg.com/vi/i-dwTuumiPA/hqdefault.jpg",
+     "why": "官方：整条视频由 Astra 制作",
+     "sponsored": false
+    },
+    {
+     "id": "exJn2LHEk0I",
+     "title": "I Tested GPT-6.3 Astra vs Opus 5.5 on Motion Graphics & Animations (Honest Results)",
+     "channel": "RandomAI",
+     "url": "https://www.youtube.com/watch?v=exJn2LHEk0I",
+     "views": 110037,
+     "views_label": "11.0万",
+     "duration": "17:12",
+     "uploaded": "12-13",
+     "stats": "11.0万播放 · 17:12 · 12-13 · RandomAI",
+     "thumb": "https://i.ytimg.com/vi/exJn2LHEk0I/hqdefault.jpg",
+     "why": "2.27 万订阅；动态图形与动画对比",
+     "sponsored": false
+    },
+    {
+     "id": "C0xtVzL2gpw",
+     "title": "you need to check this out (3d world building with astra)",
+     "channel": "Nick Saraev",
+     "url": "https://www.youtube.com/watch?v=C0xtVzL2gpw",
+     "views": 65686,
+     "views_label": "6.6万",
+     "duration": "5:20",
+     "uploaded": "12-13",
+     "stats": "6.6万播放 · 5:20 · 12-13 · Nick Saraev",
+     "thumb": "https://i.ytimg.com/vi/C0xtVzL2gpw/hqdefault.jpg",
+     "why": "67.8 万订阅；3D 世界搭建",
+     "sponsored": false
+    },
+    {
+     "id": "XD0s5M1eDoI",
+     "title": "GPT-6.3 ASTRA creates Cinematic 3D Videos in Three.js",
+     "channel": "Code Bear",
+     "url": "https://www.youtube.com/watch?v=XD0s5M1eDoI",
+     "views": 11930,
+     "views_label": "1.2万",
+     "duration": "5:49",
+     "uploaded": "12-13",
+     "stats": "1.2万播放 · 5:49 · 12-13 · Code Bear",
+     "thumb": "https://i.ytimg.com/vi/XD0s5M1eDoI/hqdefault.jpg",
+     "why": "6.95 万订阅；Three.js 雪地狼追",
+     "sponsored": false
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "badge": "持续",
+   "title": "GPT-6.3 Astra 带动“AI 做音乐 / 剪辑”",
+   "judgment": "Astra 能直接“听懂声音、看懂视频”，音乐频道开始讨论它会不会冲击 Suno 和编曲软件；也有频道盘点大家用它做出来的 50 个作品（游戏、影片、音乐）。对 Topview：MV 类广告可以展示 Seedance 2.5 的口型和音乐节奏卡点。",
+   "evidence": [
+    {
+     "id": "sUJ54frcMSs",
+     "title": "GPT-6.3 Astra Just Killed DAWs & Suno? (Zero-DAW Music Era Begins)",
+     "channel": "Busy Works Beats",
+     "url": "https://www.youtube.com/watch?v=sUJ54frcMSs",
+     "views": 71157,
+     "views_label": "7.1万",
+     "duration": "14:03",
+     "uploaded": "12-13",
+     "stats": "7.1万播放 · 14:03 · 12-13 · Busy Works Beats",
+     "thumb": "https://i.ytimg.com/vi/sUJ54frcMSs/hqdefault.jpg",
+     "why": "183 万订阅；评论 302",
+     "sponsored": false
+    },
+    {
+     "id": "VKMyCpVTjRM",
+     "title": "50 WILD Things People Built With GPT-6.3 Astra",
+     "channel": "Code Bear",
+     "url": "https://www.youtube.com/watch?v=VKMyCpVTjRM",
+     "views": 25714,
+     "views_label": "2.6万",
+     "duration": "29:11",
+     "uploaded": "12-13",
+     "stats": "2.6万播放 · 29:11 · 12-13 · Code Bear",
+     "thumb": "https://i.ytimg.com/vi/VKMyCpVTjRM/hqdefault.jpg",
+     "why": "6.95 万订阅；盘点游戏、影片、音乐作品",
+     "sponsored": false
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "badge": "持续",
+   "title": "CapCut 继续推 Seedance 2.5 Flash 教程和 ChatGPT 插件",
+   "judgment": "CapCut 的达人教程还在出：一张产品图出电影感广告、在 ChatGPT 里用 CapCut 插件做 AI 网红，简介挂 CapCut 活动链接或写明赞助。Dreamina 则在推画布式工作流。对 Topview：这是 Topview 的主场景，而且是同一个 Seedance 2.5；打“Topview 上 Seedance 2.5 30 天无限”，T1 补“Seedance 2.5 一样的效果，3.8折的价格”。",
+   "evidence": [
+    {
+     "id": "FHw9-4z4in0",
+     "title": "CapCut ChatGPT Plugin – Create Realistic AI Influencers with Seedance 2.5",
+     "channel": "Eigi and AI",
+     "url": "https://www.youtube.com/watch?v=FHw9-4z4in0",
+     "views": 73878,
+     "views_label": "7.4万",
+     "duration": "7:01",
+     "uploaded": "12-12",
+     "stats": "7.4万播放 · 7:01 · 12-12 · Eigi and AI",
+     "thumb": "https://i.ytimg.com/vi/FHw9-4z4in0/hqdefault.jpg",
+     "why": "104 万订阅；简介挂 CapCut 活动链接",
+     "sponsored": true
+    },
+    {
+     "id": "mjuDe8eMOhI",
+     "title": "Seedance 2.5 Flash + AI Edit: Create a Cinematic Ad with CapCut Web",
+     "channel": "PARADIGM",
+     "url": "https://www.youtube.com/watch?v=mjuDe8eMOhI",
+     "views": 66641,
+     "views_label": "6.7万",
+     "duration": "7:58",
+     "uploaded": "12-11",
+     "stats": "6.7万播放 · 7:58 · 12-11 · PARADIGM",
+     "thumb": "https://i.ytimg.com/vi/mjuDe8eMOhI/hqdefault.jpg",
+     "why": "733 万订阅；简介写明 sponsored tutorial",
+     "sponsored": true
+    },
+    {
+     "id": "4D-xGRVcUZk",
+     "title": "Dreamina Goes Canvas-First! 7 Days of Unlimited Seedance 2.0 for $5 | AI Video Workflow",
+     "channel": "This is James",
+     "url": "https://www.youtube.com/watch?v=4D-xGRVcUZk",
+     "views": 36106,
+     "views_label": "3.6万",
+     "duration": "6:14",
+     "uploaded": "12-13",
+     "stats": "3.6万播放 · 6:14 · 12-13 · This is James",
+     "thumb": "https://i.ytimg.com/vi/4D-xGRVcUZk/hqdefault.jpg",
+     "why": "11.6 万订阅；简介挂 Dreamina 推广链接",
+     "sponsored": true
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "theme_cards": 4,
+  "evidence_videos": 14
+ }
+}
