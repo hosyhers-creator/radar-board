@@ -1,0 +1,320 @@
+{
+ "updated": "2026-12-15",
+ "market": "overseas",
+ "timezone": "Asia/Shanghai",
+ "collected_at": "2026-12-15 07:00–09:00（北京时间）",
+ "window": "YouTube 采集 bot 441 条（海外 147）+ 主管补搜 8 词（ai music video / ai commercial / ai influencer / kling 4.5 / seedance 2.5 / gpt-6.3 astra video / ai anime / ai ugc ad，“今天”筛选）+ 元数据和简介复核",
+ "source": "overseas-daily-1215",
+ "themes": [
+  {
+   "id": "t1",
+   "badge": "上升速",
+   "title": "Kling 4.5 开放订阅第 3 天：测评都拿 HappyWan、Seedance 2.5 比，多条挂 Higgsfield 链接",
+   "judgment": "Kling 4.5 Preview 12-14 起向订阅用户开放，采集文本里提到它的次数从 20 次涨到 49 次。测评标题几乎都在比 HappyWan 和 Seedance 2.5，卖点是一镜 45 秒；Dom the AI Tutor 说在 Higgsfield 上 1080p 比 HappyWan 便宜约 40%（未独立验证）。X 上同时有 10 多个号用同一句“GPT-6.3 Astra + Higgsfield Kling 4.5”发片，疑似 Higgsfield 推广。对 Topview：新模型都拿 Seedance 2.5 当标杆，广告可以打“标杆 Seedance 2.5，Topview 上 30 天无限”；T1 补“Seedance 2.5 一样的效果，3.8折的价格”。",
+   "evidence": [
+    {
+     "id": "xYfSYzJkx2A",
+     "title": "ACTION REDEFINED | Kling 4.5 Preview",
+     "channel": "Kling AI",
+     "url": "https://www.youtube.com/watch?v=xYfSYzJkx2A",
+     "views": 34611,
+     "views_label": "3.5万",
+     "duration": "3:00",
+     "uploaded": "12-14",
+     "stats": "3.5万播放 · 3:00 · 12-14 · Kling AI",
+     "thumb": "https://i.ytimg.com/vi/xYfSYzJkx2A/hqdefault.jpg",
+     "why": "77.6 万订阅；官方发布片，宣布开放订阅和 API",
+     "sponsored": false
+    },
+    {
+     "id": "ydegcp2PScY",
+     "title": "Kling 4.5 vs HappyWan: 40% Cheaper, But Is It Better?",
+     "channel": "Dom the AI Tutor",
+     "url": "https://www.youtube.com/watch?v=ydegcp2PScY",
+     "views": 6871,
+     "views_label": "6,871",
+     "duration": "13:34",
+     "uploaded": "12-15",
+     "stats": "6,871播放 · 13:34 · 12-15 · Dom the AI Tutor",
+     "thumb": "https://i.ytimg.com/vi/ydegcp2PScY/hqdefault.jpg",
+     "why": "2.46 万订阅；同提示词 9 轮对比；简介挂 Higgsfield 返佣链接",
+     "sponsored": true
+    },
+    {
+     "id": "7rgBOAX_PGU",
+     "title": "NEW KLING 4.5 IS AMAZING",
+     "channel": "Sebastian Kamph",
+     "url": "https://www.youtube.com/watch?v=7rgBOAX_PGU",
+     "views": 4854,
+     "views_label": "4,854",
+     "duration": "11:21",
+     "uploaded": "12-14",
+     "stats": "4,854播放 · 11:21 · 12-14 · Sebastian Kamph",
+     "thumb": "https://i.ytimg.com/vi/7rgBOAX_PGU/hqdefault.jpg",
+     "why": "18.2 万订阅；上手测评",
+     "sponsored": false
+    },
+    {
+     "id": "NgpMpVG6Jms",
+     "title": "Kling 4.5 Is Here: Does It Beat Seedance & HappyWan?",
+     "channel": "CyberJungle",
+     "url": "https://www.youtube.com/watch?v=NgpMpVG6Jms",
+     "views": 1425,
+     "views_label": "1,425",
+     "duration": "11:19",
+     "uploaded": "12-15",
+     "stats": "1,425播放 · 11:19 · 12-15 · CyberJungle",
+     "thumb": "https://i.ytimg.com/vi/NgpMpVG6Jms/hqdefault.jpg",
+     "why": "12.6 万订阅；直接对比 Seedance 2.5、HappyWan，公开全部提示词",
+     "sponsored": false
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "badge": "上升速",
+   "title": "GPT-6.3 Astra 当“AI 视频导演”：自己写代码、开 Blender、配乐",
+   "judgment": "Astra 发布第三天，YouTube 测评的重点从“写代码”变成“它能自己做完整条视频”：写 C++、驱动 Blender、找参考图、配乐。X 上 @saiyeniganti 让它把海得拉巴做成权游片头（5.9 万），@ethanplusai 让它从一声哔重建整首歌（135.1 万）。头部测评都挂 Higgsfield 链接。对 Topview：讲“大模型写剧本和分镜，成片交给 Topview 的 Seedance 2.5”。",
+   "evidence": [
+    {
+     "id": "ezoixH2YtUQ",
+     "title": "GPT 6.3 Astra + C++ = Disgustingly Good AI Videos",
+     "channel": "Chase AI",
+     "url": "https://www.youtube.com/watch?v=ezoixH2YtUQ",
+     "views": 203506,
+     "views_label": "20.4万",
+     "duration": "14:07",
+     "uploaded": "12-14",
+     "stats": "20.4万播放 · 14:07 · 12-14 · Chase AI",
+     "thumb": "https://i.ytimg.com/vi/ezoixH2YtUQ/hqdefault.jpg",
+     "why": "19.7 万订阅；评论 147；简介挂 Higgsfield 返佣链接",
+     "sponsored": true
+    },
+    {
+     "id": "y6JZYzEvpvc",
+     "title": "NEW GPT Astra 6.3 is Actually Insane for Vibe Coding Apps",
+     "channel": "Jason Lee",
+     "url": "https://www.youtube.com/watch?v=y6JZYzEvpvc",
+     "views": 37143,
+     "views_label": "3.7万",
+     "duration": "14:03",
+     "uploaded": "12-14",
+     "stats": "3.7万播放 · 14:03 · 12-14 · Jason Lee",
+     "thumb": "https://i.ytimg.com/vi/y6JZYzEvpvc/hqdefault.jpg",
+     "why": "22.3 万订阅；简介挂 Higgsfield 链接",
+     "sponsored": true
+    },
+    {
+     "id": "SDii1P_wdv4",
+     "title": "GPT-6.3 Astra 太猛了：一个 HTML 做出首都高速 3D 等 4 个作品（日语）",
+     "channel": "Claude Code業務自動化の教科書",
+     "url": "https://www.youtube.com/watch?v=SDii1P_wdv4",
+     "views": 24935,
+     "views_label": "2.5万",
+     "duration": "14:26",
+     "uploaded": "12-14",
+     "stats": "2.5万播放 · 14:26 · 12-14 · Claude Code業務自動化の教科書",
+     "thumb": "https://i.ytimg.com/vi/SDii1P_wdv4/hqdefault.jpg",
+     "why": "1.8 万订阅；日语；一个 HTML 做出首都高 3D 等 4 个作品",
+     "sponsored": false
+    },
+    {
+     "id": "rJwBCu7A1lY",
+     "title": "GPT 6.3 Astra Just Killed An Entire Industry",
+     "channel": "Mr. Gulfstream",
+     "url": "https://www.youtube.com/watch?v=rJwBCu7A1lY",
+     "views": 12201,
+     "views_label": "1.2万",
+     "duration": "15:18",
+     "uploaded": "12-14",
+     "stats": "1.2万播放 · 15:18 · 12-14 · Mr. Gulfstream",
+     "thumb": "https://i.ytimg.com/vi/rJwBCu7A1lY/hqdefault.jpg",
+     "why": "2,720 订阅；称 4,000 美元的动画项目只花 23 美元模型费（未独立验证）",
+     "sponsored": false
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "badge": "新出路",
+   "title": "AI 代理批量出产品广告：一张商品图 → 多条广告 / 短剧广告",
+   "judgment": "CapCut 旗下 Dreamina 在推 Marketing Studio 和 MCP·CLI：让 Claude Code 之类的代理拿一张商品图，批量出多条广告，或者一条提示词出 3 种短剧广告，底层是 Seedance 2.5。日本、韩国头部频道都在做，全部是付费合作；TensorArt 的 Forge 也在推同类“AI 代理拍完整产品广告”。对 Topview：这是 Topview 的主场景，同样是 Seedance 2.5；打“商品图直接出 Seedance 2.5 广告，30 天无限”。",
+   "evidence": [
+    {
+     "id": "ZXtH8ShPzHE",
+     "title": "Dreamina MCP·CLI × Claude Code：一个 AI 代理批量做商品广告（日语）",
+     "channel": "リーダークリプト Leader of Crypto",
+     "url": "https://www.youtube.com/watch?v=ZXtH8ShPzHE",
+     "views": 64041,
+     "views_label": "6.4万",
+     "duration": "12:10",
+     "uploaded": "12-14",
+     "stats": "6.4万播放 · 12:10 · 12-14 · リーダークリプト Leader of Crypto",
+     "thumb": "https://i.ytimg.com/vi/ZXtH8ShPzHE/hqdefault.jpg",
+     "why": "115 万订阅；日语；简介挂 Dreamina 推广链接",
+     "sponsored": true
+    },
+    {
+     "id": "xkz10zgT59U",
+     "title": "Dreamina Marketing Studio × Seedance 2.5：一条提示词出 3 种 AI 短剧广告（日语）",
+     "channel": "リーダークリプト Leader of Crypto",
+     "url": "https://www.youtube.com/watch?v=xkz10zgT59U",
+     "views": 21137,
+     "views_label": "2.1万",
+     "duration": "6:10",
+     "uploaded": "12-14",
+     "stats": "2.1万播放 · 6:10 · 12-14 · リーダークリプト Leader of Crypto",
+     "thumb": "https://i.ytimg.com/vi/xkz10zgT59U/hqdefault.jpg",
+     "why": "同频道；一条提示词出 3 种短剧广告；推广链接",
+     "sponsored": true
+    },
+    {
+     "id": "Hq7uOlu9MSI",
+     "title": "以为要分手，结果是汉堡广告？不拍摄做 4 部短剧广告（헤어지자는 줄 알았는데 버거 광고?）",
+     "channel": "동네형들 Area bro",
+     "url": "https://www.youtube.com/watch?v=Hq7uOlu9MSI",
+     "views": 8114,
+     "views_label": "8,114",
+     "duration": "9:34",
+     "uploaded": "12-14",
+     "stats": "8,114播放 · 9:34 · 12-14 · 동네형들 Area bro",
+     "thumb": "https://i.ytimg.com/vi/Hq7uOlu9MSI/hqdefault.jpg",
+     "why": "11.7 万订阅；韩语频道；写明付费广告（유료광고）",
+     "sponsored": true
+    },
+    {
+     "id": "iCIAjCzYE50",
+     "title": "This AI Agent Planned & Filmed a Full Product Ad (Forge)",
+     "channel": "TECHCHAINLAB",
+     "url": "https://www.youtube.com/watch?v=iCIAjCzYE50",
+     "views": 5972,
+     "views_label": "5,972",
+     "duration": "7:48",
+     "uploaded": "12-14",
+     "stats": "5,972播放 · 7:48 · 12-14 · TECHCHAINLAB",
+     "thumb": "https://i.ytimg.com/vi/iCIAjCzYE50/hqdefault.jpg",
+     "why": "84.5 万订阅；TensorArt Forge 推广链接",
+     "sponsored": true
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "badge": "持续",
+   "title": "CapCut 推 Seed Audio 1.5（一条提示词出整套广告音频）和 Seedance 2.5 Flash 教程",
+   "judgment": "CapCut 新上的 Seed Audio 1.5 能用一条提示词生成对白、配乐和音效，达人教程直接演示“给广告配全套声音”；Seedance 2.5 Flash 的 AI 剪辑教程还在出。都挂 CapCut 推广链接。对 Topview：广告里直接展示 Seedance 2.5 的口型和原生音频，不用另找配音。",
+   "evidence": [
+    {
+     "id": "PqDe3GX6RhQ",
+     "title": "CapCut Tutorial 2026: AI Edit & Seedance 2.5 Flash",
+     "channel": "Crypto Christopher",
+     "url": "https://www.youtube.com/watch?v=PqDe3GX6RhQ",
+     "views": 13850,
+     "views_label": "1.4万",
+     "duration": "10:09",
+     "uploaded": "12-14",
+     "stats": "1.4万播放 · 10:09 · 12-14 · Crypto Christopher",
+     "thumb": "https://i.ytimg.com/vi/PqDe3GX6RhQ/hqdefault.jpg",
+     "why": "14.1 万订阅；CapCut 推广链接",
+     "sponsored": true
+    },
+    {
+     "id": "BOcTdE7ylns",
+     "title": "CapCut's NEW Seed Audio 1.5 Is INSANE! I Created CINEMATIC Movie Audio",
+     "channel": "BlockVerse AI",
+     "url": "https://www.youtube.com/watch?v=BOcTdE7ylns",
+     "views": 11233,
+     "views_label": "1.1万",
+     "duration": "8:09",
+     "uploaded": "12-14",
+     "stats": "1.1万播放 · 8:09 · 12-14 · BlockVerse AI",
+     "thumb": "https://i.ytimg.com/vi/BOcTdE7ylns/hqdefault.jpg",
+     "why": "44.5 万订阅；CapCut 下载链接",
+     "sponsored": true
+    },
+    {
+     "id": "HYhqze_4Fms",
+     "title": "Seed Audio 1.5: Create Complete Commercial Audio With AI in CapCut Web",
+     "channel": "BMF MEDIA",
+     "url": "https://www.youtube.com/watch?v=HYhqze_4Fms",
+     "views": 6077,
+     "views_label": "6,077",
+     "duration": "10:02",
+     "uploaded": "12-14",
+     "stats": "6,077播放 · 10:02 · 12-14 · BMF MEDIA",
+     "thumb": "https://i.ytimg.com/vi/HYhqze_4Fms/hqdefault.jpg",
+     "why": "61.3 万订阅；评论 284；CapCut 推广链接",
+     "sponsored": true
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "badge": "新出路",
+   "title": "真人歌手官方 MV 改用 AI 画面，虚拟歌手也在出 MV",
+   "judgment": "斯里兰卡歌手 SHERA 的官方 MV 标明“AI Visuals”，5.5 万播放、评论 1,200；另有虚拟歌手 K.I.R.A.、阿拉伯语歌手 MERSAL 用 AI 做官方 MV，还有人直接标“Astra 6.3 MV”。独立音乐人开始把 AI 当 MV 默认方案。对 Topview：MV 场景适合展示 Seedance 2.5 的口型和节奏卡点，可以做“独立音乐人一首歌出一支 MV”的广告。",
+   "evidence": [
+    {
+     "id": "wk19XotbFOM",
+     "title": "SHERA - Dadawathe | Official Music Video (AI Visuals)",
+     "channel": "SHERA",
+     "url": "https://www.youtube.com/watch?v=wk19XotbFOM",
+     "views": 55274,
+     "views_label": "5.5万",
+     "duration": "3:58",
+     "uploaded": "12-14",
+     "stats": "5.5万播放 · 3:58 · 12-14 · SHERA",
+     "thumb": "https://i.ytimg.com/vi/wk19XotbFOM/hqdefault.jpg",
+     "why": "僧伽罗语；评论 1,200",
+     "sponsored": false
+    },
+    {
+     "id": "LwFjXyjbsyk",
+     "title": "Claudia - I'll Be Your Wife (Official Music Video)",
+     "channel": "K.I.R.A.",
+     "url": "https://www.youtube.com/watch?v=LwFjXyjbsyk",
+     "views": 7379,
+     "views_label": "7,379",
+     "duration": "4:03",
+     "uploaded": "12-14",
+     "stats": "7,379播放 · 4:03 · 12-14 · K.I.R.A.",
+     "thumb": "https://i.ytimg.com/vi/LwFjXyjbsyk/hqdefault.jpg",
+     "why": "虚拟歌手合成器流行",
+     "sponsored": false
+    },
+    {
+     "id": "AzjjTxkaspg",
+     "title": "Come Closer - Astra 6.3 music video",
+     "channel": "Degenerative Pixels",
+     "url": "https://www.youtube.com/watch?v=AzjjTxkaspg",
+     "views": 4572,
+     "views_label": "4,572",
+     "duration": "4:56",
+     "uploaded": "12-14",
+     "stats": "4,572播放 · 4:56 · 12-14 · Degenerative Pixels",
+     "thumb": "https://i.ytimg.com/vi/AzjjTxkaspg/hqdefault.jpg",
+     "why": "1.64 万订阅；标题写明 Astra 6.3",
+     "sponsored": false
+    },
+    {
+     "id": "XhI--VG0Ml0",
+     "title": "Mersal - Heavy | Official AI Music Video (2026)",
+     "channel": "MERSAL",
+     "url": "https://www.youtube.com/watch?v=XhI--VG0Ml0",
+     "views": 3114,
+     "views_label": "3,114",
+     "duration": "2:06",
+     "uploaded": "12-14",
+     "stats": "3,114播放 · 2:06 · 12-14 · MERSAL",
+     "thumb": "https://i.ytimg.com/vi/XhI--VG0Ml0/hqdefault.jpg",
+     "why": "阿拉伯语；标明 AI MV",
+     "sponsored": false
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "theme_cards": 5,
+  "evidence_videos": 19
+ }
+}
