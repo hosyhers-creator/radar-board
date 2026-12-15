@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "timezone": "Asia/Shanghai",
   "baseline": false,
   "platform_status": {
-    "Google": "部分可行（Playwright 调公开 SearchCreatives RPC，format=VIDEO）；今日取到 871 条视频创意",
-    "Meta": "部分可行（无 API token；Playwright 公开页）；今日取到 416 条。官方 API 待 token。",
-    "TikTok": "部分可行（Playwright 拦截 Top Ads 列表；未登录无品牌关键词搜）；列表素材 {'US': 15, 'KR': 13}，命中竞品 0 条"
+    "Google": "部分可行（Playwright 调公开 SearchCreatives RPC，format=VIDEO）；今日取到 866 条视频创意",
+    "Meta": "部分可行（无 API token；Playwright 公开页）；今日取到 445 条。官方 API 待 token。",
+    "TikTok": "部分可行（Playwright 拦截 Top Ads 列表；未登录无品牌关键词搜）；列表素材 {'US': 18, 'KR': 13}，命中竞品 0 条"
   },
   "items": [],
   "window_days": 7,
@@ -19,6 +19,20 @@
     "仿冒 Topview"
   ],
   "hidden_older": [
+    {
+      "key": "meta-pollo-story-creators",
+      "title": "Pollo AI 达人矩阵 · US：多语种达人「一句话做一部动画/短剧」（土耳其语、德语、西语、阿语、法语）",
+      "first_shown": "2026-11-17",
+      "competitor": "Pollo AI",
+      "platform": "meta"
+    },
+    {
+      "key": "meta-pollo-mcp-gta",
+      "title": "Pollo MCP × Claude 达人 · US：「GTA VI 在迪拜」「告别 GTA V 三主角」等游戏风短片 + 九五折码",
+      "first_shown": "2026-11-17",
+      "competitor": "Pollo AI",
+      "platform": "meta"
+    },
     {
       "key": "cc-chatgpt-plugin",
       "title": "CapCut × ChatGPT 插件 · US/KR：达人教程系列（共 16 条）",
@@ -97,17 +111,17 @@
       "platform": "meta"
     },
     {
-      "key": "meta-runway-chat-product-ads",
-      "title": "Runway in ChatGPT / Claude · US：「一张产品图 + 一句话 = 一整套广告」系列（眼镜、水壶、围巾、相机等）",
-      "first_shown": "2026-11-09",
-      "competitor": "Runway",
-      "platform": "meta"
-    },
-    {
       "key": "meta-pika-studio",
       "title": "Pika · US：「不信 AI 视频？试一次就做出健身 vlog、谍战片、时装片」+ Video Studio / Short Film / Camera Director 系列",
       "first_shown": "2026-11-23",
       "competitor": "Pika",
+      "platform": "meta"
+    },
+    {
+      "key": "meta-runway-chat-product-ads",
+      "title": "Runway in ChatGPT / Claude · US：「一张产品图 + 一句话 = 一整套广告」系列（眼镜、水壶、围巾、相机等）",
+      "first_shown": "2026-11-09",
+      "competitor": "Runway",
       "platform": "meta"
     },
     {
@@ -153,13 +167,6 @@
       "platform": "google"
     },
     {
-      "key": "meta-creatify-metaads",
-      "title": "Creatify 达人 · US：「客户 11 点要广告，我 10:59 才醒」Ad Agent 一键出美妆广告 20 秒（12-08 新开投）",
-      "first_shown": "2026-11-23",
-      "competitor": "Creatify",
-      "platform": "meta"
-    },
-    {
       "key": "meta-arcads-claude-code",
       "title": "Arcads × Claude Code 达人 · US：「UGC 创作者要失业了，Claude Code 帮你整条做完」",
       "first_shown": "2026-12-04",
@@ -188,13 +195,6 @@
       "platform": "google"
     },
     {
-      "key": "meta-pollo-story-creators",
-      "title": "Pollo AI 达人矩阵 · US：多语种达人「一句话做一部动画/短剧」（土耳其语、德语、西语、阿语、法语）",
-      "first_shown": "2026-11-17",
-      "competitor": "Pollo AI",
-      "platform": "meta"
-    },
-    {
       "key": "flova-script-kr",
       "title": "Flova · KR：「剧本生视频 + 一站式功能展示」校园短剧示例 29 秒（韩文横版）",
       "first_shown": "2026-11-05",
@@ -206,6 +206,13 @@
       "title": "HeyGen Avatar 6 达人 · US：「录一次，无限出视频」律师妈妈、Growithrobin 等（12-07、12-08 新开投）",
       "first_shown": "2026-11-30",
       "competitor": "HeyGen",
+      "platform": "meta"
+    },
+    {
+      "key": "meta-creatify-metaads",
+      "title": "Creatify 达人 · US：「客户 11 点要广告，我 10:59 才醒」Ad Agent 一键出美妆广告 20 秒（12-08 新开投）",
+      "first_shown": "2026-11-23",
+      "competitor": "Creatify",
       "platform": "meta"
     },
     {
@@ -221,13 +228,6 @@
       "first_shown": "2026-09-29",
       "competitor": "Kling",
       "platform": "google"
-    },
-    {
-      "key": "meta-pollo-mcp-gta",
-      "title": "Pollo MCP × Claude 达人 · US：「GTA VI 在迪拜」「告别 GTA V 三主角」等游戏风短片 + 九五折码",
-      "first_shown": "2026-11-17",
-      "competitor": "Pollo AI",
-      "platform": "meta"
     },
     {
       "key": "flova-headphone-kr",
@@ -377,6 +377,13 @@
       "platform": "meta"
     },
     {
+      "key": "dreamina-teams-creators-us",
+      "title": "Dreamina for Teams · US：达人竖屏口播「两人小团队怎么做节日广告」系列（共 4 条，50–82 秒）",
+      "first_shown": "2026-12-07",
+      "competitor": "CapCut",
+      "platform": "google"
+    },
+    {
       "key": "meta-kling-mcp-us",
       "title": "Kling MCP & CLI · US：「在任何 Agent 里用 Kling」29 秒",
       "first_shown": "2026-11-23",
@@ -396,6 +403,13 @@
       "first_shown": "2026-11-23",
       "competitor": "Kling",
       "platform": "meta"
+    },
+    {
+      "key": "single-CR00382516427401199617",
+      "title": "Dreamina SeedAudio 1.5 · US：「便利店老奶奶反抢劫」AI 短剧演示一键配音 / 音效 / 配乐 58 秒（横屏）",
+      "first_shown": "2026-12-07",
+      "competitor": "CapCut",
+      "platform": "google"
     },
     {
       "key": "meta-kling-hdr-kr",
@@ -597,6 +611,15 @@
   "hidden_no_video": [
     {
       "link": null,
+      "competitor": "Pika",
+      "regions": [
+        "US"
+      ],
+      "title": "Pika · US：达人口播「在 ChatGPT 里装 Pika 插件，用 HappyWan 一次出 45 秒」（26 秒竖屏）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
       "competitor": "Pollo AI",
       "regions": [
         "US"
@@ -629,6 +652,15 @@
         "US"
       ],
       "title": "HeyGen · US：「你的课件已经做完了最难的部分」PPT 变 AI 讲师培训视频 17 秒（白底竖版）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "title": "Pollo AI Story Video · US：官方口播「上传一张自拍，当自己动画短片的主角」（2 版，40 秒竖屏）",
       "reason": "no_video:Meta 没有本地视频"
     },
     {
@@ -668,42 +700,24 @@
       "reason": "no_video:Meta 没有本地视频"
     }
   ],
-  "note": "网页仅展示有可用本地封面的条目；跳过 9 条；网页仅展示有可用本地封面的条目；跳过 9 条；网页仅展示有可用本地封面的条目；跳过 9 条",
+  "note": "网页仅展示有可用本地封面的条目；跳过 12 条；网页仅展示有可用本地封面的条目；跳过 12 条",
   "days": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "regions": {
         "overseas": {
-          "n": 23,
+          "n": 2,
           "blocks": [
             {
-              "kind": "auto",
+              "kind": "single",
               "label": "",
-              "text": "CapCut：新素材（待补看片）",
+              "text": "Pollo AI 投了 1 条「接进 Claude 出片」达人素材：Haris Wahid 一句提示词让 Claude 写剧本、建角色、出一段雪夜小女孩救小猫的 3D 动画，评论「MCP」送系统提示词。和昨天同一支片，换到安卓 App 主页加投。",
               "cards": [
                 {
-                  "key": "auto-CR13181286972527738881",
+                  "key": "meta-pollo-mcp-gta",
                   "n": 1,
                   "ids": [
-                    "CR13181286972527738881"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "CapCut"
-              ]
-            },
-            {
-              "kind": "auto",
-              "label": "",
-              "text": "Pollo AI：新素材（待补看片）",
-              "cards": [
-                {
-                  "key": "auto-CR15714790461342220289",
-                  "n": 1,
-                  "ids": [
-                    "CR15714790461342220289"
+                    "29419289167764949"
                   ]
                 }
               ],
@@ -713,375 +727,15 @@
               ]
             },
             {
-              "kind": "auto",
+              "kind": "single",
               "label": "",
-              "text": "Pollo AI：新素材（待补看片）",
+              "text": "Pollo AI 投了 1 条 Story Video 达人圣诞动画：Chris.creates 口播「一个想法变成圣诞动画」，金毛、小女孩和雪夜小屋，码 CHRIS10。也是昨天同一支，改挂安卓主页、落地 Google Play。",
               "cards": [
                 {
-                  "key": "auto-CR02260664806572818433",
+                  "key": "meta-pollo-story-creators",
                   "n": 1,
                   "ids": [
-                    "CR02260664806572818433"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "auto",
-              "label": "",
-              "text": "Pollo AI：新素材（待补看片）",
-              "cards": [
-                {
-                  "key": "auto-CR17222276978116132865",
-                  "n": 1,
-                  "ids": [
-                    "CR17222276978116132865"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "auto",
-              "label": "",
-              "text": "Pika：新素材（待补看片）",
-              "cards": [
-                {
-                  "key": "auto-40615591421389602",
-                  "n": 1,
-                  "ids": [
-                    "40615591421389602"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pika"
-              ]
-            },
-            {
-              "kind": "auto",
-              "label": "",
-              "text": "Pollo AI：新素材（待补看片）",
-              "cards": [
-                {
-                  "key": "auto-1187874303778287",
-                  "n": 1,
-                  "ids": [
-                    "1187874303778287"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "auto",
-              "label": "",
-              "text": "Pollo AI：新素材（待补看片）",
-              "cards": [
-                {
-                  "key": "auto-1641453390980337",
-                  "n": 1,
-                  "ids": [
-                    "1641453390980337"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "auto",
-              "label": "",
-              "text": "Pollo AI：新素材（待补看片）",
-              "cards": [
-                {
-                  "key": "auto-1386025403496515",
-                  "n": 1,
-                  "ids": [
-                    "1386025403496515"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "auto",
-              "label": "",
-              "text": "Pollo AI：新素材（待补看片）",
-              "cards": [
-                {
-                  "key": "auto-1462876842114932",
-                  "n": 1,
-                  "ids": [
-                    "1462876842114932"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "auto",
-              "label": "",
-              "text": "Pollo AI：新素材（待补看片）",
-              "cards": [
-                {
-                  "key": "auto-1832501441176502",
-                  "n": 1,
-                  "ids": [
-                    "1832501441176502"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "auto",
-              "label": "",
-              "text": "Pollo AI：新素材（待补看片）",
-              "cards": [
-                {
-                  "key": "auto-1193779936509330",
-                  "n": 1,
-                  "ids": [
-                    "1193779936509330"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "auto",
-              "label": "",
-              "text": "Pollo AI：新素材（待补看片）",
-              "cards": [
-                {
-                  "key": "auto-2401901890626173",
-                  "n": 1,
-                  "ids": [
-                    "2401901890626173"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "auto",
-              "label": "",
-              "text": "Pollo AI：新素材（待补看片）",
-              "cards": [
-                {
-                  "key": "auto-1747149677122488",
-                  "n": 1,
-                  "ids": [
-                    "1747149677122488"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "auto",
-              "label": "",
-              "text": "Pollo AI：新素材（待补看片）",
-              "cards": [
-                {
-                  "key": "auto-2361750561290915",
-                  "n": 1,
-                  "ids": [
-                    "2361750561290915"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "auto",
-              "label": "",
-              "text": "Pollo AI：新素材（待补看片）",
-              "cards": [
-                {
-                  "key": "auto-3472968269556569",
-                  "n": 1,
-                  "ids": [
-                    "3472968269556569"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "auto",
-              "label": "",
-              "text": "Pollo AI：新素材（待补看片）",
-              "cards": [
-                {
-                  "key": "auto-1410041684342514",
-                  "n": 1,
-                  "ids": [
-                    "1410041684342514"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "auto",
-              "label": "",
-              "text": "Pollo AI：新素材（待补看片）",
-              "cards": [
-                {
-                  "key": "auto-1868362441037923",
-                  "n": 1,
-                  "ids": [
-                    "1868362441037923"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "auto",
-              "label": "",
-              "text": "Pollo AI：新素材（待补看片）",
-              "cards": [
-                {
-                  "key": "auto-1843821783992478",
-                  "n": 1,
-                  "ids": [
-                    "1843821783992478"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "auto",
-              "label": "",
-              "text": "Pollo AI：新素材（待补看片）",
-              "cards": [
-                {
-                  "key": "auto-1168596396156533",
-                  "n": 1,
-                  "ids": [
-                    "1168596396156533"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "auto",
-              "label": "",
-              "text": "Pollo AI：新素材（待补看片）",
-              "cards": [
-                {
-                  "key": "auto-1334108878842892",
-                  "n": 1,
-                  "ids": [
-                    "1334108878842892"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "auto",
-              "label": "",
-              "text": "Pollo AI：新素材（待补看片）",
-              "cards": [
-                {
-                  "key": "auto-1697730805271190",
-                  "n": 1,
-                  "ids": [
-                    "1697730805271190"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "auto",
-              "label": "",
-              "text": "Pollo AI：新素材（待补看片）",
-              "cards": [
-                {
-                  "key": "auto-1137236405780989",
-                  "n": 1,
-                  "ids": [
-                    "1137236405780989"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "auto",
-              "label": "",
-              "text": "Pollo AI：新素材（待补看片）",
-              "cards": [
-                {
-                  "key": "auto-3307499312778314",
-                  "n": 1,
-                  "ids": [
-                    "3307499312778314"
+                    "1152604541018128"
                   ]
                 }
               ],
@@ -1091,7 +745,185 @@
               ]
             }
           ],
-          "topview": "",
+          "topview": "今天海外只有 Pollo AI 2 条，都是昨天跑过的达人片换到安卓主页加投（MCP 接 Claude 出动画、圣诞动画），没有新打法。Topview 先跟圣诞节点：做「一张家人 / 宠物照 → 30 秒圣诞动画」的达人口播，iOS、安卓两边一起投，第一屏放 Seedance 2.5「30 天无限」。",
+          "no_video": [],
+          "excluded_n": 2,
+          "excluded": [
+            {
+              "id": "CR17274569751133159425",
+              "brand": "Creatify",
+              "regions": [
+                "US"
+              ],
+              "reason": "首投 11-29，距当天 16 天，超出 7 天窗口（Google 透明度中心晚收录）"
+            },
+            {
+              "id": "CR00084048498483265537",
+              "brand": "Creatify",
+              "regions": [
+                "US"
+              ],
+              "reason": "首投 11-21，距当天 24 天，超出 7 天窗口（Google 透明度中心晚收录）"
+            }
+          ]
+        },
+        "korea": {
+          "n": 0,
+          "blocks": [],
+          "topview": "韩国区今天没有竞品新开投（Google、Meta、TikTok 都没有首投 7 天内的新素材）。Topview 照昨天的方向，先备韩语「宠物照 / 商品图 → 圣诞短片」，结尾「Seedance 2.5 30 天无限」。",
+          "no_video": [],
+          "excluded_n": 0,
+          "excluded": []
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "regions": {
+        "overseas": {
+          "n": 23,
+          "blocks": [
+            {
+              "kind": "same",
+              "label": "新模型 HappyWan 上线",
+              "text": "Pollo AI 和 Pika 都在抢新模型 HappyWan（单次生成 45 秒）：Pollo 投了 2 条 60 秒主宣片（Google、Meta 同片，用进度条和计时器演「一镜到底」，挂 40% OFF）；Pika 投了 1 条达人口播，讲「在 ChatGPT 里装 Pika 插件，选 HappyWan 一次出 45 秒」。",
+              "cards": [
+                {
+                  "key": "pollo-happywan-launch",
+                  "n": 2,
+                  "ids": [
+                    "CR15714790461342220289",
+                    "1641453390980337"
+                  ]
+                },
+                {
+                  "key": "meta-pika-happywan-chatgpt",
+                  "n": 1,
+                  "ids": [
+                    "40615591421389602"
+                  ]
+                }
+              ],
+              "n": 3,
+              "brands": [
+                "Pollo AI",
+                "Pika"
+              ]
+            },
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Pollo AI 继续猛推 Story Video（一句话出短剧 / 动画）共 12 条：官方「评论 STORY」口播换成西语、阿语、葡语、英语 5 条；官方「上传一张自拍当动画主角」2 条；达人 4 条（法语「没有演员的 20 集短剧」、贴爆款卡通链接做同款、圣诞动画）；分镜和成片同屏的 App 下载片 1 条。",
+              "cards": [
+                {
+                  "key": "meta-pollo-story-drama",
+                  "n": 5,
+                  "ids": [
+                    "1386025403496515",
+                    "1462876842114932",
+                    "3472968269556569",
+                    "1410041684342514",
+                    "1137236405780989"
+                  ]
+                },
+                {
+                  "key": "meta-pollo-story-creators",
+                  "n": 4,
+                  "ids": [
+                    "1187874303778287",
+                    "1193779936509330",
+                    "1868362441037923",
+                    "1334108878842892"
+                  ]
+                },
+                {
+                  "key": "google-pollo-story",
+                  "n": 1,
+                  "ids": [
+                    "3307499312778314"
+                  ]
+                },
+                {
+                  "key": "meta-pollo-selfie-anime",
+                  "n": 2,
+                  "ids": [
+                    "1747149677122488",
+                    "2361750561290915"
+                  ]
+                }
+              ],
+              "n": 12,
+              "brands": [
+                "Pollo AI"
+              ]
+            },
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Pollo AI 投了 5 条「接进 Claude / ChatGPT 出片」达人素材：GTA 6 风短片、贴亚马逊链接出商品广告、一句话出动画、写字楼灯光秀，每人一个 9 折码。",
+              "cards": [
+                {
+                  "key": "meta-pollo-mcp-gta",
+                  "n": 5,
+                  "ids": [
+                    "CR02260664806572818433",
+                    "1832501441176502",
+                    "2401901890626173",
+                    "1168596396156533",
+                    "1697730805271190"
+                  ]
+                }
+              ],
+              "n": 5,
+              "brands": [
+                "Pollo AI"
+              ]
+            },
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Pollo AI 另投了 1 条 Nano Banana 3.0 改图上线片（同一条纽约街连改三次）和 1 条「原图 vs AI 婚礼视频」对比片。",
+              "cards": [
+                {
+                  "key": "google-pollo-nanobanana3",
+                  "n": 1,
+                  "ids": [
+                    "CR17222276978116132865"
+                  ]
+                },
+                {
+                  "key": "google-pollo-recast",
+                  "n": 1,
+                  "ids": [
+                    "1843821783992478"
+                  ]
+                }
+              ],
+              "n": 2,
+              "brands": [
+                "Pollo AI"
+              ]
+            },
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Dreamina 投了 1 条团队版品牌案例：虚构香水品牌讲「锁住品牌素材、logo 不变形」，结尾「按单人价多拿 25% 积分」。",
+              "cards": [
+                {
+                  "key": "dreamina-teams-brand-us",
+                  "n": 1,
+                  "ids": [
+                    "CR13181286972527738881"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "Dreamina"
+              ]
+            }
+          ],
+          "topview": "12-14 海外几乎被 Pollo AI 包场（Story Video 短剧、MCP 接聊天助手、HappyWan、Nano Banana 3.0 全线铺），HappyWan 是 Pollo 和 Pika 同时在抢的新卖点。Topview 先跟最多人做的「一句话出短剧」：做「一句话 → 一集家庭反转短剧」口播 + 多语种配音版，第一屏放 Seedance 2.5「30 天无限」，对比时说 T1「Seedance 2.5 一样的效果，3.8折的价格」。",
           "no_video": [],
           "excluded_n": 5,
           "excluded": [
@@ -2010,129 +1842,379 @@
           ]
         }
       }
-    },
-    {
-      "date": "2026-12-08",
-      "regions": {
-        "overseas": {
-          "n": 0,
-          "blocks": [],
-          "topview": "",
-          "no_video": [],
-          "excluded_n": 4,
-          "excluded": [
-            {
-              "id": "1886830348999027",
-              "brand": "Higgsfield",
-              "regions": [
-                "US"
-              ],
-              "reason": "首投 11-29，距当天 9 天，超出 7 天窗口（Google 透明度中心晚收录）"
-            },
-            {
-              "id": "2477081709489992",
-              "brand": "Higgsfield",
-              "regions": [
-                "US"
-              ],
-              "reason": "首投 11-25，距当天 13 天，超出 7 天窗口（Google 透明度中心晚收录）"
-            },
-            {
-              "id": "30002179682806275",
-              "brand": "Hedra",
-              "regions": [
-                "US"
-              ],
-              "adv": "DramaBox-new drama&movies24",
-              "reason": "误匹配：DramaBox 短剧 App 投的短剧广告（罗马奴隶「系统」爽剧），不是 Hedra"
-            },
-            {
-              "id": "1825617058724843",
-              "brand": "Hedra",
-              "regions": [
-                "US"
-              ],
-              "adv": "DramaBox-new drama&movies74",
-              "reason": "误匹配：DramaBox 短剧 App 投的短剧广告（罗马奴隶「系统」爽剧），不是 Hedra"
-            }
-          ]
-        },
-        "korea": {
-          "n": 0,
-          "blocks": [],
-          "topview": "",
-          "no_video": [],
-          "excluded_n": 1,
-          "excluded": [
-            {
-              "id": "1660689821744371",
-              "brand": "VerseIn",
-              "regions": [
-                "KR"
-              ],
-              "adv": "ACE Collection Japan",
-              "reason": "误匹配：日本收藏品直播带货主页，不是 VerseIn"
-            }
-          ]
-        }
-      }
     }
   ],
   "cards": {
-    "auto-CR13181286972527738881": {
-      "key": "auto-CR13181286972527738881",
-      "brand": "CapCut",
-      "competitor": "CapCut",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "google"
-      ],
-      "platform": "google",
-      "tactic": "产品功能演示",
-      "short_title": "未看片",
-      "title": "",
-      "analysis": "（还没看片、没写分析）",
-      "cover": "media/ads_google_CR13181286972527738881.jpg",
-      "versions": [
-        {
-          "id": "CR13181286972527738881",
-          "plat": "google",
-          "fs": "2026-12-11",
-          "adv": "陈世俣",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR13181286972527738881?region=US",
-          "cover": "media/ads_google_CR13181286972527738881.jpg",
-          "video": "media/ads_google_CR13181286972527738881.mp4",
-          "yt_id": "leFXrraUFBA",
-          "dur": 32,
-          "orient": "land"
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1,
-      "auto": true
-    },
-    "auto-CR15714790461342220289": {
-      "key": "auto-CR15714790461342220289",
+    "meta-pollo-mcp-gta": {
+      "key": "meta-pollo-mcp-gta",
       "brand": "Pollo AI",
       "competitor": "Pollo AI",
       "regions": [
         "US"
       ],
       "platforms": [
-        "google"
+        "google",
+        "meta"
       ],
       "platform": "google",
       "tactic": "产品功能演示",
-      "short_title": "未看片",
-      "title": "",
-      "analysis": "（还没看片、没写分析）",
-      "cover": "media/ads_google_CR15714790461342220289.jpg",
+      "short_title": "达人用 MCP + Claude 出片",
+      "title": "Pollo MCP × Claude 达人 · US：「GTA VI 在迪拜」「告别 GTA V 三主角」等游戏风短片 + 九五折码",
+      "analysis": "为什么做：借 GTA VI 热度，Pollo 找达人演示「在 Claude 里接 Pollo MCP，一段对话出游戏风短片」，每人一个折扣码（DEBBIEYAO10、NIKKKHIL10 等，9 折），评论「Pollo」领链接。画面：主视频 21 秒（Edbert Yienson）：画面上方是 GTA 风格游戏画面——迪拜街头白色超跑、摩托艇冲浪、迪拜相框地标，顶部标「Claude × POLLO MCP」「GTA IN DUBAI」；下方固定一块「STEAL MY PROMPT · Comment “POLLO”」（偷走我的提示词，评论 POLLO）+ 达人头像 + 长段提示词。可借鉴：①上半屏成片、下半屏把提示词直接摊开，降低模仿门槛；②蹭当下最热的游戏 IP 场景（注意 IP 风险）。对 Topview：可以做「上片下提示词」的模板化竖屏，但题材换成不侵权的「开放世界风 / 城市跑酷」，结尾挂 Seedance 2.5「30 天无限」。 12-14 新开投同系列 5 条（12-11 首投）：①Monsieur Futur（法语，55 秒）：先晒 YouTube 上 7200 万播放的 GTA 6 风 AI 视频「都在赚钱」→ 在 Claude 里加 Pollo MCP 连接器 → 出 5 段 GTA 6 风镜头（出租车、跑车、婚车被警车追）→「评论」领链接；②Iatomiq（法语，39 秒）：戴墨镜男生演示在 Claude 里贴亚马逊商品链接「给这个商品做竖版广告」，大字「22 个 AI 模型」「100+ 模型」（列出 Seedance 2.5、Kling V4、Veo 3.1 等），出 4 版手持云台相机广告，「省下几千欧」；③Haris Wahid（英语，42 秒）：「一句提示词，Claude 写剧本、建角色、出整段动画」，雪夜小女孩救小猫的 3D 动画 + Claude 连接器授权页 + 系统提示词截图，30 秒倒计时；④Griggen（英语，34 秒）：伦敦金丝雀码头写字楼灯光跟音乐节拍闪烁，Claude 里一句「发给 Pollo，用 Kling V4 变成俄罗斯雪夜」，界面显示 upload_file / edit_video / get_generation_status 进度，码 GRIG10；⑤Google CR02260（YouTube 11 分钟长视频《I Turned ChatGPT Into an AI Ad Agency with Pollo MCP》，只看了封面和标题）。可借鉴（新增）：「接进聊天助手」这一卖点 Pollo 同时用 Claude 和 ChatGPT 两条线讲，达人各自选题（游戏、商品广告、动画、灯光秀）。 12-15 新开投 1 条（29419289，12-12 首投）：Haris Wahid「一句提示词让 Claude 写剧本、建角色、出整段动画」42 秒原片，和 12-14 的 1168596 是同一支，这次挂在 Polloai-AI Video & Imgae-B（安卓 App）主页下、折扣码改成 DebbieYao10、评论关键词改成「MCP」（送系统提示词）。说明这支在加投放渠道。",
+      "cover": "media/ads_meta_29419289167764949.jpg",
       "versions": [
+        {
+          "id": "29419289167764949",
+          "plat": "meta",
+          "fs": "2026-12-12",
+          "adv": "Haris Wahid with Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=29419289167764949",
+          "cover": "media/ads_meta_29419289167764949.jpg",
+          "video": "media/ads_meta_29419289167764949.mp4",
+          "orient": "port",
+          "dur": 42
+        },
+        {
+          "id": "CR02260664806572818433",
+          "plat": "google",
+          "fs": "2026-12-11",
+          "adv": "NEXGENAI LIMITED",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR02260664806572818433?region=US",
+          "cover": "media/ads_google_CR02260664806572818433.jpg",
+          "video": "",
+          "yt_id": "X4YLbVhoxPA",
+          "dur": 672,
+          "orient": "land"
+        },
+        {
+          "id": "2401901890626173",
+          "plat": "meta",
+          "fs": "2026-12-11",
+          "adv": "Iatomiq with Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2401901890626173",
+          "cover": "media/ads_meta_2401901890626173.jpg",
+          "video": "media/ads_meta_2401901890626173.mp4",
+          "orient": "port",
+          "dur": 39
+        },
+        {
+          "id": "1832501441176502",
+          "plat": "meta",
+          "fs": "2026-12-11",
+          "adv": "Monsieur Futur with Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1832501441176502",
+          "cover": "media/ads_meta_1832501441176502.jpg",
+          "video": "media/ads_meta_1832501441176502.mp4",
+          "orient": "port",
+          "dur": 55
+        },
+        {
+          "id": "1697730805271190",
+          "plat": "meta",
+          "fs": "2026-12-11",
+          "adv": "Griggen with Pollo AI iOS",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1697730805271190",
+          "cover": "media/ads_meta_1697730805271190.jpg",
+          "video": "media/ads_meta_1697730805271190.mp4",
+          "orient": "port",
+          "dur": 34
+        },
+        {
+          "id": "1168596396156533",
+          "plat": "meta",
+          "fs": "2026-12-11",
+          "adv": "Haris Wahid with Pollo AI iOS",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1168596396156533",
+          "cover": "media/ads_meta_1168596396156533.jpg",
+          "video": "media/ads_meta_1168596396156533.mp4",
+          "orient": "port",
+          "dur": 42
+        },
+        {
+          "id": "4657801704477740",
+          "plat": "meta",
+          "fs": "2026-12-08",
+          "adv": "Kamy16 with Pollo AI Spark",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=4657801704477740",
+          "cover": "media/ads_meta_4657801704477740.jpg",
+          "video": "media/ads_meta_4657801704477740.mp4",
+          "orient": "port",
+          "dur": 31
+        },
+        {
+          "id": "2381285262712767",
+          "plat": "meta",
+          "fs": "2026-12-08",
+          "adv": "nikkkhil.ai with Pollo AI Spark",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2381285262712767",
+          "cover": "media/ads_meta_2381285262712767.jpg",
+          "video": "media/ads_meta_2381285262712767.mp4",
+          "orient": "port",
+          "dur": 44
+        },
+        {
+          "id": "1871301587625699",
+          "plat": "meta",
+          "fs": "2026-12-08",
+          "adv": "colton.ai.dean with Pollo AI Spark",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1871301587625699",
+          "cover": "media/ads_meta_1871301587625699.jpg",
+          "video": "media/ads_meta_1871301587625699.mp4",
+          "orient": "port",
+          "dur": 30
+        },
+        {
+          "id": "1840830966821784",
+          "plat": "meta",
+          "fs": "2026-12-08",
+          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1840830966821784",
+          "cover": "media/ads_meta_1840830966821784.jpg",
+          "video": "media/ads_meta_1840830966821784.mp4",
+          "orient": "port",
+          "dur": 29
+        },
+        {
+          "id": "1155855510374048",
+          "plat": "meta",
+          "fs": "2026-12-08",
+          "adv": "Edbert Yienson with Pollo AI Spark",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1155855510374048",
+          "cover": "media/ads_meta_1155855510374048.jpg",
+          "video": "media/ads_meta_1155855510374048.mp4",
+          "orient": "port",
+          "dur": 21
+        }
+      ],
+      "series_n": 16,
+      "window_n": 11
+    },
+    "meta-pollo-story-creators": {
+      "key": "meta-pollo-story-creators",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "短剧/故事",
+      "short_title": "多语种达人：一句话做动画短剧",
+      "title": "Pollo AI 达人矩阵 · US：多语种达人「一句话做一部动画/短剧」（土耳其语、德语、西语、阿语、法语）",
+      "analysis": "为什么做：Pollo 用大量非英语达人投美国区（面向移民和多语种人群），同一个卖点「一句话 → 完整动画/迷你剧」，每个达人用本地文化题材：土耳其「纳斯雷丁大叔的锅生了小锅」、西语「水果反派电视剧」「3D 动画赚钱」、阿语「7300 万播放的动物动画怎么做」。画面：主视频 80 秒（hasretsimsek.ai，土耳其语）：开场是 3D 卡通——戴红帽的大胡子和白胡子老人捧着铜锅，标题「Nasıl Yapılır?」（怎么做的？）→ 切博主在绿光工作室口播「storyboard yok」（不用分镜）→ 屏幕列出 Pollo 自动分析的 8 个场景 → 卡通片段与口播交替，演示「只改不满意的那一幕」→ 结尾口播引导试用。可借鉴：①用当地民间故事/梗做题材，一条一个文化圈；②「不用画、不用分镜、不用长提示词」三连否定很好记；③强调「只改一幕不用重来」。对 Topview：可以找东南亚、拉美、中东的本地语言达人，各用自己的民间故事做 60 秒动画，统一话术「一句话出一部」，挂 Seedance 2.5「30 天无限」。 12-14 新开投同系列 4 条（12-11~12-12 首投）：①Incroillable（法语，50 秒）：标题「UN DRAMA SANS ACTEUR」（没有演员的短剧），手机里打「给我做一部 20–30 集的 AI 短剧」→ Pollo 自动出剧名《Le Prix du silence》（沉默的代价，20 集家庭剧）→ 用 Seedance 2.5 生成「富爸爸把躺沙发吃薯片的儿子赶出家门」的真人感镜头，前后对比 → 评论 POLLO；②official_adibeanita_（英语，31 秒，同片 2 个 ID）：先晒 YouTube 上 113 万播放的黑人家庭卡通，再演示在 Pollo Agent 里贴 YouTube 链接 +「做一个一样的儿童卡通」→ 出 3D 卡通妈妈、宝宝和柯基，折扣码 DebbieY；③Chris.creates（英语，53 秒）：拿麦克风口播「把一个想法变成圣诞动画」，AI Story Video Generator 页面写需求 → 雪夜小屋、金毛和小女孩的 3D 圣诞片，码 CHRIS10。可借鉴（新增）：「贴一个爆款链接 → 做一个一样的」是最省脑的教程钩子；节日题材换个达人就能复用。 12-15 新开投 1 条（1152604，12-12 首投）：Chris.creates 拿麦克风口播「把一个想法变成圣诞动画」53 秒原片，和 12-14 的 1334108 同一支，改挂 Polloai-AI Video & Imgae-B 主页、落地 Google Play（安卓）。圣诞片 iOS、安卓两条线同时投，说明这支跑得不错。",
+      "cover": "media/ads_meta_1193779936509330.jpg",
+      "versions": [
+        {
+          "id": "1193779936509330",
+          "plat": "meta",
+          "fs": "2026-12-12",
+          "adv": "official_adibeanita_ with Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1193779936509330",
+          "cover": "media/ads_meta_1193779936509330.jpg",
+          "video": "media/ads_meta_1193779936509330.mp4",
+          "orient": "port",
+          "dur": 32
+        },
+        {
+          "id": "1152604541018128",
+          "plat": "meta",
+          "fs": "2026-12-12",
+          "adv": "Chris.creates with Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1152604541018128",
+          "cover": "media/ads_meta_1152604541018128.jpg",
+          "video": "media/ads_meta_1152604541018128.mp4",
+          "orient": "port",
+          "dur": 53
+        },
+        {
+          "id": "1868362441037923",
+          "plat": "meta",
+          "fs": "2026-12-11",
+          "adv": "official_adibeanita_ with Pollo AI iOS",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1868362441037923",
+          "cover": "media/ads_meta_1868362441037923.jpg",
+          "video": "media/ads_meta_1868362441037923.mp4",
+          "orient": "port",
+          "dur": 32
+        },
+        {
+          "id": "1334108878842892",
+          "plat": "meta",
+          "fs": "2026-12-11",
+          "adv": "Chris.creates with Pollo AI iOS",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1334108878842892",
+          "cover": "media/ads_meta_1334108878842892.jpg",
+          "video": "media/ads_meta_1334108878842892.mp4",
+          "orient": "port",
+          "dur": 53
+        },
+        {
+          "id": "1187874303778287",
+          "plat": "meta",
+          "fs": "2026-12-11",
+          "adv": "Incroillable with Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1187874303778287",
+          "cover": "media/ads_meta_1187874303778287.jpg",
+          "video": "media/ads_meta_1187874303778287.mp4",
+          "orient": "port",
+          "dur": 50
+        },
+        {
+          "id": "2356163668562119",
+          "plat": "meta",
+          "fs": "2026-12-08",
+          "adv": "Ahmed BaHaa with Pollo AI iOS",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2356163668562119",
+          "cover": "",
+          "video": "",
+          "orient": "port",
+          "dur": 0
+        },
+        {
+          "id": "1518096540530305",
+          "plat": "meta",
+          "fs": "2026-12-08",
+          "adv": "Nacl Tech with Pollo AI iOS",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1518096540530305",
+          "cover": "",
+          "video": "",
+          "orient": "port",
+          "dur": 0
+        },
+        {
+          "id": "1032084853279990",
+          "plat": "meta",
+          "fs": "2026-12-08",
+          "adv": "hasretsimsek.ai with Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1032084853279990",
+          "cover": "media/ads_meta_1032084853279990.jpg",
+          "video": "media/ads_meta_1032084853279990.mp4",
+          "orient": "port",
+          "dur": 80
+        },
+        {
+          "id": "2413451366075329",
+          "plat": "meta",
+          "fs": "2026-12-07",
+          "adv": "Ki.glatze with Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2413451366075329",
+          "cover": "media/ads_meta_2413451366075329.jpg",
+          "video": "media/ads_meta_2413451366075329.mp4",
+          "orient": "port",
+          "dur": 52
+        },
+        {
+          "id": "1658613318800541",
+          "plat": "meta",
+          "fs": "2026-12-07",
+          "adv": "ai.bitconnect with Pollo AI iOS",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1658613318800541",
+          "cover": "media/ads_meta_1658613318800541.jpg",
+          "video": "media/ads_meta_1658613318800541.mp4",
+          "orient": "port",
+          "dur": 88
+        }
+      ],
+      "series_n": 35,
+      "window_n": 10
+    },
+    "pollo-happywan-launch": {
+      "key": "pollo-happywan-launch",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google",
+        "meta"
+      ],
+      "platform": "google",
+      "tactic": "模型或效果对比",
+      "short_title": "HappyWan 上线：45 秒一镜到底",
+      "title": "Pollo AI · US：HappyWan 上线主宣片「一次生成 45 秒长镜头」+ 40% OFF（Google、Meta 同片，60 秒横屏）",
+      "analysis": "为什么做：HappyWan 号称第一个单次能生成 45 秒的视频模型，Pollo 抢先挂上，同一支主宣片在 Google（CR15714，12-10 首投）和 Meta（1641453，12-11 首投，文案「最多 70 个多模态参考、输入输出各 45 秒精修」）同时投。画面：60 秒横屏。开场沙漠里机甲飞过「WAN」→ 霓虹大字「INTRODUCING HAPPYWAN · 40% OFF」→「FROM 6 CREDITS / SEC · EXTRA 40% OFF — LIMITED TIME ONLY」（每秒 6 积分起，限时再打六折）→ 片场「LIVE ACTION / ANY STYLE」→ 皮克斯风小女孩跳箱子「PIXAR STYLE」→ 后厨长镜头：火焰、端咖啡的女人穿过厨房、盘子飞起，下方进度条「START → MIDDLE → END」→ 手捏 Pollo 金币 → 抓娃娃机前女孩「LONG CONTINUOUS GENERATION」（长时间连续生成，计时 00:30→00:45）→ 收尾「NOW ON POLLO AI · HAPPYWAN」。可借鉴：卖点是「长」，就用一个进度条 + 计时器把「一镜到底 45 秒」直接演出来；同一个镜头里切写实、皮克斯两种风格。对 Topview：Topview 上新模型时可以照这个结构做「同一镜头从头走到尾」的演示，片尾挂 Seedance 2.5「30 天无限」；Wan 3.0 可以说「30 秒 720p 只要 $1.20，365 天无限」，不跟它比每秒积分。",
+      "cover": "media/ads_meta_1641453390980337.jpg",
+      "versions": [
+        {
+          "id": "1641453390980337",
+          "plat": "meta",
+          "fs": "2026-12-11",
+          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1641453390980337",
+          "cover": "media/ads_meta_1641453390980337.jpg",
+          "video": "media/ads_meta_1641453390980337.mp4",
+          "orient": "sq",
+          "dur": 60
+        },
         {
           "id": "CR15714790461342220289",
           "plat": "google",
@@ -2149,49 +2231,322 @@
           "orient": "land"
         }
       ],
-      "series_n": 1,
-      "window_n": 1,
-      "auto": true
+      "series_n": 2,
+      "window_n": 2
     },
-    "auto-CR02260664806572818433": {
-      "key": "auto-CR02260664806572818433",
+    "meta-pika-happywan-chatgpt": {
+      "key": "meta-pika-happywan-chatgpt",
+      "brand": "Pika",
+      "competitor": "Pika",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "ChatGPT 里用 HappyWan 出 45 秒",
+      "title": "Pika · US：达人口播「在 ChatGPT 里装 Pika 插件，用 HappyWan 一次出 45 秒」（26 秒竖屏）",
+      "analysis": "为什么做：HappyWan 刚上线，Pika 把它和「ChatGPT 插件」两个热点绑在一起，文案「把 Pika 插件加进 ChatGPT，选 HappyWan、描述你的片子，45 秒一条直接回到聊天里」。画面：26 秒竖屏。戴眼镜女生在彩灯房间口播，大字「45-SECOND」「CHATGPT」→ ChatGPT 输入框「Pika use HappyWan to make a 45-second one-take film with sound: a girl oversleeps…」（用 HappyWan 做一条 45 秒带声音的一镜到底：女孩睡过头……）→ 返回视频卡 → 成片：粉色睡衣女孩从床上惊醒冲出门「IN ONE TAKE」→ ChatGPT「Plugins」页搜 Pika 点 Add →「no extending」（不用续写拼接）→ 红裙舞者成片 →「TRY HAPPYWAN ON PIKA」。可借鉴：真人口播 + 聊天界面 + 成片三段交替，26 秒讲完「在哪用、用哪个模型、能多长」。对 Topview：Pollo、Pika 同一周都在抢「HappyWan 45 秒」和「聊天里出片」，Topview 不必追新模型名，可以讲「一个链接 / 一句话 → 带口播的商品广告」，生成用 Seedance 2.5（30 天无限），对比时说 T1「Seedance 2.5 一样的效果，3.8折的价格」。",
+      "cover": "media/ads_meta_40615591421389602.jpg",
+      "versions": [
+        {
+          "id": "40615591421389602",
+          "plat": "meta",
+          "fs": "2026-12-11",
+          "adv": "Pika_Labs",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=40615591421389602",
+          "cover": "media/ads_meta_40615591421389602.jpg",
+          "video": "media/ads_meta_40615591421389602.mp4",
+          "orient": "port",
+          "dur": 26
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1
+    },
+    "meta-pollo-story-drama": {
+      "key": "meta-pollo-story-drama",
       "brand": "Pollo AI",
       "competitor": "Pollo AI",
       "regions": [
         "US"
       ],
       "platforms": [
-        "google"
+        "meta"
       ],
-      "platform": "google",
-      "tactic": "产品功能演示",
-      "short_title": "未看片",
-      "title": "",
-      "analysis": "（还没看片、没写分析）",
-      "cover": "media/ads_google_CR02260664806572818433.jpg",
+      "platform": "meta",
+      "tactic": "短剧/故事",
+      "short_title": "评论 STORY 拍你的第一集短剧",
+      "title": "Pollo AI Story Video · US：「评论 STORY 拍你的第一集短剧」官方口播系列 52 秒",
+      "analysis": "为什么做：Pollo 在推「Story Video」（一句话出整集短剧），官方号用「Pollo AI with 自家 App 主页」的合作广告格式，同一支口播配不同文案（「One more episode usually means three」再看一集通常就是三集；「备忘录里的短剧点子可能就是你的第一集」），引导评论 STORY。画面：男主播拿手机口播，手机里打出「Make me a 30–60 episode…」→ 切 AI 生成的婚礼短剧：西装男怒吼「YOU KEPT MY RING」（你还留着我的戒指）、新娘惊恐特写 → 手机 App 界面「What will you create today?」模板墙 → 同一场戏在手机里播放 → 回到主播收尾。可借鉴：①先放 3–5 秒高冲突短剧（婚礼、戒指、背叛），再揭晓「这是一句话做的」；②手机竖屏录屏，强调「在手机上就能做」。对 Topview：Topview 做短剧/漫剧时可以拍同结构：10 秒狗血开场 → 手机录屏 → 「一句话出一集」，生成用 Seedance 2.5（30 天无限）。 12-14 新开投同系列 5 条（12-11 首投）：同一位男主播、同一套「手机里打需求 → AI 婚礼/家庭短剧 → App 界面 → 评论 STORY」脚本，分别换成西班牙语（59 秒）、阿拉伯语（68 秒）、葡萄牙语（66 秒）字幕和配音，英语版（52 秒）新开了 2 个 ID（主页 Polloai-AI Video & Imgae-B 和 Pollo AI Magic）；阿语版界面里能看到模型下拉列表（Seedance 2.5、Wan 3.0、HappyWan、MAGI-2）。可借鉴（新增）：一条跑通的口播直接做多语种配音版，铺不同人群。",
+      "cover": "media/ads_meta_3472968269556569.jpg",
       "versions": [
         {
-          "id": "CR02260664806572818433",
-          "plat": "google",
+          "id": "3472968269556569",
+          "plat": "meta",
           "fs": "2026-12-11",
+          "adv": "Pollo AI iOS",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=3472968269556569",
+          "cover": "media/ads_meta_3472968269556569.jpg",
+          "video": "media/ads_meta_3472968269556569.mp4",
+          "orient": "port",
+          "dur": 68
+        },
+        {
+          "id": "1462876842114932",
+          "plat": "meta",
+          "fs": "2026-12-11",
+          "adv": "Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1462876842114932",
+          "cover": "media/ads_meta_1462876842114932.jpg",
+          "video": "media/ads_meta_1462876842114932.mp4",
+          "orient": "port",
+          "dur": 59
+        },
+        {
+          "id": "1410041684342514",
+          "plat": "meta",
+          "fs": "2026-12-11",
+          "adv": "Pollo AI iOS",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1410041684342514",
+          "cover": "media/ads_meta_1410041684342514.jpg",
+          "video": "media/ads_meta_1410041684342514.mp4",
+          "orient": "port",
+          "dur": 66
+        },
+        {
+          "id": "1386025403496515",
+          "plat": "meta",
+          "fs": "2026-12-11",
+          "adv": "Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1386025403496515",
+          "cover": "media/ads_meta_1386025403496515.jpg",
+          "video": "media/ads_meta_1386025403496515.mp4",
+          "orient": "port",
+          "dur": 52
+        },
+        {
+          "id": "1137236405780989",
+          "plat": "meta",
+          "fs": "2026-12-11",
+          "adv": "Pollo AI Magic",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1137236405780989",
+          "cover": "media/ads_meta_1137236405780989.jpg",
+          "video": "media/ads_meta_1137236405780989.mp4",
+          "orient": "port",
+          "dur": 52
+        },
+        {
+          "id": "3660220424146013",
+          "plat": "meta",
+          "fs": "2026-12-08",
+          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=3660220424146013",
+          "cover": "media/ads_meta_3660220424146013.jpg",
+          "video": "media/ads_meta_3660220424146013.mp4",
+          "orient": "port",
+          "dur": 52
+        },
+        {
+          "id": "2450013592069139",
+          "plat": "meta",
+          "fs": "2026-12-08",
+          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2450013592069139",
+          "cover": "media/ads_meta_2450013592069139.jpg",
+          "video": "media/ads_meta_2450013592069139.mp4",
+          "orient": "port",
+          "dur": 19
+        },
+        {
+          "id": "1885350992601536",
+          "plat": "meta",
+          "fs": "2026-12-08",
+          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1885350992601536",
+          "cover": "media/ads_meta_1885350992601536.jpg",
+          "video": "media/ads_meta_1885350992601536.mp4",
+          "orient": "port",
+          "dur": 52
+        },
+        {
+          "id": "1628213671951257",
+          "plat": "meta",
+          "fs": "2026-12-08",
+          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1628213671951257",
+          "cover": "media/ads_meta_1628213671951257.jpg",
+          "video": "media/ads_meta_1628213671951257.mp4",
+          "orient": "port",
+          "dur": 52
+        },
+        {
+          "id": "30719221211011461",
+          "plat": "meta",
+          "fs": "2026-12-07",
+          "adv": "Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=30719221211011461",
+          "cover": "media/ads_meta_30719221211011461.jpg",
+          "video": "media/ads_meta_30719221211011461.mp4",
+          "orient": "port",
+          "dur": 26
+        }
+      ],
+      "series_n": 14,
+      "window_n": 10
+    },
+    "google-pollo-story": {
+      "key": "google-pollo-story",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google",
+        "meta"
+      ],
+      "platform": "google",
+      "tactic": "短剧/故事",
+      "short_title": "Story Video：一句话出故事片",
+      "title": "Pollo AI Story Video · US：Google 竖版「一句话 / 一张照片出完整故事视频」系列（6 条，17–55 秒）",
+      "analysis": "为什么做：Pollo 在 Google 也铺 Story Video，素材名都带「StoryVideo」，换不同人设和题材测。各条：①CR15144「浪漫小故事真人照版」40 秒：情侣照片 → 选 Story Video → 海边长椅动画；②CR09746「多模型 GPT2+SEE 短片动画」17 秒：Seedance 2.0 标签下的橘猫动画 →「Create your viral videos with Pollo AI」下载页；③CR07648「爷爷也是队友」18 秒：爷孙照片变成 3D 动画；④CR01132「脚本 01 英语」55 秒：大胡子男主持口播 + 小恐龙、火场动画 → 大字「STORY」；⑤CR07333 48 秒《I Gave AI One Idea… It Made a Full Story Video》：戴面罩的男主播口播 + 动画猴子；⑥CR17711 52 秒「Kids Story Video Generator」：儿童绘本风小恐龙 → 收益截图「$17」（拿做儿童故事频道赚钱当卖点）。可借鉴：「一句话 / 一张照片 → 完整故事」的承诺 + 变现截图。对 Topview：带货场景可以借「一句话出完整广告片」的说法。 12-14 Meta 新开投 1 条（3307499，21 秒，主页 Pollo AI Magic）：上方「POLLO AI STORY VIDEO」，奶奶给孙女补毛衣破洞（缝了一颗红心）的 3D 动画逐镜头播，下方同步显示 9 宫格「STORYBOARD」分镜 → Google Play 商店页（Pollo AI: AI Video & Image (Beta)，4.6 分、100 万+ 下载）→ App 里点 Story Video 输入「I want to create an animati…」。可借鉴：成片和分镜上下同屏，一眼看懂「一句话 → 自动分镜 → 成片」。",
+      "cover": "media/ads_meta_3307499312778314.jpg",
+      "versions": [
+        {
+          "id": "3307499312778314",
+          "plat": "meta",
+          "fs": "2026-12-11",
+          "adv": "Pollo AI Magic",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=3307499312778314",
+          "cover": "media/ads_meta_3307499312778314.jpg",
+          "video": "media/ads_meta_3307499312778314.mp4",
+          "orient": "port",
+          "dur": 22
+        },
+        {
+          "id": "CR17711615727569469441",
+          "plat": "google",
+          "fs": "2026-12-08",
           "adv": "NEXGENAI LIMITED",
           "regions": [
             "US"
           ],
-          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR02260664806572818433?region=US",
-          "cover": "media/ads_google_CR02260664806572818433.jpg",
-          "video": "",
-          "yt_id": "X4YLbVhoxPA",
-          "dur": 672,
-          "orient": "land"
+          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR17711615727569469441?region=US",
+          "cover": "media/ads_google_CR17711615727569469441.jpg",
+          "video": "media/ads_google_CR17711615727569469441.mp4",
+          "yt_id": "1na09_9CST4",
+          "dur": 52,
+          "orient": "port"
+        },
+        {
+          "id": "CR07333466210480160769",
+          "plat": "google",
+          "fs": "2026-12-07",
+          "adv": "NEXGENAI LIMITED",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR07333466210480160769?region=US",
+          "cover": "media/ads_google_CR07333466210480160769.jpg",
+          "video": "media/ads_google_CR07333466210480160769.mp4",
+          "yt_id": "l_4DwbKeR-s",
+          "dur": 48,
+          "orient": "port"
         }
       ],
-      "series_n": 1,
-      "window_n": 1,
-      "auto": true
+      "series_n": 7,
+      "window_n": 3
     },
-    "auto-CR17222276978116132865": {
-      "key": "auto-CR17222276978116132865",
+    "meta-pollo-selfie-anime": {
+      "key": "meta-pollo-selfie-anime",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "一张自拍当动画主角",
+      "title": "Pollo AI Story Video · US：官方口播「上传一张自拍，当自己动画短片的主角」（2 版，40 秒竖屏）",
+      "analysis": "为什么做：Pollo 把 Story Video 换一个角度卖——不是「做短剧」，而是「你自己当主角」，文案「上传自拍当参考、一句话描述故事，还能做 MV 和 UGC 广告」，评论 pollo 领链接。2 版同一个脚本，只换了故事（纽约雨夜跑酷跳出租车 / 街头涂鸦墙跑过球场），都是 12-12 首投。画面：40 秒竖屏。开场是动画版的博主本人在纽约街头奔跑「WAS STARTED WITH」→ 黑 T 男生对镜头口播「A SELFIE ALONG」→ Pollo 界面上传自拍、选 Story Video + Seedance 2.5、打一句「Anime short film starring me…」（以我为主角的动画短片）→ 自动列出 4 段故事线「Here's your story arc」（如雨夜狂奔、跳出租车、地铁楼梯、咖啡馆）→ 点 Approve → 成片 → 再打「Add captions」自动加字幕 → 三格示意「MUSIC VIDEO / UGC ADS / REAL ESTATE」→「COMMENT POLLO」。可借鉴：①开场先放「动画版的我」，观众马上想试；②「故事线确认」这一步让人觉得可控。对 Topview：Topview 的数字人 / 照片出片可以拍同款「一张自拍 → 我当主角的 30 秒广告片」，生成用 Seedance 2.5（30 天无限）。",
+      "cover": "media/ads_meta_2361750561290915.jpg",
+      "versions": [
+        {
+          "id": "2361750561290915",
+          "plat": "meta",
+          "fs": "2026-12-12",
+          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2361750561290915",
+          "cover": "media/ads_meta_2361750561290915.jpg",
+          "video": "media/ads_meta_2361750561290915.mp4",
+          "orient": "port",
+          "dur": 40
+        },
+        {
+          "id": "1747149677122488",
+          "plat": "meta",
+          "fs": "2026-12-12",
+          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1747149677122488",
+          "cover": "media/ads_meta_1747149677122488.jpg",
+          "video": "media/ads_meta_1747149677122488.mp4",
+          "orient": "port",
+          "dur": 40
+        }
+      ],
+      "series_n": 2,
+      "window_n": 2
+    },
+    "google-pollo-nanobanana3": {
+      "key": "google-pollo-nanobanana3",
       "brand": "Pollo AI",
       "competitor": "Pollo AI",
       "regions": [
@@ -2201,10 +2556,10 @@
         "google"
       ],
       "platform": "google",
-      "tactic": "产品功能演示",
-      "short_title": "未看片",
-      "title": "",
-      "analysis": "（还没看片、没写分析）",
+      "tactic": "模型或效果对比",
+      "short_title": "Nano Banana 3.0 上线：改图",
+      "title": "Pollo AI · US：Nano Banana 3.0 上线片「精准改图、改什么都行、最高 8K」+ 40% OFF（25 秒横屏，素材名 NANO_BANANA_3_LAUNCH_VIDEO）",
+      "analysis": "为什么做：图片模型 Nano Banana 3.0 刚出，Pollo 当天做上线片投 YouTube，主打「精准编辑」，配 40% OFF。画面：25 秒横屏。哥斯拉在纽约街头、飞艇掠过 →「Pollo.ai Nano Banana 3.0」→「PRECISE EDITING」，一个小猫贴纸把哥斯拉换成巨型小猫 → 黄色出租车车门上框选「NYC TAXI」改成「NYC TAXI 24/7」、再把整辆车描边改色「EDITING EVERYTHING」→ 巨猫低头看马路上的香蕉「WITH 40% OFF」→ 猫眼瞳孔特写「UP TO 8K」→「NOW ON POLLO AI · Nano Banana 3.0 · WITH 40% OFF」。可借鉴：用一个连续场景（同一条纽约街）演示三次编辑：换主体、改文字、改整车，比并排前后图更有看头。对 Topview：Topview 的商品图编辑可以照做「同一张商品图连续改三次（换背景、改包装文字、换颜色）」的 20 秒片，结尾再接 Seedance 2.5（30 天无限）把图变视频。",
       "cover": "media/ads_google_CR17222276978116132865.jpg",
       "versions": [
         {
@@ -2224,492 +2579,24 @@
         }
       ],
       "series_n": 1,
-      "window_n": 1,
-      "auto": true
+      "window_n": 1
     },
-    "auto-40615591421389602": {
-      "key": "auto-40615591421389602",
-      "brand": "Pika",
-      "competitor": "Pika",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "Add the Pika plu",
-      "title": "Add the Pika plugin to ChatGPT, ask for HappyWan and describe your film. It come",
-      "analysis": "（还没看片、没写分析）Add the Pika plugin to ChatGPT, ask for HappyWan and describe your film. It comes back as one 45-second take, right in your chat. 0:00 / 0:26 PIKA.ART Make a 45-second take in ChatGPT",
-      "cover": "media/ads_meta_40615591421389602.jpg",
-      "versions": [
-        {
-          "id": "40615591421389602",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Pika_Labs",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=40615591421389602",
-          "cover": "media/ads_meta_40615591421389602.jpg",
-          "video": "media/ads_meta_40615591421389602.mp4",
-          "orient": "port",
-          "dur": 26
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1,
-      "auto": true
-    },
-    "auto-1187874303778287": {
-      "key": "auto-1187874303778287",
+    "google-pollo-recast": {
+      "key": "google-pollo-recast",
       "brand": "Pollo AI",
       "competitor": "Pollo AI",
       "regions": [
         "US"
       ],
       "platforms": [
+        "google",
         "meta"
       ],
-      "platform": "meta",
+      "platform": "google",
       "tactic": "产品功能演示",
-      "short_title": "Commente « POLLO",
-      "title": "Commente « POLLO » et je t'envoie le lien en message privé 👇 Ce drama sans aucun",
-      "analysis": "（还没看片、没写分析）Commente « POLLO » et je t'envoie le lien en message privé 👇 Ce drama sans aucun acteur, je l'ai créé sur mon téléphone avec l'appli de @pollo.ai_official et @pollo.ai_fr (collaboration commerciale). Un père riche qui vire son fils feignasse du canapé… Moi, j'ai juste raconté l'histoire avec mes mots. L'IA a fait le reste. Comment j'ai fait : 1. J'ouvre l'appli et je choisis « Court métrage dramatique ».",
-      "cover": "media/ads_meta_1187874303778287.jpg",
-      "versions": [
-        {
-          "id": "1187874303778287",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Incroillable with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1187874303778287",
-          "cover": "media/ads_meta_1187874303778287.jpg",
-          "video": "media/ads_meta_1187874303778287.mp4",
-          "orient": "port",
-          "dur": 50
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1,
-      "auto": true
-    },
-    "auto-1641453390980337": {
-      "key": "auto-1641453390980337",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "HappyWan is now ",
-      "title": "HappyWan is now LIVE on Pollo AI. The world’s first AI video model to generate u",
-      "analysis": "（还没看片、没写分析）HappyWan is now LIVE on Pollo AI. The world’s first AI video model to generate up to 45 seconds in a single pass. → Up to 70 multimodal references for consistent subjects and scenes → Precise edits with up to 45s each for input and output → Cinematic visuals and expressive performances → Dialogue and on-screen text in dozens of languages and dialects HappyWan Prime generates faster at the same quality. Both are available on Pollo AI web and app, also via Pollo MCP, 40% OFF for limited time. Comment “HW” for the link 🔗 0:00 / 1:00 PLAY.GOOGLE.COM Pollo AI Install now ​ Active",
-      "cover": "media/ads_meta_1641453390980337.jpg",
-      "versions": [
-        {
-          "id": "1641453390980337",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1641453390980337",
-          "cover": "media/ads_meta_1641453390980337.jpg",
-          "video": "media/ads_meta_1641453390980337.mp4",
-          "orient": "sq",
-          "dur": 60
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1,
-      "auto": true
-    },
-    "auto-1386025403496515": {
-      "key": "auto-1386025403496515",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "One Tool, Infini",
-      "title": "One Tool, Infinite Scenes, One Perfect Video. 0:00 / 0:52 PLAY.GOOGLE.COM Polloa",
-      "analysis": "（还没看片、没写分析）One Tool, Infinite Scenes, One Perfect Video. 0:00 / 0:52 PLAY.GOOGLE.COM Polloai-AI Video & Imgae-B Install now ​ Active",
-      "cover": "media/ads_meta_1386025403496515.jpg",
-      "versions": [
-        {
-          "id": "1386025403496515",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1386025403496515",
-          "cover": "media/ads_meta_1386025403496515.jpg",
-          "video": "media/ads_meta_1386025403496515.mp4",
-          "orient": "port",
-          "dur": 52
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1,
-      "auto": true
-    },
-    "auto-1462876842114932": {
-      "key": "auto-1462876842114932",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "Una herramienta,",
-      "title": "Una herramienta, infinitas escenas, un vídeo perfecto. 0:00 / 0:59 PLAY.GOOGLE.C",
-      "analysis": "（还没看片、没写分析）Una herramienta, infinitas escenas, un vídeo perfecto. 0:00 / 0:59 PLAY.GOOGLE.COM Polloai-AI Video & Imgae-B Install now ​ Active",
-      "cover": "media/ads_meta_1462876842114932.jpg",
-      "versions": [
-        {
-          "id": "1462876842114932",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1462876842114932",
-          "cover": "media/ads_meta_1462876842114932.jpg",
-          "video": "media/ads_meta_1462876842114932.mp4",
-          "orient": "port",
-          "dur": 59
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1,
-      "auto": true
-    },
-    "auto-1832501441176502": {
-      "key": "auto-1832501441176502",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "J’ai créé une vi",
-      "title": "J’ai créé une vidéo GTA 6 entière sans rien filmer, directement dans Claude 🎮 To",
-      "analysis": "（还没看片、没写分析）J’ai créé une vidéo GTA 6 entière sans rien filmer, directement dans Claude 🎮 Tout se fait grâce au MCP 2.0 de @pollo.ai_official (@pollo.ai_fr pour la version française), que j’ai branché sur Claude en deux minutes. Je lui ai juste demandé une vidéo dans le style de GTA 6. Claude a écrit l’histoire, imaginé les personnages et créé l’ambiance sonore. Pollo a ensuite généré chaque plan, et quelques minutes plus tard j’avais ma vidéo montée, prête à poster. En ce moment, les vidéos GTA 6 font des millions de vues sur YouTube et TikTok. Plus tu postes tôt, plus tu as de chances d’en profiter. 👉 Commente « POLLO » et je t’envoie le lien en message privé pour essayer.",
-      "cover": "media/ads_meta_1832501441176502.jpg",
-      "versions": [
-        {
-          "id": "1832501441176502",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Monsieur Futur with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1832501441176502",
-          "cover": "media/ads_meta_1832501441176502.jpg",
-          "video": "media/ads_meta_1832501441176502.mp4",
-          "orient": "port",
-          "dur": 55
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1,
-      "auto": true
-    },
-    "auto-1193779936509330": {
-      "key": "auto-1193779936509330",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "Here’s how to cr",
-      "title": "Here’s how to create all those cute, viral cartoon videos you’ve been seeing all",
-      "analysis": "（还没看片、没写分析）Here’s how to create all those cute, viral cartoon videos you’ve been seeing all over YouTube! 😍❤️ Want to recreate them too? Comment POLLO and I’ll send you the step-by-step guide straight to your DM. 💌 Made with @pollo.ai_official Agent ❤️ 🎁 Use code DebbieYao10 to get 10% off at Pollo AI. #PolloAI #StoryVideo #AICartoon #AIVideo 0:00 / 0:31 PLAY.GOOGLE.COM official_adibeanita_ Install now ​ Active",
-      "cover": "media/ads_meta_1193779936509330.jpg",
-      "versions": [
-        {
-          "id": "1193779936509330",
-          "plat": "meta",
-          "fs": "2026-12-12",
-          "adv": "official_adibeanita_ with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1193779936509330",
-          "cover": "media/ads_meta_1193779936509330.jpg",
-          "video": "media/ads_meta_1193779936509330.mp4",
-          "orient": "port",
-          "dur": 32
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1,
-      "auto": true
-    },
-    "auto-2401901890626173": {
-      "key": "auto-2401901890626173",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "Commente POLLO e",
-      "title": "Commente POLLO et je t’envoie directement en DM le lien pour connecter le MCP Po",
-      "analysis": "（还没看片、没写分析）Commente POLLO et je t’envoie directement en DM le lien pour connecter le MCP Pollo AI à Claude ! J’ai testé le connecteur MCP de @pollo.ai_official (@pollo.ai_fr ) directement dans Claude, et c’est devenu mon nouveau raccourci préféré pour générer des vidéos IA sans quitter mon chat. 🎬🚀 Astuces et outils IA depuis le repaire 🦸🏻‍♂️ Au lieu de jongler entre dix onglets, je pilote toute ma création vidéo par simple conversation : je décris mon idée, je génère les plans avec les meilleurs modèles vidéo du moment et j’ajuste le rendu en quelques secondes. C’est ultra fluide pour automatiser ses visuels marketing et gagner un temps fou sur la production de contenu. 🎁 Si tu veux passer à la vitesse supérieure, utilise mon code promo PolloFR10 pour profiter de 10 % de réduction sur ton abonnement !",
-      "cover": "media/ads_meta_2401901890626173.jpg",
-      "versions": [
-        {
-          "id": "2401901890626173",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Iatomiq with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2401901890626173",
-          "cover": "media/ads_meta_2401901890626173.jpg",
-          "video": "media/ads_meta_2401901890626173.mp4",
-          "orient": "port",
-          "dur": 39
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1,
-      "auto": true
-    },
-    "auto-1747149677122488": {
-      "key": "auto-1747149677122488",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "Comment “pollo” ",
-      "title": "Comment “pollo” for the link to make your own anime film. Here’s your casting pr",
-      "analysis": "（还没看片、没写分析）Comment “pollo” for the link to make your own anime film. Here’s your casting process: upload a selfie. Your creative brief: tell Pollo AI what happens. Story Video handles the characters, scenes, and finished film. You get to decide whether the story goes your way. 0:00 / 0:40 PLAY.GOOGLE.COM Pollo AI Install now ​ Active Low impression count ​",
-      "cover": "media/ads_meta_1747149677122488.jpg",
-      "versions": [
-        {
-          "id": "1747149677122488",
-          "plat": "meta",
-          "fs": "2026-12-12",
-          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1747149677122488",
-          "cover": "media/ads_meta_1747149677122488.jpg",
-          "video": "media/ads_meta_1747149677122488.mp4",
-          "orient": "port",
-          "dur": 40
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1,
-      "auto": true
-    },
-    "auto-2361750561290915": {
-      "key": "auto-2361750561290915",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "Be the main char",
-      "title": "Be the main character in your own anime with Pollo AI Story Video. Upload a self",
-      "analysis": "（还没看片、没写分析）Be the main character in your own anime with Pollo AI Story Video. Upload a selfie as your reference and describe the story in one sentence. You can also create music videos and UGC ads with a simple prompt. Comment “pollo” and we’ll send you the link. Low impression count 0:00 / 0:40 PLAY.GOOGLE.COM Pollo AI Install now See more",
-      "cover": "media/ads_meta_2361750561290915.jpg",
-      "versions": [
-        {
-          "id": "2361750561290915",
-          "plat": "meta",
-          "fs": "2026-12-12",
-          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2361750561290915",
-          "cover": "media/ads_meta_2361750561290915.jpg",
-          "video": "media/ads_meta_2361750561290915.mp4",
-          "orient": "port",
-          "dur": 40
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1,
-      "auto": true
-    },
-    "auto-3472968269556569": {
-      "key": "auto-3472968269556569",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "0:00 / 1:08 ITUN",
-      "title": "0:00 / 1:08 ITUNES.APPLE.COM Pollo AI iOS Install now ​ Active",
-      "analysis": "（还没看片、没写分析）0:00 / 1:08 ITUNES.APPLE.COM Pollo AI iOS Install now ​ Active",
-      "cover": "media/ads_meta_3472968269556569.jpg",
-      "versions": [
-        {
-          "id": "3472968269556569",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=3472968269556569",
-          "cover": "media/ads_meta_3472968269556569.jpg",
-          "video": "media/ads_meta_3472968269556569.mp4",
-          "orient": "port",
-          "dur": 68
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1,
-      "auto": true
-    },
-    "auto-1410041684342514": {
-      "key": "auto-1410041684342514",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "0:00 / 1:06 ITUN",
-      "title": "0:00 / 1:06 ITUNES.APPLE.COM Pollo AI iOS Install now ​ Active",
-      "analysis": "（还没看片、没写分析）0:00 / 1:06 ITUNES.APPLE.COM Pollo AI iOS Install now ​ Active",
-      "cover": "media/ads_meta_1410041684342514.jpg",
-      "versions": [
-        {
-          "id": "1410041684342514",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1410041684342514",
-          "cover": "media/ads_meta_1410041684342514.jpg",
-          "video": "media/ads_meta_1410041684342514.mp4",
-          "orient": "port",
-          "dur": 66
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1,
-      "auto": true
-    },
-    "auto-1868362441037923": {
-      "key": "auto-1868362441037923",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "Here’s how to cr",
-      "title": "Here’s how to create all those cute, viral cartoon videos you’ve been seeing all",
-      "analysis": "（还没看片、没写分析）Here’s how to create all those cute, viral cartoon videos you’ve been seeing all over YouTube! 😍❤️ Want to recreate them too? Comment POLLO and I’ll send you the step-by-step guide straight to your DM. 💌 Made with @pollo.ai_official Agent ❤️ 🎁 Use code DebbieYao10 to get 10% off at Pollo AI. #PolloAI #StoryVideo #AICartoon #AIVideo 0:00 / 0:31 ITUNES.APPLE.COM official_adibeanita_ Install now ​ Active",
-      "cover": "media/ads_meta_1868362441037923.jpg",
-      "versions": [
-        {
-          "id": "1868362441037923",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "official_adibeanita_ with Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1868362441037923",
-          "cover": "media/ads_meta_1868362441037923.jpg",
-          "video": "media/ads_meta_1868362441037923.mp4",
-          "orient": "port",
-          "dur": 32
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1,
-      "auto": true
-    },
-    "auto-1843821783992478": {
-      "key": "auto-1843821783992478",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "0:00 / 0:16 ITUN",
-      "title": "0:00 / 0:16 ITUNES.APPLE.COM Pollo AI iOS Install now ​ Active",
-      "analysis": "（还没看片、没写分析）0:00 / 0:16 ITUNES.APPLE.COM Pollo AI iOS Install now ​ Active",
+      "short_title": "Recast：原片 vs 换成 AI 角色",
+      "title": "Pollo Recast · US：「原片 vs 换成 AI 角色」上下对比 + 达人长视频（2 条）",
+      "analysis": "各条：①CR17859（素材名「Pollo_Recast_x_AI_Influencer」，19 秒）：上格标「RECAST」，依次换成毛绒怪、银色金属人、粉色花头等 AI 角色；下格标「ORIGINAL」，是女生靠在车边跳舞的原片，动作一一对上；②CR16490（12-05 发现，YouTube 长视频《I Put My AI Characters Into Viral Videos (Pollo Recast)》）：原片下载未做，只看了封面和标题。可借鉴：「原片 / 换角」上下对比，不用解释就懂。对 Topview：数字人换装、换角色可以用同样的上下对比来讲。 12-14 Meta 新开投 1 条（1843821，16 秒，主页 Pollo AI iOS）：白底「BRING ANY IDEA TO LIFE」，左边小图是普通大胡子男生自拍（ORIGINAL），右边大图是 AI 生成的他当新郎、捧白玫瑰哭的婚礼镜头（AI VIDEO），换了 3 位男生，结尾 App 下载页。",
       "cover": "media/ads_meta_1843821783992478.jpg",
       "versions": [
         {
@@ -2725,191 +2612,61 @@
           "video": "media/ads_meta_1843821783992478.mp4",
           "orient": "port",
           "dur": 16
+        },
+        {
+          "id": "CR17859249352854208513",
+          "plat": "google",
+          "fs": "2026-12-08",
+          "adv": "NEXGENAI LIMITED",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR17859249352854208513?region=US",
+          "cover": "media/ads_google_CR17859249352854208513.jpg",
+          "video": "media/ads_google_CR17859249352854208513.mp4",
+          "yt_id": "BvP35VVTqDQ",
+          "dur": 19,
+          "orient": "sq"
         }
       ],
-      "series_n": 1,
-      "window_n": 1,
-      "auto": true
+      "series_n": 3,
+      "window_n": 2
     },
-    "auto-1168596396156533": {
-      "key": "auto-1168596396156533",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
+    "dreamina-teams-brand-us": {
+      "key": "dreamina-teams-brand-us",
+      "brand": "Dreamina",
+      "competitor": "CapCut / Dreamina",
       "regions": [
         "US"
       ],
       "platforms": [
-        "meta"
+        "google"
       ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "Pollo MCP x Clau",
-      "title": "Pollo MCP x Claude: one prompt, one full AI animated story 🖤 I gave Claude a sin",
-      "analysis": "（还没看片、没写分析）Pollo MCP x Claude: one prompt, one full AI animated story 🖤 I gave Claude a single prompt and @pollo.ai_official MCP wrote the script, built the characters and generated the whole video. No editing app, no switching tabs. Comment “MCP” and I’ll send you the link + my ready-to-use system prompt. 🎁 Use code DebbieYao10 for 10% off Pollo AI Made with @pollo.ai_official MCP #polloai #pollomcp #claude #aivideos #aianimation Low impression count 0:00 / 0:42 ITUNES.APPLE.COM Haris Wahid Install now ​ Active Low impression count ​",
-      "cover": "media/ads_meta_1168596396156533.jpg",
+      "platform": "google",
+      "tactic": "价格战/促销",
+      "short_title": "团队版：香水广告 + 多送 25%",
+      "title": "Dreamina for Teams · US：香水品牌案例「锁住品牌素材，团队版多送 25% 积分」（32 秒横屏）",
+      "analysis": "为什么做：Dreamina 在推团队版「Dreamina for Teams」，这条不是达人口播，而是用一个虚构香水品牌 HEARTHPINE 讲「小团队做整套节日物料」，最后落到团队套餐价。画面：32 秒横屏，右上角「DREAMINA FOR TEAMS」。开场圣诞树前三瓶香水「TWO PERSON TEAM」「every single one of these product…」→ 红丝绒上的香水瓶「without warping the logo」（logo 不变形）→ 男人对着一墙香水图发愁「usually scaling AI ads means endless revisions」（平常用 AI 放量就是没完没了地改）→ 黑白「error in details」→ 界面「Product Shots」锁定品牌素材「you lock your brand assets」→「your designer builds the product visuals, and your marketer turns them into…」（设计做商品图，市场把它变成视频）→ 三张壁炉场景竖版「keeping every campaign 100% on brand」→ 团队套餐价格页「get 25% more credits at Almost Solo plan pricing」（按单人价拿多 25% 积分）→ Dreamina AI。可借鉴：「两人团队 + 一个虚构品牌」把协作流程讲成故事，痛点是「AI 改不完、logo 会变形」，正好对应「锁定品牌素材」。对 Topview：Topview 讲商家权益时也可以用「一个品牌、一套素材、一键出多尺寸」的故事，第一屏放 Seedance 2.5「30 天无限」，不跟它比积分百分比。",
+      "cover": "media/ads_google_CR13181286972527738881.jpg",
       "versions": [
         {
-          "id": "1168596396156533",
-          "plat": "meta",
+          "id": "CR13181286972527738881",
+          "plat": "google",
           "fs": "2026-12-11",
-          "adv": "Haris Wahid with Pollo AI iOS",
+          "adv": "陈世俣",
           "regions": [
             "US"
           ],
-          "link": "https://www.facebook.com/ads/library/?id=1168596396156533",
-          "cover": "media/ads_meta_1168596396156533.jpg",
-          "video": "media/ads_meta_1168596396156533.mp4",
-          "orient": "port",
-          "dur": 42
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR13181286972527738881?region=US",
+          "cover": "media/ads_google_CR13181286972527738881.jpg",
+          "video": "media/ads_google_CR13181286972527738881.mp4",
+          "yt_id": "leFXrraUFBA",
+          "dur": 32,
+          "orient": "land"
         }
       ],
       "series_n": 1,
-      "window_n": 1,
-      "auto": true
-    },
-    "auto-1334108878842892": {
-      "key": "auto-1334108878842892",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "Turn a simple id",
-      "title": "Turn a simple idea into a magical Christmas story with AI 🎄 Create your own anim",
-      "analysis": "（还没看片、没写分析）Turn a simple idea into a magical Christmas story with AI 🎄 Create your own animated movies with the AI Story Video Generator by @pollo.ai_official Comment “POLLO” and I’ll send you the link directly to your DM. Use code CHRIS10 for 10% OFF. #PolloAI #PolloStory #AIAnimation #ChristmasStory #AI filmmaking Low impression count 0:00 / 0:53 ITUNES.APPLE.COM Chris.creates Install now ​ Active Low impression count ​",
-      "cover": "media/ads_meta_1334108878842892.jpg",
-      "versions": [
-        {
-          "id": "1334108878842892",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Chris.creates with Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1334108878842892",
-          "cover": "media/ads_meta_1334108878842892.jpg",
-          "video": "media/ads_meta_1334108878842892.mp4",
-          "orient": "port",
-          "dur": 53
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1,
-      "auto": true
-    },
-    "auto-1697730805271190": {
-      "key": "auto-1697730805271190",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "Music Beat Windo",
-      "title": "Music Beat Window Lights 🌃 without leaving one chat Claude + the @pollo.ai_offic",
-      "analysis": "（还没看片、没写分析）Music Beat Window Lights 🌃 without leaving one chat Claude + the @pollo.ai_official MCP did the whole thing. Comment POLLO and I’ll send you the setup 👇 Code GRIG10 = 10% off Pollo (link in bio) #PolloAI #PolloMCP #aivideo #claudeai #aitools Low impression count 0:00 / 0:34 ITUNES.APPLE.COM Griggen Install now",
-      "cover": "media/ads_meta_1697730805271190.jpg",
-      "versions": [
-        {
-          "id": "1697730805271190",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Griggen with Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1697730805271190",
-          "cover": "media/ads_meta_1697730805271190.jpg",
-          "video": "media/ads_meta_1697730805271190.mp4",
-          "orient": "port",
-          "dur": 34
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1,
-      "auto": true
-    },
-    "auto-1137236405780989": {
-      "key": "auto-1137236405780989",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "One Tool, Infini",
-      "title": "One Tool, Infinite Scenes, One Perfect Video. 0:00 / 0:52 POLLO.AI Pollo AI Magi",
-      "analysis": "（还没看片、没写分析）One Tool, Infinite Scenes, One Perfect Video. 0:00 / 0:52 POLLO.AI Pollo AI Magic See details ​ Active",
-      "cover": "media/ads_meta_1137236405780989.jpg",
-      "versions": [
-        {
-          "id": "1137236405780989",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Pollo AI Magic",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1137236405780989",
-          "cover": "media/ads_meta_1137236405780989.jpg",
-          "video": "media/ads_meta_1137236405780989.mp4",
-          "orient": "port",
-          "dur": 52
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1,
-      "auto": true
-    },
-    "auto-3307499312778314": {
-      "key": "auto-3307499312778314",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "One Tool, Infini",
-      "title": "One Tool, Infinite Scenes, One Perfect Video. 0:00 / 0:21 POLLO.AI Pollo AI Magi",
-      "analysis": "（还没看片、没写分析）One Tool, Infinite Scenes, One Perfect Video. 0:00 / 0:21 POLLO.AI Pollo AI Magic See details",
-      "cover": "media/ads_meta_3307499312778314.jpg",
-      "versions": [
-        {
-          "id": "3307499312778314",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Pollo AI Magic",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=3307499312778314",
-          "cover": "media/ads_meta_3307499312778314.jpg",
-          "video": "media/ads_meta_3307499312778314.mp4",
-          "orient": "port",
-          "dur": 22
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1,
-      "auto": true
+      "window_n": 1
     },
     "single-CR18272213825618968577": {
       "key": "single-CR18272213825618968577",
@@ -4154,97 +3911,6 @@
       "series_n": 9,
       "window_n": 5
     },
-    "meta-pollo-mcp-gta": {
-      "key": "meta-pollo-mcp-gta",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "达人用 MCP + Claude 做 GTA 风短片",
-      "title": "Pollo MCP × Claude 达人 · US：「GTA VI 在迪拜」「告别 GTA V 三主角」等游戏风短片 + 九五折码",
-      "analysis": "为什么做：借 GTA VI 热度，Pollo 找达人演示「在 Claude 里接 Pollo MCP，一段对话出游戏风短片」，每人一个折扣码（DEBBIEYAO10、NIKKKHIL10 等，9 折），评论「Pollo」领链接。画面：主视频 21 秒（Edbert Yienson）：画面上方是 GTA 风格游戏画面——迪拜街头白色超跑、摩托艇冲浪、迪拜相框地标，顶部标「Claude × POLLO MCP」「GTA IN DUBAI」；下方固定一块「STEAL MY PROMPT · Comment “POLLO”」（偷走我的提示词，评论 POLLO）+ 达人头像 + 长段提示词。可借鉴：①上半屏成片、下半屏把提示词直接摊开，降低模仿门槛；②蹭当下最热的游戏 IP 场景（注意 IP 风险）。对 Topview：可以做「上片下提示词」的模板化竖屏，但题材换成不侵权的「开放世界风 / 城市跑酷」，结尾挂 Seedance 2.5「30 天无限」。",
-      "cover": "media/ads_meta_4657801704477740.jpg",
-      "versions": [
-        {
-          "id": "4657801704477740",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Kamy16 with Pollo AI Spark",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=4657801704477740",
-          "cover": "media/ads_meta_4657801704477740.jpg",
-          "video": "media/ads_meta_4657801704477740.mp4",
-          "orient": "port",
-          "dur": 31
-        },
-        {
-          "id": "2381285262712767",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "nikkkhil.ai with Pollo AI Spark",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2381285262712767",
-          "cover": "media/ads_meta_2381285262712767.jpg",
-          "video": "media/ads_meta_2381285262712767.mp4",
-          "orient": "port",
-          "dur": 44
-        },
-        {
-          "id": "1871301587625699",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "colton.ai.dean with Pollo AI Spark",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1871301587625699",
-          "cover": "media/ads_meta_1871301587625699.jpg",
-          "video": "media/ads_meta_1871301587625699.mp4",
-          "orient": "port",
-          "dur": 30
-        },
-        {
-          "id": "1840830966821784",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1840830966821784",
-          "cover": "media/ads_meta_1840830966821784.jpg",
-          "video": "media/ads_meta_1840830966821784.mp4",
-          "orient": "port",
-          "dur": 29
-        },
-        {
-          "id": "1155855510374048",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Edbert Yienson with Pollo AI Spark",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1155855510374048",
-          "cover": "media/ads_meta_1155855510374048.jpg",
-          "video": "media/ads_meta_1155855510374048.mp4",
-          "orient": "port",
-          "dur": 21
-        }
-      ],
-      "series_n": 10,
-      "window_n": 5
-    },
     "meta-krea-chatgpt-offer": {
       "key": "meta-krea-chatgpt-offer",
       "brand": "Krea",
@@ -4955,239 +4621,6 @@
       "series_n": 4,
       "window_n": 4
     },
-    "meta-pollo-story-drama": {
-      "key": "meta-pollo-story-drama",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "短剧/故事",
-      "short_title": "评论 STORY 拍你的第一集短剧",
-      "title": "Pollo AI Story Video · US：「评论 STORY 拍你的第一集短剧」官方口播系列 52 秒",
-      "analysis": "为什么做：Pollo 在推「Story Video」（一句话出整集短剧），官方号用「Pollo AI with 自家 App 主页」的合作广告格式，同一支口播配不同文案（「One more episode usually means three」再看一集通常就是三集；「备忘录里的短剧点子可能就是你的第一集」），引导评论 STORY。画面：男主播拿手机口播，手机里打出「Make me a 30–60 episode…」→ 切 AI 生成的婚礼短剧：西装男怒吼「YOU KEPT MY RING」（你还留着我的戒指）、新娘惊恐特写 → 手机 App 界面「What will you create today?」模板墙 → 同一场戏在手机里播放 → 回到主播收尾。可借鉴：①先放 3–5 秒高冲突短剧（婚礼、戒指、背叛），再揭晓「这是一句话做的」；②手机竖屏录屏，强调「在手机上就能做」。对 Topview：Topview 做短剧/漫剧时可以拍同结构：10 秒狗血开场 → 手机录屏 → 「一句话出一集」，生成用 Seedance 2.5（30 天无限）。",
-      "cover": "media/ads_meta_3660220424146013.jpg",
-      "versions": [
-        {
-          "id": "3660220424146013",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=3660220424146013",
-          "cover": "media/ads_meta_3660220424146013.jpg",
-          "video": "media/ads_meta_3660220424146013.mp4",
-          "orient": "port",
-          "dur": 52
-        },
-        {
-          "id": "2450013592069139",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2450013592069139",
-          "cover": "media/ads_meta_2450013592069139.jpg",
-          "video": "media/ads_meta_2450013592069139.mp4",
-          "orient": "port",
-          "dur": 19
-        },
-        {
-          "id": "1885350992601536",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1885350992601536",
-          "cover": "media/ads_meta_1885350992601536.jpg",
-          "video": "media/ads_meta_1885350992601536.mp4",
-          "orient": "port",
-          "dur": 52
-        },
-        {
-          "id": "1628213671951257",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1628213671951257",
-          "cover": "media/ads_meta_1628213671951257.jpg",
-          "video": "media/ads_meta_1628213671951257.mp4",
-          "orient": "port",
-          "dur": 52
-        },
-        {
-          "id": "30719221211011461",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=30719221211011461",
-          "cover": "media/ads_meta_30719221211011461.jpg",
-          "video": "media/ads_meta_30719221211011461.mp4",
-          "orient": "port",
-          "dur": 26
-        }
-      ],
-      "series_n": 9,
-      "window_n": 5
-    },
-    "meta-pollo-story-creators": {
-      "key": "meta-pollo-story-creators",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "短剧/故事",
-      "short_title": "多语种达人：一句话做动画短剧",
-      "title": "Pollo AI 达人矩阵 · US：多语种达人「一句话做一部动画/短剧」（土耳其语、德语、西语、阿语、法语）",
-      "analysis": "为什么做：Pollo 用大量非英语达人投美国区（面向移民和多语种人群），同一个卖点「一句话 → 完整动画/迷你剧」，每个达人用本地文化题材：土耳其「纳斯雷丁大叔的锅生了小锅」、西语「水果反派电视剧」「3D 动画赚钱」、阿语「7300 万播放的动物动画怎么做」。画面：主视频 80 秒（hasretsimsek.ai，土耳其语）：开场是 3D 卡通——戴红帽的大胡子和白胡子老人捧着铜锅，标题「Nasıl Yapılır?」（怎么做的？）→ 切博主在绿光工作室口播「storyboard yok」（不用分镜）→ 屏幕列出 Pollo 自动分析的 8 个场景 → 卡通片段与口播交替，演示「只改不满意的那一幕」→ 结尾口播引导试用。可借鉴：①用当地民间故事/梗做题材，一条一个文化圈；②「不用画、不用分镜、不用长提示词」三连否定很好记；③强调「只改一幕不用重来」。对 Topview：可以找东南亚、拉美、中东的本地语言达人，各用自己的民间故事做 60 秒动画，统一话术「一句话出一部」，挂 Seedance 2.5「30 天无限」。",
-      "cover": "media/ads_meta_1032084853279990.jpg",
-      "versions": [
-        {
-          "id": "2356163668562119",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Ahmed BaHaa with Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2356163668562119",
-          "cover": "",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1518096540530305",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Nacl Tech with Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1518096540530305",
-          "cover": "",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1032084853279990",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "hasretsimsek.ai with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1032084853279990",
-          "cover": "media/ads_meta_1032084853279990.jpg",
-          "video": "media/ads_meta_1032084853279990.mp4",
-          "orient": "port",
-          "dur": 80
-        },
-        {
-          "id": "2413451366075329",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Ki.glatze with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2413451366075329",
-          "cover": "media/ads_meta_2413451366075329.jpg",
-          "video": "media/ads_meta_2413451366075329.mp4",
-          "orient": "port",
-          "dur": 52
-        },
-        {
-          "id": "1658613318800541",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "ai.bitconnect with Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1658613318800541",
-          "cover": "media/ads_meta_1658613318800541.jpg",
-          "video": "media/ads_meta_1658613318800541.mp4",
-          "orient": "port",
-          "dur": 88
-        }
-      ],
-      "series_n": 30,
-      "window_n": 5
-    },
-    "google-pollo-story": {
-      "key": "google-pollo-story",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "google"
-      ],
-      "platform": "google",
-      "tactic": "短剧/故事",
-      "short_title": "Story Video：一句话出故事片",
-      "title": "Pollo AI Story Video · US：Google 竖版「一句话 / 一张照片出完整故事视频」系列（6 条，17–55 秒）",
-      "analysis": "为什么做：Pollo 在 Google 也铺 Story Video，素材名都带「StoryVideo」，换不同人设和题材测。各条：①CR15144「浪漫小故事真人照版」40 秒：情侣照片 → 选 Story Video → 海边长椅动画；②CR09746「多模型 GPT2+SEE 短片动画」17 秒：Seedance 2.0 标签下的橘猫动画 →「Create your viral videos with Pollo AI」下载页；③CR07648「爷爷也是队友」18 秒：爷孙照片变成 3D 动画；④CR01132「脚本 01 英语」55 秒：大胡子男主持口播 + 小恐龙、火场动画 → 大字「STORY」；⑤CR07333 48 秒《I Gave AI One Idea… It Made a Full Story Video》：戴面罩的男主播口播 + 动画猴子；⑥CR17711 52 秒「Kids Story Video Generator」：儿童绘本风小恐龙 → 收益截图「$17」（拿做儿童故事频道赚钱当卖点）。可借鉴：「一句话 / 一张照片 → 完整故事」的承诺 + 变现截图。对 Topview：带货场景可以借「一句话出完整广告片」的说法。",
-      "cover": "media/ads_google_CR17711615727569469441.jpg",
-      "versions": [
-        {
-          "id": "CR17711615727569469441",
-          "plat": "google",
-          "fs": "2026-12-08",
-          "adv": "NEXGENAI LIMITED",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR17711615727569469441?region=US",
-          "cover": "media/ads_google_CR17711615727569469441.jpg",
-          "video": "media/ads_google_CR17711615727569469441.mp4",
-          "yt_id": "1na09_9CST4",
-          "dur": 52,
-          "orient": "port"
-        },
-        {
-          "id": "CR07333466210480160769",
-          "plat": "google",
-          "fs": "2026-12-07",
-          "adv": "NEXGENAI LIMITED",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR07333466210480160769?region=US",
-          "cover": "media/ads_google_CR07333466210480160769.jpg",
-          "video": "media/ads_google_CR07333466210480160769.mp4",
-          "yt_id": "l_4DwbKeR-s",
-          "dur": 48,
-          "orient": "port"
-        }
-      ],
-      "series_n": 6,
-      "window_n": 2
-    },
     "meta-pollo-festive-dance": {
       "key": "meta-pollo-festive-dance",
       "brand": "Pollo AI",
@@ -5278,42 +4711,6 @@
       ],
       "series_n": 5,
       "window_n": 5
-    },
-    "google-pollo-recast": {
-      "key": "google-pollo-recast",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "google"
-      ],
-      "platform": "google",
-      "tactic": "产品功能演示",
-      "short_title": "Recast：原片 vs 换成 AI 角色",
-      "title": "Pollo Recast · US：「原片 vs 换成 AI 角色」上下对比 + 达人长视频（2 条）",
-      "analysis": "各条：①CR17859（素材名「Pollo_Recast_x_AI_Influencer」，19 秒）：上格标「RECAST」，依次换成毛绒怪、银色金属人、粉色花头等 AI 角色；下格标「ORIGINAL」，是女生靠在车边跳舞的原片，动作一一对上；②CR16490（12-05 发现，YouTube 长视频《I Put My AI Characters Into Viral Videos (Pollo Recast)》）：原片下载未做，只看了封面和标题。可借鉴：「原片 / 换角」上下对比，不用解释就懂。对 Topview：数字人换装、换角色可以用同样的上下对比来讲。",
-      "cover": "media/ads_google_CR17859249352854208513.jpg",
-      "versions": [
-        {
-          "id": "CR17859249352854208513",
-          "plat": "google",
-          "fs": "2026-12-08",
-          "adv": "NEXGENAI LIMITED",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR17859249352854208513?region=US",
-          "cover": "media/ads_google_CR17859249352854208513.jpg",
-          "video": "media/ads_google_CR17859249352854208513.mp4",
-          "yt_id": "BvP35VVTqDQ",
-          "dur": 19,
-          "orient": "sq"
-        }
-      ],
-      "series_n": 2,
-      "window_n": 1
     },
     "meta-capcut-world-london": {
       "key": "meta-capcut-world-london",
