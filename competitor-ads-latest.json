@@ -20,6 +20,13 @@
   ],
   "hidden_older": [
     {
+      "key": "dreamina-late-1207-us",
+      "title": "Dreamina · US：品牌案例横屏「真实创始人好评」商家无限用 Seedance 2.5（36 秒，2 个素材 ID 同一支片）",
+      "first_shown": "2026-12-07",
+      "competitor": "CapCut",
+      "platform": "google"
+    },
+    {
       "key": "cc-dreamina-canvas-us",
       "title": "Dreamina Canvas · US：达人「用新画布做 AI 广告」教程系列（共 10 条）",
       "first_shown": "2026-11-27",
@@ -676,6 +683,24 @@
     },
     {
       "link": null,
+      "competitor": "Higgsfield",
+      "regions": [
+        "KR"
+      ],
+      "title": "Higgsfield × 达人 Kayodaniel · KR：【创作者合作】「Happy Wan」口播教程，评论 WAN / Santa 领提示词（29 秒，2 条同片）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "Higgsfield",
+      "regions": [
+        "KR"
+      ],
+      "title": "Higgsfield × 达人 릴라킹 · KR：【创作者合作】Happy Wan 上市，一条原片换多种造型（45 秒）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
       "competitor": "Pika",
       "regions": [
         "US"
@@ -756,13 +781,13 @@
       "reason": "no_video:Meta 没有本地视频"
     }
   ],
-  "note": "网页仅展示有可用本地封面的条目；跳过 9 条；网页仅展示有可用本地封面的条目；跳过 14 条",
+  "note": "网页仅展示有可用本地封面的条目；跳过 9 条；网页仅展示有可用本地封面的条目；跳过 14 条；网页仅展示有可用本地封面的条目；跳过 14 条",
   "days": [
     {
       "date": "2026-12-16",
       "regions": {
         "overseas": {
-          "n": 6,
+          "n": 8,
           "blocks": [
             {
               "kind": "same",
@@ -850,11 +875,31 @@
               "brands": [
                 "Dreamina"
               ]
+            },
+            {
+              "kind": "late",
+              "label": "晚收录",
+              "text": "晚收录：Dreamina 有 2 条以前没展示过的素材，首投 12-07，Google 透明度中心晚收录，12-16 才第一次扫到，补在今天。",
+              "cards": [
+                {
+                  "key": "dreamina-late-1207-us",
+                  "n": 2,
+                  "ids": [
+                    "CR08942324400800137217",
+                    "CR06020825248776060929"
+                  ],
+                  "late": true
+                }
+              ],
+              "n": 2,
+              "brands": [
+                "Dreamina"
+              ]
             }
           ],
           "topview": "今天海外的新东西是「一个地方做完一部片」：Framia、Flova 都在讲从角色到成片不用切工具。Topview 可以拍一支「一张图 → 角色 → 分镜 → 30 秒成片」的流程片，第一屏放「Seedance 2.5 30 天无限」；Pollo 已在用 Wan 3.0 做图生视频，Topview 可以接「Wan 3.0 30 秒 720p 只要 $1.20，365 天无限」。",
           "no_video": [],
-          "excluded_n": 6,
+          "excluded_n": 4,
           "excluded": [
             {
               "id": "CR03311136016726753281",
@@ -862,7 +907,7 @@
               "regions": [
                 "US"
               ],
-              "reason": "首投 12-07，距当天 9 天，超出 7 天窗口（Google 透明度中心晚收录）"
+              "reason": "首投 12-07，距当天 9 天，超出 7 天窗口（Google 透明度中心晚收录）；同一支视频以前已展示过（12-11，素材 CR06393498117940969473）"
             },
             {
               "id": "CR15082138067789676545",
@@ -870,7 +915,7 @@
               "regions": [
                 "US"
               ],
-              "reason": "首投 12-07，距当天 9 天，超出 7 天窗口（Google 透明度中心晚收录）"
+              "reason": "首投 12-07，距当天 9 天，超出 7 天窗口（Google 透明度中心晚收录）；同一支视频以前已展示过（12-11，素材 CR13584339347968098305）"
             },
             {
               "id": "CR01280575534736080897",
@@ -878,23 +923,7 @@
               "regions": [
                 "US"
               ],
-              "reason": "首投 12-07，距当天 9 天，超出 7 天窗口（Google 透明度中心晚收录）"
-            },
-            {
-              "id": "CR08942324400800137217",
-              "brand": "CapCut",
-              "regions": [
-                "US"
-              ],
-              "reason": "首投 12-07，距当天 9 天，超出 7 天窗口（Google 透明度中心晚收录）"
-            },
-            {
-              "id": "CR06020825248776060929",
-              "brand": "CapCut",
-              "regions": [
-                "US"
-              ],
-              "reason": "首投 12-07，距当天 9 天，超出 7 天窗口（Google 透明度中心晚收录）"
+              "reason": "首投 12-07，距当天 9 天，超出 7 天窗口（Google 透明度中心晚收录）；同一支视频以前已展示过（12-11，素材 CR08836700915789463553）"
             },
             {
               "id": "CR04612605940292648961",
@@ -902,12 +931,12 @@
               "regions": [
                 "US"
               ],
-              "reason": "首投 12-07，距当天 9 天，超出 7 天窗口（Google 透明度中心晚收录）"
+              "reason": "首投 12-07，距当天 9 天，超出 7 天窗口（Google 透明度中心晚收录）；同一支视频以前已展示过（12-11，素材 CR11433377944689442817）"
             }
           ]
         },
         "korea": {
-          "n": 1,
+          "n": 4,
           "blocks": [
             {
               "kind": "single",
@@ -926,9 +955,35 @@
               "brands": [
                 "Kling"
               ]
+            },
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Higgsfield 在韩国有 3 条达人「创作者合作」素材，推新功能 Happy Wan：Kayodaniel 2 条口播教程（评论 WAN 领提示词，12-11、12-14 首投），릴라킹（Lillaking）1 条一条原片换多种造型，字幕写「比 Seedance 2.5 便宜约 2.5 倍」（12-09 首投）。这些以前被 Meta 广告主过滤丢掉了，今天补上。",
+              "cards": [
+                {
+                  "key": "meta-higgsfield-kayo-kr",
+                  "n": 2,
+                  "ids": [
+                    "1012333718138253",
+                    "3088142044889740"
+                  ]
+                },
+                {
+                  "key": "meta-higgsfield-lillaking-kr",
+                  "n": 1,
+                  "ids": [
+                    "1841548780419064"
+                  ]
+                }
+              ],
+              "n": 3,
+              "brands": [
+                "Higgsfield"
+              ]
             }
           ],
-          "topview": "Kling 4.5 预览版在韩国用「先低清试、再高清出」讲省钱。Topview 韩语素材可以讲同样的「先试再出」，再接 Wan 3.0「30 秒 720p 只要 $1.20，365 天无限」，或 Seedance 2.5「30 天无限」。",
+          "topview": "Kling 4.5 预览版在韩国用「先低清试、再高清出」讲省钱。Topview 韩语素材可以讲同样的「先试再出」，再接 Wan 3.0「30 秒 720p 只要 $1.20，365 天无限」，或 Seedance 2.5「30 天无限」。 Higgsfield 在韩国用达人合作片直接说「比 Seedance 2.5 便宜约 2.5 倍」，Topview 韩语素材可以回「Seedance 2.5 30 天无限」。",
           "no_video": [],
           "excluded_n": 0,
           "excluded": []
@@ -988,7 +1043,7 @@
               "regions": [
                 "US"
               ],
-              "reason": "首投 11-29，距当天 16 天，超出 7 天窗口（Google 透明度中心晚收录）"
+              "reason": "首投 11-29，距当天 16 天，超出 7 天窗口（Google 透明度中心晚收录）；超过 14 天，暂不自动放出"
             },
             {
               "id": "CR00084048498483265537",
@@ -996,7 +1051,7 @@
               "regions": [
                 "US"
               ],
-              "reason": "首投 11-21，距当天 24 天，超出 7 天窗口（Google 透明度中心晚收录）"
+              "reason": "首投 11-21，距当天 24 天，超出 7 天窗口（Google 透明度中心晚收录）；超过 14 天，暂不自动放出"
             }
           ]
         },
@@ -1166,7 +1221,7 @@
               "regions": [
                 "US"
               ],
-              "reason": "首投 12-03，距当天 11 天，超出 7 天窗口（Google 透明度中心晚收录）"
+              "reason": "首投 12-03，距当天 11 天，超出 7 天窗口（Google 透明度中心晚收录）；晚收录规则 12-16 起生效，之前的页面不回改"
             },
             {
               "id": "CR12781030105400999937",
@@ -1174,7 +1229,7 @@
               "regions": [
                 "US"
               ],
-              "reason": "首投 12-03，距当天 11 天，超出 7 天窗口（Google 透明度中心晚收录）"
+              "reason": "首投 12-03，距当天 11 天，超出 7 天窗口（Google 透明度中心晚收录）；晚收录规则 12-16 起生效，之前的页面不回改"
             },
             {
               "id": "CR02556222877967843329",
@@ -1182,7 +1237,7 @@
               "regions": [
                 "US"
               ],
-              "reason": "首投 12-03，距当天 11 天，超出 7 天窗口（Google 透明度中心晚收录）"
+              "reason": "首投 12-03，距当天 11 天，超出 7 天窗口（Google 透明度中心晚收录）；晚收录规则 12-16 起生效，之前的页面不回改"
             },
             {
               "id": "CR06574858025457156097",
@@ -1190,7 +1245,7 @@
               "regions": [
                 "US"
               ],
-              "reason": "首投 09-25，距当天 80 天，超出 7 天窗口（Google 透明度中心晚收录）"
+              "reason": "首投 09-25，距当天 80 天，超出 7 天窗口（Google 透明度中心晚收录）；超过 14 天，暂不自动放出"
             },
             {
               "id": "CR01758579831135535105",
@@ -1198,7 +1253,7 @@
               "regions": [
                 "US"
               ],
-              "reason": "首投 10-01，距当天 74 天，超出 7 天窗口（Google 透明度中心晚收录）"
+              "reason": "首投 10-01，距当天 74 天，超出 7 天窗口（Google 透明度中心晚收录）；超过 14 天，暂不自动放出"
             }
           ]
         },
@@ -1796,7 +1851,7 @@
               "regions": [
                 "US"
               ],
-              "reason": "首投 12-02，距当天 8 天，超出 7 天窗口（Google 透明度中心晚收录）"
+              "reason": "首投 12-02，距当天 8 天，超出 7 天窗口（Google 透明度中心晚收录）；晚收录规则 12-16 起生效，之前的页面不回改"
             },
             {
               "id": "CR14477061975617568769",
@@ -1804,7 +1859,7 @@
               "regions": [
                 "US"
               ],
-              "reason": "首投 12-02，距当天 8 天，超出 7 天窗口（Google 透明度中心晚收录）"
+              "reason": "首投 12-02，距当天 8 天，超出 7 天窗口（Google 透明度中心晚收录）；晚收录规则 12-16 起生效，之前的页面不回改"
             },
             {
               "id": "CR14242171107552526337",
@@ -1812,7 +1867,7 @@
               "regions": [
                 "US"
               ],
-              "reason": "首投 12-02，距当天 8 天，超出 7 天窗口（Google 透明度中心晚收录）"
+              "reason": "首投 12-02，距当天 8 天，超出 7 天窗口（Google 透明度中心晚收录）；晚收录规则 12-16 起生效，之前的页面不回改"
             },
             {
               "id": "CR03246351142350749697",
@@ -1820,7 +1875,7 @@
               "regions": [
                 "US"
               ],
-              "reason": "首投 12-02，距当天 8 天，超出 7 天窗口（Google 透明度中心晚收录）"
+              "reason": "首投 12-02，距当天 8 天，超出 7 天窗口（Google 透明度中心晚收录）；晚收录规则 12-16 起生效，之前的页面不回改"
             }
           ]
         },
@@ -2152,6 +2207,61 @@
       "series_n": 2,
       "window_n": 2
     },
+    "dreamina-late-1207-us": {
+      "key": "dreamina-late-1207-us",
+      "brand": "Dreamina",
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "价格战/促销",
+      "short_title": "晚收录 · 首投 12-07｜真实创始人好评",
+      "title": "【晚收录 · 首投 12-07】Dreamina · US：品牌案例横屏「真实创始人好评」商家无限用 Seedance 2.5（36 秒，2 个素材 ID 同一支片）",
+      "analysis": "和 12-11 展示过的 Dreamina「商家无限用 Seedance 2.5」品牌案例系列同一套（美国，广告主 陈世俣），这一支是「真实创始人好评」，12-07 首投，Google 透明度中心晚收录，12-16 才第一次扫到。两个素材 ID 是同一支 36 秒视频。",
+      "cover": "media/ads_google_CR08942324400800137217.jpg",
+      "versions": [
+        {
+          "id": "CR08942324400800137217",
+          "plat": "google",
+          "fs": "2026-12-07",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR08942324400800137217?region=US",
+          "cover": "media/ads_google_CR08942324400800137217.jpg",
+          "video": "media/ads_google_CR08942324400800137217.mp4",
+          "yt_id": "sEtHh1PGhGs",
+          "dur": 36,
+          "orient": "land"
+        },
+        {
+          "id": "CR06020825248776060929",
+          "plat": "google",
+          "fs": "2026-12-07",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR06020825248776060929?region=US",
+          "cover": "media/ads_google_CR06020825248776060929.jpg",
+          "video": "media/ads_google_CR06020825248776060929.mp4",
+          "yt_id": "sEtHh1PGhGs",
+          "dur": 36,
+          "orient": "land"
+        }
+      ],
+      "series_n": 2,
+      "window_n": 2,
+      "late": true,
+      "late_first_shown": [
+        "2026-12-07"
+      ]
+    },
     "kling-45-preview-kr": {
       "key": "kling-45-preview-kr",
       "brand": "Kling",
@@ -2183,6 +2293,90 @@
           "yt_id": "tFZCBDVRqjk",
           "dur": 33,
           "orient": "sq"
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1
+    },
+    "meta-higgsfield-kayo-kr": {
+      "key": "meta-higgsfield-kayo-kr",
+      "brand": "Higgsfield",
+      "competitor": "Higgsfield",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "UGC 口播与真人",
+      "short_title": "创作者合作｜Happy Wan 教程",
+      "title": "Higgsfield × 达人 Kayodaniel · KR：【创作者合作】「Happy Wan」口播教程，评论 WAN / Santa 领提示词（29 秒，2 条同片）",
+      "analysis": "创作者合作（韩国区）。上下分屏：上面是西装男士在办公室/书房对着镜头讲，顶部常驻「HIGGSFIELD HAPPY WAN」；下面是达人 Kayodaniel 在餐桌前用手机和相机自拍口播，字幕讲「不用影棚，在餐桌拍一条，打一句想要的画面」。结尾大字「COMMENT “WAN” FOR THE LINK AND THE PROMPT」。文案带 #HiggsfieldCreator，评论关键词领教程和提示词。两条是同一支 29 秒。对 Topview：可以找韩国达人做同样的「在家一条自拍 + 评论关键词领提示词」教程，接 Seedance 2.5「30 天无限」。",
+      "cover": "media/ads_meta_1012333718138253.jpg",
+      "versions": [
+        {
+          "id": "1012333718138253",
+          "plat": "meta",
+          "fs": "2026-12-14",
+          "adv": "Kayodaniel with learnwithkayo",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1012333718138253",
+          "cover": "media/ads_meta_1012333718138253.jpg",
+          "video": "media/ads_meta_1012333718138253.mp4",
+          "orient": "port",
+          "dur": 29
+        },
+        {
+          "id": "3088142044889740",
+          "plat": "meta",
+          "fs": "2026-12-11",
+          "adv": "Kayodaniel with learnwithkayo",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=3088142044889740",
+          "cover": "media/ads_meta_3088142044889740.jpg",
+          "video": "media/ads_meta_3088142044889740.mp4",
+          "orient": "port",
+          "dur": 29
+        }
+      ],
+      "series_n": 2,
+      "window_n": 2
+    },
+    "meta-higgsfield-lillaking-kr": {
+      "key": "meta-higgsfield-lillaking-kr",
+      "brand": "Higgsfield",
+      "competitor": "Higgsfield",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "模型或效果对比",
+      "short_title": "创作者合作｜Happy Wan 换造型",
+      "title": "Higgsfield × 达人 릴라킹 · KR：【创作者合作】Happy Wan 上市，一条原片换多种造型（45 秒）",
+      "analysis": "创作者合作（韩国区，文案「제작지원(광고) x @higgsfield.ai」，即「制作支持（广告）」）。上下分屏对比：上面是同一位戴红帽的博主在车里，衣服和画面颜色不断变（黑、紫、粉、绿），下面是原始素材；顶部「HIGGSFIELD HAPPY WAN」。底部韩文字幕：「한 번의 생성으로 최대 45초」（一次生成最长 45 秒）、「1080p, 최대 70개의 입력 지원」（1080p，最多支持 70 个输入）、「Seedance 2.5보다 약 2.5배 저렴」（比 Seedance 2.5 便宜约 2.5 倍）。落地页是 higgsfield.ai 的达人专属链接。对 Topview：对方在韩国直接拿 Seedance 2.5 比价格，Topview 韩语素材可以回「Seedance 2.5 30 天无限」和 Wan 3.0「30 秒 720p 只要 $1.20」。",
+      "cover": "media/ads_meta_1841548780419064.jpg",
+      "versions": [
+        {
+          "id": "1841548780419064",
+          "plat": "meta",
+          "fs": "2026-12-09",
+          "adv": "릴라킹",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1841548780419064",
+          "cover": "media/ads_meta_1841548780419064.jpg",
+          "video": "media/ads_meta_1841548780419064.mp4",
+          "orient": "port",
+          "dur": 45
         }
       ],
       "series_n": 1,
