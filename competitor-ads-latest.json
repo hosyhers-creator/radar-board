@@ -1069,7 +1069,7 @@
       "date": "2026-12-14",
       "regions": {
         "overseas": {
-          "n": 23,
+          "n": 26,
           "blocks": [
             {
               "kind": "same",
@@ -1209,36 +1209,40 @@
               "brands": [
                 "Dreamina"
               ]
+            },
+            {
+              "kind": "late",
+              "label": "晚收录",
+              "text": "晚收录：Dreamina 有 3 条以前没展示过的素材，首投 12-03，Google 透明度中心晚收录，12-14 才第一次扫到，补在今天。",
+              "cards": [
+                {
+                  "key": "dreamina-late-1203-canvas-creators-us",
+                  "n": 2,
+                  "ids": [
+                    "CR02746306448177758209",
+                    "CR12781030105400999937"
+                  ],
+                  "late": true
+                },
+                {
+                  "key": "dreamina-late-1203-unlimited-passes-us",
+                  "n": 1,
+                  "ids": [
+                    "CR02556222877967843329"
+                  ],
+                  "late": true
+                }
+              ],
+              "n": 3,
+              "brands": [
+                "Dreamina"
+              ]
             }
           ],
           "topview": "12-14 海外几乎被 Pollo AI 包场（Story Video 短剧、MCP 接聊天助手、HappyWan、Nano Banana 3.0 全线铺），HappyWan 是 Pollo 和 Pika 同时在抢的新卖点。Topview 先跟最多人做的「一句话出短剧」：做「一句话 → 一集家庭反转短剧」口播 + 多语种配音版，第一屏放 Seedance 2.5「30 天无限」，对比时说 T1「Seedance 2.5 一样的效果，3.8折的价格」。",
           "no_video": [],
-          "excluded_n": 5,
+          "excluded_n": 2,
           "excluded": [
-            {
-              "id": "CR02746306448177758209",
-              "brand": "CapCut",
-              "regions": [
-                "US"
-              ],
-              "reason": "首投 12-03，距当天 11 天，超出 7 天窗口（Google 透明度中心晚收录）；晚收录规则 12-16 起生效，之前的页面不回改"
-            },
-            {
-              "id": "CR12781030105400999937",
-              "brand": "CapCut",
-              "regions": [
-                "US"
-              ],
-              "reason": "首投 12-03，距当天 11 天，超出 7 天窗口（Google 透明度中心晚收录）；晚收录规则 12-16 起生效，之前的页面不回改"
-            },
-            {
-              "id": "CR02556222877967843329",
-              "brand": "CapCut",
-              "regions": [
-                "US"
-              ],
-              "reason": "首投 12-03，距当天 11 天，超出 7 天窗口（Google 透明度中心晚收录）；晚收录规则 12-16 起生效，之前的页面不回改"
-            },
             {
               "id": "CR06574858025457156097",
               "brand": "Creatify",
@@ -1479,7 +1483,7 @@
       "date": "2026-12-10",
       "regions": {
         "overseas": {
-          "n": 99,
+          "n": 100,
           "blocks": [
             {
               "kind": "same",
@@ -1834,6 +1838,25 @@
               "brands": [
                 "HeyGen"
               ]
+            },
+            {
+              "kind": "late",
+              "label": "晚收录",
+              "text": "晚收录：Dreamina 有 1 条以前没展示过的素材，首投 12-02，Google 透明度中心晚收录，12-10 才第一次扫到，补在今天。",
+              "cards": [
+                {
+                  "key": "dreamina-late-1202-topmodels-us",
+                  "n": 1,
+                  "ids": [
+                    "CR14242171107552526337"
+                  ],
+                  "late": true
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "Dreamina"
+              ]
             }
           ],
           "topview": "最多人做的是「在 ChatGPT / Claude 里出片」（4 家），其次是价格钩子（Krea、Dreamina）、达人口播（Creatify、HeyGen）和同题对比（Runway、Pollo）。Topview 先跟两件事：① 达人口播 + 价格钩子，Seedance 2.5 只说「30 天无限」，T1 说「Seedance 2.5 一样的效果，3.8折的价格」；② 学上下分屏同题对比，做「同一产品图：Seedance 2.5 vs T1」。另外 InVideo、HeyGen、Creatify、Pollo 都用「评论关键词拿链接」（COMMENT INVIDEO / HEYGEN / CREATE / STORY），可以直接照搬。",
@@ -1843,7 +1866,7 @@
               "n": 1
             }
           ],
-          "excluded_n": 4,
+          "excluded_n": 3,
           "excluded": [
             {
               "id": "CR02018240634590068737",
@@ -1855,14 +1878,6 @@
             },
             {
               "id": "CR14477061975617568769",
-              "brand": "CapCut",
-              "regions": [
-                "US"
-              ],
-              "reason": "首投 12-02，距当天 8 天，超出 7 天窗口（Google 透明度中心晚收录）；晚收录规则 12-16 起生效，之前的页面不回改"
-            },
-            {
-              "id": "CR14242171107552526337",
               "brand": "CapCut",
               "regions": [
                 "US"
@@ -3119,6 +3134,101 @@
       ],
       "series_n": 3,
       "window_n": 2
+    },
+    "dreamina-late-1203-canvas-creators-us": {
+      "key": "dreamina-late-1203-canvas-creators-us",
+      "brand": "Dreamina",
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "产品功能演示",
+      "short_title": "晚收录 · 首投 12-03｜画布达人教程·黑五 $5 七天无限",
+      "title": "【晚收录 · 首投 12-03】Dreamina Canvas · US：达人长视频教程「一个画布做完整套营销活动」「Canvas-first 新创作标准」（2 条，8:32、9:23，广告主 WHATECH MOBILE）",
+      "analysis": "为什么做：和之前展示过的 Dreamina Canvas 达人教程系列同一打法（广告主 WHATECH MOBILE），找 YouTube 科技达人做 8–9 分钟长教程，讲 Dreamina 2.0 画布，挂黑五优惠。两条都是 12-03 首投，12-14 才被扫到。各条差别——①Digital Assets 8:32《How to Make Entire Marketing Campaigns on ONE Canvas (Dreamina Canvas)》（怎样在一个画布上做完整套营销活动）：封面黑金大字「FULL MARKETING CAMPAIGN · 1 CANVAS」，角标「SEEDANCE UNLIMITED」，右下角一张香水产品图；②CAPITAL R 9:23《Dreamina's New AI Video Canvas Is INSANE! 7 Days of Unlimited Seedance for $5》（Dreamina 新 AI 视频画布太强了！$5 七天无限用 Seedance）：封面男达人指向画布界面，大字「CANVAS-FIRST NEW CREATIVE STANDARD」（画布优先，新的创作标准），角标「SEEDANCE UNLIMITED」。简介优惠：CapCut Pro 用户用同一账号登录 Dreamina 领最多 10 次免费 Seedance 2.0 生成，再加 $5 解锁 7 天无限 Seedance 2.0。本地没有视频文件，卡片点开用 YouTube 播放。对 Topview：可以找同类达人做「一个工作台从商品图到成片」的长教程，权益只说 Seedance 2.5、T1「30 天无限」，T1 加「Seedance 2.5 一样的效果，3.8折的价格」，不跟它比 $5。",
+      "cover": "media/ads_google_CR12781030105400999937.jpg",
+      "versions": [
+        {
+          "id": "CR12781030105400999937",
+          "plat": "google",
+          "fs": "2026-12-03",
+          "adv": "WHATECH MOBILE CO., LIMITED",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR10748871423129812993/creative/CR12781030105400999937?region=US",
+          "cover": "media/ads_google_CR12781030105400999937.jpg",
+          "video": "",
+          "yt_id": "yGjNz5ztFCE",
+          "dur": 563,
+          "orient": "land"
+        },
+        {
+          "id": "CR02746306448177758209",
+          "plat": "google",
+          "fs": "2026-12-03",
+          "adv": "WHATECH MOBILE CO., LIMITED",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR10748871423129812993/creative/CR02746306448177758209?region=US",
+          "cover": "media/ads_google_CR02746306448177758209.jpg",
+          "video": "",
+          "yt_id": "ByapXjgNW-M",
+          "dur": 512,
+          "orient": "land"
+        }
+      ],
+      "series_n": 2,
+      "window_n": 2,
+      "late": true,
+      "late_first_shown": [
+        "2026-12-03"
+      ]
+    },
+    "dreamina-late-1203-unlimited-passes-us": {
+      "key": "dreamina-late-1203-unlimited-passes-us",
+      "brand": "Dreamina",
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "UGC 口播与真人",
+      "short_title": "晚收录 · 首投 12-03｜达人口播·Unlimited Passes",
+      "title": "【晚收录 · 首投 12-03】Dreamina · US：达人竖屏口播「Unlimited Passes」圣诞素材 + 无限生成（1:40，广告主 陈世俣）",
+      "analysis": "为什么做：Dreamina 用女达人对镜口播推「Unlimited Passes」（无限通行证），把圣诞素材和无限生成绑在一起讲。画面：竖屏 1:40，开头像素故障转场，黄字「EXPERIMENT」→ 达人手持小麦克风讲解，右上角一直挂「Dreamina AI · UNLIMITED PASSES」角标 → 一屏圣诞贺卡 / 圣诞树素材，黄字「RESOURCES」→ 手举牌子「Get 1-day unlimited access for $60 or 3 days for $140」（1 天无限 $60，或 3 天无限 $140）→ Dreamina 界面录屏：模型列表里 Seedance 系列标着 Free、生成次数用量、$17,000 Unlimited Passes 方案、前后对比滑杆。对 Topview：可以做同款达人口播「圣诞素材一键出 + Seedance 2.5、T1 30 天无限」，比它的按天通行证更划算，T1 加「Seedance 2.5 一样的效果，3.8折的价格」。",
+      "cover": "media/ads_google_CR02556222877967843329.jpg",
+      "versions": [
+        {
+          "id": "CR02556222877967843329",
+          "plat": "google",
+          "fs": "2026-12-03",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR02556222877967843329?region=US",
+          "cover": "media/ads_google_CR02556222877967843329.jpg",
+          "video": "media/ads_google_CR02556222877967843329.mp4",
+          "yt_id": "evz0LKZuehg",
+          "dur": 100,
+          "orient": "port"
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "late": true,
+      "late_first_shown": [
+        "2026-12-03"
+      ]
     },
     "single-CR18272213825618968577": {
       "key": "single-CR18272213825618968577",
@@ -5314,6 +5424,46 @@
       ],
       "series_n": 1,
       "window_n": 1
+    },
+    "dreamina-late-1202-topmodels-us": {
+      "key": "dreamina-late-1202-topmodels-us",
+      "brand": "Dreamina",
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "价格战/促销",
+      "short_title": "晚收录 · 首投 12-02｜头部商家·大屏背书",
+      "title": "【晚收录 · 首投 12-02】Dreamina · US：品牌横屏「二剪·商业质感与大屏背书」头部商家（32 秒，蓝发眼镜女生 + 水晶花，UNLIMITED TOP MODELS · Seedance 系列最长 30 天无限）",
+      "analysis": "为什么做：Dreamina 继续用「头部商家」品牌案例片讲商业质感和大屏背书，主打「顶级模型无限用」。画面：横屏 32 秒，YouTube 原片《Dreamina 二剪-商业质感与大屏背书 1202 头部商家 1 v2》（Ads-creative）；封面是蓝发、戴透明框眼镜的女生，身边一朵水晶质感的花，压字「UNLIMITED TOP MODELS」「Seedance Series UP TO 30 DAYS for a limited time」（Seedance 系列限时最长 30 天无限），落地 dreamina.capcut.com。12-10 第一次扫到时没取到视频，当时记成无视频；12-16 重新取变体预览，找到 YouTube 原片 8cqnmIck8Kw，以前任何一天页面都没展示过这支片。本地视频没下载下来（YouTube 要求验证），卡片点开用 YouTube 播放。对 Topview：同类品牌案例片可以拍「客户品牌广告级成片 + Seedance 2.5、T1 30 天无限」，不跟它比「顶级模型无限」。",
+      "cover": "media/ads_google_CR14242171107552526337.jpg",
+      "versions": [
+        {
+          "id": "CR14242171107552526337",
+          "plat": "google",
+          "fs": "2026-12-02",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR14242171107552526337?region=US",
+          "cover": "media/ads_google_CR14242171107552526337.jpg",
+          "video": "",
+          "yt_id": "8cqnmIck8Kw",
+          "dur": 32,
+          "orient": "land"
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "late": true,
+      "late_first_shown": [
+        "2026-12-02"
+      ]
     },
     "kr-dreamina-0credit-creators": {
       "key": "kr-dreamina-0credit-creators",
