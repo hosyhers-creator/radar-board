@@ -75,20 +75,19 @@
     "days": 7,
     "total": 27,
     "counts": {
-     "reveal": 3,
-     "baby": 1,
-     "animal": 4,
-     "drama": 3,
-     "build": 2,
      "family": 6,
+     "reveal": 4,
+     "build": 2,
+     "animal": 4,
      "cinema": 2,
-     "bl": 2,
+     "bl": 3,
      "romance": 1,
      "senior": 1,
      "food": 1,
+     "drama": 2,
      "product": 1
     },
-    "range": "12-07～12-15"
+    "range": "12-08～12-16"
    }
   }
  }
