@@ -73,21 +73,22 @@
    },
    "hist": {
     "days": 7,
-    "total": 27,
+    "total": 29,
     "counts": {
-     "family": 6,
-     "reveal": 4,
-     "build": 2,
      "animal": 4,
+     "family": 6,
      "cinema": 2,
      "bl": 3,
      "romance": 1,
      "senior": 1,
      "food": 1,
-     "drama": 2,
-     "product": 1
+     "drama": 4,
+     "product": 2,
+     "reveal": 3,
+     "build": 1,
+     "meme": 1
     },
-    "range": "12-08～12-16"
+    "range": "12-09～12-17"
    }
   }
  }
