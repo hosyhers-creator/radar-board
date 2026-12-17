@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "timezone": "Asia/Shanghai",
   "baseline": false,
   "platform_status": {
-    "Google": "部分可行（Playwright 调公开 SearchCreatives RPC，format=VIDEO）；今日取到 205 条视频创意",
-    "Meta": "部分可行（无 API token；Playwright 公开页）；今日取到 448 条。官方 API 待 token。",
-    "TikTok": "部分可行（Playwright 拦截 Top Ads 列表；未登录无品牌关键词搜）；列表素材 {'US': 15, 'KR': 5}，命中竞品 0 条"
+    "Google": "部分可行（Playwright 调公开 SearchCreatives RPC，format=VIDEO）；今日取到 202 条视频创意",
+    "Meta": "部分可行（无 API token；Playwright 公开页）；今日取到 478 条。官方 API 待 token。",
+    "TikTok": "部分可行（Playwright 拦截 Top Ads 列表；未登录无品牌关键词搜）；列表素材 {'US': 20, 'KR': 4}，命中竞品 0 条"
   },
   "items": [],
   "window_days": 7,
@@ -20,11 +20,25 @@
   ],
   "hidden_older": [
     {
-      "key": "dreamina-late-1207-us",
-      "title": "Dreamina · US：品牌案例横屏「真实创始人好评」商家无限用 Seedance 2.5（36 秒，2 个素材 ID 同一支片）",
-      "first_shown": "2026-12-07",
-      "competitor": "CapCut",
-      "platform": "google"
+      "key": "meta-arcads-chatgpt",
+      "title": "Arcads in ChatGPT · US：「输入 @Arcads，聊天里直接出 UGC 视频广告」口播拼剪 1:49（同素材 17 个广告 ID）",
+      "first_shown": "2026-12-01",
+      "competitor": "Arcads",
+      "platform": "meta"
+    },
+    {
+      "key": "meta-pollo-story-drama",
+      "title": "Pollo AI Story Video · US：「评论 STORY 拍你的第一集短剧」官方口播系列 52 秒",
+      "first_shown": "2026-11-25",
+      "competitor": "Pollo AI",
+      "platform": "meta"
+    },
+    {
+      "key": "meta-arcads-claude-code",
+      "title": "Arcads × Claude Code 达人 · US：「UGC 创作者要失业了，Claude Code 帮你整条做完」",
+      "first_shown": "2026-12-04",
+      "competitor": "Arcads",
+      "platform": "meta"
     },
     {
       "key": "cc-dreamina-canvas-us",
@@ -125,9 +139,9 @@
       "platform": "google"
     },
     {
-      "key": "meta-pollo-story-drama",
-      "title": "Pollo AI Story Video · US：「评论 STORY 拍你的第一集短剧」官方口播系列 52 秒",
-      "first_shown": "2026-11-25",
+      "key": "meta-pollo-story-creators",
+      "title": "Pollo AI 达人矩阵 · US：多语种达人「一句话做一部动画/短剧」（土耳其语、德语、西语、阿语、法语）",
+      "first_shown": "2026-11-17",
       "competitor": "Pollo AI",
       "platform": "meta"
     },
@@ -195,8 +209,8 @@
       "platform": "google"
     },
     {
-      "key": "meta-pollo-story-creators",
-      "title": "Pollo AI 达人矩阵 · US：多语种达人「一句话做一部动画/短剧」（土耳其语、德语、西语、阿语、法语）",
+      "key": "meta-pollo-mcp-gta",
+      "title": "Pollo MCP × Claude 达人 · US：「GTA VI 在迪拜」「告别 GTA V 三主角」等游戏风短片 + 九五折码",
       "first_shown": "2026-11-17",
       "competitor": "Pollo AI",
       "platform": "meta"
@@ -216,6 +230,13 @@
       "platform": "meta"
     },
     {
+      "key": "single-CR02936965612724813825",
+      "title": "Vidu · KR：圣诞短片「用 Vidu 做你的圣诞视频」· 戴圣诞帽的猫和圣诞礼物（英文横版，22 秒）",
+      "first_shown": "2026-12-09",
+      "competitor": "Vidu",
+      "platform": "google"
+    },
+    {
       "key": "cc-tnt-seedance-us",
       "title": "CapCut × Seedance 2.5 · US：TNT 横屏短广告系列（共 3 条，17 秒）",
       "first_shown": "2026-08-24",
@@ -228,13 +249,6 @@
       "first_shown": "2026-09-28",
       "competitor": "Kling",
       "platform": "google"
-    },
-    {
-      "key": "meta-pollo-mcp-gta",
-      "title": "Pollo MCP × Claude 达人 · US：「GTA VI 在迪拜」「告别 GTA V 三主角」等游戏风短片 + 九五折码",
-      "first_shown": "2026-11-17",
-      "competitor": "Pollo AI",
-      "platform": "meta"
     },
     {
       "key": "flova-headphone-kr",
@@ -307,13 +321,6 @@
       "platform": "google"
     },
     {
-      "key": "single-CR09239138114474082305",
-      "title": "Flova · KR：达人用 Flova 1.5 剧本生视频做原创短片《去 3000 年的列车》（7:40）",
-      "first_shown": "2026-12-01",
-      "competitor": "Flova",
-      "platform": "google"
-    },
-    {
       "key": "kr-dreamina-seedance-price",
       "title": "Dreamina · KR：「Seedance 2.5 이용하기」₩2,150 月费 + 单价对比 12 秒",
       "first_shown": "2026-09-23",
@@ -325,6 +332,20 @@
       "title": "Kling · KR：「KlingAI로 원클릭 생성」棒球场看台系列（共 2 条，18–23 秒）",
       "first_shown": "2026-05-12",
       "competitor": "Kling",
+      "platform": "google"
+    },
+    {
+      "key": "google-pollo-chatgpt-codex",
+      "title": "Pollo AI · US：官方片「Pollo AI 进了 ChatGPT 和 Codex」32 秒（横屏，素材名 MCP_GPT6）",
+      "first_shown": "2026-12-08",
+      "competitor": "Pollo AI",
+      "platform": "google"
+    },
+    {
+      "key": "flova-15-story-us",
+      "title": "Flova 1.5 · US：玩具店小矮人奇幻短片 + 「生成前先问你」「从多张参考学风格」功能演示（154 秒横屏，素材名 flova1 5 1019修改 英文 6）",
+      "first_shown": "2026-12-09",
+      "competitor": "Flova",
       "platform": "google"
     },
     {
@@ -342,8 +363,8 @@
       "platform": "google"
     },
     {
-      "key": "google-pollo-chatgpt-codex",
-      "title": "Pollo AI · US：官方片「Pollo AI 进了 ChatGPT 和 Codex」32 秒（横屏，素材名 MCP_GPT6）",
+      "key": "google-pollo-magi2",
+      "title": "Pollo AI · US：MAGI-2 主宣片「多镜头脚本、毫秒级剪切」49 秒（横屏，素材名 magi_2_主宣正片）",
       "first_shown": "2026-12-08",
       "competitor": "Pollo AI",
       "platform": "google"
@@ -363,8 +384,8 @@
       "platform": "google"
     },
     {
-      "key": "google-pollo-magi2",
-      "title": "Pollo AI · US：MAGI-2 主宣片「多镜头脚本、毫秒级剪切」49 秒（横屏，素材名 magi_2_主宣正片）",
+      "key": "google-pollo-imessage-meme",
+      "title": "Pollo AI · US：iMessage 聊天梗「忘了给女朋友做视频，Seedance 2.5 补救结果翻车」20 秒（竖屏，素材名 Jev_meme_Imessage聊天）",
       "first_shown": "2026-12-08",
       "competitor": "Pollo AI",
       "platform": "google"
@@ -382,13 +403,6 @@
       "first_shown": "2026-11-25",
       "competitor": "Kling",
       "platform": "meta"
-    },
-    {
-      "key": "google-pollo-imessage-meme",
-      "title": "Pollo AI · US：iMessage 聊天梗「忘了给女朋友做视频，Seedance 2.5 补救结果翻车」20 秒（竖屏，素材名 Jev_meme_Imessage聊天）",
-      "first_shown": "2026-12-08",
-      "competitor": "Pollo AI",
-      "platform": "google"
     },
     {
       "key": "dreamina-haven-us",
@@ -482,6 +496,34 @@
       "platform": "meta"
     },
     {
+      "key": "dreamina-late-1207-us",
+      "title": "Dreamina · US：品牌案例横屏「真实创始人好评」商家无限用 Seedance 2.5（36 秒，2 个素材 ID 同一支片）",
+      "first_shown": "2026-12-07",
+      "competitor": "CapCut",
+      "platform": "google"
+    },
+    {
+      "key": "dreamina-late-1202-topmodels-us",
+      "title": "Dreamina · US：品牌横屏「二剪·商业质感与大屏背书」头部商家（32 秒，蓝发眼镜女生 + 水晶花，UNLIMITED TOP MODELS · Seedance 系列最长 30 天无限）",
+      "first_shown": "2026-12-02",
+      "competitor": "CapCut",
+      "platform": "google"
+    },
+    {
+      "key": "dreamina-late-1203-canvas-creators-us",
+      "title": "Dreamina Canvas · US：达人长视频教程「一个画布做完整套营销活动」「Canvas-first 新创作标准」（2 条，8:32、9:23，广告主 WHATECH MOBILE）",
+      "first_shown": "2026-12-03",
+      "competitor": "CapCut",
+      "platform": "google"
+    },
+    {
+      "key": "dreamina-late-1203-unlimited-passes-us",
+      "title": "Dreamina · US：达人竖屏口播「Unlimited Passes」圣诞素材 + 无限生成（1:40，广告主 陈世俣）",
+      "first_shown": "2026-12-03",
+      "competitor": "CapCut",
+      "platform": "google"
+    },
+    {
       "key": "cc-chatgpt-plugin",
       "title": "CapCut × ChatGPT 插件 · US/KR：达人教程系列（共 16 条）",
       "first_shown": "2026-11-23",
@@ -493,13 +535,6 @@
       "title": "Runway · US：「同一件商品，Seedance 2.5 vs Kling 4 每个镜头上下对比」系列 15 秒",
       "first_shown": "2026-10-26",
       "competitor": "Runway",
-      "platform": "meta"
-    },
-    {
-      "key": "meta-arcads-chatgpt",
-      "title": "Arcads in ChatGPT · US：「输入 @Arcads，聊天里直接出 UGC 视频广告」口播拼剪 1:49（同素材 17 个广告 ID）",
-      "first_shown": "2026-12-01",
-      "competitor": "Arcads",
       "platform": "meta"
     },
     {
@@ -521,6 +556,13 @@
       "title": "Pollo AI iOS · US：「上传照片一键做圣诞舞蹈视频」15 秒（12-08 新开投）",
       "first_shown": "2026-12-08",
       "competitor": "Pollo AI",
+      "platform": "meta"
+    },
+    {
+      "key": "meta-arcads-lighting-list",
+      "title": "Arcads 达人 · US：「AI 拍片必会的 25–28 种布光」清单口播（英语 / 西语 / 土耳其语三位达人，22–43 秒竖屏）",
+      "first_shown": "2026-12-09",
+      "competitor": "Arcads",
       "platform": "meta"
     },
     {
@@ -552,17 +594,24 @@
       "platform": "meta"
     },
     {
-      "key": "meta-arcads-claude-code",
-      "title": "Arcads × Claude Code 达人 · US：「UGC 创作者要失业了，Claude Code 帮你整条做完」",
-      "first_shown": "2026-12-04",
-      "competitor": "Arcads",
-      "platform": "meta"
-    },
-    {
       "key": "meta-kling-dombak-kr",
       "title": "Kling 4.0 达人 주아이（ZOOI）· KR：AI 虚构品牌「DOMBAK 济州山茶花面油」品牌片 58 秒",
       "first_shown": "2026-11-30",
       "competitor": "Kling",
+      "platform": "meta"
+    },
+    {
+      "key": "single-CR09239138114474082305",
+      "title": "Flova · KR：达人用 Flova 1.5 剧本生视频做原创短片《去 3000 年的列车》（7:40）",
+      "first_shown": "2026-12-01",
+      "competitor": "Flova",
+      "platform": "google"
+    },
+    {
+      "key": "meta-arcads-deniz",
+      "title": "Arcads 达人 deniz.akkabak · US：「AI 达人拿球鞋口播」+「降世神通 Aang 逛伊斯坦布尔」两条（65–79 秒竖屏）",
+      "first_shown": "2026-12-09",
+      "competitor": "Arcads",
       "platform": "meta"
     },
     {
@@ -674,29 +723,74 @@
   "hidden_no_video": [
     {
       "link": null,
+      "competitor": "Kling",
+      "regions": [
+        "US"
+      ],
+      "title": "Kling · US：Kling 4.5 Preview 会员抢先用——一次最长 45 秒、Draft Mode 先 480p 试再出 1080p（Meta 3 条 + Google 2 条）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "Krea",
+      "regions": [
+        "US"
+      ],
+      "title": "Krea × ChatGPT · US：「建筑师们：ChatGPT 现在能做漫游视频了」——ChatGPT 里加 Krea 插件，用 Seedance 2.5 出建筑漫游（20 秒，2 条）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
+      "title": "Arcads · US：「ChatGPT / Claude / Grok 帮我建了整个营销团队」——接一次 Arcads MCP，聊天里出脚本、UGC 视频、配音（代投放为主，50 秒–1:29）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
       "competitor": "Pollo AI",
       "regions": [
         "US"
       ],
-      "title": "Pollo AI Story Video · US：官方口播「上传一张自拍，当自己动画短片的主角」（2 版，40 秒竖屏）",
+      "title": "Pollo AI iOS · US：3D 动画小剧「小龙生日吹蜡烛打喷嚏，喷出雪」——App 里「Image to Video」一句提示词出片（30 秒）",
       "reason": "no_video:Meta 没有本地视频"
     },
     {
       "link": null,
-      "competitor": "Higgsfield",
+      "competitor": "Arcads",
       "regions": [
-        "KR"
+        "US"
       ],
-      "title": "Higgsfield × 达人 Kayodaniel · KR：【创作者合作】「Happy Wan」口播教程，评论 WAN / Santa 领提示词（29 秒，2 条同片）",
+      "title": "Arcads · US：反向钩子「我讨厌 AI 广告 / 3 个不用 Arcads 的理由 / 我们完蛋了，这条广告 100% 是 AI」达人反应口播（代投放，1:26–1:58）",
       "reason": "no_video:Meta 没有本地视频"
     },
     {
       "link": null,
-      "competitor": "Higgsfield",
+      "competitor": "Arcads",
       "regions": [
-        "KR"
+        "US"
       ],
-      "title": "Higgsfield × 达人 릴라킹 · KR：【创作者合作】Happy Wan 上市，一条原片换多种造型（45 秒）",
+      "title": "Arcads · US：「Claude 接上 Arcads = 广告工厂」——查竞品广告库 → 克隆爆款 → AI 演员出 UGC → 发到 Meta（官方 Newsletter 主页 + Solocreatorhub 代投放，1:21–1:55）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
+      "title": "Arcads · US：「AI 分身」——拍一段自拍就生成会说话的数字人，换场景、换语言、换造型（官方 + 达人合作 + 代投放，34 秒–53 秒）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
+      "title": "Arcads · US：画布工作流 + 多家模型——GPT Image 2 + Seedance 2 做 Alo 风格广告、Kling 3.0 做热门 Reels、Nano Banana Pro 出 UGC 角色（达人合作为主，10 秒–3:44）",
       "reason": "no_video:Meta 没有本地视频"
     },
     {
@@ -719,15 +813,6 @@
     },
     {
       "link": null,
-      "competitor": "Higgsfield",
-      "regions": [
-        "US"
-      ],
-      "title": "Higgsfield 达人 armo.ava · US：「Blender 灰模 → 写实森林里的狼」上下对比 23 秒",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
       "competitor": "HeyGen",
       "regions": [
         "US"
@@ -741,16 +826,34 @@
       "regions": [
         "US"
       ],
+      "title": "Higgsfield 达人 armo.ava · US：「Blender 灰模 → 写实森林里的狼」上下对比 23 秒",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "Higgsfield",
+      "regions": [
+        "US"
+      ],
       "title": "Higgsfield 达人 Gordon Ly · US：「评论 HIGGS 领优惠」最高 7 折 + Seedance 2.5 积分 100% 返现 38 秒（2 条同片）",
       "reason": "no_video:Meta 没有本地视频"
     },
     {
       "link": null,
-      "competitor": "Arcads",
+      "competitor": "Pollo AI",
       "regions": [
         "US"
       ],
-      "title": "Arcads 达人 · US：「AI 拍片必会的 25–28 种布光」清单口播（英语 / 西语 / 土耳其语三位达人，22–43 秒竖屏）",
+      "title": "Pollo AI Story Video · US：官方口播「上传一张自拍，当自己动画短片的主角」（2 版，40 秒竖屏）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "Higgsfield",
+      "regions": [
+        "KR"
+      ],
+      "title": "Higgsfield × 达人 Kayodaniel · KR：【创作者合作】「Happy Wan」口播教程，评论 WAN / Santa 领提示词（29 秒，2 条同片）",
       "reason": "no_video:Meta 没有本地视频"
     },
     {
@@ -764,11 +867,11 @@
     },
     {
       "link": null,
-      "competitor": "Arcads",
+      "competitor": "Higgsfield",
       "regions": [
-        "US"
+        "KR"
       ],
-      "title": "Arcads 达人 deniz.akkabak · US：「AI 达人拿球鞋口播」+「降世神通 Aang 逛伊斯坦布尔」两条（65–79 秒竖屏）",
+      "title": "Higgsfield × 达人 릴라킹 · KR：【创作者合作】Happy Wan 上市，一条原片换多种造型（45 秒）",
       "reason": "no_video:Meta 没有本地视频"
     },
     {
@@ -781,8 +884,211 @@
       "reason": "no_video:Meta 没有本地视频"
     }
   ],
-  "note": "网页仅展示有可用本地封面的条目；跳过 9 条；网页仅展示有可用本地封面的条目；跳过 14 条；网页仅展示有可用本地封面的条目；跳过 14 条",
+  "note": "网页仅展示有可用本地封面的条目；跳过 13 条；网页仅展示有可用本地封面的条目；跳过 14 条",
   "days": [
+    {
+      "date": "2026-12-17",
+      "regions": {
+        "overseas": {
+          "n": 53,
+          "blocks": [
+            {
+              "kind": "same",
+              "label": "装进 ChatGPT / Claude 的出片插件",
+              "text": "Arcads、Krea 都在投「在 ChatGPT / Claude 里直接出视频」：Arcads 16 条（同一套脚本分 ChatGPT、Claude、Grok 三个版本「帮我建了整个营销团队」；Claude 打开竞品广告库、克隆爆款再换成你的商品；ChatGPT 里 @Arcads），Krea 2 条给建筑师的「ChatGPT 能做漫游视频了」（用 Seedance 2.5）。",
+              "cards": [
+                {
+                  "key": "meta-arcads-ai-team-us",
+                  "n": 8,
+                  "ids": [
+                    "1800758924740213",
+                    "1657529089450957",
+                    "1153186614227227",
+                    "1636265887755775",
+                    "2983767065330473",
+                    "1438497828064146",
+                    "1145495528197028",
+                    "1707212517501639"
+                  ]
+                },
+                {
+                  "key": "meta-arcads-claude-mcp-us",
+                  "n": 5,
+                  "ids": [
+                    "1150831361202965",
+                    "2077956036989120",
+                    "2381854812574250",
+                    "1857444635564716",
+                    "4494879870772462"
+                  ]
+                },
+                {
+                  "key": "meta-arcads-chatgpt",
+                  "n": 3,
+                  "ids": [
+                    "1206825145210730",
+                    "1867472560955019",
+                    "2391906618290174"
+                  ]
+                },
+                {
+                  "key": "meta-krea-chatgpt-walkthrough",
+                  "n": 2,
+                  "ids": [
+                    "2647855465674961",
+                    "29465991229678177"
+                  ]
+                }
+              ],
+              "n": 18,
+              "brands": [
+                "Arcads",
+                "Krea"
+              ]
+            },
+            {
+              "kind": "same",
+              "label": "新模型上线片",
+              "text": "Kling、Dreamina 都投了新模型上线片：Kling 5 条 4.5 Preview（一镜最长 45 秒、Draft Mode 先 480p 试再出 1080p，美国区和韩国同一套卖点），Dreamina 1 条 SeedAudio 1.5（巴别塔前一群贵族吵架，一句换一种语言，主打一键配 30 种语言）。",
+              "cards": [
+                {
+                  "key": "kling-45-preview-us",
+                  "n": 5,
+                  "ids": [
+                    "CR05423622209614643201",
+                    "CR15467018814557782017",
+                    "966060703109754",
+                    "1490584966369963",
+                    "1727829635577174"
+                  ]
+                },
+                {
+                  "key": "google-dreamina-seedaudio-us",
+                  "n": 1,
+                  "ids": [
+                    "CR13142992082043928577"
+                  ]
+                }
+              ],
+              "n": 6,
+              "brands": [
+                "Kling",
+                "Dreamina"
+              ]
+            },
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Arcads 今天开得最多，一共 37 条，大半是代投放和达人合作：除了上面的 AI 助手片，还有 4 条达人讲 Claude Code 自动出 UGC，6 条「AI 分身」（拍段自拍变数字人、原片 vs AI 版对照、一键换语言），7 条画布工作流（GPT Image 2 + Seedance 2、Kling 3.0、Nano Banana Pro，一次最多 50 个变体），4 条反向钩子（「我讨厌 AI 广告」「3 个不用 Arcads 的理由」，最后揭晓刚才的「真人」都是 AI）。",
+              "cards": [
+                {
+                  "key": "meta-arcads-claude-code",
+                  "n": 4,
+                  "ids": [
+                    "983066324666965",
+                    "3283886201805369",
+                    "2192100401694528",
+                    "1203703955376035"
+                  ]
+                },
+                {
+                  "key": "meta-arcads-ai-twin-us",
+                  "n": 6,
+                  "ids": [
+                    "2418021798974079",
+                    "29614396088220283",
+                    "1794149009419556",
+                    "1844954293290848",
+                    "1773953367485508",
+                    "29630574906604098"
+                  ]
+                },
+                {
+                  "key": "meta-arcads-canvas-models-us",
+                  "n": 7,
+                  "ids": [
+                    "1700578708329341",
+                    "1704282568057295",
+                    "1883762056140652",
+                    "1873041657349167",
+                    "2223813178209757",
+                    "4596454123936961",
+                    "29155424300826758"
+                  ]
+                },
+                {
+                  "key": "meta-arcads-hate-hook-us",
+                  "n": 4,
+                  "ids": [
+                    "1826730681775561",
+                    "1179184827940287",
+                    "1157351810515193",
+                    "1144460175053985"
+                  ]
+                }
+              ],
+              "n": 21,
+              "brands": [
+                "Arcads"
+              ]
+            },
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Pollo AI 投了 2 条 Wan 3.0 图生视频梗剧（剧院女主、做饭搅拌机炸开，结尾「Go to pollo.ai → Select Wan 3.0」），4 条 App 版「评论 STORY」多语种短剧（葡语、西语、阿语），和 1 条小龙生日打喷嚏喷雪的 3D 小剧（App 里图生视频）。",
+              "cards": [
+                {
+                  "key": "google-pollo-wan3-i2v",
+                  "n": 2,
+                  "ids": [
+                    "CR17629626244997840897",
+                    "40988647987415979"
+                  ]
+                },
+                {
+                  "key": "meta-pollo-story-drama",
+                  "n": 4,
+                  "ids": [
+                    "1789288338805033",
+                    "1057858437331109",
+                    "985891134375951",
+                    "2029624458460173"
+                  ]
+                },
+                {
+                  "key": "meta-pollo-dragon-i2v",
+                  "n": 1,
+                  "ids": [
+                    "1043842118759020"
+                  ]
+                }
+              ],
+              "n": 7,
+              "brands": [
+                "Pollo AI"
+              ]
+            }
+          ],
+          "topview": "今天最多的是「在 AI 助手里做广告」：Arcads 开得最多，Krea 也在 ChatGPT 插件里推 Seedance 2.5。Topview 先跟「看到竞品爆款 → 上传自己的商品 → 一键出同款 UGC」的流程片，强调不用接插件、不用 API key，第一屏放「Seedance 2.5 30 天无限」；Kling 4.5 在讲一镜 45 秒，Topview 可以用 Wan 3.0「30 秒 720p 只要 $1.20，365 天无限」回应。",
+          "no_video": [
+            {
+              "brand": "CapCut",
+              "n": 1
+            }
+          ],
+          "excluded_n": 0,
+          "excluded": []
+        },
+        "korea": {
+          "n": 0,
+          "blocks": [],
+          "topview": "韩国区今天没有竞品新开投（Google、Meta、TikTok 都没有首投 7 天内的新素材）。美国区今天开投的 Kling 4.5 和韩国用的是同一套「先 480p 试、再出 1080p」，Topview 韩语素材继续讲「先试再出」，结尾放「Seedance 2.5 30 天无限」。",
+          "no_video": [],
+          "excluded_n": 0,
+          "excluded": []
+        }
+      }
+    },
     {
       "date": "2026-12-16",
       "regions": {
@@ -1478,492 +1784,1101 @@
           "excluded": []
         }
       }
-    },
-    {
-      "date": "2026-12-10",
-      "regions": {
-        "overseas": {
-          "n": 100,
-          "blocks": [
-            {
-              "kind": "same",
-              "label": "在 ChatGPT / Claude 里一句话出片",
-              "text": "四家都在推「在 ChatGPT / Claude 里一句话出片」：Arcads 13 条是同一支 1:49 的拼剪，只换开头的 UGC 钩子，卖点是在 ChatGPT 里 @Arcads 直接出 UGC 广告；Runway 7 条，一张产品图在 ChatGPT 里出整套广告（水壶、拍立得、围巾、墨镜），另有达人在 Claude 里把自己放进奇幻场景；InVideo 5 条讲用 MCP / CLI 做解说片、品牌片、UGC 广告；Pollo 5 条是达人用 Pollo MCP + Claude 做 GTA 风短片。",
-              "cards": [
-                {
-                  "key": "meta-arcads-chatgpt",
-                  "n": 13,
-                  "ids": [
-                    "2097759980856880",
-                    "1558876836262491",
-                    "28544300055244340",
-                    "1840987063774958",
-                    "2033554783976473",
-                    "2751411425312868",
-                    "917847551352754",
-                    "2328629641320404",
-                    "1427111345884716",
-                    "1794822301747709",
-                    "1626210722122121",
-                    "1109334545480051",
-                    "2234154554196188"
-                  ]
-                },
-                {
-                  "key": "meta-runway-chat-product-ads",
-                  "n": 4,
-                  "ids": [
-                    "29875524692066205",
-                    "1507143897996747",
-                    "2181035106118120",
-                    "2546645305745844"
-                  ]
-                },
-                {
-                  "key": "meta-runway-claude-creators",
-                  "n": 2,
-                  "ids": [
-                    "1630439341661320",
-                    "2073227710051344"
-                  ]
-                },
-                {
-                  "key": "meta-runway-happywan",
-                  "n": 1,
-                  "ids": [
-                    "1677842617081746"
-                  ]
-                },
-                {
-                  "key": "meta-invideo-mcp",
-                  "n": 5,
-                  "ids": [
-                    "29996214409976425",
-                    "2005142160857175",
-                    "2272270226670135",
-                    "1173739751667573",
-                    "1172388218703898"
-                  ]
-                },
-                {
-                  "key": "meta-pollo-mcp-gta",
-                  "n": 5,
-                  "ids": [
-                    "1155855510374048",
-                    "1871301587625699",
-                    "2381285262712767",
-                    "4657801704477740",
-                    "1840830966821784"
-                  ]
-                }
-              ],
-              "n": 30,
-              "brands": [
-                "Arcads",
-                "Runway",
-                "InVideo",
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "same",
-              "label": "拿价格当钩子",
-              "text": "Krea 和 Dreamina 都在打价格。Krea 2 组共 16 条：官方 6 条是「六句话导演一部片」+ 在 ChatGPT 里用 Seedance 2.5 做产品广告，达人 10 条（isaiahjwalter 6 条演示 Seedance 2.5 做产品视频，Jamey 4 条讲 Moodboard 风格参考），官方和 isaiahjwalter 都挂「首月五折、年付最高省 60%」；Dreamina（Google）1 条品牌案例片打「最长 30 天无限用 Seedance 2.5」。",
-              "cards": [
-                {
-                  "key": "meta-krea-chatgpt-offer",
-                  "n": 6,
-                  "ids": [
-                    "1783833953745009",
-                    "2236258113909610",
-                    "1206952945323400",
-                    "1735684754647775",
-                    "1453237603193366",
-                    "2232686110961741"
-                  ]
-                },
-                {
-                  "key": "meta-krea-jamey-moodboard",
-                  "n": 10,
-                  "ids": [
-                    "1723652112516411",
-                    "2381398592627193",
-                    "2265816984284192",
-                    "1185485447320256",
-                    "2466515463881265",
-                    "1891017078591185",
-                    "1178306134614340",
-                    "1441592658164247",
-                    "1164999462581497",
-                    "1536004015037424"
-                  ]
-                },
-                {
-                  "key": "dreamina-haven-us",
-                  "n": 1,
-                  "ids": [
-                    "CR02360492216037670913"
-                  ]
-                }
-              ],
-              "n": 17,
-              "brands": [
-                "Krea",
-                "Dreamina"
-              ]
-            },
-            {
-              "kind": "same",
-              "label": "达人对镜头口播",
-              "text": "Creatify 和 HeyGen 都请达人对镜头讲：Creatify 10 条，一个讲「副业赚钱」（HustlewithFaysal 等三位达人的搞笑短剧，最后切到 Ad Agent 出广告），一个讲「客户 11 点要广告、我 10:59 才开工」；HeyGen 7 条，男博主演示 Avatar 6 分屏，律师妈妈讲「录一次，就有无数条视频」。",
-              "cards": [
-                {
-                  "key": "meta-creatify-sidehustle",
-                  "n": 8,
-                  "ids": [
-                    "1153736024035954",
-                    "1172282868532830",
-                    "29797796486483257",
-                    "2259451791638385",
-                    "1056319834175706",
-                    "3423790807822604",
-                    "4587470201508863",
-                    "1158841587119419"
-                  ]
-                },
-                {
-                  "key": "meta-creatify-metaads",
-                  "n": 2,
-                  "ids": [
-                    "1756439806481056",
-                    "1162070339792756"
-                  ]
-                },
-                {
-                  "key": "meta-heygen-avatar6",
-                  "n": 7,
-                  "ids": [
-                    "2235996226987012",
-                    "1850508647082165",
-                    "1637624790938795",
-                    "1179243854585537",
-                    "1913252319834233",
-                    "2279723602960178",
-                    "2786065845123693"
-                  ]
-                }
-              ],
-              "n": 17,
-              "brands": [
-                "Creatify",
-                "HeyGen"
-              ]
-            },
-            {
-              "kind": "same",
-              "label": "上下分屏同题对比",
-              "text": "Runway 和 Pollo 都在做上下分屏的同题对比：Runway 3 条是同一件商品（电动牙刷、燕麦、狗绳）Seedance 2.5 和 Kling 4 逐镜头对比，结尾「Try every top model on Runway」；Pollo 4 条是「新手 vs 导演」拍同一场戏、同一提示词两个模型（Magi-2 等）。",
-              "cards": [
-                {
-                  "key": "meta-runway-seedance-vs-kling",
-                  "n": 3,
-                  "ids": [
-                    "3071527789897547",
-                    "1947250622903484",
-                    "1703603267825888"
-                  ]
-                },
-                {
-                  "key": "pollo-compare",
-                  "n": 4,
-                  "ids": [
-                    "CR17591082864886153217",
-                    "CR09658053693924179969",
-                    "1716111196789960",
-                    "1919399992380381"
-                  ]
-                }
-              ],
-              "n": 7,
-              "brands": [
-                "Runway",
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "single",
-              "label": "",
-              "text": "Pollo 主推 Story Video 和圣诞模板：官方「评论 STORY 拍你的第一集短剧」、圣诞动画、「一个工具无限场景」5 条，多语种达人「一句话做动画」5 条（其中 2 条阿语版已下架、拿不到视频），Google 竖版故事视频 2 条；圣诞舞蹈模板「上传照片一键跳舞」5 条；Recast 换角 1 条。",
-              "cards": [
-                {
-                  "key": "meta-pollo-story-drama",
-                  "n": 5,
-                  "ids": [
-                    "30719221211011461",
-                    "1885350992601536",
-                    "3660220424146013",
-                    "1628213671951257",
-                    "2450013592069139"
-                  ]
-                },
-                {
-                  "key": "meta-pollo-story-creators",
-                  "n": 5,
-                  "ids": [
-                    "2413451366075329",
-                    "1032084853279990",
-                    "2356163668562119",
-                    "1658613318800541",
-                    "1518096540530305"
-                  ]
-                },
-                {
-                  "key": "google-pollo-story",
-                  "n": 2,
-                  "ids": [
-                    "CR17711615727569469441",
-                    "CR07333466210480160769"
-                  ]
-                },
-                {
-                  "key": "meta-pollo-festive-dance",
-                  "n": 5,
-                  "ids": [
-                    "2047606143310903",
-                    "2625939177884080",
-                    "4654834088166303",
-                    "1699363675052022",
-                    "1480059960768599"
-                  ]
-                },
-                {
-                  "key": "google-pollo-recast",
-                  "n": 1,
-                  "ids": [
-                    "CR17859249352854208513"
-                  ]
-                }
-              ],
-              "n": 18,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "single",
-              "label": "",
-              "text": "CapCut（含 Dreamina）上了功能片和品牌片：伦敦 CapCut World 活动回顾 2 条（其中一条讲动画师 Phil Nibbelink 从铅笔稿做到 4K 动画），Design Studio「照片换姿势」1 条，SeedAudio 1.5「便利店奶奶反抢劫」一键配音 1 条。",
-              "cards": [
-                {
-                  "key": "meta-capcut-world-london",
-                  "n": 2,
-                  "ids": [
-                    "2575574619590739",
-                    "3053840778364177"
-                  ]
-                },
-                {
-                  "key": "meta-capcut-poses",
-                  "n": 1,
-                  "ids": [
-                    "1180276674959630"
-                  ]
-                },
-                {
-                  "key": "single-CR00382516427401199617",
-                  "n": 1,
-                  "ids": [
-                    "CR00382516427401199617"
-                  ]
-                }
-              ],
-              "n": 4,
-              "brands": [
-                "CapCut",
-                "Dreamina"
-              ]
-            },
-            {
-              "kind": "single",
-              "label": "",
-              "text": "Kling 4.0 英文发布片：照片里的人和猫跟着真人视频跳舞（动作迁移），文案主打面部、背景、机位精细编辑。",
-              "cards": [
-                {
-                  "key": "meta-kling-4-us",
-                  "n": 2,
-                  "ids": [
-                    "1122507337213951",
-                    "41631021246497341"
-                  ]
-                }
-              ],
-              "n": 2,
-              "brands": [
-                "Kling"
-              ]
-            },
-            {
-              "kind": "single",
-              "label": "",
-              "text": "Vidu S3 开源发布片：Meta 横屏 87 秒讲「实时交互和编辑」+ 行业案例；Google 同一主题 1 条，原片 YouTube 显示不可用，只计数。",
-              "cards": [
-                {
-                  "key": "meta-vidu-s3",
-                  "n": 2,
-                  "ids": [
-                    "CR06934141179457961985",
-                    "1665702572002806"
-                  ]
-                }
-              ],
-              "n": 2,
-              "brands": [
-                "Vidu"
-              ]
-            },
-            {
-              "kind": "single",
-              "label": "",
-              "text": "HeyGen 另有一条企业培训片：PPT 课件一键变成 AI 讲师培训视频。",
-              "cards": [
-                {
-                  "key": "meta-heygen-training",
-                  "n": 1,
-                  "ids": [
-                    "1105059575921148"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "HeyGen"
-              ]
-            },
-            {
-              "kind": "late",
-              "label": "晚收录",
-              "text": "晚收录：Dreamina 有 1 条以前没展示过的素材，首投 12-02，Google 透明度中心晚收录，12-10 才第一次扫到，补在今天。",
-              "cards": [
-                {
-                  "key": "dreamina-late-1202-topmodels-us",
-                  "n": 1,
-                  "ids": [
-                    "CR14242171107552526337"
-                  ],
-                  "late": true
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Dreamina"
-              ]
-            }
-          ],
-          "topview": "最多人做的是「在 ChatGPT / Claude 里出片」（4 家），其次是价格钩子（Krea、Dreamina）、达人口播（Creatify、HeyGen）和同题对比（Runway、Pollo）。Topview 先跟两件事：① 达人口播 + 价格钩子，Seedance 2.5 只说「30 天无限」，T1 说「Seedance 2.5 一样的效果，3.8折的价格」；② 学上下分屏同题对比，做「同一产品图：Seedance 2.5 vs T1」。另外 InVideo、HeyGen、Creatify、Pollo 都用「评论关键词拿链接」（COMMENT INVIDEO / HEYGEN / CREATE / STORY），可以直接照搬。",
-          "no_video": [
-            {
-              "brand": "Pollo AI",
-              "n": 1
-            }
-          ],
-          "excluded_n": 3,
-          "excluded": [
-            {
-              "id": "CR02018240634590068737",
-              "brand": "CapCut",
-              "regions": [
-                "US"
-              ],
-              "reason": "首投 12-02，距当天 8 天，超出 7 天窗口（Google 透明度中心晚收录）；晚收录规则 12-16 起生效，之前的页面不回改"
-            },
-            {
-              "id": "CR14477061975617568769",
-              "brand": "CapCut",
-              "regions": [
-                "US"
-              ],
-              "reason": "首投 12-02，距当天 8 天，超出 7 天窗口（Google 透明度中心晚收录）；晚收录规则 12-16 起生效，之前的页面不回改"
-            },
-            {
-              "id": "CR03246351142350749697",
-              "brand": "CapCut",
-              "regions": [
-                "US"
-              ],
-              "reason": "首投 12-02，距当天 8 天，超出 7 天窗口（Google 透明度中心晚收录）；晚收录规则 12-16 起生效，之前的页面不回改"
-            }
-          ]
-        },
-        "korea": {
-          "n": 6,
-          "blocks": [
-            {
-              "kind": "single",
-              "label": "",
-              "text": "Dreamina 韩国达人「0 积分无限用」短教程又多 2 条（kch_honey92、ai_newpd），画面里直接打「Seedance 2.5 · 2.0 30 天无限」。",
-              "cards": [
-                {
-                  "key": "kr-dreamina-0credit-creators",
-                  "n": 2,
-                  "ids": [
-                    "CR06671410676977631233",
-                    "CR17664758940040167425"
-                  ]
-                }
-              ],
-              "n": 2,
-              "brands": [
-                "Dreamina"
-              ]
-            },
-            {
-              "kind": "single",
-              "label": "",
-              "text": "Kling 4.0 韩语发布片：女生照片换装跳舞、3D 男孩和粉色小怪兽、猫咪和女生，其中一条讲「输入点子，30 秒视频一次生成」。",
-              "cards": [
-                {
-                  "key": "meta-kling-4-kr",
-                  "n": 3,
-                  "ids": [
-                    "1573774954587999",
-                    "2014337782575429",
-                    "1468738191532122"
-                  ]
-                }
-              ],
-              "n": 3,
-              "brands": [
-                "Kling"
-              ]
-            },
-            {
-              "kind": "single",
-              "label": "",
-              "text": "Vidu S3 开源发布片的 Google 版也投了韩国（和美国同一条），原片 YouTube 显示不可用，只计数。",
-              "cards": [
-                {
-                  "key": "meta-vidu-s3",
-                  "n": 1,
-                  "ids": [
-                    "CR06934141179457961985"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Vidu"
-              ]
-            }
-          ],
-          "topview": "Dreamina 在韩国直接打「Seedance 2.5 30 天无限」，和 Topview 的「30 天无限」正面撞上。Topview 韩国区先跟「韩语达人 30 秒短教程 + 30 天无限」；Kling 4.0 的功能片先观察。",
-          "no_video": [],
-          "excluded_n": 0,
-          "excluded": []
-        }
-      }
     }
   ],
   "cards": {
+    "meta-arcads-ai-team-us": {
+      "key": "meta-arcads-ai-team-us",
+      "brand": "Arcads",
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "AI 助手一句话做整套广告",
+      "title": "Arcads · US：「ChatGPT / Claude / Grok 帮我建了整个营销团队」——接一次 Arcads MCP，聊天里出脚本、UGC 视频、配音（代投放为主，50 秒–1:29）",
+      "analysis": "为什么做：Arcads 把自己包装成「装进 AI 助手里的广告团队」，同一个脚本分别换成 ChatGPT、Claude、Grok 三个版本投，谁在用哪个助手都能对上号。大部分由代投放主页（Im So Marketing、Mr. Paid Social）投，落地 connectmcp2.arcads.ai 或 arcads.ai。画面：①金发女生对镜口播「Claude just built me a full marketing team」（Claude 帮我建了一个完整的营销团队）/「ChatGPT just built me…」→ Arcads 和 Claude/ChatGPT 图标并排 → 聊天框里打「plan my next campaign and make all the ads」（策划下一波活动并把广告全做了）→ 助手列出 Scriptwriter（编剧）、Video producer（视频制作）、Voiceover artist（配音）、Designer 几个「岗位」→ 一个女生举保健品瓶子的 AI UGC 成片 →「Free credits to try it」（送积分试用）；②戴眼镜的金发女生（带麦克风）：「Simply go to ChatGPT」→ ChatGPT 里出 20 条不同面孔、不同钩子的 UGC，「Connect the MCP」「No API key」「Translate into any language」，配一张投放回报上涨的柱状图；③Grok 版：「Make AI ads in Grok」；④戴花帽的大胡子男生（1:29）：「over $18,000」投放截图 → drama ads（短剧广告）→ 模型列表 Nano Banana 3、GPT Image 2 → 「launch the ads」→「free credits」，文案写「所有头部模型都在里面（Seedance、Kling、Nano Banana）」「看到喜欢的广告，贴链接就给你的产品重做一条」；⑤Arcads 官方：女生边吃早餐边讲 app.arcads.ai/agent，打一个斜杠就能调出广告代理。可借鉴：①同一条脚本换 ChatGPT / Claude / Grok 三个名字，蹭三个助手的流量；②把功能说成「岗位」（编剧、制作、配音），老板一看就懂；③「贴一个爆款广告链接 → 给你的产品重做」是很强的钩子。对 Topview：Topview 也可以拍「一句话 → 脚本 + 数字人口播 + 配音全出」，强调不用接 MCP、不用 API key，打开就能用；生成画面用 Seedance 2.5（30 天无限）。",
+      "cover": "media/ads_meta_2983767065330473.jpg",
+      "versions": [
+        {
+          "id": "2983767065330473",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Im So Marketing",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2983767065330473",
+          "cover": "media/ads_meta_2983767065330473.jpg",
+          "video": "media/ads_meta_2983767065330473.mp4",
+          "orient": "port",
+          "dur": 50
+        },
+        {
+          "id": "1800758924740213",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Arcads AI",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1800758924740213",
+          "cover": "media/ads_meta_1800758924740213.jpg",
+          "video": "media/ads_meta_1800758924740213.mp4",
+          "orient": "port",
+          "dur": 45
+        },
+        {
+          "id": "1707212517501639",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Im So Marketing",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1707212517501639",
+          "cover": "media/ads_meta_1707212517501639.jpg",
+          "video": "media/ads_meta_1707212517501639.mp4",
+          "orient": "port",
+          "dur": 86
+        },
+        {
+          "id": "1657529089450957",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Mr. Paid Social",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1657529089450957",
+          "cover": "media/ads_meta_1657529089450957.jpg",
+          "video": "media/ads_meta_1657529089450957.mp4",
+          "orient": "port",
+          "dur": 56
+        },
+        {
+          "id": "1636265887755775",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Mr. Paid Social",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1636265887755775",
+          "cover": "media/ads_meta_1636265887755775.jpg",
+          "video": "media/ads_meta_1636265887755775.mp4",
+          "orient": "port",
+          "dur": 89
+        },
+        {
+          "id": "1438497828064146",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Mr. Paid Social",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1438497828064146",
+          "cover": "media/ads_meta_1438497828064146.jpg",
+          "video": "media/ads_meta_1438497828064146.mp4",
+          "orient": "port",
+          "dur": 89
+        },
+        {
+          "id": "1153186614227227",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Im So Marketing",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1153186614227227",
+          "cover": "media/ads_meta_1153186614227227.jpg",
+          "video": "media/ads_meta_1153186614227227.mp4",
+          "orient": "port",
+          "dur": 82
+        },
+        {
+          "id": "1145495528197028",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Im So Marketing",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1145495528197028",
+          "cover": "media/ads_meta_1145495528197028.jpg",
+          "video": "media/ads_meta_1145495528197028.mp4",
+          "orient": "port",
+          "dur": 52
+        }
+      ],
+      "series_n": 8,
+      "window_n": 8
+    },
+    "meta-arcads-claude-mcp-us": {
+      "key": "meta-arcads-claude-mcp-us",
+      "brand": "Arcads",
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "Claude 批量出 UGC",
+      "title": "Arcads · US：「Claude 接上 Arcads = 广告工厂」——查竞品广告库 → 克隆爆款 → AI 演员出 UGC → 发到 Meta（官方 Newsletter 主页 + Solocreatorhub 代投放，1:21–1:55）",
+      "analysis": "为什么做：Arcads 主推 Claude 插件（Arcads skill / MCP），卖点是「一个聊天窗口做完全流程」。画面：①官方「This UGC ad was made with Claude」/「Want 100 UGC ads without 100 shoots?」（想要 100 条 UGC 又不想拍 100 次？）：开头是一条女生举咖啡讲产品的 UGC，揭晓是 Claude 做的 → 电脑里 Claude 终端 → 打开 Meta 广告库搜 AG1（Athletic Greens，约 760 条广告）→ 戴帽男生讲「挑一条竞品的爆款 → 换成你的产品」→ 生成对照 → 「30 plus」条；②Solocreatorhub「Claude can now make unlimited video ads」/「Your Claude just became an ad factory」（你的 Claude 变成广告工厂了）：黄色手形指针一步步点「you need from research」→「Then it clones them」→「It posts to Meta」，主持人戴墨镜，结尾大字「Make AI ads in Claude · app.arcads.ai/mcp」。可借鉴：「打开竞品广告库 → 克隆 → 改成自己的」三步，直接戳投手痛点。对 Topview：Topview 可以拍「看到竞品爆款 → 上传自己的商品 → Topview 一键出同款」，突出不用 Claude、不用写命令；生成用 Seedance 2.5（30 天无限）。",
+      "cover": "media/ads_meta_4494879870772462.jpg",
+      "versions": [
+        {
+          "id": "4494879870772462",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Solocreatorhub",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=4494879870772462",
+          "cover": "media/ads_meta_4494879870772462.jpg",
+          "video": "media/ads_meta_4494879870772462.mp4",
+          "orient": "port",
+          "dur": 82
+        },
+        {
+          "id": "2381854812574250",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Solocreatorhub",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2381854812574250",
+          "cover": "media/ads_meta_2381854812574250.jpg",
+          "video": "media/ads_meta_2381854812574250.mp4",
+          "orient": "port",
+          "dur": 81
+        },
+        {
+          "id": "2077956036989120",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Arcads AI - Newsletter",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2077956036989120",
+          "cover": "media/ads_meta_2077956036989120.jpg",
+          "video": "media/ads_meta_2077956036989120.mp4",
+          "orient": "port",
+          "dur": 113
+        },
+        {
+          "id": "1857444635564716",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Solocreatorhub",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1857444635564716",
+          "cover": "media/ads_meta_1857444635564716.jpg",
+          "video": "media/ads_meta_1857444635564716.mp4",
+          "orient": "port",
+          "dur": 114
+        },
+        {
+          "id": "1150831361202965",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Arcads AI - Newsletter",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1150831361202965",
+          "cover": "media/ads_meta_1150831361202965.jpg",
+          "video": "media/ads_meta_1150831361202965.mp4",
+          "orient": "port",
+          "dur": 115
+        }
+      ],
+      "series_n": 5,
+      "window_n": 5
+    },
+    "meta-arcads-chatgpt": {
+      "key": "meta-arcads-chatgpt",
+      "brand": "Arcads",
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "ChatGPT 里 @Arcads 出 UGC 广告",
+      "title": "Arcads in ChatGPT · US：「输入 @Arcads，聊天里直接出 UGC 视频广告」口播拼剪 1:49（同素材 17 个广告 ID）",
+      "analysis": "为什么做：Arcads 是 UGC 数字人广告工具，12-01 起用同一支长剪辑开了 17 个广告 ID 放量，主推「Arcads is now inside ChatGPT」+ 免费试用 3 天。画面：开场车里的女生口播、右下角小窗男主持 →「step1: go to chatgpt plugins」录屏 → 男博主「how little effort」→ 女生开箱纸盒、街头女生、戴眼镜男生举咖啡杯——都是 AI 生成的 UGC 演员 → 头像墙「here's the thing」→ 落地页「Try arcads for free · Start your 3-day free trial」。可借鉴：①用一堆「看起来像真人」的 UGC 片段证明效果；②「评论 arcads」+ 3 天免费，转化路径短。对 Topview：Topview 的数字人/UGC 口播可以拍同类「一条长剪辑 + 多个 AI 演员」，强调「商品链接直接出 UGC」，生成用 Seedance 2.5（30 天无限）。 12-17 新开投同系列 3 条（12-15 首投，都是代投放）：Solocreatorhub 2 条（1:49 同一支长剪辑换开头：一位是黑人男主播在播客麦克风前「you're not sleeping…」，一位是车里女生），Mr. Paid Social 1 条（戴花帽的大胡子男生「I'm going to show you two ads that I just built」→ 超市排队吵架短剧、假商品「Ashwagandha」UGC → 「试用 3 天」）。",
+      "cover": "media/ads_meta_2391906618290174.jpg",
+      "versions": [
+        {
+          "id": "2391906618290174",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Mr. Paid Social",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2391906618290174",
+          "cover": "media/ads_meta_2391906618290174.jpg",
+          "video": "media/ads_meta_2391906618290174.mp4",
+          "orient": "port",
+          "dur": 69
+        },
+        {
+          "id": "1867472560955019",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Solocreatorhub",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1867472560955019",
+          "cover": "media/ads_meta_1867472560955019.jpg",
+          "video": "media/ads_meta_1867472560955019.mp4",
+          "orient": "port",
+          "dur": 109
+        },
+        {
+          "id": "1206825145210730",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Solocreatorhub",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1206825145210730",
+          "cover": "media/ads_meta_1206825145210730.jpg",
+          "video": "media/ads_meta_1206825145210730.mp4",
+          "orient": "port",
+          "dur": 109
+        }
+      ],
+      "series_n": 20,
+      "window_n": 3
+    },
+    "meta-krea-chatgpt-walkthrough": {
+      "key": "meta-krea-chatgpt-walkthrough",
+      "brand": "Krea",
+      "competitor": "Krea",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "ChatGPT 出建筑漫游片",
+      "title": "Krea × ChatGPT · US：「建筑师们：ChatGPT 现在能做漫游视频了」——ChatGPT 里加 Krea 插件，用 Seedance 2.5 出建筑漫游（20 秒，2 条）",
+      "analysis": "为什么做：Krea 把 ChatGPT 插件卖给一个具体行业——建筑师，文案「Architects: ChatGPT can now make walkthrough videos. Add the Krea plugin in ChatGPT… Krea makes it with Seedance 2.5」。画面：深色界面顶部「Krea in ChatGPT · ChatGPT can now make walkthrough videos」，下面是逐句镜头描述，每句点亮就播对应镜头：①湖边黑色木屋：「Low on the water, under the cantilever」（贴着水面，悬挑下方）→「From the lake. The sun low, its reflection」→「Along the stairs, past the granite plinth」→「Close on the charred boards and the glass」（烧杉板和玻璃特写）→「Back across the lake. The sketch, built」（从对岸回看，草图变成实景）；②英式联排住宅：「The new facade must pass the lens」→「Low at the front door, between the walls」→ 结尾一张单色效果图变实景。结尾「Try Krea in ChatGPT」。可借鉴：①选一个行业（建筑）+ 行业术语（悬挑、立面）写镜头，专业人一看就知道能用；②「草图 → 实景」收尾。对 Topview：Topview 可以按行业做同款：电商「商品图 → 30 秒展示片」、房产「效果图 → 漫游视频」，生成用 Seedance 2.5（30 天无限）。",
+      "cover": "media/ads_meta_29465991229678177.jpg",
+      "versions": [
+        {
+          "id": "29465991229678177",
+          "plat": "meta",
+          "fs": "2026-12-14",
+          "adv": "Krea AI",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=29465991229678177",
+          "cover": "media/ads_meta_29465991229678177.jpg",
+          "video": "media/ads_meta_29465991229678177.mp4",
+          "orient": "port",
+          "dur": 20
+        },
+        {
+          "id": "2647855465674961",
+          "plat": "meta",
+          "fs": "2026-12-14",
+          "adv": "Krea AI",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2647855465674961",
+          "cover": "media/ads_meta_2647855465674961.jpg",
+          "video": "media/ads_meta_2647855465674961.mp4",
+          "orient": "port",
+          "dur": 20
+        }
+      ],
+      "series_n": 2,
+      "window_n": 2
+    },
+    "kling-45-preview-us": {
+      "key": "kling-45-preview-us",
+      "brand": "Kling",
+      "competitor": "Kling",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google",
+        "meta"
+      ],
+      "platform": "google",
+      "tactic": "模型或效果对比",
+      "short_title": "4.5 预览：一镜到底 45 秒",
+      "title": "Kling · US：Kling 4.5 Preview 会员抢先用——一次最长 45 秒、Draft Mode 先 480p 试再出 1080p（Meta 3 条 + Google 2 条）",
+      "analysis": "为什么做：Kling 4.5 Preview 在美国开投，和韩国同一套卖点：「一次生成最长 45 秒」+「Draft Mode 先用 480p 验证想法，再出 1080p 成片」，Meta 文案写「成为会员抢先用」，落地 App Store。画面：①Meta 动画版（21 秒，2 条）：巴黎街头手绘动画风，一对情侣挽手散步 → 咖啡馆老夫妇吃蛋糕 → 萨克斯手、小女孩、骑车的人，字幕「Want to create a 45-second video in one continuous shot?」（想一镜做 45 秒吗？）「Meet KlingAI 4.5 Preview」「all without a single cut」（全程不剪）→ 结尾「The best is yet to come」；②Meta 写实版（29 秒）：巴黎街头一对情侣追逐穿过人群、经过红色双层巴士 → 豪华咖啡馆一天，绿框里直接写提示词「A couple, chasing and playing with each other…」，字幕「Up to 45 seconds per generation」「consistent characters, lighting and style all the way」「No tedious cutting, stitching or fixing breaks」；③Google 横屏（40 秒，YouTube 素材名「ytb首页英2」）：「EVERY STYLE」「45 SECONDS EPIC SCALE」「RAISE THE BAR FOR ACTION」，雪地、机甲龙、红衣人物动作戏；④Google 另 1 条拿不到视频，只看了封面：餐厅里西装男和一大块牛排，字幕「while keeping key elements consistent」，标题「Preview the idea first with Draft Mode, then create videos up to 45 seconds」。可借鉴：把提示词原文放在画面里，观众看得到「一句话 → 45 秒长镜头」。对 Topview：Topview 可以拍「一句提示词 → 30 秒连贯成片」，讲「先低清试、再高清出」的省钱逻辑，价格用 Seedance 2.5「30 天无限」或 Wan 3.0「30 秒 720p 只要 $1.20，365 天无限」。",
+      "cover": "media/ads_google_CR05423622209614643201.jpg",
+      "versions": [
+        {
+          "id": "CR05423622209614643201",
+          "plat": "google",
+          "fs": "2026-12-16",
+          "adv": "毕佳璇",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR06703520050051022849/creative/CR05423622209614643201?region=US",
+          "cover": "media/ads_google_CR05423622209614643201.jpg",
+          "video": "media/ads_google_CR05423622209614643201.mp4",
+          "yt_id": "GUF4TtR_-zc",
+          "dur": 40,
+          "orient": "land"
+        },
+        {
+          "id": "1727829635577174",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Klingai",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1727829635577174",
+          "cover": "media/ads_meta_1727829635577174.jpg",
+          "video": "media/ads_meta_1727829635577174.mp4",
+          "orient": "port",
+          "dur": 20
+        },
+        {
+          "id": "CR15467018814557782017",
+          "plat": "google",
+          "fs": "2026-12-14",
+          "adv": "毕佳璇",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR06703520050051022849/creative/CR15467018814557782017?region=US",
+          "cover": "media/ads_google_CR15467018814557782017.jpg",
+          "video": "",
+          "yt_id": "",
+          "dur": 0,
+          "orient": "land"
+        },
+        {
+          "id": "966060703109754",
+          "plat": "meta",
+          "fs": "2026-12-14",
+          "adv": "Klingai",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=966060703109754",
+          "cover": "media/ads_meta_966060703109754.jpg",
+          "video": "media/ads_meta_966060703109754.mp4",
+          "orient": "port",
+          "dur": 20
+        },
+        {
+          "id": "1490584966369963",
+          "plat": "meta",
+          "fs": "2026-12-14",
+          "adv": "Klingai",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1490584966369963",
+          "cover": "media/ads_meta_1490584966369963.jpg",
+          "video": "media/ads_meta_1490584966369963.mp4",
+          "orient": "port",
+          "dur": 29
+        }
+      ],
+      "series_n": 5,
+      "window_n": 5
+    },
+    "google-dreamina-seedaudio-us": {
+      "key": "google-dreamina-seedaudio-us",
+      "brand": "Dreamina",
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "产品功能演示",
+      "short_title": "一键配音 30 种语言",
+      "title": "Dreamina · US：SeedAudio 1.5「一键给视频配 30 种语言」——巴别塔前一群贵族吵架，每句话换一种语言（38 秒，YouTube 素材名 Dreamina SeedAudio 1.5 | Every story, in more than one language）",
+      "analysis": "为什么做：Dreamina 推新的配音模型 SeedAudio 1.5，卖点「One-click dubbing in 30 target languages」（一键配音 30 种语言）。画面：38 秒竖屏（中间横屏画面）：开头「Dreamina AI · SEEDAUDIO 1.5」标题 → AI 生成的古装戏：巴别塔前一群穿黑金礼服的贵族争吵、推搡，有人问「You speak English?」→ 界面一闪「SeedAudio 1.5 · Video dubbing」→ 后半段每句台词换一种语言，左下角标签依次写 Chinese、Japanese、German、Portuguese、French，带声波和双语字幕（例如「Peace, peace! Though fate forbids us from raising the tower that reaches the sky」和平！虽然命运不许我们建通天塔）。可借鉴：用「巴别塔 = 语言被打乱」的典故讲多语种配音，题材和功能完全对上，很巧。对 Topview：Topview 做多语种数字人 / 配音时可以用同样「一句一种语言」的剪法，演示同一个角色说多种语言；画面生成用 Seedance 2.5（30 天无限）。",
+      "cover": "media/ads_google_CR13142992082043928577.jpg",
+      "versions": [
+        {
+          "id": "CR13142992082043928577",
+          "plat": "google",
+          "fs": "2026-12-10",
+          "adv": "陈世俣",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR13142992082043928577?region=US",
+          "cover": "media/ads_google_CR13142992082043928577.jpg",
+          "video": "media/ads_google_CR13142992082043928577.mp4",
+          "yt_id": "plHU-WFnhuc",
+          "dur": 38,
+          "orient": "port"
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1
+    },
+    "meta-arcads-claude-code": {
+      "key": "meta-arcads-claude-code",
+      "brand": "Arcads",
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "UGC 口播与真人",
+      "short_title": "Claude Code 出整条 UGC 广告",
+      "title": "Arcads × Claude Code 达人 · US：「UGC 创作者要失业了，Claude Code 帮你整条做完」",
+      "analysis": "为什么做：Arcads 找技术向达人演示「Claude Code + Arcads」自动化：上传商品 → 写脚本 → 生成数字人 → 配音 → 成片，还能批量出不同钩子和演员。画面：主视频 43 秒（hancybox）：黄衣男博主指向「Claude × Arcads」图标 → 手机里多张 AI 女生 UGC 截图 → GitHub 仓库页 → 笔记本上输入命令 → 举着一瓶「Sleepy Owl」冷萃咖啡 → 屏幕上生成这瓶咖啡的 UGC 广告 → 实物与成片对照。可借鉴：「实物拿在手上 + 屏幕里 AI 版」对照，可信度高。对 Topview：可以拍「拿着真商品 → Topview 一键出 UGC」对照，不必讲编程，突出更简单。 12-17 新开投同系列 4 条（12-15 首投，达人「创作者合作」）：Zayn does AI（1:13，「Arcads × Claude Code lets you automate unlimited UGC content」，男生对镜讲自己以前以为 AI 是炒作）；Cindie Zhu（1:05，耳机当商品，「simply go to Claude → paste this prompt → turn into UGC ads」，示例里出现 Veo 3 / Veo 3.1）；Mobileeditingclub（25 秒，「100s of UGC」，告诉 Claude 一句 → 同一个商品出几十个不同 AI 演员）；Kayvon Jafarzadeh（10 秒，「Arcads + Claude = 🔥」，节点画布 + 「评论 AI」领教程）。",
+      "cover": "media/ads_meta_983066324666965.jpg",
+      "versions": [
+        {
+          "id": "983066324666965",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Zayn does AI with Arcads AI",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=983066324666965",
+          "cover": "media/ads_meta_983066324666965.jpg",
+          "video": "media/ads_meta_983066324666965.mp4",
+          "orient": "port",
+          "dur": 73
+        },
+        {
+          "id": "3283886201805369",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Cindie Zhu with Arcads AI",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=3283886201805369",
+          "cover": "media/ads_meta_3283886201805369.jpg",
+          "video": "media/ads_meta_3283886201805369.mp4",
+          "orient": "port",
+          "dur": 65
+        },
+        {
+          "id": "2192100401694528",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Mobileeditingclub with Arcads AI",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2192100401694528",
+          "cover": "media/ads_meta_2192100401694528.jpg",
+          "video": "media/ads_meta_2192100401694528.mp4",
+          "orient": "port",
+          "dur": 25
+        },
+        {
+          "id": "1203703955376035",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Kayvon Jafarzadeh with Arcads AI - Newsletter",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1203703955376035",
+          "cover": "media/ads_meta_1203703955376035.jpg",
+          "video": "media/ads_meta_1203703955376035.mp4",
+          "orient": "port",
+          "dur": 10
+        }
+      ],
+      "series_n": 7,
+      "window_n": 4
+    },
+    "meta-arcads-ai-twin-us": {
+      "key": "meta-arcads-ai-twin-us",
+      "brand": "Arcads",
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "AI 分身：自拍变数字人",
+      "title": "Arcads · US：「AI 分身」——拍一段自拍就生成会说话的数字人，换场景、换语言、换造型（官方 + 达人合作 + 代投放，34 秒–53 秒）",
+      "analysis": "为什么做：Arcads 在推「AI Twin / 自定义数字人」，让达人和品牌用自己的脸批量出片。画面：①官方金发女生：「Original clip」vs「AI version」左右对照 → 「any environment」换到不同房间 →「versions of you」→ 打一句台词 →「Translated by arcads」同一个人说别的语言 →「Click the link below」；②官方黑发女生（52 秒）：手机录屏「go to arcads.ai, you have two options」→ 上传自拍视频 → 等一会儿 →「voilà」数字人出来了，还能边做饭边讲；③官方多位达人「you can do it too」→「create a model」→ 一墙绿幕人像 →「detail retention」（细节保留）→「in 2 clicks」；④达人 Ashoksangireddyy：「这个 AI 网红 6 周 1 亿播放」，满屏 AI 女生网红图 → 「AI Twins Influencer Workflow - Arcads」教程页；⑤Barchevskaia：「AI avatars replacing UGC creators?」（AI 数字人要取代 UGC 达人了？）→ 手机里选模特、加商品、出片，评论 ARCADS 领链接；⑥Yann Le Mad（代投放）：一组 AI 演员（宇航员、头巾女生、绿衫男生）对镜讲话，上传照片「it will transfer」。可借鉴：真人原片 vs AI 版对照最有说服力；「6 周 1 亿播放」这种 AI 网红案例吸引想做副业的人。对 Topview：Topview 数字人可以拍同款「原片 vs 数字人」对照 + 一键换语言，结尾「Seedance 2.5 30 天无限」；T1 讲「Seedance 2.5 一样的效果，3.8折的价格」。",
+      "cover": "media/ads_meta_1794149009419556.jpg",
+      "versions": [
+        {
+          "id": "1794149009419556",
+          "plat": "meta",
+          "fs": "2026-12-16",
+          "adv": "Ashoksangireddyy Connected Page with Arcads AI",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1794149009419556",
+          "cover": "media/ads_meta_1794149009419556.jpg",
+          "video": "media/ads_meta_1794149009419556.mp4",
+          "orient": "port",
+          "dur": 44
+        },
+        {
+          "id": "1773953367485508",
+          "plat": "meta",
+          "fs": "2026-12-16",
+          "adv": "Barchevskaia.Socials with Arcads AI",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1773953367485508",
+          "cover": "media/ads_meta_1773953367485508.jpg",
+          "video": "media/ads_meta_1773953367485508.mp4",
+          "orient": "port",
+          "dur": 44
+        },
+        {
+          "id": "29630574906604098",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Yann Le Mad",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=29630574906604098",
+          "cover": "media/ads_meta_29630574906604098.jpg",
+          "video": "media/ads_meta_29630574906604098.mp4",
+          "orient": "port",
+          "dur": 53
+        },
+        {
+          "id": "29614396088220283",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Arcads AI",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=29614396088220283",
+          "cover": "media/ads_meta_29614396088220283.jpg",
+          "video": "media/ads_meta_29614396088220283.mp4",
+          "orient": "port",
+          "dur": 34
+        },
+        {
+          "id": "2418021798974079",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Arcads AI",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2418021798974079",
+          "cover": "media/ads_meta_2418021798974079.jpg",
+          "video": "media/ads_meta_2418021798974079.mp4",
+          "orient": "port",
+          "dur": 52
+        },
+        {
+          "id": "1844954293290848",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Arcads AI",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1844954293290848",
+          "cover": "media/ads_meta_1844954293290848.jpg",
+          "video": "media/ads_meta_1844954293290848.mp4",
+          "orient": "port",
+          "dur": 49
+        }
+      ],
+      "series_n": 6,
+      "window_n": 6
+    },
+    "meta-arcads-canvas-models-us": {
+      "key": "meta-arcads-canvas-models-us",
+      "brand": "Arcads",
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "模型或效果对比",
+      "short_title": "画布工作流调多家模型",
+      "title": "Arcads · US：画布工作流 + 多家模型——GPT Image 2 + Seedance 2 做 Alo 风格广告、Kling 3.0 做热门 Reels、Nano Banana Pro 出 UGC 角色（达人合作为主，10 秒–3:44）",
+      "analysis": "为什么做：Arcads 不只卖数字人，也在讲「平台里什么模型都有」，用达人演示节点画布把多家模型串起来。画面：①WebWiz Shopify（10 秒）：「GPT Image 2 + Seedance 2」，上半屏是 AI 生成的 Alo 运动服模特街拍，下半屏是 Arcads 画布节点（人脸参考 → 服装 → 场景 → 成片）；②By.Shlabu（50 秒）：化妆女生 UGC + 节点画布，「评论 UGC 领完整工作流」；③Solocreatorhub（代投放，1:24）：「一次复刻这些广告创意」，初乳保健品广告拼图 → 画布连线 → 「Create winning ads with AI」落地页；④Technicalbyju（38 秒，标 #sponsored）：「Make trending reels using Kling 3.0 on Arcads」，钟表、果汁、非洲老人奔跑等 AI 镜头；⑤官方 Newsletter 长教程（3:44）：背心男生「In today's video」→ 做 UGC 角色 → Nano Banana Pro 出图 → Kling 3.0 出视频；⑥官方「Introducing Scaled Video」：仿 X 帖子截图，同一个红衣/黑西装女模特在不同街景里保持一致，「HIGH CONSISTENCY」「GRANULAR CONTROL」「GENERATE VARIANTS UP TO 50」（一次最多 50 个变体）；⑦Psychology of Ads（13 秒）：「RAW VIDEO」原片 vs Arcads 剪好的成片左右对照，评论 ARCADS 领流程。可借鉴：把模型名（GPT Image 2、Seedance 2、Kling 3.0、Nano Banana Pro）写在第一屏，吸引追新模型的人；「一次 50 个变体」适合讲给投手。对 Topview：Topview 有 Seedance 2.5、Wan 3.0，可以做同款「模型名 + 成片」第一屏：「Seedance 2.5 30 天无限」，或 Wan 3.0「30 秒 720p 只要 $1.20，365 天无限」。",
+      "cover": "media/ads_meta_1873041657349167.jpg",
+      "versions": [
+        {
+          "id": "1873041657349167",
+          "plat": "meta",
+          "fs": "2026-12-16",
+          "adv": "Arcads AI - Newsletter",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1873041657349167",
+          "cover": "media/ads_meta_1873041657349167.jpg",
+          "video": "media/ads_meta_1873041657349167.mp4",
+          "orient": "port",
+          "dur": 224
+        },
+        {
+          "id": "4596454123936961",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "WebWiz Shopify with Arcads AI - Newsletter",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=4596454123936961",
+          "cover": "media/ads_meta_4596454123936961.jpg",
+          "video": "media/ads_meta_4596454123936961.mp4",
+          "orient": "port",
+          "dur": 10
+        },
+        {
+          "id": "29155424300826758",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Solocreatorhub",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=29155424300826758",
+          "cover": "media/ads_meta_29155424300826758.jpg",
+          "video": "media/ads_meta_29155424300826758.mp4",
+          "orient": "port",
+          "dur": 84
+        },
+        {
+          "id": "2223813178209757",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Arcads AI - Newsletter",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2223813178209757",
+          "cover": "media/ads_meta_2223813178209757.jpg",
+          "video": "media/ads_meta_2223813178209757.mp4",
+          "orient": "port",
+          "dur": 13
+        },
+        {
+          "id": "1883762056140652",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Psychology of Ads with Arcads AI",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1883762056140652",
+          "cover": "media/ads_meta_1883762056140652.jpg",
+          "video": "media/ads_meta_1883762056140652.mp4",
+          "orient": "port",
+          "dur": 13
+        },
+        {
+          "id": "1704282568057295",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Technicalbyju with Arcads AI",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1704282568057295",
+          "cover": "media/ads_meta_1704282568057295.jpg",
+          "video": "media/ads_meta_1704282568057295.mp4",
+          "orient": "port",
+          "dur": 38
+        },
+        {
+          "id": "1700578708329341",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "By.Shlabu with Arcads AI",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1700578708329341",
+          "cover": "media/ads_meta_1700578708329341.jpg",
+          "video": "media/ads_meta_1700578708329341.mp4",
+          "orient": "port",
+          "dur": 50
+        }
+      ],
+      "series_n": 7,
+      "window_n": 7
+    },
+    "meta-arcads-hate-hook-us": {
+      "key": "meta-arcads-hate-hook-us",
+      "brand": "Arcads",
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "UGC 口播与真人",
+      "short_title": "反向钩子：我讨厌 AI 广告",
+      "title": "Arcads · US：反向钩子「我讨厌 AI 广告 / 3 个不用 Arcads 的理由 / 我们完蛋了，这条广告 100% 是 AI」达人反应口播（代投放，1:26–1:58）",
+      "analysis": "为什么做：Arcads 用「唱反调」的标题抓住讨厌 AI 广告的人，看到最后才发现是在夸 Arcads。全部由代投放主页（Solocreatorhub、Mr. Paid Social）投。画面：①「3 reasons I HATE Arcads AI (and you will too)」（我讨厌 Arcads 的 3 个理由，你也会）：灰卫衣男生在办公室吐槽「5 分钟就有 5–10 个 AI 演员」「10 分钟出 20–30 个钩子」「一条广告只要 $10」，反话正说，文案「除非你想放量」；②「I HATE AI ADS」：几位女生对镜说「大家都看得出你用了 AI」→ 戴灰帽眼镜男生：「你刚才看到的就是最新技术」，证明刚才那些「真人」都是 AI；③「We are doomed. This ad is 100% AI」（我们完蛋了，这条广告 100% 是 AI）：先放一条瑜伽裤女生的 UGC，角标「100% AI Generated · Generated with Arcads AI」，再讲新出的视频功能「还能加参考图」；④「AI just nuked the ad industry」（AI 把广告行业炸了）：同一位眼镜男生在电脑上挑 AI 演员、写一句台词，演员当场「哭」出来。可借鉴：①反话标题 + 最后揭晓「刚才都是 AI」，适合怀疑派；②「一条只要 $10」这种具体数字。对 Topview：Topview 数字人可以拍同款「你能看出哪个是真人吗？」反转片，结尾给「Seedance 2.5 30 天无限」。",
+      "cover": "media/ads_meta_1826730681775561.jpg",
+      "versions": [
+        {
+          "id": "1826730681775561",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Mr. Paid Social",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1826730681775561",
+          "cover": "media/ads_meta_1826730681775561.jpg",
+          "video": "media/ads_meta_1826730681775561.mp4",
+          "orient": "port",
+          "dur": 86
+        },
+        {
+          "id": "1179184827940287",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Solocreatorhub",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1179184827940287",
+          "cover": "media/ads_meta_1179184827940287.jpg",
+          "video": "media/ads_meta_1179184827940287.mp4",
+          "orient": "port",
+          "dur": 118
+        },
+        {
+          "id": "1157351810515193",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Mr. Paid Social",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1157351810515193",
+          "cover": "media/ads_meta_1157351810515193.jpg",
+          "video": "media/ads_meta_1157351810515193.mp4",
+          "orient": "port",
+          "dur": 87
+        },
+        {
+          "id": "1144460175053985",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Mr. Paid Social",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1144460175053985",
+          "cover": "media/ads_meta_1144460175053985.jpg",
+          "video": "media/ads_meta_1144460175053985.mp4",
+          "orient": "port",
+          "dur": 91
+        }
+      ],
+      "series_n": 4,
+      "window_n": 4
+    },
+    "google-pollo-wan3-i2v": {
+      "key": "google-pollo-wan3-i2v",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google",
+        "meta"
+      ],
+      "platform": "google",
+      "tactic": "模型或效果对比",
+      "short_title": "Wan 3.0 图生视频小剧",
+      "title": "Pollo AI · US：Wan 3.0 图生视频「上传一张照片 + 打一句提示词」卡洗衣机梗短剧（30 秒竖屏，素材名 ori-wan3.0 ai image to video generator）",
+      "analysis": "为什么做：Pollo 用 Wan 3.0 卖「图生视频」，先放一段网络梗短剧抓眼球，再演示两步操作。画面：30 秒竖屏，左上角 Pollo.ai。前半段是 AI 生成的小剧情：女生钻进滚筒洗衣机找东西 → 男生推门进来看到 → 表情从疑惑变成坏笑 → 伸手去碰洗衣机门；后半段界面：「Upload a photo」上传一张女生照片 →「Type your prompt」，模式选 Reference to Video、模型 Wan 3.0，下面还有 Story Video / GTA Video / Motion / Recast →「pollo.ai」网页版结尾。可借鉴：梗剧情 + 两步操作，30 秒讲清楚。注意：这个梗有擦边意味，Topview 不跟。对 Topview：Topview 也有 Wan 3.0，可以用干净的剧情做同样的「一张照片 → 一段小剧」，结尾写「30 秒 720p 只要 $1.20，365 天无限」。 12-17 新开投同系列 2 条（12-15 首投，同一套「梗剧 → Go to pollo.ai → Select Wan 3.0」两步结尾）：Google 1 条（39 秒，素材名 ori-wan3.0 ai image to video generator 剧院女主）：后台化妆镜前的绿裙女演员 → 肌肉男推门进来 → 拉链特写 → 女演员谢幕「Thank you」，同样有擦边意味，Topview 不跟；Meta 1 条（Pollo AI Spark，37 秒）：粉色厨房里女生「Hi! Welcome to my first cooking video」往搅拌机里加莓果 → 搅拌机炸开糊了一脸，干净的翻车梗，可借鉴。",
+      "cover": "media/ads_google_CR17629626244997840897.jpg",
+      "versions": [
+        {
+          "id": "CR17629626244997840897",
+          "plat": "google",
+          "fs": "2026-12-15",
+          "adv": "NEXGENAI LIMITED",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR17629626244997840897?region=US",
+          "cover": "media/ads_google_CR17629626244997840897.jpg",
+          "video": "media/ads_google_CR17629626244997840897.mp4",
+          "yt_id": "ajKWBUZlnKE",
+          "dur": 39,
+          "orient": "port"
+        },
+        {
+          "id": "40988647987415979",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Pollo AI Spark",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=40988647987415979",
+          "cover": "media/ads_meta_40988647987415979.jpg",
+          "video": "media/ads_meta_40988647987415979.mp4",
+          "orient": "port",
+          "dur": 37
+        },
+        {
+          "id": "CR16953296851543523329",
+          "plat": "google",
+          "fs": "2026-12-14",
+          "adv": "NEXGENAI LIMITED",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR16953296851543523329?region=US",
+          "cover": "media/ads_google_CR16953296851543523329.jpg",
+          "video": "media/ads_google_CR16953296851543523329.mp4",
+          "yt_id": "TX2yqMzjNOE",
+          "dur": 30,
+          "orient": "port"
+        }
+      ],
+      "series_n": 3,
+      "window_n": 3
+    },
+    "meta-pollo-story-drama": {
+      "key": "meta-pollo-story-drama",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "短剧/故事",
+      "short_title": "评论 STORY 拍你的第一集短剧",
+      "title": "Pollo AI Story Video · US：「评论 STORY 拍你的第一集短剧」官方口播系列 52 秒",
+      "analysis": "为什么做：Pollo 在推「Story Video」（一句话出整集短剧），官方号用「Pollo AI with 自家 App 主页」的合作广告格式，同一支口播配不同文案（「One more episode usually means three」再看一集通常就是三集；「备忘录里的短剧点子可能就是你的第一集」），引导评论 STORY。画面：男主播拿手机口播，手机里打出「Make me a 30–60 episode…」→ 切 AI 生成的婚礼短剧：西装男怒吼「YOU KEPT MY RING」（你还留着我的戒指）、新娘惊恐特写 → 手机 App 界面「What will you create today?」模板墙 → 同一场戏在手机里播放 → 回到主播收尾。可借鉴：①先放 3–5 秒高冲突短剧（婚礼、戒指、背叛），再揭晓「这是一句话做的」；②手机竖屏录屏，强调「在手机上就能做」。对 Topview：Topview 做短剧/漫剧时可以拍同结构：10 秒狗血开场 → 手机录屏 → 「一句话出一集」，生成用 Seedance 2.5（30 天无限）。 12-14 新开投同系列 5 条（12-11 首投）：同一位男主播、同一套「手机里打需求 → AI 婚礼/家庭短剧 → App 界面 → 评论 STORY」脚本，分别换成西班牙语（59 秒）、阿拉伯语（68 秒）、葡萄牙语（66 秒）字幕和配音，英语版（52 秒）新开了 2 个 ID（主页 Polloai-AI Video & Imgae-B 和 Pollo AI Magic）；阿语版界面里能看到模型下拉列表（Seedance 2.5、Wan 3.0、HappyWan、MAGI-2）。可借鉴（新增）：一条跑通的口播直接做多语种配音版，铺不同人群。 12-17 新开投同系列 4 条（12-14 首投，主页 Pollo AI iOS，落地 App Store）：同一套「手机里打需求 → AI 豪宅家庭剧（西装老人「Saia da minha casa」滚出我家、母子对峙）→ App 模板墙 → 评论 STORY」，男主播葡萄牙语 2 条（1:06）、西班牙语 1 条（59 秒，「FUERA DE MI CASA」），女主播阿拉伯语 1 条（1:15）。",
+      "cover": "media/ads_meta_985891134375951.jpg",
+      "versions": [
+        {
+          "id": "985891134375951",
+          "plat": "meta",
+          "fs": "2026-12-14",
+          "adv": "Pollo AI iOS",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=985891134375951",
+          "cover": "media/ads_meta_985891134375951.jpg",
+          "video": "media/ads_meta_985891134375951.mp4",
+          "orient": "port",
+          "dur": 59
+        },
+        {
+          "id": "2029624458460173",
+          "plat": "meta",
+          "fs": "2026-12-14",
+          "adv": "Pollo AI iOS",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2029624458460173",
+          "cover": "media/ads_meta_2029624458460173.jpg",
+          "video": "media/ads_meta_2029624458460173.mp4",
+          "orient": "port",
+          "dur": 66
+        },
+        {
+          "id": "1789288338805033",
+          "plat": "meta",
+          "fs": "2026-12-14",
+          "adv": "Pollo AI iOS",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1789288338805033",
+          "cover": "media/ads_meta_1789288338805033.jpg",
+          "video": "media/ads_meta_1789288338805033.mp4",
+          "orient": "port",
+          "dur": 66
+        },
+        {
+          "id": "1057858437331109",
+          "plat": "meta",
+          "fs": "2026-12-14",
+          "adv": "Pollo AI iOS",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1057858437331109",
+          "cover": "media/ads_meta_1057858437331109.jpg",
+          "video": "media/ads_meta_1057858437331109.mp4",
+          "orient": "port",
+          "dur": 75
+        },
+        {
+          "id": "3472968269556569",
+          "plat": "meta",
+          "fs": "2026-12-11",
+          "adv": "Pollo AI iOS",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=3472968269556569",
+          "cover": "media/ads_meta_3472968269556569.jpg",
+          "video": "media/ads_meta_3472968269556569.mp4",
+          "orient": "port",
+          "dur": 68
+        },
+        {
+          "id": "1462876842114932",
+          "plat": "meta",
+          "fs": "2026-12-11",
+          "adv": "Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1462876842114932",
+          "cover": "media/ads_meta_1462876842114932.jpg",
+          "video": "media/ads_meta_1462876842114932.mp4",
+          "orient": "port",
+          "dur": 59
+        },
+        {
+          "id": "1410041684342514",
+          "plat": "meta",
+          "fs": "2026-12-11",
+          "adv": "Pollo AI iOS",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1410041684342514",
+          "cover": "media/ads_meta_1410041684342514.jpg",
+          "video": "media/ads_meta_1410041684342514.mp4",
+          "orient": "port",
+          "dur": 66
+        },
+        {
+          "id": "1386025403496515",
+          "plat": "meta",
+          "fs": "2026-12-11",
+          "adv": "Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1386025403496515",
+          "cover": "media/ads_meta_1386025403496515.jpg",
+          "video": "media/ads_meta_1386025403496515.mp4",
+          "orient": "port",
+          "dur": 52
+        },
+        {
+          "id": "1137236405780989",
+          "plat": "meta",
+          "fs": "2026-12-11",
+          "adv": "Pollo AI Magic",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1137236405780989",
+          "cover": "media/ads_meta_1137236405780989.jpg",
+          "video": "media/ads_meta_1137236405780989.mp4",
+          "orient": "port",
+          "dur": 52
+        }
+      ],
+      "series_n": 18,
+      "window_n": 9
+    },
+    "meta-pollo-dragon-i2v": {
+      "key": "meta-pollo-dragon-i2v",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "短剧/故事",
+      "short_title": "小龙打喷嚏喷雪：图生视频",
+      "title": "Pollo AI iOS · US：3D 动画小剧「小龙生日吹蜡烛打喷嚏，喷出雪」——App 里「Image to Video」一句提示词出片（30 秒）",
+      "analysis": "为什么做：Pollo 用皮克斯风 3D 小故事推 App 的图生视频。画面：30 秒竖屏：红色小龙对着生日蛋糕吹蜡烛，结果喷出一团火 →「Mommy… I need help」（妈妈，帮帮我）→ App 界面「Image to Video / Text to Image / AI Photo Editor」，选「Image to Video」，提示词「Make him sneeze snow」（让它打喷嚏喷雪）→ 绿色龙妈妈出场 → 小龙一喷，蛋糕被冻成冰、妈妈满身冰霜 →「What would you wish for?」（你会许什么愿？）。可借鉴：一个「火 → 雪」的反转 + 把提示词直接打在屏幕上，30 秒讲清功能，适合节日季。对 Topview：Topview 可以做圣诞 / 新年版「一句话让角色变出 XX」，生成用 Seedance 2.5（30 天无限），T1 讲「Seedance 2.5 一样的效果，3.8折的价格」。",
+      "cover": "media/ads_meta_1043842118759020.jpg",
+      "versions": [
+        {
+          "id": "1043842118759020",
+          "plat": "meta",
+          "fs": "2026-12-14",
+          "adv": "Pollo AI iOS",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1043842118759020",
+          "cover": "media/ads_meta_1043842118759020.jpg",
+          "video": "media/ads_meta_1043842118759020.mp4",
+          "orient": "port",
+          "dur": 30
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1
+    },
     "google-framia-canvas-us": {
       "key": "google-framia-canvas-us",
       "brand": "Framia",
@@ -2098,42 +3013,6 @@
       ],
       "series_n": 3,
       "window_n": 3
-    },
-    "google-pollo-wan3-i2v": {
-      "key": "google-pollo-wan3-i2v",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "google"
-      ],
-      "platform": "google",
-      "tactic": "模型或效果对比",
-      "short_title": "Wan 3.0 图生视频：洗衣机梗",
-      "title": "Pollo AI · US：Wan 3.0 图生视频「上传一张照片 + 打一句提示词」卡洗衣机梗短剧（30 秒竖屏，素材名 ori-wan3.0 ai image to video generator）",
-      "analysis": "为什么做：Pollo 用 Wan 3.0 卖「图生视频」，先放一段网络梗短剧抓眼球，再演示两步操作。画面：30 秒竖屏，左上角 Pollo.ai。前半段是 AI 生成的小剧情：女生钻进滚筒洗衣机找东西 → 男生推门进来看到 → 表情从疑惑变成坏笑 → 伸手去碰洗衣机门；后半段界面：「Upload a photo」上传一张女生照片 →「Type your prompt」，模式选 Reference to Video、模型 Wan 3.0，下面还有 Story Video / GTA Video / Motion / Recast →「pollo.ai」网页版结尾。可借鉴：梗剧情 + 两步操作，30 秒讲清楚。注意：这个梗有擦边意味，Topview 不跟。对 Topview：Topview 也有 Wan 3.0，可以用干净的剧情做同样的「一张照片 → 一段小剧」，结尾写「30 秒 720p 只要 $1.20，365 天无限」。",
-      "cover": "media/ads_google_CR16953296851543523329.jpg",
-      "versions": [
-        {
-          "id": "CR16953296851543523329",
-          "plat": "google",
-          "fs": "2026-12-14",
-          "adv": "NEXGENAI LIMITED",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR16953296851543523329?region=US",
-          "cover": "media/ads_google_CR16953296851543523329.jpg",
-          "video": "media/ads_google_CR16953296851543523329.mp4",
-          "yt_id": "TX2yqMzjNOE",
-          "dur": 30,
-          "orient": "port"
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1
     },
     "kling-4-scenes-us": {
       "key": "kling-4-scenes-us",
@@ -2499,80 +3378,10 @@
           "video": "media/ads_meta_1168596396156533.mp4",
           "orient": "port",
           "dur": 42
-        },
-        {
-          "id": "4657801704477740",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Kamy16 with Pollo AI Spark",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=4657801704477740",
-          "cover": "media/ads_meta_4657801704477740.jpg",
-          "video": "media/ads_meta_4657801704477740.mp4",
-          "orient": "port",
-          "dur": 31
-        },
-        {
-          "id": "2381285262712767",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "nikkkhil.ai with Pollo AI Spark",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2381285262712767",
-          "cover": "media/ads_meta_2381285262712767.jpg",
-          "video": "media/ads_meta_2381285262712767.mp4",
-          "orient": "port",
-          "dur": 44
-        },
-        {
-          "id": "1871301587625699",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "colton.ai.dean with Pollo AI Spark",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1871301587625699",
-          "cover": "media/ads_meta_1871301587625699.jpg",
-          "video": "media/ads_meta_1871301587625699.mp4",
-          "orient": "port",
-          "dur": 30
-        },
-        {
-          "id": "1840830966821784",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1840830966821784",
-          "cover": "media/ads_meta_1840830966821784.jpg",
-          "video": "media/ads_meta_1840830966821784.mp4",
-          "orient": "port",
-          "dur": 29
-        },
-        {
-          "id": "1155855510374048",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Edbert Yienson with Pollo AI Spark",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1155855510374048",
-          "cover": "media/ads_meta_1155855510374048.jpg",
-          "video": "media/ads_meta_1155855510374048.mp4",
-          "orient": "port",
-          "dur": 21
         }
       ],
       "series_n": 16,
-      "window_n": 11
+      "window_n": 6
     },
     "meta-pollo-story-creators": {
       "key": "meta-pollo-story-creators",
@@ -2660,80 +3469,10 @@
           "video": "media/ads_meta_1187874303778287.mp4",
           "orient": "port",
           "dur": 50
-        },
-        {
-          "id": "2356163668562119",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Ahmed BaHaa with Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2356163668562119",
-          "cover": "",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1518096540530305",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Nacl Tech with Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1518096540530305",
-          "cover": "",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1032084853279990",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "hasretsimsek.ai with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1032084853279990",
-          "cover": "media/ads_meta_1032084853279990.jpg",
-          "video": "media/ads_meta_1032084853279990.mp4",
-          "orient": "port",
-          "dur": 80
-        },
-        {
-          "id": "2413451366075329",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Ki.glatze with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2413451366075329",
-          "cover": "media/ads_meta_2413451366075329.jpg",
-          "video": "media/ads_meta_2413451366075329.mp4",
-          "orient": "port",
-          "dur": 52
-        },
-        {
-          "id": "1658613318800541",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "ai.bitconnect with Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1658613318800541",
-          "cover": "media/ads_meta_1658613318800541.jpg",
-          "video": "media/ads_meta_1658613318800541.mp4",
-          "orient": "port",
-          "dur": 88
         }
       ],
       "series_n": 35,
-      "window_n": 10
+      "window_n": 5
     },
     "pollo-happywan-launch": {
       "key": "pollo-happywan-launch",
@@ -2821,8 +3560,8 @@
       "series_n": 1,
       "window_n": 1
     },
-    "meta-pollo-story-drama": {
-      "key": "meta-pollo-story-drama",
+    "google-pollo-story": {
+      "key": "google-pollo-story",
       "brand": "Pollo AI",
       "competitor": "Pollo AI",
       "regions": [
@@ -2832,168 +3571,6 @@
         "meta"
       ],
       "platform": "meta",
-      "tactic": "短剧/故事",
-      "short_title": "评论 STORY 拍你的第一集短剧",
-      "title": "Pollo AI Story Video · US：「评论 STORY 拍你的第一集短剧」官方口播系列 52 秒",
-      "analysis": "为什么做：Pollo 在推「Story Video」（一句话出整集短剧），官方号用「Pollo AI with 自家 App 主页」的合作广告格式，同一支口播配不同文案（「One more episode usually means three」再看一集通常就是三集；「备忘录里的短剧点子可能就是你的第一集」），引导评论 STORY。画面：男主播拿手机口播，手机里打出「Make me a 30–60 episode…」→ 切 AI 生成的婚礼短剧：西装男怒吼「YOU KEPT MY RING」（你还留着我的戒指）、新娘惊恐特写 → 手机 App 界面「What will you create today?」模板墙 → 同一场戏在手机里播放 → 回到主播收尾。可借鉴：①先放 3–5 秒高冲突短剧（婚礼、戒指、背叛），再揭晓「这是一句话做的」；②手机竖屏录屏，强调「在手机上就能做」。对 Topview：Topview 做短剧/漫剧时可以拍同结构：10 秒狗血开场 → 手机录屏 → 「一句话出一集」，生成用 Seedance 2.5（30 天无限）。 12-14 新开投同系列 5 条（12-11 首投）：同一位男主播、同一套「手机里打需求 → AI 婚礼/家庭短剧 → App 界面 → 评论 STORY」脚本，分别换成西班牙语（59 秒）、阿拉伯语（68 秒）、葡萄牙语（66 秒）字幕和配音，英语版（52 秒）新开了 2 个 ID（主页 Polloai-AI Video & Imgae-B 和 Pollo AI Magic）；阿语版界面里能看到模型下拉列表（Seedance 2.5、Wan 3.0、HappyWan、MAGI-2）。可借鉴（新增）：一条跑通的口播直接做多语种配音版，铺不同人群。",
-      "cover": "media/ads_meta_3472968269556569.jpg",
-      "versions": [
-        {
-          "id": "3472968269556569",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=3472968269556569",
-          "cover": "media/ads_meta_3472968269556569.jpg",
-          "video": "media/ads_meta_3472968269556569.mp4",
-          "orient": "port",
-          "dur": 68
-        },
-        {
-          "id": "1462876842114932",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1462876842114932",
-          "cover": "media/ads_meta_1462876842114932.jpg",
-          "video": "media/ads_meta_1462876842114932.mp4",
-          "orient": "port",
-          "dur": 59
-        },
-        {
-          "id": "1410041684342514",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1410041684342514",
-          "cover": "media/ads_meta_1410041684342514.jpg",
-          "video": "media/ads_meta_1410041684342514.mp4",
-          "orient": "port",
-          "dur": 66
-        },
-        {
-          "id": "1386025403496515",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1386025403496515",
-          "cover": "media/ads_meta_1386025403496515.jpg",
-          "video": "media/ads_meta_1386025403496515.mp4",
-          "orient": "port",
-          "dur": 52
-        },
-        {
-          "id": "1137236405780989",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Pollo AI Magic",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1137236405780989",
-          "cover": "media/ads_meta_1137236405780989.jpg",
-          "video": "media/ads_meta_1137236405780989.mp4",
-          "orient": "port",
-          "dur": 52
-        },
-        {
-          "id": "3660220424146013",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=3660220424146013",
-          "cover": "media/ads_meta_3660220424146013.jpg",
-          "video": "media/ads_meta_3660220424146013.mp4",
-          "orient": "port",
-          "dur": 52
-        },
-        {
-          "id": "2450013592069139",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2450013592069139",
-          "cover": "media/ads_meta_2450013592069139.jpg",
-          "video": "media/ads_meta_2450013592069139.mp4",
-          "orient": "port",
-          "dur": 19
-        },
-        {
-          "id": "1885350992601536",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1885350992601536",
-          "cover": "media/ads_meta_1885350992601536.jpg",
-          "video": "media/ads_meta_1885350992601536.mp4",
-          "orient": "port",
-          "dur": 52
-        },
-        {
-          "id": "1628213671951257",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1628213671951257",
-          "cover": "media/ads_meta_1628213671951257.jpg",
-          "video": "media/ads_meta_1628213671951257.mp4",
-          "orient": "port",
-          "dur": 52
-        },
-        {
-          "id": "30719221211011461",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=30719221211011461",
-          "cover": "media/ads_meta_30719221211011461.jpg",
-          "video": "media/ads_meta_30719221211011461.mp4",
-          "orient": "port",
-          "dur": 26
-        }
-      ],
-      "series_n": 14,
-      "window_n": 10
-    },
-    "google-pollo-story": {
-      "key": "google-pollo-story",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "google",
-        "meta"
-      ],
-      "platform": "google",
       "tactic": "短剧/故事",
       "short_title": "Story Video：一句话出故事片",
       "title": "Pollo AI Story Video · US：Google 竖版「一句话 / 一张照片出完整故事视频」系列（6 条，17–55 秒）",
@@ -3013,40 +3590,10 @@
           "video": "media/ads_meta_3307499312778314.mp4",
           "orient": "port",
           "dur": 22
-        },
-        {
-          "id": "CR17711615727569469441",
-          "plat": "google",
-          "fs": "2026-12-08",
-          "adv": "NEXGENAI LIMITED",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR17711615727569469441?region=US",
-          "cover": "media/ads_google_CR17711615727569469441.jpg",
-          "video": "media/ads_google_CR17711615727569469441.mp4",
-          "yt_id": "1na09_9CST4",
-          "dur": 52,
-          "orient": "port"
-        },
-        {
-          "id": "CR07333466210480160769",
-          "plat": "google",
-          "fs": "2026-12-07",
-          "adv": "NEXGENAI LIMITED",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR07333466210480160769?region=US",
-          "cover": "media/ads_google_CR07333466210480160769.jpg",
-          "video": "media/ads_google_CR07333466210480160769.mp4",
-          "yt_id": "l_4DwbKeR-s",
-          "dur": 48,
-          "orient": "port"
         }
       ],
       "series_n": 7,
-      "window_n": 3
+      "window_n": 1
     },
     "google-pollo-nanobanana3": {
       "key": "google-pollo-nanobanana3",
@@ -3092,10 +3639,9 @@
         "US"
       ],
       "platforms": [
-        "google",
         "meta"
       ],
-      "platform": "google",
+      "platform": "meta",
       "tactic": "产品功能演示",
       "short_title": "Recast：原片 vs 换成 AI 角色",
       "title": "Pollo Recast · US：「原片 vs 换成 AI 角色」上下对比 + 达人长视频（2 条）",
@@ -3115,25 +3661,10 @@
           "video": "media/ads_meta_1843821783992478.mp4",
           "orient": "port",
           "dur": 16
-        },
-        {
-          "id": "CR17859249352854208513",
-          "plat": "google",
-          "fs": "2026-12-08",
-          "adv": "NEXGENAI LIMITED",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR17859249352854208513?region=US",
-          "cover": "media/ads_google_CR17859249352854208513.jpg",
-          "video": "media/ads_google_CR17859249352854208513.mp4",
-          "yt_id": "BvP35VVTqDQ",
-          "dur": 19,
-          "orient": "sq"
         }
       ],
       "series_n": 3,
-      "window_n": 2
+      "window_n": 1
     },
     "dreamina-late-1203-canvas-creators-us": {
       "key": "dreamina-late-1203-canvas-creators-us",
@@ -3468,25 +3999,10 @@
           "yt_id": "saUMRPUx3zo",
           "dur": 26,
           "orient": "land"
-        },
-        {
-          "id": "CR02360492216037670913",
-          "plat": "google",
-          "fs": "2026-12-03",
-          "adv": "陈世俣",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR02360492216037670913?region=US",
-          "cover": "media/ads_google_CR02360492216037670913.jpg",
-          "video": "media/ads_google_CR02360492216037670913.mp4",
-          "yt_id": "2JhpK0oNQos",
-          "dur": 27,
-          "orient": "land"
         }
       ],
       "series_n": 21,
-      "window_n": 11
+      "window_n": 10
     },
     "google-pollo-chatgpt-codex": {
       "key": "google-pollo-chatgpt-codex",
@@ -3912,1672 +4428,6 @@
       ],
       "series_n": 61,
       "window_n": 1
-    },
-    "meta-arcads-chatgpt": {
-      "key": "meta-arcads-chatgpt",
-      "brand": "Arcads",
-      "competitor": "Arcads",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "ChatGPT 里 @Arcads 出 UGC 广告",
-      "title": "Arcads in ChatGPT · US：「输入 @Arcads，聊天里直接出 UGC 视频广告」口播拼剪 1:49（同素材 17 个广告 ID）",
-      "analysis": "为什么做：Arcads 是 UGC 数字人广告工具，12-01 起用同一支长剪辑开了 17 个广告 ID 放量，主推「Arcads is now inside ChatGPT」+ 免费试用 3 天。画面：开场车里的女生口播、右下角小窗男主持 →「step1: go to chatgpt plugins」录屏 → 男博主「how little effort」→ 女生开箱纸盒、街头女生、戴眼镜男生举咖啡杯——都是 AI 生成的 UGC 演员 → 头像墙「here's the thing」→ 落地页「Try arcads for free · Start your 3-day free trial」。可借鉴：①用一堆「看起来像真人」的 UGC 片段证明效果；②「评论 arcads」+ 3 天免费，转化路径短。对 Topview：Topview 的数字人/UGC 口播可以拍同类「一条长剪辑 + 多个 AI 演员」，强调「商品链接直接出 UGC」，生成用 Seedance 2.5（30 天无限）。",
-      "cover": "media/ads_meta_917847551352754.jpg",
-      "versions": [
-        {
-          "id": "917847551352754",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Arcads AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=917847551352754",
-          "cover": "media/ads_meta_917847551352754.jpg",
-          "video": "media/ads_meta_917847551352754.mp4",
-          "orient": "port",
-          "dur": 109
-        },
-        {
-          "id": "28544300055244340",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Arcads AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=28544300055244340",
-          "cover": "media/ads_meta_28544300055244340.jpg",
-          "video": "media/ads_meta_28544300055244340.mp4",
-          "orient": "port",
-          "dur": 109
-        },
-        {
-          "id": "2751411425312868",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Arcads AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2751411425312868",
-          "cover": "media/ads_meta_2751411425312868.jpg",
-          "video": "media/ads_meta_2751411425312868.mp4",
-          "orient": "port",
-          "dur": 109
-        },
-        {
-          "id": "2328629641320404",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Arcads AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2328629641320404",
-          "cover": "media/ads_meta_2328629641320404.jpg",
-          "video": "media/ads_meta_2328629641320404.mp4",
-          "orient": "port",
-          "dur": 109
-        },
-        {
-          "id": "2234154554196188",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Arcads AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2234154554196188",
-          "cover": "media/ads_meta_2234154554196188.jpg",
-          "video": "media/ads_meta_2234154554196188.mp4",
-          "orient": "port",
-          "dur": 109
-        },
-        {
-          "id": "2097759980856880",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Arcads AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2097759980856880",
-          "cover": "media/ads_meta_2097759980856880.jpg",
-          "video": "media/ads_meta_2097759980856880.mp4",
-          "orient": "port",
-          "dur": 109
-        },
-        {
-          "id": "2033554783976473",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Arcads AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2033554783976473",
-          "cover": "media/ads_meta_2033554783976473.jpg",
-          "video": "media/ads_meta_2033554783976473.mp4",
-          "orient": "port",
-          "dur": 109
-        },
-        {
-          "id": "1840987063774958",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Arcads AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1840987063774958",
-          "cover": "media/ads_meta_1840987063774958.jpg",
-          "video": "media/ads_meta_1840987063774958.mp4",
-          "orient": "port",
-          "dur": 109
-        },
-        {
-          "id": "1794822301747709",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Arcads AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1794822301747709",
-          "cover": "media/ads_meta_1794822301747709.jpg",
-          "video": "media/ads_meta_1794822301747709.mp4",
-          "orient": "port",
-          "dur": 109
-        },
-        {
-          "id": "1626210722122121",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Arcads AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1626210722122121",
-          "cover": "media/ads_meta_1626210722122121.jpg",
-          "video": "media/ads_meta_1626210722122121.mp4",
-          "orient": "port",
-          "dur": 109
-        },
-        {
-          "id": "1558876836262491",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Arcads AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1558876836262491",
-          "cover": "media/ads_meta_1558876836262491.jpg",
-          "video": "media/ads_meta_1558876836262491.mp4",
-          "orient": "port",
-          "dur": 109
-        },
-        {
-          "id": "1427111345884716",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Arcads AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1427111345884716",
-          "cover": "media/ads_meta_1427111345884716.jpg",
-          "video": "media/ads_meta_1427111345884716.mp4",
-          "orient": "port",
-          "dur": 109
-        },
-        {
-          "id": "1109334545480051",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Arcads AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1109334545480051",
-          "cover": "media/ads_meta_1109334545480051.jpg",
-          "video": "media/ads_meta_1109334545480051.mp4",
-          "orient": "port",
-          "dur": 109
-        }
-      ],
-      "series_n": 17,
-      "window_n": 13
-    },
-    "meta-runway-chat-product-ads": {
-      "key": "meta-runway-chat-product-ads",
-      "brand": "Runway",
-      "competitor": "Runway",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "一张产品图在 ChatGPT 出整套广告",
-      "title": "Runway in ChatGPT / Claude · US：「一张产品图 + 一句话 = 一整套广告」系列（眼镜、水壶、围巾、相机等）",
-      "analysis": "为什么做：Runway 11 月起主推「在 ChatGPT / Claude 里直接调用 Runway」，这一系列专打电商卖家：一张产品照、在聊天里描述场景，就出多场景、多尺寸（9:16、4:5、1:1）的广告。每条换一个商品，文案都是「Same kettle, same color」（同一个水壶、同一个颜色）这类「商品前后一致」的承诺。画面：主视频 28 秒，玳瑁太阳镜——戴墨镜的男人在黑场里说「with Runway」，桌上摆一排眼镜 →「Then one for a drive」（再来一个兜风版）切海边公路、男主戴上墨镜 → 插入 Claude 对话框录屏「…to put the sunglasses…」，字幕「it makes the video」→ 水彩插画版、日落海边版各一张 → 收尾「Make ads in Claude with Runway」（在 Claude 里用 Runway 做广告）。可借鉴：①「真人口播一句 → 立刻出成片 → 再露 1 秒聊天框」的节奏，证明是 AI 做的但不让录屏占主导；②同一个商品连换 3–4 种风格（实拍、插画、日落），比讲功能直观。对 Topview：Topview 本来就是「商品链接/图片 → 视频广告」，可以拍同结构 20–30 秒：一件商品连出 4 种场景 + 3 种尺寸，结尾一句「不用开 ChatGPT，Topview 一步出」，第一屏挂 Seedance 2.5「30 天无限」。",
-      "cover": "media/ads_meta_29875524692066205.jpg",
-      "versions": [
-        {
-          "id": "29875524692066205",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Runway",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=29875524692066205",
-          "cover": "media/ads_meta_29875524692066205.jpg",
-          "video": "media/ads_meta_29875524692066205.mp4",
-          "orient": "port",
-          "dur": 28
-        },
-        {
-          "id": "2546645305745844",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Runway",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2546645305745844",
-          "cover": "media/ads_meta_2546645305745844.jpg",
-          "video": "media/ads_meta_2546645305745844.mp4",
-          "orient": "port",
-          "dur": 15
-        },
-        {
-          "id": "2181035106118120",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Runway",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2181035106118120",
-          "cover": "media/ads_meta_2181035106118120.jpg",
-          "video": "media/ads_meta_2181035106118120.mp4",
-          "orient": "port",
-          "dur": 28
-        },
-        {
-          "id": "1507143897996747",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Runway",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1507143897996747",
-          "cover": "media/ads_meta_1507143897996747.jpg",
-          "video": "media/ads_meta_1507143897996747.mp4",
-          "orient": "port",
-          "dur": 15
-        }
-      ],
-      "series_n": 23,
-      "window_n": 4
-    },
-    "meta-runway-claude-creators": {
-      "key": "meta-runway-claude-creators",
-      "brand": "Runway",
-      "competitor": "Runway",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "Claude 里把自己放进奇幻场景",
-      "title": "Runway in Claude · US：达人「连上 Runway，把自己放进奇幻场景」口播 2 条（27–30 秒）",
-      "analysis": "为什么做：Runway 继续推「在 Claude 里调用 Runway」，这次换成达人第一人称演示，比官方产品片更像真人推荐。画面：①粉发男生对镜头「So I tried a few ideas」→ 自己坐进「天鹅绒做的地铁」（a subway made of velvet）→ 插一屏 Claude 的 Customize 页面打开 Runway 连接器 → 换成银色金属车厢「Make it chrome」；②戴耳机男生「I asked it to make me…」→ 自己变成 8 位像素游戏角色跑酷「then a speedrun」→ 插一屏上传自拍 → 回到镜头「Any idea」。可借鉴：一个人 + 两三个脑洞场景 + 中间一屏「怎么打开」，30 秒讲完。对 Topview：可做「上传一张自拍 → 换三个场景」的达人口播，生成用 Seedance 2.5（30 天无限）。",
-      "cover": "media/ads_meta_2073227710051344.jpg",
-      "versions": [
-        {
-          "id": "2073227710051344",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Runway",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2073227710051344",
-          "cover": "media/ads_meta_2073227710051344.jpg",
-          "video": "media/ads_meta_2073227710051344.mp4",
-          "orient": "port",
-          "dur": 27
-        },
-        {
-          "id": "1630439341661320",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Runway",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1630439341661320",
-          "cover": "media/ads_meta_1630439341661320.jpg",
-          "video": "media/ads_meta_1630439341661320.mp4",
-          "orient": "port",
-          "dur": 30
-        }
-      ],
-      "series_n": 2,
-      "window_n": 2
-    },
-    "meta-runway-happywan": {
-      "key": "meta-runway-happywan",
-      "brand": "Runway",
-      "competitor": "Runway",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "ChatGPT 里用 HappyWan 出片",
-      "title": "Runway × HappyWan · US：「在 ChatGPT 里用 HappyWan，最长 45 秒带声音，主角都是你」30 秒（12-08 新开投）",
-      "analysis": "为什么做：12-08 新开投，Runway 第一时间把 HappyWan 接进 ChatGPT 插件，用「up to 45 seconds with sound」（最长 45 秒、带声音）抢 HappyWan 热度，说明 Runway 会在新模型出来一两天内就投 Meta。画面：亚裔女生在纽约街头自拍口播「Runway just brought HappyWan」（Runway 刚上了 HappyWan）「So I tried a few ideas」（我试了几个点子）→ 切她穿亮片裙在 1974 年爵士酒吧唱歌，下方浮出 ChatGPT 输入框「Use HappyWan to make me a jazz singer in a 1974 supper club…」→ 中央公园林荫道时装秀 → 演示在 ChatGPT 里搜索并 Connect Runway → 「Same show, now in…」（同一场秀换个地方）→ 回街头「Try HappyWan」。可借鉴：①「我把自己放进不同年代/场景」是最容易让普通人想试的钩子；②每个场景都配一条看得清的提示词，等于直接教用法。对 Topview：HappyWan 价格战里，我们 Seedance 2.5 是「30 天无限」，Wan 3.0 是「30 秒 720p 只要 $1.20，365 天无限」；可以拍同款「把自己放进 3 个年代」的自拍口播，结尾打这两条价格口径。",
-      "cover": "media/ads_meta_1677842617081746.jpg",
-      "versions": [
-        {
-          "id": "1677842617081746",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Runway",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1677842617081746",
-          "cover": "media/ads_meta_1677842617081746.jpg",
-          "video": "media/ads_meta_1677842617081746.mp4",
-          "orient": "port",
-          "dur": 30
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1
-    },
-    "meta-invideo-mcp": {
-      "key": "meta-invideo-mcp",
-      "brand": "InVideo",
-      "competitor": "InVideo",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "Claude / ChatGPT 里一句话做片",
-      "title": "invideo MCP · US：「在 Claude / ChatGPT 里一句话做解说片、品牌片、UGC 广告」官方系列（12-07 新开投）",
-      "analysis": "为什么做：invideo 12-03 发布 MCP，之后每天上新：解说片、品牌片、UGC 广告、CLI、和 Claude Motion 联名、MiniMax H3 Max 上线，都用「Comment ‘INVIDEO’」引导私信。画面：主视频 32 秒：竖屏上方是 Claude 对话界面「Explainer video」，下方是 invideo 时间线；成片是黑底极简动效解说——「one company」「1000x」、光束、地球、「editing」字样、最后真人主持出镜，演示「Drop a topic → 研究、写脚本、做动画、合成」。可借鉴：①每个新能力单独做一条短片，持续给受众新鲜感；②「上 Agent 对话、下时间线成片」的分屏。对 Topview：MCP 这波竞品都在投，Topview 若暂不做 Agent 接入，广告里可以反打「不用配置插件，打开就能出片」。",
-      "cover": "media/ads_meta_29996214409976425.jpg",
-      "versions": [
-        {
-          "id": "29996214409976425",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "invideo",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=29996214409976425",
-          "cover": "media/ads_meta_29996214409976425.jpg",
-          "video": "media/ads_meta_29996214409976425.mp4",
-          "orient": "port",
-          "dur": 32
-        },
-        {
-          "id": "2272270226670135",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "invideo",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2272270226670135",
-          "cover": "media/ads_meta_2272270226670135.jpg",
-          "video": "media/ads_meta_2272270226670135.mp4",
-          "orient": "port",
-          "dur": 38
-        },
-        {
-          "id": "2005142160857175",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "invideo",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2005142160857175",
-          "cover": "media/ads_meta_2005142160857175.jpg",
-          "video": "",
-          "orient": "port",
-          "dur": 0
-        },
-        {
-          "id": "1173739751667573",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "invideo",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1173739751667573",
-          "cover": "media/ads_meta_1173739751667573.jpg",
-          "video": "media/ads_meta_1173739751667573.mp4",
-          "orient": "port",
-          "dur": 35
-        },
-        {
-          "id": "1172388218703898",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "invideo",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1172388218703898",
-          "cover": "media/ads_meta_1172388218703898.jpg",
-          "video": "media/ads_meta_1172388218703898.mp4",
-          "orient": "port",
-          "dur": 14
-        }
-      ],
-      "series_n": 9,
-      "window_n": 5
-    },
-    "meta-krea-chatgpt-offer": {
-      "key": "meta-krea-chatgpt-offer",
-      "brand": "Krea",
-      "competitor": "Krea",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "价格战/促销",
-      "short_title": "六句话导演一部片 + 首月五折",
-      "title": "Krea × ChatGPT · US：「六句话导演一部片」Seedance 2.5 灯塔救鸟短片 + 首月五折（12-08 新开投）",
-      "analysis": "为什么做：Krea 把 ChatGPT 插件 + Seedance 2.5 + 折扣打在一起：「ChatGPT can now create video. Add the Krea plugin…Krea makes it with Seedance 2.5」，新用户首月五折、年付六折。画面：深色界面顶部「Krea × ChatGPT · Directed in six lines」（六句话导演），每个镜头上方是一句镜头描述：「Chest-deep in a flooded cave. His lamp dies.」（齐胸深的水洞里，灯灭了）→「The candle flame leans to the left」（烛火向左倾）→「Your glove holds the candle at a dark opening」→「Only his helmet above the water」→「Out on the grass. The candle goes out.」（爬上草地，蜡烛熄灭）→ 结尾「60% off yearly. 50% off your first month.」。可借鉴：「一句镜头描述 + 一个镜头」逐条展示，把「导演感」可视化，很适合推 Seedance 2.5 的叙事能力。对 Topview：可以做同款「六句话导演」短片，结尾不打折扣而打「Seedance 2.5 · 30 天无限」；讲价格用 T1 口径。",
-      "cover": "media/ads_meta_2236258113909610.jpg",
-      "versions": [
-        {
-          "id": "2236258113909610",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Krea AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2236258113909610",
-          "cover": "media/ads_meta_2236258113909610.jpg",
-          "video": "media/ads_meta_2236258113909610.mp4",
-          "orient": "port",
-          "dur": 22
-        },
-        {
-          "id": "2232686110961741",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Krea AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2232686110961741",
-          "cover": "media/ads_meta_2232686110961741.jpg",
-          "video": "media/ads_meta_2232686110961741.mp4",
-          "orient": "port",
-          "dur": 22
-        },
-        {
-          "id": "1783833953745009",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Krea AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1783833953745009",
-          "cover": "media/ads_meta_1783833953745009.jpg",
-          "video": "media/ads_meta_1783833953745009.mp4",
-          "orient": "port",
-          "dur": 22
-        },
-        {
-          "id": "1735684754647775",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Krea AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1735684754647775",
-          "cover": "media/ads_meta_1735684754647775.jpg",
-          "video": "media/ads_meta_1735684754647775.mp4",
-          "orient": "port",
-          "dur": 22
-        },
-        {
-          "id": "1453237603193366",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Krea AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1453237603193366",
-          "cover": "media/ads_meta_1453237603193366.jpg",
-          "video": "media/ads_meta_1453237603193366.mp4",
-          "orient": "port",
-          "dur": 15
-        },
-        {
-          "id": "1206952945323400",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Krea AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1206952945323400",
-          "cover": "media/ads_meta_1206952945323400.jpg",
-          "video": "media/ads_meta_1206952945323400.mp4",
-          "orient": "port",
-          "dur": 18
-        }
-      ],
-      "series_n": 7,
-      "window_n": 6
-    },
-    "meta-krea-jamey-moodboard": {
-      "key": "meta-krea-jamey-moodboard",
-      "brand": "Krea",
-      "competitor": "Krea",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "达人：Seedance 2.5 产品片 + 风格参考",
-      "title": "Krea 达人 Jamey · US：「一个词提示也能出不同风格——用 Moodboard 和风格参考」系列（12-08 新开投）",
-      "analysis": "为什么做：Krea 签了设计师达人 Jamey，12-08 一天上 6 条以上，讲 Moodboard、风格参考、K2 模型，面向设计和创意总监人群，配首月折扣。画面：主视频 17 秒：女生在暖光房间口播，身后依次叠出红色人像、逆光金发女孩、黑白镜面妆人像 → Krea 界面「loneliness」（孤独）一个词 + Moodboard「#Chrome-and-Skin」→ 生成镀铬质感的图 → 风格列表切换 → 回到口播。可借鉴：「同一个词，换风格板出完全不同的图」是设计人群最认的演示。对 Topview：对我们参考价值一般；若做设计/品牌人群，可以学「一个提示词 × 3 个风格」的对比。",
-      "cover": "media/ads_meta_2466515463881265.jpg",
-      "versions": [
-        {
-          "id": "2466515463881265",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "isaiahjwalter with krea_ai",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2466515463881265",
-          "cover": "media/ads_meta_2466515463881265.jpg",
-          "video": "media/ads_meta_2466515463881265.mp4",
-          "orient": "port",
-          "dur": 31
-        },
-        {
-          "id": "2381398592627193",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Jamey with Krea AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2381398592627193",
-          "cover": "media/ads_meta_2381398592627193.jpg",
-          "video": "media/ads_meta_2381398592627193.mp4",
-          "orient": "port",
-          "dur": 86
-        },
-        {
-          "id": "2265816984284192",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Jamey with Krea AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2265816984284192",
-          "cover": "media/ads_meta_2265816984284192.jpg",
-          "video": "media/ads_meta_2265816984284192.mp4",
-          "orient": "port",
-          "dur": 62
-        },
-        {
-          "id": "1891017078591185",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "isaiahjwalter with krea_ai",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1891017078591185",
-          "cover": "media/ads_meta_1891017078591185.jpg",
-          "video": "media/ads_meta_1891017078591185.mp4",
-          "orient": "port",
-          "dur": 37
-        },
-        {
-          "id": "1723652112516411",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Jamey with Krea AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1723652112516411",
-          "cover": "media/ads_meta_1723652112516411.jpg",
-          "video": "media/ads_meta_1723652112516411.mp4",
-          "orient": "port",
-          "dur": 17
-        },
-        {
-          "id": "1536004015037424",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "isaiahjwalter with krea_ai",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1536004015037424",
-          "cover": "media/ads_meta_1536004015037424.jpg",
-          "video": "media/ads_meta_1536004015037424.mp4",
-          "orient": "port",
-          "dur": 26
-        },
-        {
-          "id": "1441592658164247",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "isaiahjwalter with krea_ai",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1441592658164247",
-          "cover": "media/ads_meta_1441592658164247.jpg",
-          "video": "media/ads_meta_1441592658164247.mp4",
-          "orient": "port",
-          "dur": 35
-        },
-        {
-          "id": "1185485447320256",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Jamey with Krea AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1185485447320256",
-          "cover": "media/ads_meta_1185485447320256.jpg",
-          "video": "media/ads_meta_1185485447320256.mp4",
-          "orient": "port",
-          "dur": 56
-        },
-        {
-          "id": "1178306134614340",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "isaiahjwalter with krea_ai",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1178306134614340",
-          "cover": "media/ads_meta_1178306134614340.jpg",
-          "video": "media/ads_meta_1178306134614340.mp4",
-          "orient": "port",
-          "dur": 29
-        },
-        {
-          "id": "1164999462581497",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "isaiahjwalter with krea_ai",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1164999462581497",
-          "cover": "media/ads_meta_1164999462581497.jpg",
-          "video": "media/ads_meta_1164999462581497.mp4",
-          "orient": "port",
-          "dur": 27
-        }
-      ],
-      "series_n": 10,
-      "window_n": 10
-    },
-    "meta-creatify-sidehustle": {
-      "key": "meta-creatify-sidehustle",
-      "brand": "Creatify",
-      "competitor": "Creatify",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "UGC 口播与真人",
-      "short_title": "「副业赚钱」搞笑口播剧情",
-      "title": "Creatify 达人 · US：「副业赚钱」搞笑剧情口播系列（HustlewithFaysal、Lucianohustledaily 等，12-08 新开投）",
-      "analysis": "为什么做：Creatify 找「副业/搞钱」类达人，用皮克斯风 AI 小剧情或校园梗包装「用 Creatify 的 Ad Agent 给商家做广告赚钱」，12-08 一天新开 8 条。画面：主视频 75 秒（HustlewithFaysal）：皮克斯风教室，同学递纸条「OH」→ 全班「HAS A SHOT」→ 男生在笔记本上打开 Creatify「Create, analyze, and scale your ads」→ 戴金链的男主自信「REALLY THINKS SHE…」→「2. CLICK AD AGENT」（点广告 Agent）→ 红发男生抱头震惊。可借鉴：把工具教程塞进 3D 动画小剧情里，靠剧情留人、靠步骤字幕转化。对 Topview：可以找副业类达人，用 Topview 自己做的动画小剧情讲「给商家做视频广告接单」，生成用 Seedance 2.5（30 天无限）。",
-      "cover": "media/ads_meta_4587470201508863.jpg",
-      "versions": [
-        {
-          "id": "4587470201508863",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "HustlewithFaysal with Creatify AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=4587470201508863",
-          "cover": "media/ads_meta_4587470201508863.jpg",
-          "video": "media/ads_meta_4587470201508863.mp4",
-          "orient": "port",
-          "dur": 37
-        },
-        {
-          "id": "3423790807822604",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Lucianohustledaily with Creatify AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=3423790807822604",
-          "cover": "media/ads_meta_3423790807822604.jpg",
-          "video": "media/ads_meta_3423790807822604.mp4",
-          "orient": "port",
-          "dur": 47
-        },
-        {
-          "id": "29797796486483257",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Lucianohustledaily with Creatify AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=29797796486483257",
-          "cover": "media/ads_meta_29797796486483257.jpg",
-          "video": "media/ads_meta_29797796486483257.mp4",
-          "orient": "port",
-          "dur": 27
-        },
-        {
-          "id": "2259451791638385",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Nameer Hustles with Creatify AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2259451791638385",
-          "cover": "media/ads_meta_2259451791638385.jpg",
-          "video": "media/ads_meta_2259451791638385.mp4",
-          "orient": "port",
-          "dur": 49
-        },
-        {
-          "id": "1172282868532830",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "HustlewithFaysal with Creatify AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1172282868532830",
-          "cover": "media/ads_meta_1172282868532830.jpg",
-          "video": "media/ads_meta_1172282868532830.mp4",
-          "orient": "port",
-          "dur": 17
-        },
-        {
-          "id": "1158841587119419",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Lucianohustledaily with Creatify AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1158841587119419",
-          "cover": "media/ads_meta_1158841587119419.jpg",
-          "video": "media/ads_meta_1158841587119419.mp4",
-          "orient": "port",
-          "dur": 35
-        },
-        {
-          "id": "1153736024035954",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "HustlewithFaysal with Creatify AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1153736024035954",
-          "cover": "media/ads_meta_1153736024035954.jpg",
-          "video": "media/ads_meta_1153736024035954.mp4",
-          "orient": "port",
-          "dur": 75
-        },
-        {
-          "id": "1056319834175706",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "HustlewithFaysal with Creatify AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1056319834175706",
-          "cover": "media/ads_meta_1056319834175706.jpg",
-          "video": "media/ads_meta_1056319834175706.mp4",
-          "orient": "port",
-          "dur": 23
-        }
-      ],
-      "series_n": 8,
-      "window_n": 8
-    },
-    "meta-creatify-metaads": {
-      "key": "meta-creatify-metaads",
-      "brand": "Creatify",
-      "competitor": "Creatify",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "UGC 口播与真人",
-      "short_title": "客户 11 点要广告，我 10:59 开工",
-      "title": "Creatify 达人 · US：「客户 11 点要广告，我 10:59 才醒」Ad Agent 一键出美妆广告 20 秒（12-08 新开投）",
-      "analysis": "为什么做：面向代运营和小商家，讲「赶 deadline 也来得及」，评论「CREATE」领提示词。画面：女生在床上被闹醒，字幕「Client: I need the video AD by 11 am」「Me at 10:59」→「Go to the product website」（打开商品页，粉色口红）→「Go to creatify.ai/ad-agents」→「Write the prompt and generate」→「Generating..」→「Results」两条美妆广告成片 +「Comment ‘CREATE’ for the full prompt」。可借鉴：「甲方催稿」的职场梗 + 真实商品页开场，代运营一看就有代入感。对 Topview：这正是 Topview「商品链接 → 视频广告」的主场景，可以 1:1 拍同款，结尾挂 Seedance 2.5「30 天无限」。",
-      "cover": "media/ads_meta_1756439806481056.jpg",
-      "versions": [
-        {
-          "id": "1756439806481056",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Nikitatechvids with Creatify AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1756439806481056",
-          "cover": "media/ads_meta_1756439806481056.jpg",
-          "video": "media/ads_meta_1756439806481056.mp4",
-          "orient": "port",
-          "dur": 20
-        },
-        {
-          "id": "1162070339792756",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Nikitatechvids with Creatify AI",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1162070339792756",
-          "cover": "media/ads_meta_1162070339792756.jpg",
-          "video": "media/ads_meta_1162070339792756.mp4",
-          "orient": "port",
-          "dur": 16
-        }
-      ],
-      "series_n": 4,
-      "window_n": 2
-    },
-    "meta-heygen-avatar6": {
-      "key": "meta-heygen-avatar6",
-      "brand": "HeyGen",
-      "competitor": "HeyGen",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "UGC 口播与真人",
-      "short_title": "达人：录一次出无数条（Avatar 6）",
-      "title": "HeyGen Avatar 6 达人 · US：「录一次，无限出视频」律师妈妈、Growithrobin 等（12-07、12-08 新开投）",
-      "analysis": "为什么做：HeyGen 刚发布 Avatar 6（宣称最逼真），12-07、12-08 新开一批达人合作，强调表情和语气更自然。画面：主视频 38 秒（LawMother，律师兼妈妈）：职业装女律师口播，顶部字幕「One recording. Endless videos.」（录一次，无限视频）「over and over?」「to film every answer」→ 绿幕前同一人「from one short recording」→ 手机竖屏里她的数字人「for my voice」→ 换花园、换衣服的多个版本「Should you add your kids…」→「and I'll send you the link」。可借鉴：同一个人换 4–5 套衣服和场景，直观展示「一次录制、无限场景」。对 Topview：可以做同款「一个数字人 × 5 个场景」快切，结尾挂 Seedance 2.5「30 天无限」。",
-      "cover": "media/ads_meta_2786065845123693.jpg",
-      "versions": [
-        {
-          "id": "2786065845123693",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "LawMother with HeyGen",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2786065845123693",
-          "cover": "media/ads_meta_2786065845123693.jpg",
-          "video": "media/ads_meta_2786065845123693.mp4",
-          "orient": "port",
-          "dur": 38
-        },
-        {
-          "id": "2279723602960178",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "LawMother with HeyGen",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2279723602960178",
-          "cover": "media/ads_meta_2279723602960178.jpg",
-          "video": "media/ads_meta_2279723602960178.mp4",
-          "orient": "port",
-          "dur": 38
-        },
-        {
-          "id": "2235996226987012",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "LawMother with HeyGen",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2235996226987012",
-          "cover": "media/ads_meta_2235996226987012.jpg",
-          "video": "media/ads_meta_2235996226987012.mp4",
-          "orient": "port",
-          "dur": 38
-        },
-        {
-          "id": "1637624790938795",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "LawMother with HeyGen",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1637624790938795",
-          "cover": "media/ads_meta_1637624790938795.jpg",
-          "video": "media/ads_meta_1637624790938795.mp4",
-          "orient": "port",
-          "dur": 38
-        },
-        {
-          "id": "1913252319834233",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Growithrobin with HeyGen",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1913252319834233",
-          "cover": "media/ads_meta_1913252319834233.jpg",
-          "video": "media/ads_meta_1913252319834233.mp4",
-          "orient": "port",
-          "dur": 43
-        },
-        {
-          "id": "1850508647082165",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Growithrobin with HeyGen",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1850508647082165",
-          "cover": "media/ads_meta_1850508647082165.jpg",
-          "video": "media/ads_meta_1850508647082165.mp4",
-          "orient": "port",
-          "dur": 43
-        },
-        {
-          "id": "1179243854585537",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Growithrobin with HeyGen",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1179243854585537",
-          "cover": "media/ads_meta_1179243854585537.jpg",
-          "video": "media/ads_meta_1179243854585537.mp4",
-          "orient": "port",
-          "dur": 43
-        }
-      ],
-      "series_n": 11,
-      "window_n": 7
-    },
-    "meta-runway-seedance-vs-kling": {
-      "key": "meta-runway-seedance-vs-kling",
-      "brand": "Runway",
-      "competitor": "Runway",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "模型或效果对比",
-      "short_title": "同一商品 Seedance vs Kling 上下对比",
-      "title": "Runway · US：「同一件商品，Seedance 2.5 vs Kling 4 每个镜头上下对比」系列 15 秒",
-      "analysis": "为什么做：Runway 把 Seedance 2.5、Kling 4 都接进来了，用「同一张产品图、同一条提示词，两家模型上下分屏」来证明「在 Runway 一个地方就能把头部模型都试一遍」。系列换了狗绳、燕麦片、电动牙刷、肌酸桶、亚麻毯等多个商品，另有电影感镜头版（29 秒）和单提示词分屏版（14 秒）。画面：主视频是一条墨绿皮狗绳，屏幕上下两格，上格标 SEEDANCE 2.5、下格标 KLING 4，依次过「Product Hero（产品主图）」「Lifestyle（生活场景，金毛戴项圈）」「Studio（棚拍）」三个镜头，结尾黑底白字「Try every top model on Runway」（在 Runway 试遍所有头部模型）。可借鉴：①上下分屏 + 角标写模型名，3 秒就看懂「我能比、我能挑」；②一个商品拍三种镜头（主图 / 生活 / 棚拍），正好对应电商卖家要的三类素材。对 Topview：Topview 也有 Seedance 2.5，可以做同款「一张产品图 → 三个镜头」分屏，但不比模型、比结果：上格「Topview 一键出片」、下格「自己写提示词」，第一屏挂「Seedance 2.5 · 30 天无限」；要讲价格就用 T1 口径「Seedance 2.5 一样的效果，3.8折的价格」。",
-      "cover": "media/ads_meta_3071527789897547.jpg",
-      "versions": [
-        {
-          "id": "3071527789897547",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Runway",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=3071527789897547",
-          "cover": "media/ads_meta_3071527789897547.jpg",
-          "video": "media/ads_meta_3071527789897547.mp4",
-          "orient": "port",
-          "dur": 15
-        },
-        {
-          "id": "1947250622903484",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Runway",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1947250622903484",
-          "cover": "media/ads_meta_1947250622903484.jpg",
-          "video": "media/ads_meta_1947250622903484.mp4",
-          "orient": "port",
-          "dur": 15
-        },
-        {
-          "id": "1703603267825888",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "Runway",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1703603267825888",
-          "cover": "media/ads_meta_1703603267825888.jpg",
-          "video": "media/ads_meta_1703603267825888.mp4",
-          "orient": "port",
-          "dur": 15
-        }
-      ],
-      "series_n": 23,
-      "window_n": 3
-    },
-    "pollo-compare": {
-      "key": "pollo-compare",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "google",
-        "meta"
-      ],
-      "platform": "google",
-      "tactic": "模型或效果对比",
-      "short_title": "同题对比：新手 vs 导演、两模型",
-      "title": "Pollo AI · US：同题对比系列——「新手 vs 导演」「同一提示词两个模型」（Meta 2 条 + Google 2 条）",
-      "analysis": "为什么做：Pollo 用「同一场戏 / 同一提示词，上下对比」证明它的镜头控制和模型效果。各条：①Meta 1716111（Pollo Cinema，33 秒）：盐湖上两人对坐的同一场戏，左上「I DIRECTED A SCENE」，先随手生成、再在 Pollo Cinema 里设机位（画面里标「Drone, Top-down」俯拍）重做，结尾「COMMENT \"CINEMA\"」；②Meta 1919399（11 秒）：上下分屏同一提示词，废弃医院里打手电筒追逐，结尾「TRY MAGI-2 ON POLLO AI」+「Comment POLLO for the link」；③Google CR17591（10 秒竖版，素材名「CLAUDE+GPT6 上下对比」）：上下两格同一个火焰怪物场景；④Google CR09658（YouTube 10:30《Pollo Cinema vs Pollo MCP: I Made Two Christmas Movie Trailers》）：封面「AI DIRECTOR」+ 圣诞老人从笔记本屏幕里冲出来——原片下载被 YouTube 登录验证拦住，只看了封面和标题，弹窗里用 YouTube 播放。可借鉴：上下分屏同题对比，一眼看出差别，10 秒就够。对 Topview：做「同一张产品图，Seedance 2.5 vs T1」上下对比，配「Seedance 2.5 一样的效果，3.8折的价格」。",
-      "cover": "media/ads_google_CR17591082864886153217.jpg",
-      "versions": [
-        {
-          "id": "CR17591082864886153217",
-          "plat": "google",
-          "fs": "2026-12-08",
-          "adv": "NEXGENAI LIMITED",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR17591082864886153217?region=US",
-          "cover": "media/ads_google_CR17591082864886153217.jpg",
-          "video": "media/ads_google_CR17591082864886153217.mp4",
-          "yt_id": "VQmBELwWXxY",
-          "dur": 10,
-          "orient": "port"
-        },
-        {
-          "id": "CR09658053693924179969",
-          "plat": "google",
-          "fs": "2026-12-08",
-          "adv": "NEXGENAI LIMITED",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR09658053693924179969?region=US",
-          "cover": "media/ads_google_CR09658053693924179969.jpg",
-          "video": "",
-          "yt_id": "XS86Xv00_hM",
-          "dur": 630,
-          "orient": "land"
-        },
-        {
-          "id": "1919399992380381",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "3D I M with Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1919399992380381",
-          "cover": "media/ads_meta_1919399992380381.jpg",
-          "video": "media/ads_meta_1919399992380381.mp4",
-          "orient": "port",
-          "dur": 11
-        },
-        {
-          "id": "1716111196789960",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "sega.cut with Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1716111196789960",
-          "cover": "media/ads_meta_1716111196789960.jpg",
-          "video": "media/ads_meta_1716111196789960.mp4",
-          "orient": "land",
-          "dur": 33
-        }
-      ],
-      "series_n": 4,
-      "window_n": 4
-    },
-    "meta-pollo-festive-dance": {
-      "key": "meta-pollo-festive-dance",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "节日/节点",
-      "short_title": "上传照片一键做圣诞舞蹈",
-      "title": "Pollo AI iOS · US：「上传照片一键做圣诞舞蹈视频」15 秒（12-08 新开投）",
-      "analysis": "为什么做：圣诞节点的模板玩法，直接拉 iOS 下载，同素材 4 个广告 ID 在测不同受众。画面：标题「CREATE YOUR Christmas Dance」（做你的圣诞舞），三个穿红/黑/白圣诞短裙的女生在挂满彩灯的圣诞树前同步跳舞，底部常驻「Upload your photos」（上传你的照片）+ 三个头像框，结尾 Pollo.ai 图标 + App Store / Google Play。可借鉴：①节日模板 + 「上传照片」一句话，零理解成本；②底部头像框暗示「把你和朋友放进去」。对 Topview：圣诞—新年档可以上同款「上传照片 → 节日舞蹈/祝福视频」模板，作为拉新入口，生成用 Seedance 2.5（30 天无限）。",
-      "cover": "media/ads_meta_4654834088166303.jpg",
-      "versions": [
-        {
-          "id": "4654834088166303",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=4654834088166303",
-          "cover": "media/ads_meta_4654834088166303.jpg",
-          "video": "media/ads_meta_4654834088166303.mp4",
-          "orient": "port",
-          "dur": 16
-        },
-        {
-          "id": "2625939177884080",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2625939177884080",
-          "cover": "media/ads_meta_2625939177884080.jpg",
-          "video": "media/ads_meta_2625939177884080.mp4",
-          "orient": "port",
-          "dur": 11
-        },
-        {
-          "id": "2047606143310903",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2047606143310903",
-          "cover": "media/ads_meta_2047606143310903.jpg",
-          "video": "media/ads_meta_2047606143310903.mp4",
-          "orient": "port",
-          "dur": 15
-        },
-        {
-          "id": "1699363675052022",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1699363675052022",
-          "cover": "media/ads_meta_1699363675052022.jpg",
-          "video": "media/ads_meta_1699363675052022.mp4",
-          "orient": "port",
-          "dur": 16
-        },
-        {
-          "id": "1480059960768599",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Pollo AI Magic",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1480059960768599",
-          "cover": "media/ads_meta_1480059960768599.jpg",
-          "video": "media/ads_meta_1480059960768599.mp4",
-          "orient": "port",
-          "dur": 24
-        }
-      ],
-      "series_n": 5,
-      "window_n": 5
-    },
-    "meta-capcut-world-london": {
-      "key": "meta-capcut-world-london",
-      "brand": "CapCut",
-      "competitor": "CapCut",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "节日/节点",
-      "short_title": "伦敦 CapCut World 线下活动",
-      "title": "CapCut World London · US：伦敦线下创作者空间开幕「Meet the faces」创作者群像 40 秒",
-      "analysis": "为什么做：CapCut 官方主页在 Meta 投品牌活动，不卖功能，讲「创作者社区」：12-03 同时上了开幕群像、幕后花絮、筹备花絮 3 条。画面：创作者 @LACEZMEME 在伦敦街头口播「today we are in London」→ 场馆里大屏「CapCut World」→ 拥抱、欢呼的创作者 → 走廊、霓虹墙「I'm off to explore some…」（我去逛逛）。可借鉴：用真实创作者群像做品牌温度，配合线下活动。对 Topview：短期不需要跟；如果做创作者计划，可以先用线上「创作者群像」剪辑，成本低。",
-      "cover": "media/ads_meta_3053840778364177.jpg",
-      "versions": [
-        {
-          "id": "3053840778364177",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "CapCut",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=3053840778364177",
-          "cover": "media/ads_meta_3053840778364177.jpg",
-          "video": "media/ads_meta_3053840778364177.mp4",
-          "orient": "port",
-          "dur": 117
-        },
-        {
-          "id": "2575574619590739",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "CapCut",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2575574619590739",
-          "cover": "media/ads_meta_2575574619590739.jpg",
-          "video": "media/ads_meta_2575574619590739.mp4",
-          "orient": "land",
-          "dur": 90
-        }
-      ],
-      "series_n": 5,
-      "window_n": 2
-    },
-    "meta-capcut-poses": {
-      "key": "meta-capcut-poses",
-      "brand": "CapCut",
-      "competitor": "CapCut",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "Design Studio：照片换姿势",
-      "title": "CapCut Design Studio · US：「让任何照片摆出新姿势」Poses 功能 22 秒",
-      "analysis": "画面：女生站姿照片 + 字幕「Make any photo strike a pose」→ 左侧工具栏点 Poses → 选一个参考姿势 → 生成同一个人的新姿势照片。可借鉴：一个功能一句话 + 前后对比。对 Topview：这是图片编辑功能，不是视频，先观察。",
-      "cover": "media/ads_meta_1180276674959630.jpg",
-      "versions": [
-        {
-          "id": "1180276674959630",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "CapCut",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1180276674959630",
-          "cover": "media/ads_meta_1180276674959630.jpg",
-          "video": "media/ads_meta_1180276674959630.mp4",
-          "orient": "port",
-          "dur": 22
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1
-    },
-    "single-CR00382516427401199617": {
-      "key": "single-CR00382516427401199617",
-      "brand": "Dreamina",
-      "competitor": "CapCut",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "google"
-      ],
-      "platform": "google",
-      "tactic": "短剧/故事",
-      "short_title": "便利店奶奶反抢劫·一键配音",
-      "title": "Dreamina SeedAudio 1.5 · US：「便利店老奶奶反抢劫」AI 短剧演示一键配音 / 音效 / 配乐 58 秒（横屏）",
-      "analysis": "美国，广告主 陈世俣，12-07 首投，Dreamina 官方横屏 0:58，推新音频模型 SeedAudio 1.5（口号「Sound that follows every frame」，声音跟着每一帧走）。画面：开场蒙面劫匪举枪冲进便利店喊「Everybody down! Now!」（都趴下！），叠「Dreamina AI SEEDAUDIO 1.5」大字 → 反转：白发老奶奶反手掏枪指着劫匪，劫匪「Voice cracked, dude!」（声音都抖了）→ 切 Dreamina 输入框录屏「Speak in…」，选 SeedAudio 1.5 / Omni audio，给劫匪配「Thug」音色、画面下出声波 →「Lady! Hands on your head!」→ 文字卡「All-in-One Voiceover · 6-min output · 8 audio refs」（一站式配音，最长 6 分钟，8 段参考音频）→ 演示上传 police / granny / doll / chips 多个参考音频文件，提示词里逐个指定「Chips voice reference… says roughly」「Doll voice reference… says lazily」→ 薯片袋上的卡通脸开口「So sweet, big boy」、黑白毛绒猫玩偶「Shaking in my boots」（吓得发抖），一个场景里多个角色各说各的。可借鉴：①先放一段有反转的 AI 短剧，看完才揭晓「声音全是 AI 配的」；②录屏直接展示「一个角色一个参考音色」，让物件（薯片袋、玩偶）也开口，很好记。对 Topview：Topview 做短剧/漫剧的声音和口型时，可以拍同结构 30–60 秒横屏：先放一段 10 秒带反转的 AI 小剧情，再录屏展示多角色配音 + 一键成片，第一屏挂 Seedance 2.5 / T1「30 天无限」，不要提未确认的价格。",
-      "cover": "media/ads_google_CR00382516427401199617.jpg",
-      "versions": [
-        {
-          "id": "CR00382516427401199617",
-          "plat": "google",
-          "fs": "2026-12-07",
-          "adv": "陈世俣",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR00382516427401199617?region=US",
-          "cover": "media/ads_google_CR00382516427401199617.jpg",
-          "video": "media/ads_google_CR00382516427401199617.mp4",
-          "yt_id": "tGmRSCmMPPo",
-          "dur": 58,
-          "orient": "land"
-        }
-      ],
-      "series_n": 2,
-      "window_n": 1
-    },
-    "meta-kling-4-us": {
-      "key": "meta-kling-4-us",
-      "brand": "Kling",
-      "competitor": "Kling",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "Kling 4.0 发布：照片跟着跳舞",
-      "title": "Kling 4.0 · US：「别刷爆款了，自己翻拍一个」动作迁移演示 21 秒（Kling 4.0 发布）",
-      "analysis": "为什么做：Kling 4.0 上线，主打「Viral creative replication」（爆款翻拍）：上传一段参考视频 + 一张人物图，就能把视频里的人换成你、动作和运镜不变。同系列多条在测，文案引导加入早鸟名单、下载 App。画面：开场婚礼派对上男生跳舞，左上角小窗是原视频，字幕「Still scrolling through viral videos?」（还在刷爆款视频？）→ 换成橙色卫衣墨镜男同样动作「Why not recreate them yourself?」（为什么不自己翻拍？）→ Kling 图标 → App 界面「Use the video as a reference and replace the main character」（用视频做参考、替换主角），选 Kling 4.0 → 白衣金链男在同一场景跳同一段舞，字幕「Kling 4.0 captures the camera movements and pacing」（复刻运镜和节奏）→ 结尾「KlingAI 4.0 · You Call the Shots」。可借鉴：①小窗原片 + 大屏翻拍的对照，一眼看懂；②「别刷了，自己拍」直接对准刷短视频的人。对 Topview：Topview 也能做动作/口播复刻，可以拍同款「左上原片、主画面换成你的产品代言人」，结尾挂 Seedance 2.5「30 天无限」。",
-      "cover": "media/ads_meta_41631021246497341.jpg",
-      "versions": [
-        {
-          "id": "41631021246497341",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Klingai",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=41631021246497341",
-          "cover": "media/ads_meta_41631021246497341.jpg",
-          "video": "media/ads_meta_41631021246497341.mp4",
-          "orient": "port",
-          "dur": 22
-        },
-        {
-          "id": "1122507337213951",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Klingai",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1122507337213951",
-          "cover": "media/ads_meta_1122507337213951.jpg",
-          "video": "media/ads_meta_1122507337213951.mp4",
-          "orient": "port",
-          "dur": 20
-        }
-      ],
-      "series_n": 9,
-      "window_n": 2
-    },
-    "meta-vidu-s3": {
-      "key": "meta-vidu-s3",
-      "brand": "Vidu",
-      "competitor": "Vidu",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "google",
-        "meta"
-      ],
-      "platform": "google",
-      "tactic": "模型或效果对比",
-      "short_title": "Vidu S3 开源发布片",
-      "title": "Vidu S3 开源 · US：「实时交互与编辑模型 Vidu S3 开源」横屏发布片（12-08 新开投）",
-      "analysis": "为什么做：生数科技把 Vidu S3 开源并在 Meta 投发布片，抢开发者和行业客户关注（GitHub 链接直接放文案里）。画面：横屏，紫白渐变标题「Vidu S3: Real-time Interaction & Editing Model」→ 女生特写「LIVELY」→ 白衣女人手里转动水晶球 → T 台黑裙模特 →「More Industry Cases」：电商讲解、教育口播、珠宝展示 → 收尾「Vidu S3」。可借鉴：「实时交互」用真人感特写 + 行业案例拼接来讲。对 Topview：开源模型会拉低底价，我们广告里继续强调「一键出成片 + Seedance 2.5 30 天无限」这类结果和套餐，不拼模型参数。",
-      "cover": "media/ads_meta_1665702572002806.jpg",
-      "versions": [
-        {
-          "id": "CR06934141179457961985",
-          "plat": "google",
-          "fs": "2026-12-08",
-          "adv": "ShengShu AI HK Limited",
-          "regions": [
-            "US",
-            "KR"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR13500956930192965633/creative/CR06934141179457961985?region=US",
-          "cover": "media/ads_google_CR06934141179457961985.jpg",
-          "video": "",
-          "yt_id": "",
-          "dur": 0,
-          "orient": "land"
-        },
-        {
-          "id": "1665702572002806",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Vidu",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1665702572002806",
-          "cover": "media/ads_meta_1665702572002806.jpg",
-          "video": "media/ads_meta_1665702572002806.mp4",
-          "orient": "land",
-          "dur": 87
-        }
-      ],
-      "series_n": 2,
-      "window_n": 2
-    },
-    "meta-heygen-training": {
-      "key": "meta-heygen-training",
-      "brand": "HeyGen",
-      "competitor": "HeyGen",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "PPT 一键变 AI 讲师培训视频",
-      "title": "HeyGen · US：「你的课件已经做完了最难的部分」PPT 变 AI 讲师培训视频 17 秒（白底竖版）",
-      "analysis": "为什么做：HeyGen 把数字人往企业培训场景推，卖点是「已有 PPT 直接变培训视频」。画面：白底，一页叉车安全培训课件「Forklift Safety」+ 大字「Your slides already did the hard part」→ 课件旁出现 AI 女讲师小窗 → 菜单里选生成 → 最后一屏「Training Completion」员工完成情况列表。可借鉴：「课件 → 视频 → 完成率」三步讲完一个 B2B 场景。对 Topview：Topview 主打电商带货，这条是企业培训，先观察不跟。",
-      "cover": "media/ads_meta_1105059575921148.jpg",
-      "versions": [
-        {
-          "id": "1105059575921148",
-          "plat": "meta",
-          "fs": "2026-12-07",
-          "adv": "HeyGen",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1105059575921148",
-          "cover": "media/ads_meta_1105059575921148.jpg",
-          "video": "media/ads_meta_1105059575921148.mp4",
-          "orient": "port",
-          "dur": 17
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1
-    },
-    "dreamina-late-1202-topmodels-us": {
-      "key": "dreamina-late-1202-topmodels-us",
-      "brand": "Dreamina",
-      "competitor": "CapCut",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "google"
-      ],
-      "platform": "google",
-      "tactic": "价格战/促销",
-      "short_title": "晚收录 · 首投 12-02｜头部商家·大屏背书",
-      "title": "【晚收录 · 首投 12-02】Dreamina · US：品牌横屏「二剪·商业质感与大屏背书」头部商家（32 秒，蓝发眼镜女生 + 水晶花，UNLIMITED TOP MODELS · Seedance 系列最长 30 天无限）",
-      "analysis": "为什么做：Dreamina 继续用「头部商家」品牌案例片讲商业质感和大屏背书，主打「顶级模型无限用」。画面：横屏 32 秒，YouTube 原片《Dreamina 二剪-商业质感与大屏背书 1202 头部商家 1 v2》（Ads-creative）；封面是蓝发、戴透明框眼镜的女生，身边一朵水晶质感的花，压字「UNLIMITED TOP MODELS」「Seedance Series UP TO 30 DAYS for a limited time」（Seedance 系列限时最长 30 天无限），落地 dreamina.capcut.com。12-10 第一次扫到时没取到视频，当时记成无视频；12-16 重新取变体预览，找到 YouTube 原片 8cqnmIck8Kw，以前任何一天页面都没展示过这支片。本地视频没下载下来（YouTube 要求验证），卡片点开用 YouTube 播放。对 Topview：同类品牌案例片可以拍「客户品牌广告级成片 + Seedance 2.5、T1 30 天无限」，不跟它比「顶级模型无限」。",
-      "cover": "media/ads_google_CR14242171107552526337.jpg",
-      "versions": [
-        {
-          "id": "CR14242171107552526337",
-          "plat": "google",
-          "fs": "2026-12-02",
-          "adv": "陈世俣",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR14242171107552526337?region=US",
-          "cover": "media/ads_google_CR14242171107552526337.jpg",
-          "video": "",
-          "yt_id": "8cqnmIck8Kw",
-          "dur": 32,
-          "orient": "land"
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1,
-      "late": true,
-      "late_first_shown": [
-        "2026-12-02"
-      ]
-    },
-    "kr-dreamina-0credit-creators": {
-      "key": "kr-dreamina-0credit-creators",
-      "brand": "Dreamina",
-      "competitor": "CapCut",
-      "regions": [
-        "KR"
-      ],
-      "platforms": [
-        "google"
-      ],
-      "platform": "google",
-      "tactic": "价格战/促销",
-      "short_title": "「0 积分无限用」达人短教程",
-      "title": "CapCut（Dreamina）· KR：韩国达人「0 积分无限用」竖屏短教程系列（共 7 条，30–73 秒）",
-      "analysis": "系列共 7 条（广告主 Tiktok Pte. Ltd.，12-03/12-04 首投；素材名统一是「达人名_省钱_题材」，韩语配音 + 韩英双字幕，右上角常驻「드리미나 AI · 0 크레딧으로 무제한」（Dreamina，0 积分无限用）角标）。各条：①kch_honey92「深模」0:30（本卡主视频）：男达人和一只穿同款绿夹克的 AI 橘猫左右对比「为什么这只猫跳得更好？」，演示 Canvas 上传猫图 → Motion Capture 抽真人舞蹈动作 → Seedance 生成，原片 / 动作骨架 / 成片三联对比；②kch_honey92「迭代」0:32：一张头戴耳机产品图做成冰川、沙漠、太空三版广告，演示调色、Canvas Agent 出新版本、接 Codex；③ai_newpd「迭代·全自动」0:38：女生抱猫自拍说「算法推的几百万播放视频」，在探索页挑同款 → Canvas 自动拆 3 个场景 × 4 张图 → Seedance 2.5 出「巨猫抱人」片；④mir.onfilm「GTA 6」0:44：GTA 风迈阿密粉紫色调红色跑车追逐短片，再演示在 Codex 里选 GPT 6.2 接 Dreamina Canvas CLI；⑤sia.afk「电影短片」0:40：腊肠狗和小猫萌宠短片 + 真人女生，演示上传角色图 → Seedance 2.5 生成。结尾统一亮价格卡「Standard 季度会员：Seedance 2.0·2.5 30 天无限、GPT Image 2.5 60 天无限」，再用「评论区留言 Dreamina → 私信发链接」收尾。⑥12-07 新上页 kirin.cookie「批量生成」1:13（12-05 首投）：同一段舞蹈动作一次套到三组角色——一排橘猫、三个 80 年代风格女孩、三只卡通恐龙在霓虹储物柜走廊里跳同一支舞，角标「Made with Dreamina · Seedance 2.5」；步骤卡 STEP 1 在 Canvas 上传跳舞视频 → STEP 3「사람은 사라지고」（人消失，只抽动作）→ STEP 5 Seedance 2.5 生成，再用 Edit Segment 只选 0–4 秒给中间的猫加粉色爱心墨镜（BEFORE/AFTER 对比）；结尾倒计时价格卡「진짜 무제한 혜택 시작」（真正的无限福利开始）列出 Seedance 2.5 最长 30 天、GPT Image 2.5 最长 60 天、0 积分无限生成，再接「评论区留言 드리미나 → 私信发链接 + 整理好的工作流」；⑦12-07 新上页 mir.onfilm「电影短片」0:59（12-04 首投）：雨夜咖啡馆韩剧风相亲戏，男生说「30 天 5 亿韩元」的契约恋爱、女生回「Okay」，英日双字幕，手机聊天框「아직 안 늦었죠？」（还不晚吧？），然后切 STEP 1 Canvas CLI → STEP 2「把概念和角色写成文字，Canvas 自动填满」→ STEP 3「脸和服装锁定，每个镜头都不变」。其余 6 条本地视频见下方「相关视频」。 可借鉴：①先给反常识成片钩子（猫跳舞、巨猫抱人、GTA 跑车），3 秒内切录屏；②同一模板换多个达人多个题材批量铺，角标和结尾价格卡统一；③「评论关键词 → 私信发链接」的互动收尾。对 Topview：CapCut 在韩国也打「Seedance 30 天无限」，和我们口径正面撞上；可做同样 30–40 秒韩语竖屏：成片钩子 → Topview 录屏 → 结尾「Seedance 2.5、T1 30 天无限，T1 3.8折」，多找几位韩国中小达人各换一个题材。",
-      "cover": "media/ads_google_CR17664758940040167425.jpg",
-      "versions": [
-        {
-          "id": "CR17664758940040167425",
-          "plat": "google",
-          "fs": "2026-12-04",
-          "adv": "Tiktok Pte. Ltd.",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR09122903337233022977/creative/CR17664758940040167425?region=KR",
-          "cover": "media/ads_google_CR17664758940040167425.jpg",
-          "video": "media/ads_google_CR17664758940040167425.mp4",
-          "yt_id": "qtUtxKhqQk8",
-          "dur": 30,
-          "orient": "port"
-        },
-        {
-          "id": "CR06671410676977631233",
-          "plat": "google",
-          "fs": "2026-12-04",
-          "adv": "Tiktok Pte. Ltd.",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR09122903337233022977/creative/CR06671410676977631233?region=KR",
-          "cover": "media/ads_google_CR06671410676977631233.jpg",
-          "video": "media/ads_google_CR06671410676977631233.mp4",
-          "yt_id": "lcHEPO8aEU4",
-          "dur": 38,
-          "orient": "port"
-        }
-      ],
-      "series_n": 21,
-      "window_n": 2
-    },
-    "meta-kling-4-kr": {
-      "key": "meta-kling-4-kr",
-      "brand": "Kling",
-      "competitor": "Kling",
-      "regions": [
-        "KR"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "模型或效果对比",
-      "short_title": "Kling 4.0 韩语发布：30 秒一次生成",
-      "title": "Kling 4.0 · KR：韩语「30 秒视频一次生成」3D 动画演示 24 秒（Kling 4.0 发布，韩国区）",
-      "analysis": "为什么做：Kling 4.0 在韩国区单独做韩语版（文案「KlingAI 4.0이 출시되었습니다!」中文意思「KlingAI 4.0 上线了！」），同系列 13 条在测，引导加入早鸟名单。画面：皮克斯风男孩坐在多屏电脑前抓狂（字幕大意「爆款视频怎么做？」）→ Kling 4.0 图标 → App 界面输入一段创意，时长选项圈出「30s」，字幕「아이디어만 입력하면 30초 영상을 한 번에 생성!」（中文意思「只要输入点子，30 秒视频一次生成！」）→ 粉色毛绒小怪兽在杂货间扫地、和小老鼠互动的 3D 动画 → 结尾「KlingAI 4.0 · You Call the Shots」。可借鉴：韩国区用 3D 萌系角色 + 「一次出 30 秒」长度卖点，比美区的翻拍演示更偏内容创作者。对 Topview：韩国区可以做同款「一句话出 30 秒萌系动画」，生成用 Seedance 2.5（30 天无限），讲价格用 T1「Seedance 2.5 一样的效果，3.8折的价格」。",
-      "cover": "media/ads_meta_2014337782575429.jpg",
-      "versions": [
-        {
-          "id": "2014337782575429",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Klingai",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2014337782575429",
-          "cover": "media/ads_meta_2014337782575429.jpg",
-          "video": "media/ads_meta_2014337782575429.mp4",
-          "orient": "port",
-          "dur": 24
-        },
-        {
-          "id": "1573774954587999",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Klingai",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1573774954587999",
-          "cover": "media/ads_meta_1573774954587999.jpg",
-          "video": "media/ads_meta_1573774954587999.mp4",
-          "orient": "port",
-          "dur": 24
-        },
-        {
-          "id": "1468738191532122",
-          "plat": "meta",
-          "fs": "2026-12-08",
-          "adv": "Klingai",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1468738191532122",
-          "cover": "media/ads_meta_1468738191532122.jpg",
-          "video": "media/ads_meta_1468738191532122.mp4",
-          "orient": "port",
-          "dur": 20
-        }
-      ],
-      "series_n": 13,
-      "window_n": 3
     }
   }
 }
