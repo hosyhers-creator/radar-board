@@ -1699,5 +1699,40 @@
   "genre": "meme",
   "pattern": "拟人柴犬情景喜剧：韩国人“出于礼貌先拒绝一次”（예의상 거절）→ 对方真的不给了（111 秒，系列第 2 集）",
   "title": "标题“出于礼貌拒绝了一次之后发生的事 2”（예의상 한 번 거절했다가 생긴 일 2）。对方给柴犬마루（Maru）零食，"
+ },
+ {
+  "date": "12-18",
+  "market": "overseas",
+  "genre": "cinema",
+  "pattern": "固定机位人生跨度延时短片：一个照相亭里 60 年，无台词（120 秒）",
+  "title": "《Long Snap》：固定机位拍下一家人 60 年，Higgsfield 短片赛 WCC#8 冠军"
+ },
+ {
+  "date": "12-18",
+  "market": "overseas",
+  "genre": "game",
+  "pattern": "AI 体育赛事 / 游戏引擎概念生成：GPT-6.3 Astra × OpenAI Skydive，UE5 画风的橄榄球达阵（15 秒）",
+  "title": "GPT-6.3 Astra × OpenAI Skydive：UE5 画风的 NFL 概念片段，四分卫自己鱼跃达阵"
+ },
+ {
+  "date": "12-18",
+  "market": "overseas",
+  "genre": "drama",
+  "pattern": "AI 唯美向 BL 家庭日常短剧：两个爸爸和一个宝宝的一天（92 秒）",
+  "title": "《与我们的小家庭共度一天》：AI 唯美向 BL 家庭日常短剧"
+ },
+ {
+  "date": "12-18",
+  "market": "overseas",
+  "genre": "product",
+  "pattern": "3D 绑定驱动 AI 真人脸控：Blender 面部绑定做表情，Claude 对音乐节拍，HappyWan 生成真人脸（22 秒）",
+  "title": "Blender 面部绑定 + Claude 踩点：上半屏灰色模型，下半屏 AI 真人脸同步表演"
+ },
+ {
+  "date": "12-18",
+  "market": "overseas",
+  "genre": "product",
+  "pattern": "AI 人类微表情演技基准测试：同一个人物按字幕做失望、强颜欢笑、烦躁、憋笑（43 秒）",
+  "title": "Meta Muse Video 2 API 实测：一个男人的微表情，失望、强颜欢笑、憋笑"
  }
 ]

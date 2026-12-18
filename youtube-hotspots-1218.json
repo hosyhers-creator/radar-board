@@ -1,0 +1,284 @@
+{
+ "updated": "2026-12-18",
+ "market": "overseas",
+ "timezone": "Asia/Shanghai",
+ "collected_at": "2026-12-18 07:00–08:40（北京时间）",
+ "window": "YouTube 采集 + 主管补搜 13 词（Muse Video 2 / Seedance 2.6 / Kling 4.5 / vibe coding game / Higgsfield AI / AI 短片 / AI 动漫等，“今天”筛选）+ 元数据复核",
+ "source": "overseas-daily-1218",
+ "themes": [
+  {
+   "id": "t1",
+   "badge": "新模型",
+   "title": "Meta Muse Video 2 首发爆发：真实感测评扎堆，多数挂 Higgsfield 推广",
+   "judgment": "Muse Video 2 北京时间 12-17 06:08 上线后，YouTube 一天内出现大量测评，JOEY 8.5 万、Dan Kieft 3.1 万、Evan Burger 盘点“大家用 Muse Video 2 做的疯狂东西”1.7 万。多数测评简介挂 Higgsfield 推广链接或折扣码。对 Topview：新模型上线时大家先看真实感，可以出“同提示词、Seedance 2.5 对比”的内容。",
+   "evidence": [
+    {
+     "id": "Fvzu8J3IniE",
+     "title": "Muse Video 2 Is the Most Realistic AI Video Model I've Used (full breakdown)（我用过最真实的 AI 视频模型）",
+     "channel": "JOEY",
+     "url": "https://www.youtube.com/watch?v=Fvzu8J3IniE",
+     "views": 85205,
+     "views_label": "8.5万",
+     "duration": "10:38",
+     "uploaded": "12-17",
+     "stats": "8.5万播放 · 10:38 · 12-17 · JOEY",
+     "thumb": "https://i.ytimg.com/vi/Fvzu8J3IniE/hqdefault.jpg",
+     "why": "5.12 万订阅；评论 204；挂 Higgsfield 推广链接",
+     "sponsored": true
+    },
+    {
+     "id": "OdyRCvcYy9g",
+     "title": "Meta Muse Video 2 Makes The Most Realistic AI Video I've Ever Seen（最真实的 AI 视频）",
+     "channel": "Dan Kieft",
+     "url": "https://www.youtube.com/watch?v=OdyRCvcYy9g",
+     "views": 30525,
+     "views_label": "3.1万",
+     "duration": "17:20",
+     "uploaded": "12-18",
+     "stats": "3.1万播放 · 17:20 · 12-18 · Dan Kieft",
+     "thumb": "https://i.ytimg.com/vi/OdyRCvcYy9g/hqdefault.jpg",
+     "why": "34.6 万订阅；挂 Higgsfield 推广链接",
+     "sponsored": true
+    },
+    {
+     "id": "mNpXibWdOuM",
+     "title": "People Are Using Meta Muse Video 2 for WILD Things Now（大家用 Muse Video 2 做的疯狂东西）",
+     "channel": "Evan Burger",
+     "url": "https://www.youtube.com/watch?v=mNpXibWdOuM",
+     "views": 16981,
+     "views_label": "1.7万",
+     "duration": "9:43",
+     "uploaded": "12-17",
+     "stats": "1.7万播放 · 9:43 · 12-17 · Evan Burger",
+     "thumb": "https://i.ytimg.com/vi/mNpXibWdOuM/hqdefault.jpg",
+     "why": "1.18 万订阅；讲到 1985 年演唱会观众席、一战战壕剧等案例；挂 Higgsfield 折扣码",
+     "sponsored": true
+    },
+    {
+     "id": "oZsSCkbYPYs",
+     "title": "NEW: Muse Video 2.0 is HERE! (Best AI Video Generator)（Muse Video 2 来了）",
+     "channel": "Roboverse",
+     "url": "https://www.youtube.com/watch?v=oZsSCkbYPYs",
+     "views": 12009,
+     "views_label": "1.2万",
+     "duration": "18:09",
+     "uploaded": "12-17",
+     "stats": "1.2万播放 · 18:09 · 12-17 · Roboverse",
+     "thumb": "https://i.ytimg.com/vi/oZsSCkbYPYs/hqdefault.jpg",
+     "why": "16.2 万订阅；在 Higgsfield 里演示；挂推广",
+     "sponsored": true
+    },
+    {
+     "id": "Jy73Anc64as",
+     "title": "Claude + Muse 2 Is the New AI Video KING（Claude + Muse 2）",
+     "channel": "Brock Mesarich | AI for Non Techies",
+     "url": "https://www.youtube.com/watch?v=Jy73Anc64as",
+     "views": 15426,
+     "views_label": "1.5万",
+     "duration": "9:50",
+     "uploaded": "12-17",
+     "stats": "1.5万播放 · 9:50 · 12-17 · Brock Mesarich | AI for Non Techies",
+     "thumb": "https://i.ytimg.com/vi/Jy73Anc64as/hqdefault.jpg",
+     "why": "16.9 万订阅；5 项测试；挂 Higgsfield 推广",
+     "sponsored": true
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "badge": "持续",
+   "title": "Vibe Coding 游戏席卷大主播：xQc、Dr Disrespect 直播用 AI 做游戏破百万",
+   "judgment": "Dr Disrespect 直播“用 AI 做自己的游戏”92.4 万，xQc 的 vibe coding 游戏长视频 32.8 万，ThePrimeagen 点评 xQc 11.2 万，也有人讨论 xQc 的 AI 风波。对 Topview：独立游戏和主播都需要预告片，可以做“游戏截图 → 30 秒动画预告”。",
+   "evidence": [
+    {
+     "id": "IxGn4EVIKSw",
+     "title": "DR DISRESPECT - VIBE CODING MY OWN GAME WITH AI（直播用 AI 做游戏）",
+     "channel": "DrDisRespect",
+     "url": "https://www.youtube.com/watch?v=IxGn4EVIKSw",
+     "views": 923641,
+     "views_label": "92.4万",
+     "duration": "7:34:41",
+     "uploaded": "12-17",
+     "stats": "92.4万播放 · 7:34:41 · 12-17 · DrDisRespect",
+     "thumb": "https://i.ytimg.com/vi/IxGn4EVIKSw/hqdefault.jpg",
+     "why": "433 万订阅；评论 624；用 GPT-6.3 Astra、UE5 和 Codex",
+     "sponsored": false
+    },
+    {
+     "id": "VYtajZU1Dyo",
+     "title": "xQc Vibe Coded an ADDICTIVE Game（xQc 用 AI 做了一个让人上瘾的游戏）",
+     "channel": "xQc",
+     "url": "https://www.youtube.com/watch?v=VYtajZU1Dyo",
+     "views": 327922,
+     "views_label": "32.8万",
+     "duration": "54:18",
+     "uploaded": "12-17",
+     "stats": "32.8万播放 · 54:18 · 12-17 · xQc",
+     "thumb": "https://i.ytimg.com/vi/VYtajZU1Dyo/hqdefault.jpg",
+     "why": "254 万订阅；评论 274",
+     "sponsored": false
+    },
+    {
+     "id": "qpUW5fdBcLQ",
+     "title": "ThePrimeagen reviews xQc's vibecoding（ThePrimeagen 点评 xQc 的 vibe coding）",
+     "channel": "ThePrimeagenHighlights",
+     "url": "https://www.youtube.com/watch?v=qpUW5fdBcLQ",
+     "views": 112205,
+     "views_label": "11.2万",
+     "duration": "42:16",
+     "uploaded": "12-18",
+     "stats": "11.2万播放 · 42:16 · 12-18 · ThePrimeagenHighlights",
+     "thumb": "https://i.ytimg.com/vi/qpUW5fdBcLQ/hqdefault.jpg",
+     "why": "6.33 万订阅；评论 313；讲 xQc 连续 6 天每天 8 小时用 AI 智能体做 Roblox 游戏",
+     "sponsored": false
+    },
+    {
+     "id": "GlctBuwEsCE",
+     "title": "The xQc AI Situation Is Getting Worse（xQc 的 AI 风波越来越大）",
+     "channel": "Grim",
+     "url": "https://www.youtube.com/watch?v=GlctBuwEsCE",
+     "views": 24242,
+     "views_label": "2.4万",
+     "duration": "49:31",
+     "uploaded": "12-17",
+     "stats": "2.4万播放 · 49:31 · 12-17 · Grim",
+     "thumb": "https://i.ytimg.com/vi/GlctBuwEsCE/hqdefault.jpg",
+     "why": "72.7 万订阅；53 个 AI 智能体让 xQc 的电脑崩溃",
+     "sponsored": false
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "badge": "持续",
+   "title": "Kling 4.5 × Higgsfield：动漫短片与物理测试",
+   "judgment": "Higgsfield 官方动漫短片《ITOKIRI》3.8 万，K.D.Wilson 讲 Kling 4.5 做动漫的用法 3.8 万，韩国频道“6 分钟做完动画”2.9 万，Ozan Sihay 测物理和手写 1.6 万。对 Topview：动漫仍是 Kling 4.5 的主打，Topview 可以用 Seedance 2.5 做同类动漫打斗对比。",
+   "evidence": [
+    {
+     "id": "MSP-4RSH1dY",
+     "title": "ITOKIRI: The Most Gorgeous Anime Made With AI | Higgsfield Kling 4.5（最美的 AI 动漫）",
+     "channel": "Higgsfield AI",
+     "url": "https://www.youtube.com/watch?v=MSP-4RSH1dY",
+     "views": 38006,
+     "views_label": "3.8万",
+     "duration": "4:32",
+     "uploaded": "12-17",
+     "stats": "3.8万播放 · 4:32 · 12-17 · Higgsfield AI",
+     "thumb": "https://i.ytimg.com/vi/MSP-4RSH1dY/hqdefault.jpg",
+     "why": "59.9 万订阅；评论 185；官方作品，女剑客走进雪村",
+     "sponsored": true
+    },
+    {
+     "id": "vHxcw_Vio70",
+     "title": "You're Using Kling 4.5 Wrong for AI Anime（你用 Kling 4.5 做动漫的方法不对）",
+     "channel": "K.D.Wilson",
+     "url": "https://www.youtube.com/watch?v=vHxcw_Vio70",
+     "views": 38419,
+     "views_label": "3.8万",
+     "duration": "13:31",
+     "uploaded": "12-17",
+     "stats": "3.8万播放 · 13:31 · 12-17 · K.D.Wilson",
+     "thumb": "https://i.ytimg.com/vi/vHxcw_Vio70/hqdefault.jpg",
+     "why": "3.37 万订阅；评论 126；挂 Higgsfield 折扣码",
+     "sponsored": true
+    },
+    {
+     "id": "DCt_2mgh_bI",
+     "title": "Kling 4.5 is insane! Animation finished in 6 minutes（Kling 4.5 太强了，6 分钟做完动画）",
+     "channel": "날고트 - AI 시대에서 살아남기",
+     "url": "https://www.youtube.com/watch?v=DCt_2mgh_bI",
+     "views": 28949,
+     "views_label": "2.9万",
+     "duration": "8:04",
+     "uploaded": "12-17",
+     "stats": "2.9万播放 · 8:04 · 12-17 · 날고트 - AI 시대에서 살아남기",
+     "thumb": "https://i.ytimg.com/vi/DCt_2mgh_bI/hqdefault.jpg",
+     "why": "13 万订阅；韩语；拆解热门作品的提示词",
+     "sponsored": false
+    },
+    {
+     "id": "IGKh5suMQJM",
+     "title": "Kling 4.5 vs. Physics: The Cup Game and Turkish Handwriting Test（Kling 4.5 对物理：杯子游戏和土耳其语手写测试）",
+     "channel": "Ozan Sihay",
+     "url": "https://www.youtube.com/watch?v=IGKh5suMQJM",
+     "views": 16100,
+     "views_label": "1.6万",
+     "duration": "11:52",
+     "uploaded": "12-17",
+     "stats": "1.6万播放 · 11:52 · 12-17 · Ozan Sihay",
+     "thumb": "https://i.ytimg.com/vi/IGKh5suMQJM/hqdefault.jpg",
+     "why": "58.3 万订阅；土耳其语；与 fal.ai 合作",
+     "sponsored": true
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "badge": "上升",
+   "title": "Seedance 2.6 与 AI 视频成本之战",
+   "judgment": "Seedance 2.6 的实测开始出现，但播放不高：Postandfly 607，Lifey Guy 拿 Muse Video 2 和 Seedance 2.6 做 11 项对比 1,699。成本话题更热：Jad M.H “Claude 做 AI 视频比 Seedance 便宜 7 倍”2.1 万，Flash Cash 比 MAGI-2 / Seedance 2.5 / HappyWan 5,682。对 Topview：成本是用户关心的点，可以讲 T1“Seedance 2.5 一样的效果，3.8折的价格”。",
+   "evidence": [
+    {
+     "id": "kzZOLbmPFLM",
+     "title": "Dreamina Seedance 2.6 – Create Stunning AI Videos with the Latest AI Model!（Dreamina Seedance 2.6）",
+     "channel": "CRYPTO PLATINUM OFFICIAL",
+     "url": "https://www.youtube.com/watch?v=kzZOLbmPFLM",
+     "views": 51454,
+     "views_label": "5.1万",
+     "duration": "6:21",
+     "uploaded": "12-17",
+     "stats": "5.1万播放 · 6:21 · 12-17 · CRYPTO PLATINUM OFFICIAL",
+     "thumb": "https://i.ytimg.com/vi/kzZOLbmPFLM/hqdefault.jpg",
+     "why": "257 万订阅；挂 Dreamina 推广链接",
+     "sponsored": true
+    },
+    {
+     "id": "3lMaypNPVFY",
+     "title": "Claude Can Now Make AI Videos 7x Cheaper Than Seedance（Claude 做 AI 视频比 Seedance 便宜 7 倍）",
+     "channel": "Jad M.H | AI Automation",
+     "url": "https://www.youtube.com/watch?v=3lMaypNPVFY",
+     "views": 21066,
+     "views_label": "2.1万",
+     "duration": "12:25",
+     "uploaded": "12-17",
+     "stats": "2.1万播放 · 12:25 · 12-17 · Jad M.H | AI Automation",
+     "thumb": "https://i.ytimg.com/vi/3lMaypNPVFY/hqdefault.jpg",
+     "why": "3.71 万订阅；挂 Higgsfield 折扣码",
+     "sponsored": true
+    },
+    {
+     "id": "7mgvu8LJ4Pc",
+     "title": "MAGI-2 vs Seedance 2.5 vs HappyWan: The Cheapest One Won（最便宜的赢了）",
+     "channel": "Flash Cash",
+     "url": "https://www.youtube.com/watch?v=7mgvu8LJ4Pc",
+     "views": 5682,
+     "views_label": "5,682",
+     "duration": "8:13",
+     "uploaded": "12-18",
+     "stats": "5,682播放 · 8:13 · 12-18 · Flash Cash",
+     "thumb": "https://i.ytimg.com/vi/7mgvu8LJ4Pc/hqdefault.jpg",
+     "why": "15.8 万订阅；评论 169；挂 OpenArt 推广",
+     "sponsored": true
+    },
+    {
+     "id": "moZWysMp1t4",
+     "title": "Muse Video 2 vs Seedance 2.6 - COMPARED across 11 categories（11 项对比）",
+     "channel": "Lifey Guy",
+     "url": "https://www.youtube.com/watch?v=moZWysMp1t4",
+     "views": 1699,
+     "views_label": "1,699",
+     "duration": "4:50",
+     "uploaded": "12-17",
+     "stats": "1,699播放 · 4:50 · 12-17 · Lifey Guy",
+     "thumb": "https://i.ytimg.com/vi/moZWysMp1t4/hqdefault.jpg",
+     "why": "3.02 万订阅；比分辨率、每秒价格、时长等",
+     "sponsored": false
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "theme_cards": 4,
+  "evidence_videos": 17
+ }
+}
