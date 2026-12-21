@@ -1,0 +1,255 @@
+{
+ "updated": "2026-12-21",
+ "market": "overseas",
+ "timezone": "Asia/Shanghai",
+ "collected_at": "2026-12-21 07:00–08:25（北京时间）",
+ "window": "YouTube 采集（470 条，海外 235 条）+ 元数据复核",
+ "source": "overseas-daily-1221",
+ "themes": [
+  {
+   "id": "t1",
+   "badge": "爆发",
+   "title": "GPT-6.3 Astra × Vibe Coding 做游戏持续霸榜 YouTube",
+   "judgment": "继上周大主播直播写游戏破百万后，本周末 xQc 再发《让 5 个 AI 工作室用 UE5 Vibe Code 同一款游戏》（41.8 万），RemakeBench 5 小时实测（10.7 万）、Enigma 做 Bodycam 游戏（7.2 万）、Stefan 3D AI 教程（4.7 万）全面跟进。对 Topview：独立游戏与 AI 游戏开发者大量涌现，对“游戏截图/录屏 → 30 秒宣传预告片”需求明确。",
+   "evidence": [
+    {
+     "id": "WExBE9BEEzc",
+     "title": "xQc Made 5 AI Studios Vibecode the SAME Game in Unreal Engine 5（5 个 AI 工作室 UE5 做同一款游戏）",
+     "channel": "xQc",
+     "url": "https://www.youtube.com/watch?v=WExBE9BEEzc",
+     "views": 417842,
+     "views_label": "41.8万",
+     "duration": "51:29",
+     "uploaded": "12-19",
+     "stats": "41.8万播放 · 51:29 · 12-19 · xQc",
+     "thumb": "https://i.ytimg.com/vi/WExBE9BEEzc/hqdefault.jpg",
+     "why": "评论 405；大主播持续放大 Vibe Coding 游戏热度"
+    },
+    {
+     "id": "xf_Ulv5Bsl0",
+     "title": "GPT-6.3 Astra Built a Game in 5 Hours (Full Test)（5 小时做完整游戏实测）",
+     "channel": "RemakeBench",
+     "url": "https://www.youtube.com/watch?v=xf_Ulv5Bsl0",
+     "views": 107463,
+     "views_label": "10.7万",
+     "duration": "10:14",
+     "uploaded": "12-19",
+     "stats": "10.7万播放 · 10:14 · 12-19 · RemakeBench",
+     "thumb": "https://i.ytimg.com/vi/xf_Ulv5Bsl0/hqdefault.jpg",
+     "why": "评论 169；完整记录 GPT-6.3 Astra 从零出游戏"
+    },
+    {
+     "id": "DJTZQOWw3Y8",
+     "title": "GPT-6.3 Astra: I Forced AI to Build a Bodycam Game (SORRY CLAUDE)（逼 AI 做第一人称执法记录仪游戏）",
+     "channel": "Enigma",
+     "url": "https://www.youtube.com/watch?v=DJTZQOWw3Y8",
+     "views": 71900,
+     "views_label": "7.2万",
+     "duration": "8:00",
+     "uploaded": "12-19",
+     "stats": "7.2万播放 · 8:00 · 12-19 · Enigma",
+     "thumb": "https://i.ytimg.com/vi/DJTZQOWw3Y8/hqdefault.jpg",
+     "why": "评论 101；写实 Bodycam 视觉风格吸睛"
+    },
+    {
+     "id": "16DEaqVG92U",
+     "title": "The Best Way to Make Games With GPT-6.3 Astra（用 GPT-6.3 Astra 做游戏的最佳方法）",
+     "channel": "Stefan 3D AI",
+     "url": "https://www.youtube.com/watch?v=16DEaqVG92U",
+     "views": 46825,
+     "views_label": "4.7万",
+     "duration": "12:56",
+     "uploaded": "12-20",
+     "stats": "4.7万播放 · 12:56 · 12-20 · Stefan 3D AI",
+     "thumb": "https://i.ytimg.com/vi/16DEaqVG92U/hqdefault.jpg",
+     "why": "评论 61；聚焦 3D 资产与游戏管线"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "badge": "上升",
+   "title": "Higgsfield × Blender 与多语言 AI 广告/动漫制作流走热",
+   "judgment": "Higgsfield 官方发《GPT Astra 6.3 + Blender 完整教程》（13.3 万），同时 CapCut PC 结合 Seed Audio 1.5 做多语言 AI 广告（3.0 万）、20 分钟做完整 AI 动漫（2.6 万）、Muse AI 印度上线长视频（2.5 万）均有不错自然流量。对 Topview：教程型创作者偏爱“可控工作流 + 多语言口播广告”，可重点推 Topview 多语言本地化广告与 Wan 3.0 365 天无限。",
+   "evidence": [
+    {
+     "id": "sc4sUCCUKFk",
+     "title": "GPT Astra 6.3 + Blender Is The Best Way To Make AI Videos (Full Tutorial)（GPT Astra 6.3 + Blender 完整教程）",
+     "channel": "Higgsfield AI",
+     "url": "https://www.youtube.com/watch?v=sc4sUCCUKFk",
+     "views": 132686,
+     "views_label": "13.3万",
+     "duration": "28:52",
+     "uploaded": "12-20",
+     "stats": "13.3万播放 · 28:52 · 12-20 · Higgsfield AI",
+     "thumb": "https://i.ytimg.com/vi/sc4sUCCUKFk/hqdefault.jpg",
+     "why": "官方频道；主推 3D 软件结合大模型的高可控工作流",
+     "sponsored": true
+    },
+    {
+     "id": "eKoD5e3LD0A",
+     "title": "Seed Audio 1.5: Create Multilingual Ads with an AI Ad Maker in CapCut PC（CapCut PC 多语言 AI 广告）",
+     "channel": "MO CRYPTO",
+     "url": "https://www.youtube.com/watch?v=eKoD5e3LD0A",
+     "views": 29565,
+     "views_label": "3.0万",
+     "duration": "8:29",
+     "uploaded": "12-20",
+     "stats": "3.0万播放 · 8:29 · 12-20 · MO CRYPTO",
+     "thumb": "https://i.ytimg.com/vi/eKoD5e3LD0A/hqdefault.jpg",
+     "why": "评论 139；直接切中多语言电商广告制作场景"
+    },
+    {
+     "id": "hM_byU-DtKk",
+     "title": "I Made a Full Anime in 20 Minutes With AI (No Skills)（零基础 20 分钟做完整 AI 动漫）",
+     "channel": "Sanji Nai-Chien",
+     "url": "https://www.youtube.com/watch?v=hM_byU-DtKk",
+     "views": 25538,
+     "views_label": "2.6万",
+     "duration": "17:30",
+     "uploaded": "12-20",
+     "stats": "2.6万播放 · 17:30 · 12-20 · Sanji Nai-Chien",
+     "thumb": "https://i.ytimg.com/vi/hM_byU-DtKk/hqdefault.jpg",
+     "why": "展示零门槛全流程 AI 动漫制作"
+    },
+    {
+     "id": "niAQ5IHCH9I",
+     "title": "Best Free AI Video Generator 2027 🔥 Muse AI Launched in India（Muse AI 印度上线做长视频）",
+     "channel": "Invisible Gyan",
+     "url": "https://www.youtube.com/watch?v=niAQ5IHCH9I",
+     "views": 25405,
+     "views_label": "2.5万",
+     "duration": "10:06",
+     "uploaded": "12-20",
+     "stats": "2.5万播放 · 10:06 · 12-20 · Invisible Gyan",
+     "thumb": "https://i.ytimg.com/vi/niAQ5IHCH9I/hqdefault.jpg",
+     "why": "评论 180；南亚市场对免费/低价 AI 长视频关注度高"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "badge": "圣诞/长片",
+   "title": "圣诞档 AI 电影与高完播长剧稳居 YouTube 大盘",
+   "judgment": "周末 YouTube 长视频流量明显向 IP 电影与圣诞题材集中：Skywalker Stories《星战》真人版 AI 序章 66.3 万（评论 1,600）、《KRAMPUS EVE》圣诞恐怖电影 40.5 万、暗黑奇幻电影 36.4 万、圣诞豪门爷爷冻卡长剧 8.3 万（预告 Shorts 408 万 ⚠️疑似投流）。对 Topview：圣诞最后一周买量冲刺，可用“悬疑/温情反转”短剧钩子切入。",
+   "evidence": [
+    {
+     "id": "RCz23l9w0kc",
+     "title": "Star Wars: Revenge of the Sith Prologue | Clone Wars Live Action（星战真人版 AI 序章）",
+     "channel": "Skywalker Stories",
+     "url": "https://www.youtube.com/watch?v=RCz23l9w0kc",
+     "views": 663116,
+     "views_label": "66.3万",
+     "duration": "14:44",
+     "uploaded": "12-19",
+     "stats": "66.3万播放 · 14:44 · 12-19 · Skywalker Stories",
+     "thumb": "https://i.ytimg.com/vi/RCz23l9w0kc/hqdefault.jpg",
+     "why": "评论 1,600；极高自然讨论度的 IP 真人化 AI 长片"
+    },
+    {
+     "id": "W9ikZKJJRZo",
+     "title": "KRAMPUS EVE | Christmas Horror Movie (2026)（圣诞恐怖 AI 电影）",
+     "channel": "Jiya Kapur Films",
+     "url": "https://www.youtube.com/watch?v=W9ikZKJJRZo",
+     "views": 404832,
+     "views_label": "40.5万",
+     "duration": "1:04:51",
+     "uploaded": "12-19",
+     "stats": "40.5万播放 · 1:04:51 · 12-19 · Jiya Kapur Films",
+     "thumb": "https://i.ytimg.com/vi/W9ikZKJJRZo/hqdefault.jpg",
+     "why": "评论 183；圣诞节点恐怖题材长片"
+    },
+    {
+     "id": "Ehpc-C9BV-w",
+     "title": "She Hunts Her Own Kind for the Church — Then One Hunts Back | Epic Dark Fantasy Movie 4K（暗黑奇幻 4K AI 电影）",
+     "channel": "Artilleon Films",
+     "url": "https://www.youtube.com/watch?v=Ehpc-C9BV-w",
+     "views": 364176,
+     "views_label": "36.4万",
+     "duration": "53:26",
+     "uploaded": "12-20",
+     "stats": "36.4万播放 · 53:26 · 12-20 · Artilleon Films",
+     "thumb": "https://i.ytimg.com/vi/Ehpc-C9BV-w/hqdefault.jpg",
+     "why": "评论 208；4K 史诗奇幻长片稳定起量"
+    },
+    {
+     "id": "oNi-Igg27hA",
+     "title": "Millionaire Grandpa Froze His Own Card on Christmas Eve to Test His Family（圣诞豪门爷爷冻卡测家人正片）",
+     "channel": "Unravelling Official",
+     "url": "https://www.youtube.com/watch?v=oNi-Igg27hA",
+     "views": 83461,
+     "views_label": "8.3万",
+     "duration": "24:46",
+     "uploaded": "12-20",
+     "stats": "8.3万播放 · 24:46 · 12-20 · Unravelling Official",
+     "thumb": "https://i.ytimg.com/vi/oNi-Igg27hA/hqdefault.jpg",
+     "why": "配套 177 秒预告 Shorts 达 408 万播放（⚠️疑似投流）"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "badge": "持续",
+   "title": "AI 萌宠舞蹈与强反转 Shorts 高频冲破百万播放",
+   "judgment": "竖屏 Shorts 里两类格式最容易破百万：10 秒强节奏萌宠舞蹈（Kennyslowbird 跳舞鹦鹉 349.1 万，带 #higgsfield 标签）与 140 秒强剧情反转（Emily Bennett 刷卡反转 138.4 万），同时 X 上的高燃动漫打斗被搬运到 Shorts 也能轻松吃下 29 万播放。对 Topview：短平快 10 秒节奏卡点 + 120 秒强反转双线并行。",
+   "evidence": [
+    {
+     "id": "DzqPkMPkO4Q",
+     "title": "Parrots dancing: Soba Que Soba（Higgsfield 跳舞鹦鹉）",
+     "channel": "Kennyslowbird",
+     "url": "https://www.youtube.com/watch?v=DzqPkMPkO4Q",
+     "views": 3491430,
+     "views_label": "349.1万",
+     "duration": "0:11",
+     "uploaded": "12-20",
+     "stats": "349.1万播放 · 0:11 · 12-20 · Kennyslowbird",
+     "thumb": "https://i.ytimg.com/vi/DzqPkMPkO4Q/hqdefault.jpg",
+     "why": "评论 846（0.024%）；11 秒极高循环完播"
+    },
+    {
+     "id": "lGrkkgb0MAg",
+     "title": "You’ll never guess what happened when I pulled out my card（掏卡反转 AI 短剧）",
+     "channel": "Emily Bennett | AI Creator",
+     "url": "https://www.youtube.com/shorts/lGrkkgb0MAg",
+     "views": 1384229,
+     "views_label": "138.4万",
+     "duration": "2:20",
+     "uploaded": "12-19",
+     "stats": "138.4万播放 · 2:20 · 12-19 · Emily Bennett | AI Creator",
+     "thumb": "https://i.ytimg.com/vi/lGrkkgb0MAg/hqdefault.jpg",
+     "why": "评论 323（0.023%）；带 AI 水印，吃透 180 秒时长"
+    },
+    {
+     "id": "Z9zfrdz2guY",
+     "title": "AI video quality is getting scary good（搬运 @DreamchaseAI 龙珠打斗）",
+     "channel": "CodeMyPixel",
+     "url": "https://www.youtube.com/shorts/Z9zfrdz2guY",
+     "views": 290887,
+     "views_label": "29.1万",
+     "duration": "0:45",
+     "uploaded": "12-20",
+     "stats": "29.1万播放 · 0:45 · 12-20 · CodeMyPixel",
+     "thumb": "https://i.ytimg.com/vi/Z9zfrdz2guY/hqdefault.jpg",
+     "why": "评论 217（0.075%）；反应帖搬运 X 爆款再收一波流量"
+    },
+    {
+     "id": "xY9c4Enggro",
+     "title": "When Marriage Feels Like a ’90s Rom-Com 😂 | AI Short Film（90 年代浪漫喜剧风婚姻短片）",
+     "channel": "Anna Movies AI",
+     "url": "https://www.youtube.com/shorts/xY9c4Enggro",
+     "views": 231364,
+     "views_label": "23.1万",
+     "duration": "0:19",
+     "uploaded": "12-20",
+     "stats": "23.1万播放 · 0:19 · 12-20 · Anna Movies AI",
+     "thumb": "https://i.ytimg.com/vi/xY9c4Enggro/hqdefault.jpg",
+     "why": "评论 50（0.022%）；复古滤镜 + 喜剧反差"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "theme_cards": 4,
+  "evidence_videos": 16
+ }
+}

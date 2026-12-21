@@ -1769,5 +1769,40 @@
   "genre": "bl",
   "pattern": "AI 剧第一人称圣诞做饭翻车 Vlog：用伪纪录片 Vlog 替代传统旁白短剧，韩语标题/字幕 + 英语对白，评论率 0.315% 全场最高（83 秒横屏）",
   "title": "Naughty Jar 的圣诞特别篇：“AI BL 剧《Darling》Julian 的 Vlog #2 · Liam "
+ },
+ {
+  "date": "12-21",
+  "market": "overseas",
+  "genre": "cinema",
+  "pattern": "AI 悬疑实拍风动作短片：窄木楼梯直视镜头强钩子 + 47 秒动作戏（Kling 4.5 #ActionFilmChallenge）",
+  "title": "《The Confession》：Kling 4.5 Preview 47 秒悬疑实拍动作短片"
+ },
+ {
+  "date": "12-21",
+  "market": "overseas",
+  "genre": "anime",
+  "pattern": "AI 动漫打斗 + Agent 编排工作流：Claude 接 Higgsfield MCP 驱动 Anime Studio（103 秒）",
+  "title": "Claude + Higgsfield MCP + Anime Studio：2 千粉小号做出 46.6 万播放动漫打斗"
+ },
+ {
+  "date": "12-21",
+  "market": "overseas",
+  "genre": "drama",
+  "pattern": "第一人称消费/租约反转 AI 短剧：140 秒讲透“十年租约 + 掏卡反转”（180 秒新上限红利）",
+  "title": "《掏出银行卡后没人猜到结局》：140 秒第一人称刷卡反转 AI 短剧"
+ },
+ {
+  "date": "12-21",
+  "market": "overseas",
+  "genre": "product",
+  "pattern": "双模型上下分屏一致性横评：Kling 4.5 vs Higgsfield Anime Studio 同场景直出（32 秒）",
+  "title": "Kling 4.5 vs Higgsfield Anime Studio：海滩刨冰摊同场景上下分屏横评"
+ },
+ {
+  "date": "12-21",
+  "market": "overseas",
+  "genre": "product",
+  "pattern": "AI 商业产品广告文字保真工作流：Shader + Nano Banana 3 保持瓶身小字像素级清晰（37 秒）",
+  "title": "Shader + Nano Banana 3：解决 AI 产品广告“罐身小字变形”痛点"
  }
 ]
