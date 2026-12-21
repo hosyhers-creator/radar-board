@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "timezone": "Asia/Shanghai",
   "baseline": false,
   "platform_status": {
-    "Google": "部分可行（Playwright 调公开 SearchCreatives RPC，format=VIDEO）；今日取到 205 条视频创意",
-    "Meta": "部分可行（无 API token；Playwright 公开页）；今日取到 450 条。官方 API 待 token。",
-    "TikTok": "部分可行（Playwright 拦截 Top Ads 列表；未登录无品牌关键词搜）；列表素材 {'US': 20, 'KR': 6}，命中竞品 0 条"
+    "Google": "部分可行（Playwright 调公开 SearchCreatives RPC，format=VIDEO）；今日取到 218 条视频创意",
+    "Meta": "部分可行（无 API token；Playwright 公开页）；今日取到 448 条。官方 API 待 token。",
+    "TikTok": "部分可行（Playwright 拦截 Top Ads 列表；未登录无品牌关键词搜）；列表素材 {'US': 19, 'KR': 4}，命中竞品 0 条"
   },
   "items": [],
   "window_days": 7,
@@ -19,20 +19,6 @@
     "仿冒 Topview"
   ],
   "hidden_older": [
-    {
-      "key": "meta-pollo-story-creators",
-      "title": "Pollo AI 达人矩阵 · US：多语种达人「一句话做一部动画/短剧」（土耳其语、德语、西语、阿语、法语）",
-      "first_shown": "2026-11-17",
-      "competitor": "Pollo AI",
-      "platform": "meta"
-    },
-    {
-      "key": "meta-pollo-mcp-gta",
-      "title": "Pollo MCP × Claude 达人 · US：「GTA VI 在迪拜」「告别 GTA V 三主角」等游戏风短片 + 九五折码",
-      "first_shown": "2026-11-17",
-      "competitor": "Pollo AI",
-      "platform": "meta"
-    },
     {
       "key": "cc-dreamina-canvas-us",
       "title": "Dreamina Canvas · US：达人「用新画布做 AI 广告」教程系列（共 10 条）",
@@ -48,16 +34,16 @@
       "platform": "google"
     },
     {
-      "key": "single-CR04875260026714849281",
-      "title": "Pollo AI · US：达人 Blog With Ben「Pollo AI 变成一站式视频工作室」测评（10:10）",
-      "first_shown": "2026-12-03",
-      "competitor": "Pollo AI",
-      "platform": "google"
+      "key": "meta-arcads-claude-code",
+      "title": "Arcads × Claude Code 达人 · US：「UGC 创作者要失业了，Claude Code 帮你整条做完」",
+      "first_shown": "2026-12-04",
+      "competitor": "Arcads",
+      "platform": "meta"
     },
     {
-      "key": "flova-sd25-us",
-      "title": "Flova × Seedance 2.5 · US：「最高 20,000 积分免费」16 秒",
-      "first_shown": "2026-08-19",
+      "key": "flova-cli",
+      "title": "Flova CLI · US/KR：「让 Agent 帮你出视频」系列（共 2 条，约 50 秒）",
+      "first_shown": "2026-08-10",
       "competitor": "Flova",
       "platform": "google"
     },
@@ -69,20 +55,6 @@
       "platform": "google"
     },
     {
-      "key": "meta-arcads-chatgpt",
-      "title": "Arcads in ChatGPT · US：「输入 @Arcads，聊天里直接出 UGC 视频广告」口播拼剪 1:49（同素材 17 个广告 ID）",
-      "first_shown": "2026-12-01",
-      "competitor": "Arcads",
-      "platform": "meta"
-    },
-    {
-      "key": "higgsfield-pelton",
-      "title": "Higgsfield × James Pelton · US：达人植入系列（共 5 条，8–15 分钟）",
-      "first_shown": "2026-11-19",
-      "competitor": "Higgsfield",
-      "platform": "google"
-    },
-    {
       "key": "vidu-q4-preview-kr",
       "title": "Vidu Q4 Preview · KR：英文横版系列（共 4 条，23–26 秒：动漫打斗、电影级混剪、萌宠播客、游戏风短片）",
       "first_shown": "2026-12-03",
@@ -90,24 +62,17 @@
       "platform": "google"
     },
     {
+      "key": "meta-pollo-story-drama",
+      "title": "Pollo AI Story Video · US：「评论 STORY 拍你的第一集短剧」官方口播系列 52 秒",
+      "first_shown": "2026-11-25",
+      "competitor": "Pollo AI",
+      "platform": "meta"
+    },
+    {
       "key": "meta-krea-chatgpt-offer",
       "title": "Krea × ChatGPT · US：「六句话导演一部片」Seedance 2.5 灯塔救鸟短片 + 首月五折（12-08 新开投）",
       "first_shown": "2026-12-04",
       "competitor": "Krea",
-      "platform": "meta"
-    },
-    {
-      "key": "meta-invideo-mcp",
-      "title": "invideo MCP · US：「在 Claude / ChatGPT 里一句话做解说片、品牌片、UGC 广告」官方系列（12-07 新开投）",
-      "first_shown": "2026-11-20",
-      "competitor": "InVideo",
-      "platform": "meta"
-    },
-    {
-      "key": "meta-pika-studio",
-      "title": "Pika · US：「不信 AI 视频？试一次就做出健身 vlog、谍战片、时装片」+ Video Studio / Short Film / Camera Director 系列",
-      "first_shown": "2026-11-23",
-      "competitor": "Pika",
       "platform": "meta"
     },
     {
@@ -118,10 +83,31 @@
       "platform": "google"
     },
     {
+      "key": "single-CR10284962788489035777",
+      "title": "Higgsfield · KR：拿达人 Chris Machowski 的 AI 短片当广告投（《Two Ravens》动画 7:12 + 惊悚短片《SKIM》1:38）",
+      "first_shown": "2026-12-03",
+      "competitor": "Higgsfield",
+      "platform": "google"
+    },
+    {
+      "key": "meta-invideo-mcp",
+      "title": "invideo MCP · US：「在 Claude / ChatGPT 里一句话做解说片、品牌片、UGC 广告」官方系列（12-07 新开投）",
+      "first_shown": "2026-11-20",
+      "competitor": "InVideo",
+      "platform": "meta"
+    },
+    {
       "key": "meta-runway-chat-product-ads",
       "title": "Runway in ChatGPT / Claude · US：「一张产品图 + 一句话 = 一整套广告」系列（眼镜、水壶、围巾、相机等）",
       "first_shown": "2026-11-09",
       "competitor": "Runway",
+      "platform": "meta"
+    },
+    {
+      "key": "meta-pika-happywan-chatgpt",
+      "title": "Pika · US：达人口播「在 ChatGPT 里装 Pika 插件，用 HappyWan 一次出 45 秒」（26 秒竖屏）",
+      "first_shown": "2026-12-11",
+      "competitor": "Pika",
       "platform": "meta"
     },
     {
@@ -139,16 +125,9 @@
       "platform": "google"
     },
     {
-      "key": "meta-pollo-story-drama",
-      "title": "Pollo AI Story Video · US：「评论 STORY 拍你的第一集短剧」官方口播系列 52 秒",
-      "first_shown": "2026-11-25",
-      "competitor": "Pollo AI",
-      "platform": "meta"
-    },
-    {
-      "key": "flova-cli",
-      "title": "Flova CLI · US/KR：「让 Agent 帮你出视频」系列（共 2 条，约 50 秒）",
-      "first_shown": "2026-08-10",
+      "key": "flova-script-kr",
+      "title": "Flova · KR：「剧本生视频 + 一站式功能展示」校园短剧示例 29 秒（韩文横版）",
+      "first_shown": "2026-11-05",
       "competitor": "Flova",
       "platform": "google"
     },
@@ -160,24 +139,17 @@
       "platform": "meta"
     },
     {
-      "key": "meta-arcads-claude-code",
-      "title": "Arcads × Claude Code 达人 · US：「UGC 创作者要失业了，Claude Code 帮你整条做完」",
-      "first_shown": "2026-12-04",
-      "competitor": "Arcads",
-      "platform": "meta"
-    },
-    {
-      "key": "single-CR10284962788489035777",
-      "title": "Higgsfield · KR：拿达人 Chris Machowski 的 AI 短片当广告投（《Two Ravens》动画 7:12 + 惊悚短片《SKIM》1:38）",
-      "first_shown": "2026-12-03",
-      "competitor": "Higgsfield",
-      "platform": "google"
-    },
-    {
       "key": "meta-vidu-s3",
       "title": "Vidu S3 开源 · US：「实时交互与编辑模型 Vidu S3 开源」横屏发布片（12-08 新开投）",
       "first_shown": "2026-12-08",
       "competitor": "Vidu",
+      "platform": "meta"
+    },
+    {
+      "key": "meta-pollo-story-creators",
+      "title": "Pollo AI 达人矩阵 · US：多语种达人「一句话做一部动画/短剧」（土耳其语、德语、西语、阿语、法语）",
+      "first_shown": "2026-11-17",
+      "competitor": "Pollo AI",
       "platform": "meta"
     },
     {
@@ -186,6 +158,20 @@
       "first_shown": "2026-12-08",
       "competitor": "Krea",
       "platform": "meta"
+    },
+    {
+      "key": "google-creatify-guide-us",
+      "title": "Creatify · US：YouTube 达人教程「They are not REAL」——贴商品网址一键出 AI 真人口播商业广告（3:51）",
+      "first_shown": "2026-12-11",
+      "competitor": "Creatify",
+      "platform": "google"
+    },
+    {
+      "key": "single-CR18272213825618968577",
+      "title": "Higgsfield · KR：韩国达人付费评测「新 AI 视频模型测试」· HappyWan 对比 Seedance 2.5 做 45 秒室内建筑片（韩语横版，7 分 31 秒）",
+      "first_shown": "2026-12-11",
+      "competitor": "Higgsfield",
+      "platform": "google"
     },
     {
       "key": "meta-invideo-annual-50",
@@ -209,9 +195,9 @@
       "platform": "google"
     },
     {
-      "key": "flova-script-kr",
-      "title": "Flova · KR：「剧本生视频 + 一站式功能展示」校园短剧示例 29 秒（韩文横版）",
-      "first_shown": "2026-11-05",
+      "key": "flova-headphone-kr",
+      "title": "Flova · KR：白色头戴耳机产品片系列（共 2 条，29–36 秒）",
+      "first_shown": "2026-09-11",
       "competitor": "Flova",
       "platform": "google"
     },
@@ -230,6 +216,13 @@
       "platform": "google"
     },
     {
+      "key": "meta-pollo-mcp-gta",
+      "title": "Pollo MCP × Claude 达人 · US：「GTA VI 在迪拜」「告别 GTA V 三主角」等游戏风短片 + 九五折码",
+      "first_shown": "2026-11-17",
+      "competitor": "Pollo AI",
+      "platform": "meta"
+    },
+    {
       "key": "cc-tnt-seedance-us",
       "title": "CapCut × Seedance 2.5 · US：TNT 横屏短广告系列（共 3 条，17 秒）",
       "first_shown": "2026-08-24",
@@ -242,20 +235,6 @@
       "first_shown": "2026-09-28",
       "competitor": "Kling",
       "platform": "google"
-    },
-    {
-      "key": "flova-headphone-kr",
-      "title": "Flova · KR：白色头戴耳机产品片系列（共 2 条，29–36 秒）",
-      "first_shown": "2026-09-11",
-      "competitor": "Flova",
-      "platform": "google"
-    },
-    {
-      "key": "meta-heygen-agent",
-      "title": "HeyGen 官方 · US：「在任何 AI Agent 里要一条视频，原对话里就给你做好」生活化口播 47 秒",
-      "first_shown": "2026-11-25",
-      "competitor": "HeyGen",
-      "platform": "meta"
     },
     {
       "key": "cc-pc-bf60-us",
@@ -272,9 +251,9 @@
       "platform": "google"
     },
     {
-      "key": "flova-vid-kr",
-      "title": "Flova · KR：「flova.ai-0930-EN-vid」竖/横版系列（共 2 条，38–41 秒）",
-      "first_shown": "2026-11-04",
+      "key": "flova-15-story-us",
+      "title": "Flova 1.5 · US：玩具店小矮人奇幻短片 + 「生成前先问你」「从多张参考学风格」功能演示（154 秒横屏，素材名 flova1 5 1019修改 英文 6）",
+      "first_shown": "2026-12-09",
       "competitor": "Flova",
       "platform": "google"
     },
@@ -293,9 +272,9 @@
       "platform": "google"
     },
     {
-      "key": "kr-cc-feature-cards",
-      "title": "CapCut · KR：「AI Remove / 一键抠除 / Make your video cinematic」剪辑功能卡系列（共 4 条）",
-      "first_shown": "2025-11-23",
+      "key": "kr-dreamina-seedance-price",
+      "title": "Dreamina · KR：「Seedance 2.5 이용하기」₩2,150 月费 + 单价对比 12 秒",
+      "first_shown": "2026-09-23",
       "competitor": "CapCut",
       "platform": "google"
     },
@@ -307,23 +286,9 @@
       "platform": "google"
     },
     {
-      "key": "google-pollo-chatgpt-codex",
-      "title": "Pollo AI · US：官方片「Pollo AI 进了 ChatGPT 和 Codex」32 秒（横屏，素材名 MCP_GPT6）",
-      "first_shown": "2026-12-08",
-      "competitor": "Pollo AI",
-      "platform": "google"
-    },
-    {
-      "key": "flova-15-story-us",
-      "title": "Flova 1.5 · US：玩具店小矮人奇幻短片 + 「生成前先问你」「从多张参考学风格」功能演示（154 秒横屏，素材名 flova1 5 1019修改 英文 6）",
-      "first_shown": "2026-12-09",
-      "competitor": "Flova",
-      "platform": "google"
-    },
-    {
-      "key": "kr-dreamina-seedance-price",
-      "title": "Dreamina · KR：「Seedance 2.5 이용하기」₩2,150 月费 + 单价对比 12 秒",
-      "first_shown": "2026-09-23",
+      "key": "kr-cc-21s",
+      "title": "CapCut · KR：Seedance 2.5 同一模特多场景「Credit discount」21 秒",
+      "first_shown": "2026-10-19",
       "competitor": "CapCut",
       "platform": "google"
     },
@@ -335,16 +300,9 @@
       "platform": "google"
     },
     {
-      "key": "google-pollo-magi2",
-      "title": "Pollo AI · US：MAGI-2 主宣片「多镜头脚本、毫秒级剪切」49 秒（横屏，素材名 magi_2_主宣正片）",
-      "first_shown": "2026-12-08",
-      "competitor": "Pollo AI",
-      "platform": "google"
-    },
-    {
-      "key": "kr-cc-21s",
-      "title": "CapCut · KR：Seedance 2.5 同一模特多场景「Credit discount」21 秒",
-      "first_shown": "2026-10-19",
+      "key": "kr-dreamina-0credit-creators",
+      "title": "CapCut（Dreamina）· KR：韩国达人「0 积分无限用」竖屏短教程系列（共 7 条，30–73 秒）",
+      "first_shown": "2026-12-03",
       "competitor": "CapCut",
       "platform": "google"
     },
@@ -356,16 +314,9 @@
       "platform": "google"
     },
     {
-      "key": "google-pollo-imessage-meme",
-      "title": "Pollo AI · US：iMessage 聊天梗「忘了给女朋友做视频，Seedance 2.5 补救结果翻车」20 秒（竖屏，素材名 Jev_meme_Imessage聊天）",
-      "first_shown": "2026-12-08",
-      "competitor": "Pollo AI",
-      "platform": "google"
-    },
-    {
-      "key": "kr-dreamina-0credit-creators",
-      "title": "CapCut（Dreamina）· KR：韩国达人「0 积分无限用」竖屏短教程系列（共 7 条，30–73 秒）",
-      "first_shown": "2026-12-03",
+      "key": "dreamina-teams-creators-us",
+      "title": "Dreamina for Teams · US：达人竖屏口播「两人小团队怎么做节日广告」系列（共 4 条，50–82 秒）",
+      "first_shown": "2026-12-07",
       "competitor": "CapCut",
       "platform": "google"
     },
@@ -377,16 +328,9 @@
       "platform": "google"
     },
     {
-      "key": "pollo-happywan-launch",
-      "title": "Pollo AI · US：HappyWan 上线主宣片「一次生成 45 秒长镜头」+ 40% OFF（Google、Meta 同片，60 秒横屏）",
-      "first_shown": "2026-12-10",
-      "competitor": "Pollo AI",
-      "platform": "google"
-    },
-    {
-      "key": "dreamina-teams-creators-us",
-      "title": "Dreamina for Teams · US：达人竖屏口播「两人小团队怎么做节日广告」系列（共 4 条，50–82 秒）",
-      "first_shown": "2026-12-07",
+      "key": "dreamina-haven-us",
+      "title": "Dreamina · US：品牌案例横屏「商家无限用 Seedance 2.5」系列（HAVEN、JoJo Siwa、LINA 等，26–32 秒）",
+      "first_shown": "2026-12-02",
       "competitor": "CapCut",
       "platform": "google"
     },
@@ -398,9 +342,9 @@
       "platform": "meta"
     },
     {
-      "key": "dreamina-haven-us",
-      "title": "Dreamina · US：品牌案例横屏「商家无限用 Seedance 2.5」系列（HAVEN、JoJo Siwa、LINA 等，26–32 秒）",
-      "first_shown": "2026-12-02",
+      "key": "single-CR00382516427401199617",
+      "title": "Dreamina SeedAudio 1.5 · US：「便利店老奶奶反抢劫」AI 短剧演示一键配音 / 音效 / 配乐 58 秒（横屏）",
+      "first_shown": "2026-12-07",
       "competitor": "CapCut",
       "platform": "google"
     },
@@ -412,13 +356,6 @@
       "platform": "meta"
     },
     {
-      "key": "single-CR00382516427401199617",
-      "title": "Dreamina SeedAudio 1.5 · US：「便利店老奶奶反抢劫」AI 短剧演示一键配音 / 音效 / 配乐 58 秒（横屏）",
-      "first_shown": "2026-12-07",
-      "competitor": "CapCut",
-      "platform": "google"
-    },
-    {
       "key": "meta-kling-4-kr",
       "title": "Kling 4.0 · KR：韩语「30 秒视频一次生成」3D 动画演示 24 秒（Kling 4.0 发布，韩国区）",
       "first_shown": "2026-11-23",
@@ -426,45 +363,17 @@
       "platform": "meta"
     },
     {
-      "key": "meta-dreamina-capcutpro-us",
-      "title": "Dreamina 达人矩阵 · US：「CapCut Pro 用户登录 Dreamina 领 10 次免费 Seedance 2.0，加 $5 七天无限」",
-      "first_shown": "2026-12-04",
-      "competitor": "CapCut",
-      "platform": "meta"
+      "key": "dreamina-teams-brand-us",
+      "title": "Dreamina for Teams · US：香水品牌案例「锁住品牌素材，团队版多送 25% 积分」（32 秒横屏）",
+      "first_shown": "2026-12-11",
+      "competitor": "CapCut / Dreamina",
+      "platform": "google"
     },
     {
       "key": "meta-kling-hdr-kr",
       "title": "Kling 4.0 10-bit HDR 达人 · KR：「哭到每一滴眼泪都清楚」恋爱小剧 + SDR/HDR 对比（Aivitaminc、from.vincan 等）",
       "first_shown": "2026-11-30",
       "competitor": "Kling",
-      "platform": "meta"
-    },
-    {
-      "key": "meta-dreamina-gta-us",
-      "title": "Dreamina 达人 · US：「我用 Dreamina Canvas 翻拍了爆火的 GTA 视频」系列（Miami、Vice City、米兰版等）",
-      "first_shown": "2026-12-03",
-      "competitor": "CapCut",
-      "platform": "meta"
-    },
-    {
-      "key": "meta-dreamina-30d-us",
-      "title": "Dreamina 达人 · US：「最长 30 天无限 Seedance 2.5 + 60 天无限出图」Motion Studio 一块表三条广告",
-      "first_shown": "2026-11-27",
-      "competitor": "CapCut",
-      "platform": "meta"
-    },
-    {
-      "key": "meta-dreamina-bf-kr",
-      "title": "Dreamina 黑五达人矩阵 · KR：「$5 七天无限用 Seedance 2.0，CapCut Pro 最多 10 次免费」（韩语达人各做一条作品）",
-      "first_shown": "2026-12-03",
-      "competitor": "CapCut",
-      "platform": "meta"
-    },
-    {
-      "key": "meta-dreamina-kdrama-canvas-kr",
-      "title": "Dreamina 达人 · KR：「用 Codex / Canvas 一次做出一集 K-drama」系列（《오락실의 그녀》、썸 타는 겨울 등，横屏为主）",
-      "first_shown": "2026-12-03",
-      "competitor": "CapCut",
       "platform": "meta"
     },
     {
@@ -503,10 +412,24 @@
       "platform": "google"
     },
     {
+      "key": "single-CR04875260026714849281",
+      "title": "Pollo AI · US：达人 Blog With Ben「Pollo AI 变成一站式视频工作室」测评（10:10）",
+      "first_shown": "2026-12-03",
+      "competitor": "Pollo AI",
+      "platform": "google"
+    },
+    {
       "key": "cc-chatgpt-plugin",
       "title": "CapCut × ChatGPT 插件 · US/KR：达人教程系列（共 16 条）",
       "first_shown": "2026-11-23",
       "competitor": "CapCut",
+      "platform": "google"
+    },
+    {
+      "key": "flova-sd25-us",
+      "title": "Flova × Seedance 2.5 · US：「最高 20,000 积分免费」16 秒",
+      "first_shown": "2026-08-19",
+      "competitor": "Flova",
       "platform": "google"
     },
     {
@@ -517,17 +440,17 @@
       "platform": "meta"
     },
     {
-      "key": "flova-drama-kr",
-      "title": "Flova · KR：「드라마 제작에 몇 주씩?」（做剧要几周？）图生 AI 短剧 24 秒 · 新开投",
-      "first_shown": "2026-09-25",
-      "competitor": "Flova",
+      "key": "higgsfield-pelton",
+      "title": "Higgsfield × James Pelton · US：达人植入系列（共 5 条，8–15 分钟）",
+      "first_shown": "2026-11-19",
+      "competitor": "Higgsfield",
       "platform": "google"
     },
     {
-      "key": "meta-pollo-festive-dance",
-      "title": "Pollo AI iOS · US：「上传照片一键做圣诞舞蹈视频」15 秒（12-08 新开投）",
-      "first_shown": "2026-12-08",
-      "competitor": "Pollo AI",
+      "key": "meta-arcads-chatgpt",
+      "title": "Arcads in ChatGPT · US：「输入 @Arcads，聊天里直接出 UGC 视频广告」口播拼剪 1:49（同素材 17 个广告 ID）",
+      "first_shown": "2026-12-01",
+      "competitor": "Arcads",
       "platform": "meta"
     },
     {
@@ -545,13 +468,6 @@
       "platform": "meta"
     },
     {
-      "key": "meta-arcads-lighting-list",
-      "title": "Arcads 达人 · US：「AI 拍片必会的 25–28 种布光」清单口播（英语 / 西语 / 土耳其语三位达人，22–43 秒竖屏）",
-      "first_shown": "2026-12-09",
-      "competitor": "Arcads",
-      "platform": "meta"
-    },
-    {
       "key": "meta-pika-seedance-api",
       "title": "Pika API · US：「同样的 Seedance 2.5，更小的账单」1/100/1000 条报价对比 fal.ai、Runway 20 秒",
       "first_shown": "2026-12-04",
@@ -559,10 +475,31 @@
       "platform": "meta"
     },
     {
-      "key": "cc-bf-admaker-us",
-      "title": "CapCut PC × Dreamina Marketing Studio · US：黑五「AI 广告制作器」达人系列（共 3 条）",
-      "first_shown": "2026-11-28",
+      "key": "meta-heygen-agent",
+      "title": "HeyGen 官方 · US：「在任何 AI Agent 里要一条视频，原对话里就给你做好」生活化口播 47 秒",
+      "first_shown": "2026-11-25",
+      "competitor": "HeyGen",
+      "platform": "meta"
+    },
+    {
+      "key": "meta-pollo-festive-dance",
+      "title": "Pollo AI iOS · US：「上传照片一键做圣诞舞蹈视频」15 秒（12-08 新开投）",
+      "first_shown": "2026-12-08",
+      "competitor": "Pollo AI",
+      "platform": "meta"
+    },
+    {
+      "key": "cc-design-us",
+      "title": "CapCut · US：「AI Design boosts creativity」12 秒（设计功能文字卡）",
+      "first_shown": "2026-05-25",
       "competitor": "CapCut",
+      "platform": "google"
+    },
+    {
+      "key": "flova-vid-kr",
+      "title": "Flova · KR：「flova.ai-0930-EN-vid」竖/横版系列（共 2 条，38–41 秒）",
+      "first_shown": "2026-11-04",
+      "competitor": "Flova",
       "platform": "google"
     },
     {
@@ -573,11 +510,11 @@
       "platform": "meta"
     },
     {
-      "key": "single-CR12352629588893892609",
-      "title": "Flova · US/KR：AI 主持人口播「Flova 1.5 上线 · 买一年送一年」47 秒（英文横版）",
-      "first_shown": "2026-12-01",
-      "competitor": "Flova",
-      "platform": "google"
+      "key": "meta-arcads-lighting-list",
+      "title": "Arcads 达人 · US：「AI 拍片必会的 25–28 种布光」清单口播（英语 / 西语 / 土耳其语三位达人，22–43 秒竖屏）",
+      "first_shown": "2026-12-09",
+      "competitor": "Arcads",
+      "platform": "meta"
     },
     {
       "key": "meta-kling-dombak-kr",
@@ -594,17 +531,24 @@
       "platform": "meta"
     },
     {
-      "key": "meta-arcads-deniz",
-      "title": "Arcads 达人 deniz.akkabak · US：「AI 达人拿球鞋口播」+「降世神通 Aang 逛伊斯坦布尔」两条（65–79 秒竖屏）",
-      "first_shown": "2026-12-09",
-      "competitor": "Arcads",
+      "key": "meta-pika-studio",
+      "title": "Pika · US：「不信 AI 视频？试一次就做出健身 vlog、谍战片、时装片」+ Video Studio / Short Film / Camera Director 系列",
+      "first_shown": "2026-11-23",
+      "competitor": "Pika",
       "platform": "meta"
     },
     {
-      "key": "dreamina-bf-short",
-      "title": "CapCut（Dreamina）· US/KR：Dreamina 黑五官方短广告系列（共 3 条，27–32 秒）",
+      "key": "kr-cc-desktop-bf",
+      "title": "CapCut · KR：桌面版黑五「首月 90% OFF、2,000 韩元」达人演示系列（共 10 条）",
       "first_shown": "2026-11-18",
       "competitor": "CapCut",
+      "platform": "google"
+    },
+    {
+      "key": "single-CR12352629588893892609",
+      "title": "Flova · US/KR：AI 主持人口播「Flova 1.5 上线 · 买一年送一年」47 秒（英文横版）",
+      "first_shown": "2026-12-01",
+      "competitor": "Flova",
       "platform": "google"
     },
     {
@@ -615,6 +559,20 @@
       "platform": "meta"
     },
     {
+      "key": "meta-arcads-deniz",
+      "title": "Arcads 达人 deniz.akkabak · US：「AI 达人拿球鞋口播」+「降世神通 Aang 逛伊斯坦布尔」两条（65–79 秒竖屏）",
+      "first_shown": "2026-12-09",
+      "competitor": "Arcads",
+      "platform": "meta"
+    },
+    {
+      "key": "kr-cc-feature-cards",
+      "title": "CapCut · KR：「AI Remove / 一键抠除 / Make your video cinematic」剪辑功能卡系列（共 4 条）",
+      "first_shown": "2025-11-23",
+      "competitor": "CapCut",
+      "platform": "google"
+    },
+    {
       "key": "single-CR09239138114474082305",
       "title": "Flova · KR：达人用 Flova 1.5 剧本生视频做原创短片《去 3000 年的列车》（7:40）",
       "first_shown": "2026-12-01",
@@ -622,73 +580,38 @@
       "platform": "google"
     },
     {
-      "key": "cc-design-us",
-      "title": "CapCut · US：「AI Design boosts creativity」12 秒（设计功能文字卡）",
-      "first_shown": "2026-05-25",
+      "key": "meta-dreamina-capcutpro-us",
+      "title": "Dreamina 达人矩阵 · US：「CapCut Pro 用户登录 Dreamina 领 10 次免费 Seedance 2.0，加 $5 七天无限」",
+      "first_shown": "2026-12-04",
       "competitor": "CapCut",
+      "platform": "meta"
+    },
+    {
+      "key": "meta-dreamina-gta-us",
+      "title": "Dreamina 达人 · US：「我用 Dreamina Canvas 翻拍了爆火的 GTA 视频」系列（Miami、Vice City、米兰版等）",
+      "first_shown": "2026-12-03",
+      "competitor": "CapCut",
+      "platform": "meta"
+    },
+    {
+      "key": "google-pollo-chatgpt-codex",
+      "title": "Pollo AI · US：官方片「Pollo AI 进了 ChatGPT 和 Codex」32 秒（横屏，素材名 MCP_GPT6）",
+      "first_shown": "2026-12-08",
+      "competitor": "Pollo AI",
       "platform": "google"
     },
     {
-      "key": "kr-cc-desktop-bf",
-      "title": "CapCut · KR：桌面版黑五「首月 90% OFF、2,000 韩元」达人演示系列（共 10 条）",
-      "first_shown": "2026-11-18",
+      "key": "meta-dreamina-30d-us",
+      "title": "Dreamina 达人 · US：「最长 30 天无限 Seedance 2.5 + 60 天无限出图」Motion Studio 一块表三条广告",
+      "first_shown": "2026-11-27",
       "competitor": "CapCut",
-      "platform": "google"
+      "platform": "meta"
     },
     {
-      "key": "dreamina-bf-talk-kr",
-      "title": "CapCut（Dreamina）· KR：「0 积分无限用 Seedance 2.5」黑五口播 + 价格表系列（共 3 条，76–98 秒）",
-      "first_shown": "2026-11-25",
-      "competitor": "CapCut",
-      "platform": "google"
-    },
-    {
-      "key": "kr-dreamina-marketing-tut",
-      "title": "Dreamina Marketing Studio · KR：黑五达人教程系列（共 3 条，7–14 分钟）",
-      "first_shown": "2026-11-19",
-      "competitor": "CapCut",
-      "platform": "google"
-    },
-    {
-      "key": "kr-dreamina-canvas-tut",
-      "title": "Dreamina Canvas · KR：韩国达人「用画布做 AI 广告/视频」教程系列（共 4 条，7–14 分钟）",
-      "first_shown": "2026-11-18",
-      "competitor": "CapCut",
-      "platform": "google"
-    },
-    {
-      "key": "kr-cc-english-creators",
-      "title": "CapCut · KR：英文达人长视频「用 AI 做黑五广告 / 剪辑」系列（共 5 条，7–9 分钟）",
-      "first_shown": "2026-11-19",
-      "competitor": "CapCut",
-      "platform": "google"
-    },
-    {
-      "key": "kr-search-ads",
-      "title": "CapCut / Dreamina · KR：搜索文字广告系列（共 2 条）",
-      "first_shown": "2026-11-12",
-      "competitor": "CapCut",
-      "platform": "google"
-    },
-    {
-      "key": "kr-cc-kissed",
-      "title": "CapCut · KR：AI BL 短剧《키스한 사이》（接过吻的关系）连载系列（共 3 条）⚠️亲密向",
-      "first_shown": "2026-11-16",
-      "competitor": "CapCut",
-      "platform": "google"
-    },
-    {
-      "key": "kr-cc-joseon-bl",
-      "title": "CapCut · KR：AI 朝鲜古装 BL 剧连载系列（共 3 条）⚠️亲密向",
-      "first_shown": "2026-11-11",
-      "competitor": "CapCut",
-      "platform": "google"
-    },
-    {
-      "key": "kr-cc-newbl",
-      "title": "CapCut · KR：新 AI BL 网剧「财阀 / 酒店」连载系列（共 3 条）⚠️亲密向",
-      "first_shown": "2026-11-11",
-      "competitor": "CapCut",
+      "key": "google-pollo-magi2",
+      "title": "Pollo AI · US：MAGI-2 主宣片「多镜头脚本、毫秒级剪切」49 秒（横屏，素材名 magi_2_主宣正片）",
+      "first_shown": "2026-12-08",
+      "competitor": "Pollo AI",
       "platform": "google"
     },
     {
@@ -699,6 +622,27 @@
       "platform": "meta"
     },
     {
+      "key": "google-pollo-imessage-meme",
+      "title": "Pollo AI · US：iMessage 聊天梗「忘了给女朋友做视频，Seedance 2.5 补救结果翻车」20 秒（竖屏，素材名 Jev_meme_Imessage聊天）",
+      "first_shown": "2026-12-08",
+      "competitor": "Pollo AI",
+      "platform": "google"
+    },
+    {
+      "key": "meta-dreamina-bf-kr",
+      "title": "Dreamina 黑五达人矩阵 · KR：「$5 七天无限用 Seedance 2.0，CapCut Pro 最多 10 次免费」（韩语达人各做一条作品）",
+      "first_shown": "2026-12-03",
+      "competitor": "CapCut",
+      "platform": "meta"
+    },
+    {
+      "key": "pollo-happywan-launch",
+      "title": "Pollo AI · US：HappyWan 上线主宣片「一次生成 45 秒长镜头」+ 40% OFF（Google、Meta 同片，60 秒横屏）",
+      "first_shown": "2026-12-10",
+      "competitor": "Pollo AI",
+      "platform": "google"
+    },
+    {
       "key": "meta-dreamina-gyaru-kr",
       "title": "Dreamina 达人 Sim3oe · KR：AI 短剧《청담동 갸루며느리》（中文意思「清潭洞辣妹儿媳」）EP.02–EP.03 系列",
       "first_shown": "2026-12-04",
@@ -706,9 +650,30 @@
       "platform": "meta"
     },
     {
+      "key": "google-pollo-nanobanana3",
+      "title": "Pollo AI · US：Nano Banana 3.0 上线片「精准改图、改什么都行、最高 8K」+ 40% OFF（25 秒横屏，素材名 NANO_BANANA_3_LAUNCH_VIDEO）",
+      "first_shown": "2026-12-11",
+      "competitor": "Pollo AI",
+      "platform": "google"
+    },
+    {
       "key": "meta-dreamina-aicrush-kr",
       "title": "Dreamina 达人 Bot.topia · KR：AI 职场短剧《AI 주제에 짝사랑함》（中文意思「区区 AI 竟然暗恋」）EP.01 / EP.03",
       "first_shown": "2026-12-04",
+      "competitor": "CapCut",
+      "platform": "meta"
+    },
+    {
+      "key": "meta-pollo-selfie-anime",
+      "title": "Pollo AI Story Video · US：官方口播「上传一张自拍，当自己动画短片的主角」（2 版，40 秒竖屏）",
+      "first_shown": "2026-12-12",
+      "competitor": "Pollo AI",
+      "platform": "meta"
+    },
+    {
+      "key": "meta-dreamina-kdrama-canvas-kr",
+      "title": "Dreamina 达人 · KR：「用 Codex / Canvas 一次做出一集 K-drama」系列（《오락실의 그녀》、썸 타는 겨울 등，横屏为主）",
+      "first_shown": "2026-12-03",
       "competitor": "CapCut",
       "platform": "meta"
     },
@@ -737,92 +702,65 @@
   "hidden_no_video": [
     {
       "link": null,
+      "competitor": "Higgsfield",
+      "regions": [
+        "US"
+      ],
+      "title": "Higgsfield · US：达人 Gordon Ly 实测 Muse Video 2，评论「MUSE」新用户免费试 7 天",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "title": "CapCut（Dreamina）· US：Seedance 2.6 全球首发——5 位达人同提示词 2.0 vs 2.5 vs 2.6 三格对比",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "title": "CapCut（Dreamina）· US：Seedance 2.6 首发——8 位达人拍一镜到底、奇幻/武术/中世纪微短剧",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "title": "CapCut（Dreamina）· US：圣诞节点 4 条达人片（反转手表广告 / 圣诞老人吊豪车 / 趋势教程）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "title": "CapCut（Dreamina）· US：用 Agent/ChatGPT 接 Dreamina MCP，一个剧本批量出 3 条商品广告",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "title": "CapCut（Dreamina）· US：Seedance 2.6 预热 4 条（AI 重打光 / 图片自动分层 / 多模型聚合）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
       "competitor": "Arcads",
       "regions": [
         "US"
       ],
       "title": "Arcads · US：「ChatGPT / Claude / Grok 帮我建了整个营销团队」——接一次 Arcads MCP，聊天里出脚本、UGC 视频、配音（代投放为主，50 秒–1:29）",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
-      "competitor": "CapCut",
-      "regions": [
-        "US"
-      ],
-      "title": "CapCut · US：圣诞温情 3D 动画短片《A Hero's Christmas》——全片挂「CapCut SEEDANCE 2.5 4K」水印（1:28）",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
-      "competitor": "Kling",
-      "regions": [
-        "US"
-      ],
-      "title": "Kling · US：Kling 4.5 Preview 会员抢先用——一次最长 45 秒、Draft Mode 先 480p 试再出 1080p（Meta 3 条 + Google 2 条）",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
-      "competitor": "Framia",
-      "regions": [
-        "US"
-      ],
-      "title": "Framia · US：Nano Banana 3 上线官宣——四类能力快剪（超写实滑雪、SVG 分层、达人三视图、真人转二次元，58 秒）",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
-      "competitor": "Arcads",
-      "regions": [
-        "US"
-      ],
-      "title": "Arcads · US：「Claude 接上 Arcads = 广告工厂」——查竞品广告库 → 克隆爆款 → AI 演员出 UGC → 发到 Meta（官方 Newsletter 主页 + Solocreatorhub 代投放，1:21–1:55）",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
-      "competitor": "CapCut",
-      "regions": [
-        "US"
-      ],
-      "title": "CapCut · US：达人演示自定义 Skill「一张照片变东京/迪拜/巴黎三城开放世界游戏任务」+ 挑战赛（44 秒）",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "title": "Pollo AI · US：法语达人实测 MAGI-2「抱枕头变成 AI 女友 + 100% AI 换脸换声」（43 秒）",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
-      "competitor": "Arcads",
-      "regions": [
-        "US"
-      ],
-      "title": "Arcads · US：代投放盲测「ChatGPT vs Claude 谁做的电影感商品广告更好」（Ashwagandha 软糖，1:32）",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
-      "competitor": "Pika",
-      "regions": [
-        "US"
-      ],
-      "title": "Pika · US：达人口播「在 ChatGPT 里装 Pika 插件，用 HappyWan 一次出 45 秒」（26 秒竖屏）",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "title": "Pollo AI · US：同题对比系列——「新手 vs 导演」「同一提示词两个模型」（Meta 2 条 + Google 2 条）",
       "reason": "no_video:Meta 没有本地视频"
     },
     {
@@ -849,7 +787,7 @@
       "regions": [
         "US"
       ],
-      "title": "Arcads · US：「AI 分身」——拍一段自拍就生成会说话的数字人，换场景、换语言、换造型（官方 + 达人合作 + 代投放，34 秒–53 秒）",
+      "title": "Arcads · US：「Claude 接上 Arcads = 广告工厂」——查竞品广告库 → 克隆爆款 → AI 演员出 UGC → 发到 Meta（官方 Newsletter 主页 + Solocreatorhub 代投放，1:21–1:55）",
       "reason": "no_video:Meta 没有本地视频"
     },
     {
@@ -867,34 +805,52 @@
       "regions": [
         "US"
       ],
+      "title": "Arcads · US：「AI 分身」——拍一段自拍就生成会说话的数字人，换场景、换语言、换造型（官方 + 达人合作 + 代投放，34 秒–53 秒）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
       "title": "Arcads · US：画布工作流 + 多家模型——GPT Image 2 + Seedance 2 做 Alo 风格广告、Kling 3.0 做热门 Reels、Nano Banana Pro 出 UGC 角色（达人合作为主，10 秒–3:44）",
       "reason": "no_video:Meta 没有本地视频"
     },
     {
       "link": null,
-      "competitor": "Higgsfield",
+      "competitor": "Arcads",
       "regions": [
         "US"
       ],
-      "title": "Higgsfield 达人 armo.ava · US：「Blender 灰模 → 写实森林里的狼」上下对比 23 秒",
+      "title": "Arcads · US：代投放盲测「ChatGPT vs Claude 谁做的电影感商品广告更好」（Ashwagandha 软糖，1:32）",
       "reason": "no_video:Meta 没有本地视频"
     },
     {
       "link": null,
-      "competitor": "Higgsfield",
+      "competitor": "Kling",
       "regions": [
         "US"
       ],
-      "title": "Higgsfield 达人 Gordon Ly · US：「评论 HIGGS 领优惠」最高 7 折 + Seedance 2.5 积分 100% 返现 38 秒（2 条同片）",
+      "title": "Kling · US：Kling 4.5 Preview 会员抢先用——一次最长 45 秒、Draft Mode 先 480p 试再出 1080p（Meta 3 条 + Google 2 条）",
       "reason": "no_video:Meta 没有本地视频"
     },
     {
       "link": null,
-      "competitor": "Pollo AI",
+      "competitor": "CapCut",
       "regions": [
         "US"
       ],
-      "title": "Pollo AI Story Video · US：官方口播「上传一张自拍，当自己动画短片的主角」（2 版，40 秒竖屏）",
+      "title": "CapCut · US：圣诞温情 3D 动画短片《A Hero's Christmas》——全片挂「CapCut SEEDANCE 2.5 4K」水印（1:28）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "title": "CapCut · US：达人演示自定义 Skill「一张照片变东京/迪拜/巴黎三城开放世界游戏任务」+ 挑战赛（44 秒）",
       "reason": "no_video:Meta 没有本地视频"
     },
     {
@@ -908,20 +864,20 @@
     },
     {
       "link": null,
-      "competitor": "Pollo AI",
+      "competitor": "Framia",
       "regions": [
         "US"
       ],
-      "title": "Pollo AI iOS · US：3D 动画小剧「小龙生日吹蜡烛打喷嚏，喷出雪」——App 里「Image to Video」一句提示词出片（30 秒）",
+      "title": "Framia · US：Nano Banana 3 上线官宣——四类能力快剪（超写实滑雪、SVG 分层、达人三视图、真人转二次元，58 秒）",
       "reason": "no_video:Meta 没有本地视频"
     },
     {
       "link": null,
-      "competitor": "Runway",
+      "competitor": "Pollo AI",
       "regions": [
         "US"
       ],
-      "title": "Runway in Claude · US：达人「连上 Runway，把自己放进奇幻场景」口播 2 条（27–30 秒）",
+      "title": "Pollo AI · US：同题对比系列——「新手 vs 导演」「同一提示词两个模型」（Meta 2 条 + Google 2 条）",
       "reason": "no_video:Meta 没有本地视频"
     },
     {
@@ -935,16 +891,426 @@
     },
     {
       "link": null,
+      "competitor": "Runway",
+      "regions": [
+        "US"
+      ],
+      "title": "Runway in Claude · US：达人「连上 Runway，把自己放进奇幻场景」口播 2 条（27–30 秒）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "title": "Pollo AI iOS · US：3D 动画小剧「小龙生日吹蜡烛打喷嚏，喷出雪」——App 里「Image to Video」一句提示词出片（30 秒）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
       "competitor": "CapCut",
       "regions": [
         "US"
       ],
       "title": "CapCut Design Studio · US：「让任何照片摆出新姿势」Poses 功能 22 秒",
       "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "title": "Pollo AI · US：法语达人实测 MAGI-2「抱枕头变成 AI 女友 + 100% AI 换脸换声」（43 秒）",
+      "reason": "no_video:Meta 没有本地视频"
     }
   ],
-  "note": "网页仅展示有可用本地封面的条目；跳过 12 条；网页仅展示有可用本地封面的条目；跳过 14 条；网页仅展示有可用本地封面的条目；跳过 14 条",
+  "note": "网页仅展示有可用本地封面的条目；跳过 11 条；网页仅展示有可用本地封面的条目；跳过 23 条",
   "days": [
+    {
+      "date": "2026-12-21",
+      "regions": {
+        "overseas": {
+          "n": 59,
+          "blocks": [
+            {
+              "kind": "same",
+              "label": "AI 助手 / MCP / Codex 一句话出片",
+              "text": "Dreamina 和 HeyGen 都在推「把 AI 助手接到视频工具里一句话出片」：Dreamina 3 组共 5 条（Google 2 条达人长教程演示 Seedance 2.6 MCP-CLI × Claude Code / Canvas 建整套商业广告、1 条在 GPT-6.3 Astra 里调用 Dreamina 出片；Meta 2 条演示用 Agent/ChatGPT 接 Dreamina MCP「一剧三品」批量出广告）；HeyGen 在 Google 新开 1 条 18 秒极简片，在 Claude 说「这周懒得拍」就自动调用个人数字人 MCP 出口播视频。",
+              "cards": [
+                {
+                  "key": "google-dreamina-codex-canvas-us",
+                  "n": 2,
+                  "ids": [
+                    "CR11992910341093720065",
+                    "CR17566114879964708865"
+                  ]
+                },
+                {
+                  "key": "google-dreamina-gpt-astra-us",
+                  "n": 1,
+                  "ids": [
+                    "CR15586386194915655681"
+                  ]
+                },
+                {
+                  "key": "meta-dreamina-sd26-mcp-us",
+                  "n": 2,
+                  "ids": [
+                    "2373785170052602",
+                    "1162408089970224"
+                  ]
+                },
+                {
+                  "key": "google-heygen-mcp-us",
+                  "n": 1,
+                  "ids": [
+                    "CR10666933677734232065"
+                  ]
+                }
+              ],
+              "n": 6,
+              "brands": [
+                "Dreamina",
+                "HeyGen"
+              ]
+            },
+            {
+              "kind": "same",
+              "label": "新模型首发与多代实测",
+              "text": "Dreamina、Flova 和 Higgsfield 都在拿新模型首发拉新：Dreamina 在 Meta 集中铺开 Seedance 2.6 全球首发合作达人片，3 组共 17 条（5 条 2.0 vs 2.5 vs 2.6 三格同题对比、8 条一镜到底 MV 与奇幻/复古/武术微短剧、4 条预热配 AI 重打光与图层拆分）；Flova 在 Google 投了 1 条 HappyWan 首发跑车大片，左上角全程挂「0 积分无限用」；Higgsfield 在 Meta 新开 1 条达人实测 Muse Video 2，评论「MUSE」领新用户 7 天免费。",
+              "cards": [
+                {
+                  "key": "meta-dreamina-sd26-compare-us",
+                  "n": 5,
+                  "ids": [
+                    "1708935904211648",
+                    "2227906794469252",
+                    "1684112820054764",
+                    "2167622913921505",
+                    "1144369045259464"
+                  ]
+                },
+                {
+                  "key": "meta-dreamina-sd26-drama-us",
+                  "n": 8,
+                  "ids": [
+                    "1494554916076096",
+                    "1517791893625280",
+                    "1741206437524890",
+                    "1664720375353393",
+                    "1635986717833932",
+                    "1535126611881733",
+                    "1506348340871360",
+                    "1714914769982274"
+                  ]
+                },
+                {
+                  "key": "meta-dreamina-sd26-teaser-us",
+                  "n": 4,
+                  "ids": [
+                    "1950043462633793",
+                    "1647011883774215",
+                    "28930441909969234",
+                    "1190825716635566"
+                  ]
+                },
+                {
+                  "key": "google-flova-happywan-kr",
+                  "n": 1,
+                  "ids": [
+                    "CR12524511018983882753"
+                  ]
+                },
+                {
+                  "key": "meta-higgsfield-muse2-us",
+                  "n": 1,
+                  "ids": [
+                    "3673459019480190"
+                  ]
+                }
+              ],
+              "n": 19,
+              "brands": [
+                "Dreamina",
+                "Flova",
+                "Higgsfield"
+              ]
+            },
+            {
+              "kind": "same",
+              "label": "电商产品图 / 团队批量出广告",
+              "text": "Flova 和 Dreamina 都在 Google 瞄准电商与营销团队的批量出片需求：Flova 新开 2 条（耳机产品图转秀场大片、简报一键生成香水商业广告）；Dreamina 新开 2 条 Dreamina for Teams 真人女达人口播，主打产品素材库、批量出圣诞素材并省约 80% 成本。",
+              "cards": [
+                {
+                  "key": "google-flova-product-ads",
+                  "n": 2,
+                  "ids": [
+                    "CR04421346992152641537",
+                    "CR06483432671534907393"
+                  ]
+                },
+                {
+                  "key": "google-dreamina-teams-ugc-us",
+                  "n": 2,
+                  "ids": [
+                    "CR04614491602734284801",
+                    "CR12472147052588957697"
+                  ]
+                }
+              ],
+              "n": 4,
+              "brands": [
+                "Flova",
+                "Dreamina"
+              ]
+            },
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Dreamina 在 Google 另新开 3 条「多模型一站式工作台」价格片，以「还在为 5 个 AI 工具付费吗？」开场，主打 HappyWan 45 秒长镜头与「低至 $0.013/秒」。",
+              "cards": [
+                {
+                  "key": "google-dreamina-allinone-price-us",
+                  "n": 3,
+                  "ids": [
+                    "CR18116907808195608577",
+                    "CR17176781385982017537",
+                    "CR17107494561246085121"
+                  ]
+                }
+              ],
+              "n": 3,
+              "brands": [
+                "Dreamina"
+              ]
+            },
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Dreamina 在 Meta 另投 4 条圣诞节点合作达人片（圣诞夜以为被开除反转手表广告、圣诞老人吊装跑车送礼、变装趋势教程），多以 $5 体验或评论「DREAMINA」收口。",
+              "cards": [
+                {
+                  "key": "meta-dreamina-sd26-christmas-us",
+                  "n": 4,
+                  "ids": [
+                    "30940438512229651",
+                    "1820239569270854",
+                    "2016211799371552",
+                    "1439762921316528"
+                  ]
+                }
+              ],
+              "n": 4,
+              "brands": [
+                "Dreamina"
+              ]
+            },
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Dreamina 在 Google 另铺 3 条 11–12 秒极简纯色功能卡，分别单点推 Seed Audio 1.5 配音配乐、Seedance 图生视频和 Nano Banana 改图。",
+              "cards": [
+                {
+                  "key": "google-dreamina-feature-cards-us",
+                  "n": 3,
+                  "ids": [
+                    "CR09733791353380274177",
+                    "CR08396283836702392321",
+                    "CR14998279415450828801"
+                  ]
+                }
+              ],
+              "n": 3,
+              "brands": [
+                "Dreamina"
+              ]
+            },
+            {
+              "kind": "single",
+              "label": "",
+              "text": "HeyGen 在 Google 另投 1 条 8 分钟达人教程（Jon Law），封面用真人与 AI 分身同框加箭头对比，主打一步步做出逼真个人数字人。",
+              "cards": [
+                {
+                  "key": "google-heygen-avatar-tut-us",
+                  "n": 1,
+                  "ids": [
+                    "CR08825383642604765185"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "HeyGen"
+              ]
+            },
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Framia 在 Google 投了 1 条 22 秒横屏文生动漫广告，展示一句话生成冰火双龙城市对决打斗大片。",
+              "cards": [
+                {
+                  "key": "google-framia-anime-battle",
+                  "n": 1,
+                  "ids": [
+                    "CR04770649466791264257"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "Framia"
+              ]
+            }
+          ],
+          "topview": "今天海外焦点是 Dreamina 携 Seedance 2.6 全球首发铺开 23 条 Meta 达人矩阵（三代对比、一镜到底短剧、圣诞反转、MCP 批量出片），同时在 Google 打「多模型合一 + $0.013/秒」价格战；HeyGen 也跟进 Claude MCP 一句话出数字人。Topview 可直接用「不用配 MCP、贴商品链接一键出同款 UGC/商业片」承接效率需求，价格钩子打 T1「Seedance 2.5 一样的效果，3.8折的价格」或 Wan 3.0「30 秒 720p 只要 $1.20，365 天无限」，并借三格同题对比和圣诞情绪反转结构跑转化。",
+          "no_video": [
+            {
+              "brand": "Pollo AI",
+              "n": 6
+            },
+            {
+              "brand": "Framia",
+              "n": 4
+            },
+            {
+              "brand": "Kling",
+              "n": 4
+            },
+            {
+              "brand": "Creatify",
+              "n": 1
+            },
+            {
+              "brand": "CapCut",
+              "n": 1
+            },
+            {
+              "brand": "Arcads",
+              "n": 1
+            },
+            {
+              "brand": "HeyGen",
+              "n": 1
+            }
+          ],
+          "excluded_n": 0,
+          "excluded": []
+        },
+        "korea": {
+          "n": 51,
+          "blocks": [
+            {
+              "kind": "same",
+              "label": "新模型首发与能力实测",
+              "text": "Kling、Flova 和 Vidu 都在韩国 Google 投了新模型能力实测：Kling 新开 1 条 40 秒 4.5 预览片（主打 45 秒长镜头与多风格大片）；Flova 投了 1 条 HappyWan 首发跑车大片并全程挂「0 积分无限用」；Vidu 新开 4 条 Vidu Q4 预览版（16 秒微型悬疑多镜头反转与双人短剧情绪音画同步，底部叠提示词条）。",
+              "cards": [
+                {
+                  "key": "kling-45-preview-kr",
+                  "n": 1,
+                  "ids": [
+                    "CR05293321285630164993"
+                  ]
+                },
+                {
+                  "key": "google-flova-happywan-kr",
+                  "n": 1,
+                  "ids": [
+                    "CR14048917095563919361"
+                  ]
+                },
+                {
+                  "key": "google-vidu-q4-kr",
+                  "n": 4,
+                  "ids": [
+                    "CR17633305210904379393",
+                    "CR15381505397219131393",
+                    "CR17090399354457423873",
+                    "CR15216761171982942209"
+                  ]
+                }
+              ],
+              "n": 6,
+              "brands": [
+                "Kling",
+                "Flova",
+                "Vidu"
+              ]
+            },
+            {
+              "kind": "same",
+              "label": "电商产品图与 AI 数字人 UGC 广告",
+              "text": "Flova 和 Dreamina 都在韩国 Google 推电商与广告制作能力：Flova 新开 3 条（耳机产品图转大片横/方版、香水商业广告竖版）；Dreamina 新开 4 条 10 秒韩语大字功能快卡，覆盖 AI 数字人制作 UGC 广告、图生视频、Nano Banana 改图与 Seed Audio 1.5 正式版配音。",
+              "cards": [
+                {
+                  "key": "google-flova-product-ads",
+                  "n": 3,
+                  "ids": [
+                    "CR11941837201349804033",
+                    "CR16495497593132941313",
+                    "CR04867766305215741953"
+                  ]
+                },
+                {
+                  "key": "google-dreamina-kr-cards",
+                  "n": 4,
+                  "ids": [
+                    "CR08560823552775815169",
+                    "CR03970292138066837505",
+                    "CR12567857340763602945",
+                    "CR13563152858412482561"
+                  ]
+                }
+              ],
+              "n": 7,
+              "brands": [
+                "Flova",
+                "Dreamina"
+              ]
+            },
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Framia 在韩国 Google 另投 2 条竖屏拉新片：1 条博主口播演示用画布做 4 人女团星光舞台 AI 音乐 MV，1 条 22 秒一句话文生动漫冰火双龙打斗。",
+              "cards": [
+                {
+                  "key": "google-framia-mv-kr",
+                  "n": 1,
+                  "ids": [
+                    "CR10603022090468589569"
+                  ]
+                },
+                {
+                  "key": "google-framia-anime-battle",
+                  "n": 1,
+                  "ids": [
+                    "CR01455366822348980225"
+                  ]
+                }
+              ],
+              "n": 2,
+              "brands": [
+                "Framia"
+              ]
+            }
+          ],
+          "topview": "今天韩国 Google 集中出现三家新模型实测（Kling 4.5、Flova HappyWan 0 积分无限用、Vidu Q4 短剧音画同步），同时 Flova 和 Dreamina 都在推电商产品图与 AI 数字人 UGC 广告。Topview 在韩国区可直接做 10 秒韩语大字功能卡对标 Dreamina，首屏打 AI 数字人 UGC 广告 + Seedance 2.5「30 天无限」或 Wan 3.0「30 秒 720p 只要 $1.20，365 天无限」。",
+          "no_video": [
+            {
+              "brand": "CapCut",
+              "n": 32
+            },
+            {
+              "brand": "Kling",
+              "n": 4
+            }
+          ],
+          "excluded_n": 0,
+          "excluded": []
+        }
+      }
+    },
     {
       "date": "2026-12-18",
       "regions": {
@@ -1646,252 +2012,1278 @@
           "excluded": []
         }
       }
-    },
-    {
-      "date": "2026-12-14",
-      "regions": {
-        "overseas": {
-          "n": 26,
-          "blocks": [
-            {
-              "kind": "same",
-              "label": "新模型 HappyWan 上线",
-              "text": "Pollo AI 和 Pika 都在抢新模型 HappyWan（单次生成 45 秒）：Pollo 投了 2 条 60 秒主宣片（Google、Meta 同片，用进度条和计时器演「一镜到底」，挂 40% OFF）；Pika 投了 1 条达人口播，讲「在 ChatGPT 里装 Pika 插件，选 HappyWan 一次出 45 秒」。",
-              "cards": [
-                {
-                  "key": "pollo-happywan-launch",
-                  "n": 2,
-                  "ids": [
-                    "CR15714790461342220289",
-                    "1641453390980337"
-                  ]
-                },
-                {
-                  "key": "meta-pika-happywan-chatgpt",
-                  "n": 1,
-                  "ids": [
-                    "40615591421389602"
-                  ]
-                }
-              ],
-              "n": 3,
-              "brands": [
-                "Pollo AI",
-                "Pika"
-              ]
-            },
-            {
-              "kind": "single",
-              "label": "",
-              "text": "Pollo AI 继续猛推 Story Video（一句话出短剧 / 动画）共 12 条：官方「评论 STORY」口播换成西语、阿语、葡语、英语 5 条；官方「上传一张自拍当动画主角」2 条；达人 4 条（法语「没有演员的 20 集短剧」、贴爆款卡通链接做同款、圣诞动画）；分镜和成片同屏的 App 下载片 1 条。",
-              "cards": [
-                {
-                  "key": "meta-pollo-story-drama",
-                  "n": 5,
-                  "ids": [
-                    "1386025403496515",
-                    "1462876842114932",
-                    "3472968269556569",
-                    "1410041684342514",
-                    "1137236405780989"
-                  ]
-                },
-                {
-                  "key": "meta-pollo-story-creators",
-                  "n": 4,
-                  "ids": [
-                    "1187874303778287",
-                    "1193779936509330",
-                    "1868362441037923",
-                    "1334108878842892"
-                  ]
-                },
-                {
-                  "key": "google-pollo-story",
-                  "n": 1,
-                  "ids": [
-                    "3307499312778314"
-                  ]
-                },
-                {
-                  "key": "meta-pollo-selfie-anime",
-                  "n": 2,
-                  "ids": [
-                    "1747149677122488",
-                    "2361750561290915"
-                  ]
-                }
-              ],
-              "n": 12,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "single",
-              "label": "",
-              "text": "Pollo AI 投了 5 条「接进 Claude / ChatGPT 出片」达人素材：GTA 6 风短片、贴亚马逊链接出商品广告、一句话出动画、写字楼灯光秀，每人一个 9 折码。",
-              "cards": [
-                {
-                  "key": "meta-pollo-mcp-gta",
-                  "n": 5,
-                  "ids": [
-                    "CR02260664806572818433",
-                    "1832501441176502",
-                    "2401901890626173",
-                    "1168596396156533",
-                    "1697730805271190"
-                  ]
-                }
-              ],
-              "n": 5,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "single",
-              "label": "",
-              "text": "Pollo AI 另投了 1 条 Nano Banana 3.0 改图上线片（同一条纽约街连改三次）和 1 条「原图 vs AI 婚礼视频」对比片。",
-              "cards": [
-                {
-                  "key": "google-pollo-nanobanana3",
-                  "n": 1,
-                  "ids": [
-                    "CR17222276978116132865"
-                  ]
-                },
-                {
-                  "key": "google-pollo-recast",
-                  "n": 1,
-                  "ids": [
-                    "1843821783992478"
-                  ]
-                }
-              ],
-              "n": 2,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "single",
-              "label": "",
-              "text": "Dreamina 投了 1 条团队版品牌案例：虚构香水品牌讲「锁住品牌素材、logo 不变形」，结尾「按单人价多拿 25% 积分」。",
-              "cards": [
-                {
-                  "key": "dreamina-teams-brand-us",
-                  "n": 1,
-                  "ids": [
-                    "CR13181286972527738881"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Dreamina"
-              ]
-            },
-            {
-              "kind": "late",
-              "label": "晚收录",
-              "text": "晚收录：Dreamina 有 3 条以前没展示过的素材，首投 12-03，Google 透明度中心晚收录，12-14 才第一次扫到，补在今天。",
-              "cards": [
-                {
-                  "key": "dreamina-late-1203-canvas-creators-us",
-                  "n": 2,
-                  "ids": [
-                    "CR02746306448177758209",
-                    "CR12781030105400999937"
-                  ],
-                  "late": true
-                },
-                {
-                  "key": "dreamina-late-1203-unlimited-passes-us",
-                  "n": 1,
-                  "ids": [
-                    "CR02556222877967843329"
-                  ],
-                  "late": true
-                }
-              ],
-              "n": 3,
-              "brands": [
-                "Dreamina"
-              ]
-            }
-          ],
-          "topview": "12-14 海外几乎被 Pollo AI 包场（Story Video 短剧、MCP 接聊天助手、HappyWan、Nano Banana 3.0 全线铺），HappyWan 是 Pollo 和 Pika 同时在抢的新卖点。Topview 先跟最多人做的「一句话出短剧」：做「一句话 → 一集家庭反转短剧」口播 + 多语种配音版，第一屏放 Seedance 2.5「30 天无限」，对比时说 T1「Seedance 2.5 一样的效果，3.8折的价格」。",
-          "no_video": [],
-          "excluded_n": 2,
-          "excluded": [
-            {
-              "id": "CR06574858025457156097",
-              "brand": "Creatify",
-              "regions": [
-                "US"
-              ],
-              "reason": "首投 09-25，距当天 80 天，超出 7 天窗口（Google 透明度中心晚收录）；超过 14 天，暂不自动放出"
-            },
-            {
-              "id": "CR01758579831135535105",
-              "brand": "HeyGen",
-              "regions": [
-                "US"
-              ],
-              "reason": "首投 10-01，距当天 74 天，超出 7 天窗口（Google 透明度中心晚收录）；超过 14 天，暂不自动放出"
-            }
-          ]
-        },
-        "korea": {
-          "n": 2,
-          "blocks": [
-            {
-              "kind": "single",
-              "label": "",
-              "text": "Higgsfield 在韩国 Google 上投了 1 条达人付费评测（频道 feeel.d，7 分 31 秒）：同一个题目「45 秒室内建筑漫游」，用 HappyWan 和 Seedance 2.5 各做一条并排比哪边更自然，再比生成时间和费用，结尾给 75% 折扣码。",
-              "cards": [
-                {
-                  "key": "single-CR18272213825618968577",
-                  "n": 1,
-                  "ids": [
-                    "CR18272213825618968577"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Higgsfield"
-              ]
-            },
-            {
-              "kind": "single",
-              "label": "",
-              "text": "Vidu 在韩国 Google 上投了 1 条圣诞短片（22 秒）：戴圣诞帽的橘猫在雪夜礼盒堆里，先露一下「照片 + 提示词」界面，结尾「用 Vidu 做你的圣诞视频」，不讲价格。首投 12-09，透明度中心今天才收录。",
-              "cards": [
-                {
-                  "key": "single-CR02936965612724813825",
-                  "n": 1,
-                  "ids": [
-                    "CR02936965612724813825"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Vidu"
-              ]
-            }
-          ],
-          "topview": "韩国区今天只有 2 条新素材，两家路子不同：Higgsfield 用达人长评测「同题对比两个模型」，Vidu 用节日成片「圣诞短片」。Topview 两头都能接：① 学对比但换成自家两个模型——同一句提示词在 Topview 里用 Seedance 2.5 和 T1 各出一条，画面一样，结尾「Seedance 2.5 一样的效果，3.8折的价格（T1）」；② 圣诞前做韩语「一张宠物照 / 商品图 → 圣诞短片」，结尾「Seedance 2.5 30 天无限」。",
-          "no_video": [],
-          "excluded_n": 0,
-          "excluded": []
-        }
-      }
     }
   ],
   "cards": {
+    "google-dreamina-codex-canvas-us": {
+      "key": "google-dreamina-codex-canvas-us",
+      "brand": "Dreamina",
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "产品功能演示",
+      "short_title": "达人长教程：Seedance 2.6 × Codex",
+      "title": "CapCut（Dreamina）· US：YouTube 达人长教程（Codex/MCP 建整套广告与画布商业片，仅看封面与标题）",
+      "analysis": "为什么做：借 Seedance 2.6 首发节点，通过科技/AI 达人长视频教育重度用户用 MCP-CLI 和 Dreamina Canvas 做整套商业广告。\n画面：2 条均为 >6 分钟 YouTube 达人长教程（本条仅看了封面与标题，网页内嵌播放）：① Aivoxy（6 分 17 秒）封面把「Seedance 2.6 MCP-CLI × Claude Code」放在顶部，中间是手持产品的达人与商品特写，底部大字「FULL GUIDE」；② TeckMan AI（8 分 07 秒）封面用醒目黄绿大字「COMMERCIAL ADVERTISEMENT」配三张黑色耳机商业图和真人达人指镜头，右下角标 Dreamina AI Seedance 2.6。\n可借鉴：封面直接给「具体商品（耳机/硬件）+ 商业广告大字 + 模型版本号」，点击意图比泛泛谈 AI 视频高得多。\n对 Topview：海外长教程投放可合作同类型 AI 电商博主，对比「配 MCP/CLI 的门槛」与 Topview 贴商品链接一键出片的省事体验。",
+      "cover": "media/ads_google_CR17566114879964708865.jpg",
+      "versions": [
+        {
+          "id": "CR17566114879964708865",
+          "plat": "google",
+          "fs": "2026-12-19",
+          "adv": "WHATECH MOBILE CO., LIMITED",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR10748871423129812993/creative/CR17566114879964708865?region=US",
+          "cover": "media/ads_google_CR17566114879964708865.jpg",
+          "video": "",
+          "yt_id": "Ynw5ajtQYSM",
+          "dur": 487,
+          "orient": "land"
+        },
+        {
+          "id": "CR11992910341093720065",
+          "plat": "google",
+          "fs": "2026-12-19",
+          "adv": "WHATECH MOBILE CO., LIMITED",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR10748871423129812993/creative/CR11992910341093720065?region=US",
+          "cover": "media/ads_google_CR11992910341093720065.jpg",
+          "video": "",
+          "yt_id": "UQWwIvqtmmY",
+          "dur": 377,
+          "orient": "land"
+        }
+      ],
+      "series_n": 2,
+      "window_n": 2
+    },
+    "google-dreamina-gpt-astra-us": {
+      "key": "google-dreamina-gpt-astra-us",
+      "brand": "Dreamina",
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "产品功能演示",
+      "short_title": "在 GPT 里调用 Dreamina 出大片",
+      "title": "CapCut（Dreamina）· US：在 GPT-6.3 Astra 对话框调用 Dreamina 生成电影感短广告（47 秒）",
+      "analysis": "为什么做：蹭大模型入口流量，强调不用离开聊天框就能调用 Dreamina 生成广告短片。\n画面：47 秒竖屏，白底对话界面打出「...shorts with Dreamina」后直接切换街头人物、豪车和电影感女主特写等 Seedance 2.5 成片片段，节奏紧凑。\n可借鉴：把「一句话指令」到「成片高光」的切换压在 3 秒内，视觉冲击直接。\n对 Topview：可突出 Topview 内置的电商脚本与爆款复刻工作流，不靠手搓长提示词也能直接出可投广告。",
+      "cover": "media/ads_google_CR15586386194915655681.jpg",
+      "versions": [
+        {
+          "id": "CR15586386194915655681",
+          "plat": "google",
+          "fs": "2026-12-17",
+          "adv": "Tiktok Pte. Ltd.",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR09122903337233022977/creative/CR15586386194915655681?region=US",
+          "cover": "media/ads_google_CR15586386194915655681.jpg",
+          "video": "media/ads_google_CR15586386194915655681.mp4",
+          "yt_id": "KNBL_37p0gY",
+          "dur": 47,
+          "orient": "port"
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1
+    },
+    "meta-dreamina-sd26-mcp-us": {
+      "key": "meta-dreamina-sd26-mcp-us",
+      "brand": "Dreamina",
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "Dreamina MCP × ChatGPT 出广告",
+      "title": "CapCut（Dreamina）· US：用 Agent/ChatGPT 接 Dreamina MCP，一个剧本批量出 3 条商品广告",
+      "analysis": "为什么做：主推 Dreamina MCP & CLI 新能力，强调「写一个故事框架，让 AI 助手自动换商品批量出多条创意广告」。\n画面：① YV Studio 以「睡不着结果鬼搬进卧室」恐怖反转开场，切入 Dreamina × ChatGPT Plugins & CLI 界面，说明「一剧三品」并带 7 天体验与价格表；② Primal Survival BG 让大脚怪穿鞋，一个故事直接产出熔岩红、苔藓绿、冰川白三款 STOMP 运动鞋广告。\n可借鉴：「一个爆款剧本套 3 个 SKU」直击跨境多 SKU 卖家的测品刚需。\n对 Topview：Topview 无需折腾 MCP/CLI，可主打「同个爆款模板，换 3 个商品链接 3 分钟出 3 条带货广告」。",
+      "cover": "media/ads_meta_2373785170052602.jpg",
+      "versions": [
+        {
+          "id": "2373785170052602",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "Primal Survival BG with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2373785170052602",
+          "cover": "media/ads_meta_2373785170052602.jpg",
+          "video": "media/ads_meta_2373785170052602.mp4",
+          "orient": "port",
+          "dur": 133
+        },
+        {
+          "id": "1162408089970224",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "YV Studio with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1162408089970224",
+          "cover": "media/ads_meta_1162408089970224.jpg",
+          "video": "media/ads_meta_1162408089970224.mp4",
+          "orient": "port",
+          "dur": 89
+        }
+      ],
+      "series_n": 2,
+      "window_n": 2
+    },
+    "google-heygen-mcp-us": {
+      "key": "google-heygen-mcp-us",
+      "brand": "HeyGen",
+      "competitor": "HeyGen",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "产品功能演示",
+      "short_title": "Claude 接 HeyGen MCP 出数字人",
+      "title": "HeyGen · US：在 Claude 说「这周懒得拍」，MCP 自动调个人数字人出片（18 秒）",
+      "analysis": "为什么做：借 Claude MCP 生态热点，把「不想自己架相机拍周更视频」的创作者痛点做成极简产品演示。\n画面：18 秒横屏白底极简风：Claude 聊天框打出「I'm too tired to film this week」，立刻弹出 HeyGen personal avatar 调用卡片（依次勾选读脚本→找个人分身→匹配音色→用你的脸→生成视频），随即弹出穿米色高领毛衣的真人数字人开口播报，最后落 HeyGen Logo。\n可借鉴：18 秒只讲一个动作——「懒得拍→一句话→分身替你讲」，白底 UI 极其干净，3 秒就能看懂。\n对 Topview：Topview 的数字人/口播广告也可拍同款 15–20 秒极简片，把「不想出镜拍带货视频→贴产品链接→AI 分身替你拍 10 条」讲透。",
+      "cover": "media/ads_google_CR10666933677734232065.jpg",
+      "versions": [
+        {
+          "id": "CR10666933677734232065",
+          "plat": "google",
+          "fs": "2026-12-18",
+          "adv": "HeyGen Technology Inc.",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR00243232596497006593/creative/CR10666933677734232065?region=US",
+          "cover": "media/ads_google_CR10666933677734232065.jpg",
+          "video": "media/ads_google_CR10666933677734232065.mp4",
+          "yt_id": "1binne1YLKM",
+          "dur": 18,
+          "orient": "land"
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1
+    },
+    "meta-dreamina-sd26-compare-us": {
+      "key": "meta-dreamina-sd26-compare-us",
+      "brand": "Dreamina",
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "模型或效果对比",
+      "short_title": "Seedance 2.0/2.5/2.6 同题对比",
+      "title": "CapCut（Dreamina）· US：Seedance 2.6 全球首发——5 位达人同提示词 2.0 vs 2.5 vs 2.6 三格对比",
+      "analysis": "为什么做：配合 Seedance 2.6 全球独家首发，用最直观的「同提示词三代模型同屏对比」证明 45 秒长镜头、70 个参考图/视频/音频与动作控制升级。\n画面：5 位合作达人（Idris AI Creative、YV Studio ×2、Deikreastudio、KYOTO Studio）统一采用上中下三格竖屏分屏，标出「2.0 vs 2.5 vs 2.6」，题材覆盖机甲打斗、动漫动作、日式室内运镜与 45s/70 refs 参数卡片，片尾普遍挂「10 次免费生成」或「20% OFF / Codex 福利」。\n可借鉴：三代同屏对比把模型进步可视化，观众不用懂技术参数，看 3 秒就能看出动作连贯度和画质差距。\n对 Topview：当 Topview 上新模型或推 T1 时，可直接复用「三格同题盲测/对比」模板，把 T1「Seedance 2.5 一样的效果，3.8折的价格」放在对比结果页收口。",
+      "cover": "media/ads_meta_2227906794469252.jpg",
+      "versions": [
+        {
+          "id": "2227906794469252",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "YV Studio with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2227906794469252",
+          "cover": "media/ads_meta_2227906794469252.jpg",
+          "video": "media/ads_meta_2227906794469252.mp4",
+          "orient": "port",
+          "dur": 55
+        },
+        {
+          "id": "2167622913921505",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "YV Studio with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2167622913921505",
+          "cover": "media/ads_meta_2167622913921505.jpg",
+          "video": "media/ads_meta_2167622913921505.mp4",
+          "orient": "port",
+          "dur": 77
+        },
+        {
+          "id": "1708935904211648",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "Idris AI Creative with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1708935904211648",
+          "cover": "media/ads_meta_1708935904211648.jpg",
+          "video": "media/ads_meta_1708935904211648.mp4",
+          "orient": "port",
+          "dur": 60
+        },
+        {
+          "id": "1684112820054764",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "Deikreastudio with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1684112820054764",
+          "cover": "media/ads_meta_1684112820054764.jpg",
+          "video": "media/ads_meta_1684112820054764.mp4",
+          "orient": "port",
+          "dur": 39
+        },
+        {
+          "id": "1144369045259464",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "KYOTO Studio with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1144369045259464",
+          "cover": "media/ads_meta_1144369045259464.jpg",
+          "video": "media/ads_meta_1144369045259464.mp4",
+          "orient": "port",
+          "dur": 78
+        }
+      ],
+      "series_n": 5,
+      "window_n": 5
+    },
+    "meta-dreamina-sd26-drama-us": {
+      "key": "meta-dreamina-sd26-drama-us",
+      "brand": "Dreamina",
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "短剧/故事",
+      "short_title": "Seedance 2.6 一镜到底与微短剧",
+      "title": "CapCut（Dreamina）· US：Seedance 2.6 首发——8 位达人拍一镜到底、奇幻/武术/中世纪微短剧",
+      "analysis": "为什么做：用强叙事和长镜头成片打透创作者圈层，证明 Seedance 2.6 能稳定拍完一整段故事而不崩角色。\n画面：8 条合作达人成片风格高度多元：① iris.maker（横屏）12 秒 6 场景一镜到底唱跳 MV「One take. No cut」，片尾送 10 次免费；② jun23151 两条韩文奇幻微短剧（藏在杉树后的白发巨人、悬崖边守护孩童的般若）后接 Dreamina Canvas 界面拆解；③ memoriescore 1998 复古片场微剧情 + $5 7 天无限；④ Anilardo 30 秒中世纪骑士战场动作戏；⑤ Coding Stella 单画布做 3 角色悬疑短剧流程 + $5 7 天无限；⑥ farhan_asrori 印尼武术大叔护肉丸输给猫搞笑短片；⑦ bastenjar 19 秒极简数字「26」悬念预告。\n可借鉴：同一波首发不重复单一画风，而是按「一镜到底 MV / 奇幻微剧 / 复古剧情 / 喜剧反转 / 动作戏」铺开，每条都在片尾带 Canvas 界面或 $5 体验钩子。\n对 Topview：短剧与一镜到底演示很吸自然分享，Topview 若做品宣/拉新可挑「搞笑反转带货微短剧」方向，兼顾完播和电商转化。",
+      "cover": "media/ads_meta_1741206437524890.jpg",
+      "versions": [
+        {
+          "id": "1741206437524890",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "𝒎𝒆𝒎𝒐𝒓𝒊𝒆𝒔𝒄𝒐𝒓𝒆 with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1741206437524890",
+          "cover": "media/ads_meta_1741206437524890.jpg",
+          "video": "media/ads_meta_1741206437524890.mp4",
+          "orient": "port",
+          "dur": 47
+        },
+        {
+          "id": "1714914769982274",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "iris.maker with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1714914769982274",
+          "cover": "media/ads_meta_1714914769982274.jpg",
+          "video": "media/ads_meta_1714914769982274.mp4",
+          "orient": "land",
+          "dur": 84
+        },
+        {
+          "id": "1664720375353393",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "Anilardo with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1664720375353393",
+          "cover": "media/ads_meta_1664720375353393.jpg",
+          "video": "media/ads_meta_1664720375353393.mp4",
+          "orient": "port",
+          "dur": 30
+        },
+        {
+          "id": "1635986717833932",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "Coding Stella with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1635986717833932",
+          "cover": "media/ads_meta_1635986717833932.jpg",
+          "video": "media/ads_meta_1635986717833932.mp4",
+          "orient": "port",
+          "dur": 94
+        },
+        {
+          "id": "1535126611881733",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "bastenjar with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1535126611881733",
+          "cover": "media/ads_meta_1535126611881733.jpg",
+          "video": "media/ads_meta_1535126611881733.mp4",
+          "orient": "port",
+          "dur": 19
+        },
+        {
+          "id": "1517791893625280",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "jun23151 with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1517791893625280",
+          "cover": "media/ads_meta_1517791893625280.jpg",
+          "video": "media/ads_meta_1517791893625280.mp4",
+          "orient": "land",
+          "dur": 43
+        },
+        {
+          "id": "1506348340871360",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "farhan_asrori with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1506348340871360",
+          "cover": "media/ads_meta_1506348340871360.jpg",
+          "video": "media/ads_meta_1506348340871360.mp4",
+          "orient": "port",
+          "dur": 70
+        },
+        {
+          "id": "1494554916076096",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "jun23151 with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1494554916076096",
+          "cover": "media/ads_meta_1494554916076096.jpg",
+          "video": "media/ads_meta_1494554916076096.mp4",
+          "orient": "land",
+          "dur": 45
+        }
+      ],
+      "series_n": 8,
+      "window_n": 8
+    },
+    "meta-dreamina-sd26-teaser-us": {
+      "key": "meta-dreamina-sd26-teaser-us",
+      "brand": "Dreamina",
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "Seedance 2.6 预热：改光与分层",
+      "title": "CapCut（Dreamina）· US：Seedance 2.6 预热 4 条（AI 重打光 / 图片自动分层 / 多模型聚合）",
+      "analysis": "为什么做：用「Seedance 2.6 即将上线、Dreamina 独家首发」做钩子，同时用当下就能用的 Nano Banana 3 改光、分层等实用功能承接点击，评论「Dreamina」引流。\n画面：4 条均为竖屏预热卡：① CORE AI（Move the light. Change the mood.）与 ② Alphenex（Relight any photo with AI）演示一键拖动光源改变静物/人像光影；③ Alphenex 另一条演示「AI just split this image into layers」把成图拆成可编辑图层；④ alitaxm.ai 展示女巫短片 + Dreamina 聚合 Nano Banana 3 / HappyWan / PixVerse V7 界面。\n可借鉴：「预告重磅新模型 + 先给你看一个立即可用的爽点小功能（改光/分层）」，既蹭热度又不空转。\n对 Topview：预告新能力时可配一个立即可用的电商痛点功能（如商品图一键换场景/换光影），避免纯预告转化低。",
+      "cover": "media/ads_meta_28930441909969234.jpg",
+      "versions": [
+        {
+          "id": "28930441909969234",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "CORE AI with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=28930441909969234",
+          "cover": "media/ads_meta_28930441909969234.jpg",
+          "video": "media/ads_meta_28930441909969234.mp4",
+          "orient": "port",
+          "dur": 24
+        },
+        {
+          "id": "1950043462633793",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "alitaxm.ai with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1950043462633793",
+          "cover": "media/ads_meta_1950043462633793.jpg",
+          "video": "media/ads_meta_1950043462633793.mp4",
+          "orient": "port",
+          "dur": 122
+        },
+        {
+          "id": "1647011883774215",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "Alphenex Informatic LLP with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1647011883774215",
+          "cover": "media/ads_meta_1647011883774215.jpg",
+          "video": "media/ads_meta_1647011883774215.mp4",
+          "orient": "port",
+          "dur": 20
+        },
+        {
+          "id": "1190825716635566",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "Alphenex Informatic LLP with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1190825716635566",
+          "cover": "media/ads_meta_1190825716635566.jpg",
+          "video": "media/ads_meta_1190825716635566.mp4",
+          "orient": "port",
+          "dur": 14
+        }
+      ],
+      "series_n": 4,
+      "window_n": 4
+    },
+    "google-flova-happywan-kr": {
+      "key": "google-flova-happywan-kr",
+      "brand": "Flova",
+      "competitor": "Flova",
+      "regions": [
+        "KR",
+        "US"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "价格战/促销",
+      "short_title": "0 积分无限用 HappyWan",
+      "title": "Flova · KR：HappyWan 首发上线 Flova——全程打「0 积分无限用」+ 跑车追逐大片（53 秒横屏）",
+      "analysis": "为什么做：趁 HappyWan 新模型热度，Flova 在韩国区投 53 秒横屏宣传片，直接打「HappyWan on Flova · Unlimited for 0 Credits」（0 积分无限用）的强福利钩子抢尝鲜用户。画面：53 秒横屏（YouTube 标题「HappyWan Is Now on Flova」），左上角全程固定「HappyWan on Flova / Unlimited for 0 Credits」。开场红色跑车在欧式街头腾空飞跃并带出汽车参考图图标 → 航拍视角公路追车叠加 Flova 多素材节点条 → 海滩落日下银色跑车与人物追逐戏并带画中画分镜预览 → 结尾夕阳跑车定格大字「TRY HAPPYWAN FIRST ON Flova.ai」（来 Flova 抢先用 HappyWan）。可借鉴：新模型尝鲜期直接把「0 积分无限用」锁死在画面左上角，同时在动作大片上叠加素材参考图与时间线 UI，让观众边看大片边明白在工具里怎么出。对 Topview：面对 Flova 在韩国区打「0 积分无限」，Topview 可同步用 Seedance 2.5「30 天无限」或 Wan 3.0「30 秒 720p 只要 $1.20，365 天无限」正面承接价格敏感型创作者。",
+      "cover": "media/ads_google_CR14048917095563919361.jpg",
+      "versions": [
+        {
+          "id": "CR14048917095563919361",
+          "plat": "google",
+          "fs": "2026-12-17",
+          "adv": "FLOVA PTE. LTD.",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR12554248788425834497/creative/CR14048917095563919361?region=KR",
+          "cover": "media/ads_google_CR14048917095563919361.jpg",
+          "video": "media/ads_google_CR14048917095563919361.mp4",
+          "yt_id": "0VOrMrDghS4",
+          "dur": 53,
+          "orient": "land"
+        },
+        {
+          "id": "CR12524511018983882753",
+          "plat": "google",
+          "fs": "2026-12-17",
+          "adv": "FLOVA PTE. LTD.",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR12554248788425834497/creative/CR12524511018983882753?region=US",
+          "cover": "media/ads_google_CR12524511018983882753.jpg",
+          "video": "media/ads_google_CR12524511018983882753.mp4",
+          "yt_id": "0VOrMrDghS4",
+          "dur": 53,
+          "orient": "land"
+        },
+        {
+          "id": "CR18233084405809676289",
+          "plat": "google",
+          "fs": "2026-12-15",
+          "adv": "FLOVA PTE. LTD.",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR12554248788425834497/creative/CR18233084405809676289?region=KR",
+          "cover": "media/ads_google_CR18233084405809676289.jpg",
+          "video": "media/ads_google_CR18233084405809676289.mp4",
+          "yt_id": "0VOrMrDghS4",
+          "dur": 53,
+          "orient": "land"
+        }
+      ],
+      "series_n": 3,
+      "window_n": 3
+    },
+    "meta-higgsfield-muse2-us": {
+      "key": "meta-higgsfield-muse2-us",
+      "brand": "Higgsfield",
+      "competitor": "Higgsfield",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "UGC 口播与真人",
+      "short_title": "达人实测 Muse Video 2 免费试 7 天",
+      "title": "Higgsfield · US：达人 Gordon Ly 实测 Muse Video 2，评论「MUSE」新用户免费试 7 天",
+      "analysis": "为什么做：借 Muse Video 2 新模型热度，用「评论关键词领 7 天免费」在 Meta 跑高互动低成本拉新。\n画面：竖屏口播+录屏：先展示手机端 Higgsfield 作品墙，随后上下分屏（上屏展示随便上传几张照片生成的连贯脚步/街头电影感运镜，下屏戴鸭舌帽的达人真人口播），片尾指着屏幕大字「“MUSE”」引导评论领取链接。\n可借鉴：「随手拍几张照片→电影感运镜」反差够直观，配评论关键词自动私信领免费试用，能把 Meta 互动率拉高。\n对 Topview：可复制「达人上下分屏实测 + 评论关键词领体验」模式，推 Seedance 2.5「30 天无限」或 T1「3.8折」。",
+      "cover": "media/ads_meta_3673459019480190.jpg",
+      "versions": [
+        {
+          "id": "3673459019480190",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "Gordon Ly",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=3673459019480190",
+          "cover": "media/ads_meta_3673459019480190.jpg",
+          "video": "media/ads_meta_3673459019480190.mp4",
+          "orient": "port",
+          "dur": 49
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1
+    },
+    "google-flova-product-ads": {
+      "key": "google-flova-product-ads",
+      "brand": "Flova",
+      "competitor": "Flova",
+      "regions": [
+        "US",
+        "KR"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "产品功能演示",
+      "short_title": "产品图一键变商业大片",
+      "title": "Flova · US/KR：产品图/需求一键生成耳机与香水商业广告（横竖方 3 版）",
+      "analysis": "为什么做：瞄准品牌方和电商投放团队「一件商品要出太多套素材、改稿慢」的痛点，演示把参考图和简报直接生成商业成片。\n画面：一组是耳机产品图（横/方版，29–30 秒）——多角度白底耳机图叠加「One product. Too many visuals to make?」，切进 Flova 分镜板上传参考图与文档，直接出黑白秀场质感大片；另一组是香水广告（横/竖版，38 秒）——从笔记本剪辑界面切入，在画布里细调香水瓶光影，最后落到发光香水瓶与女模特高端商业镜头。\n可借鉴：用「产品白底图→分镜板操作→高端商业成片」三段式，30 秒内把电商产品图变大片的质感拉满，且同套素材拆横/竖/方全尺寸通投美韩。\n对 Topview：Topview 同样主打电商商品图/链接一键出商业广告，可以拍同款「耳机/美妆白底图 30 秒出成片」对比，并挂 Seedance 2.5「30 天无限」或 T1「Seedance 2.5 一样的效果，3.8折的价格」。",
+      "cover": "media/ads_google_CR16495497593132941313.jpg",
+      "versions": [
+        {
+          "id": "CR16495497593132941313",
+          "plat": "google",
+          "fs": "2026-12-17",
+          "adv": "FLOVA PTE. LTD.",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR12554248788425834497/creative/CR16495497593132941313?region=KR",
+          "cover": "media/ads_google_CR16495497593132941313.jpg",
+          "video": "media/ads_google_CR16495497593132941313.mp4",
+          "yt_id": "SeJg4unMfMs",
+          "dur": 38,
+          "orient": "port"
+        },
+        {
+          "id": "CR06483432671534907393",
+          "plat": "google",
+          "fs": "2026-12-17",
+          "adv": "FLOVA PTE. LTD.",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR12554248788425834497/creative/CR06483432671534907393?region=US",
+          "cover": "media/ads_google_CR06483432671534907393.jpg",
+          "video": "media/ads_google_CR06483432671534907393.mp4",
+          "yt_id": "6r7FqIbTZDo",
+          "dur": 38,
+          "orient": "land"
+        },
+        {
+          "id": "CR04867766305215741953",
+          "plat": "google",
+          "fs": "2026-12-17",
+          "adv": "FLOVA PTE. LTD.",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR12554248788425834497/creative/CR04867766305215741953?region=KR",
+          "cover": "media/ads_google_CR04867766305215741953.jpg",
+          "video": "media/ads_google_CR04867766305215741953.mp4",
+          "yt_id": "rWWd4rLb9us",
+          "dur": 30,
+          "orient": "sq"
+        },
+        {
+          "id": "CR04421346992152641537",
+          "plat": "google",
+          "fs": "2026-12-17",
+          "adv": "FLOVA PTE. LTD.",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR12554248788425834497/creative/CR04421346992152641537?region=US",
+          "cover": "media/ads_google_CR04421346992152641537.jpg",
+          "video": "media/ads_google_CR04421346992152641537.mp4",
+          "yt_id": "rWWd4rLb9us",
+          "dur": 30,
+          "orient": "sq"
+        },
+        {
+          "id": "CR11941837201349804033",
+          "plat": "google",
+          "fs": "2026-12-15",
+          "adv": "FLOVA PTE. LTD.",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR12554248788425834497/creative/CR11941837201349804033?region=KR",
+          "cover": "media/ads_google_CR11941837201349804033.jpg",
+          "video": "media/ads_google_CR11941837201349804033.mp4",
+          "yt_id": "R0hR40Fmdiw",
+          "dur": 29,
+          "orient": "land"
+        }
+      ],
+      "series_n": 5,
+      "window_n": 5
+    },
+    "google-dreamina-teams-ugc-us": {
+      "key": "google-dreamina-teams-ugc-us",
+      "brand": "Dreamina",
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "UGC 口播与真人",
+      "short_title": "团队版达人口播：省 80% 成本",
+      "title": "CapCut（Dreamina）· US：Dreamina for Teams 真人女达人口播（省 80% 成本/批量出圣诞素材）",
+      "analysis": "为什么做：面向电商与营销团队推 B 端 Team 套餐，用真实感口播讲解「批量出素材 + 降本」。\n画面：2 条约 1 分钟竖屏真人 UGC：① @annabeauty 抱笔记本出镜，切入 Dreamina for Teams 暗色后台演示产品素材库与团队套餐，字幕标「省约 80%」；② @justrealanna 穿圣诞红衣出镜，演示用插件和模板批量生成节庆手表/礼赠素材，画面右下角常驻真人画中画。\n可借鉴：B 端团队功能不讲枯燥参数，而是用节庆排期紧张的场景切入，把省钱比例直接打在字幕里。\n对 Topview：针对电商团队批量上新/大促场景，可做同款真人画中画口播，突出 Topview 批量出多版本 UGC 广告的效率。",
+      "cover": "media/ads_google_CR12472147052588957697.jpg",
+      "versions": [
+        {
+          "id": "CR12472147052588957697",
+          "plat": "google",
+          "fs": "2026-12-17",
+          "adv": "Tiktok Pte. Ltd.",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR09122903337233022977/creative/CR12472147052588957697?region=US",
+          "cover": "media/ads_google_CR12472147052588957697.jpg",
+          "video": "media/ads_google_CR12472147052588957697.mp4",
+          "yt_id": "P4oEuq0XU58",
+          "dur": 60,
+          "orient": "port"
+        },
+        {
+          "id": "CR04614491602734284801",
+          "plat": "google",
+          "fs": "2026-12-17",
+          "adv": "Tiktok Pte. Ltd.",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR09122903337233022977/creative/CR04614491602734284801?region=US",
+          "cover": "media/ads_google_CR04614491602734284801.jpg",
+          "video": "media/ads_google_CR04614491602734284801.mp4",
+          "yt_id": "DpjFdH0P-VA",
+          "dur": 57,
+          "orient": "port"
+        }
+      ],
+      "series_n": 2,
+      "window_n": 2
+    },
+    "google-dreamina-allinone-price-us": {
+      "key": "google-dreamina-allinone-price-us",
+      "brand": "Dreamina",
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "价格战/促销",
+      "short_title": "多模型合一：$0.013/秒长镜头",
+      "title": "CapCut（Dreamina）· US：多模型一站式工作台 + $0.013/秒 45 秒长镜头",
+      "analysis": "为什么做：直击创作者「订阅 5 个 AI 工具太贵、5 秒碎片视频拼不连贯」两大痛点，用极低单秒价格打性价比。\n画面：① 25 秒横屏以女生拿放大镜看汉堡开场，字幕问「还在为 5 个 AI 工具付费吗？」，切大字「TOP MODELS ALL IN ONE」，再切 45 秒犀牛持机枪动作镜头并标「from just $0.013 a second」；② 30 秒横屏开头直接打「Video at $0.013 a second?」，依次展示 HappyWan 45 秒长镜头（摇滚吉他、足球带球）与 PixVerse V7 5 倍速表盘，强调「不再拼凑破碎的 5 秒片段」；③ 另 1 条 62 秒同主题片（CR17107494561246085121）因源视频 403 仅看了封面与标题，封面列出 Seedance 2.5 / PixVerse V7 / HappyWan / Kling 4.5 Preview。\n可借鉴：「还在付 5 份订阅费？」+ 具象到「美分/秒」的锚点价格，比笼统说「便宜」抓人得多。\n对 Topview：Topview 同样聚合多模型且价格更有冲击力，可直接用同结构对打——「30 秒 720p 只要 $1.20，365 天无限」（Wan 3.0）或 T1「Seedance 2.5 一样的效果，3.8折的价格」。",
+      "cover": "media/ads_google_CR18116907808195608577.jpg",
+      "versions": [
+        {
+          "id": "CR18116907808195608577",
+          "plat": "google",
+          "fs": "2026-12-18",
+          "adv": "Tiktok Pte. Ltd.",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR09122903337233022977/creative/CR18116907808195608577?region=US",
+          "cover": "media/ads_google_CR18116907808195608577.jpg",
+          "video": "media/ads_google_CR18116907808195608577.mp4",
+          "yt_id": "pOLwn-WRT-w",
+          "dur": 25,
+          "orient": "land"
+        },
+        {
+          "id": "CR17176781385982017537",
+          "plat": "google",
+          "fs": "2026-12-18",
+          "adv": "Tiktok Pte. Ltd.",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR09122903337233022977/creative/CR17176781385982017537?region=US",
+          "cover": "media/ads_google_CR17176781385982017537.jpg",
+          "video": "media/ads_google_CR17176781385982017537.mp4",
+          "yt_id": "He4-DGK-PPY",
+          "dur": 30,
+          "orient": "land"
+        },
+        {
+          "id": "CR17107494561246085121",
+          "plat": "google",
+          "fs": "2026-12-17",
+          "adv": "Tiktok Pte. Ltd.",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR09122903337233022977/creative/CR17107494561246085121?region=US",
+          "cover": "media/ads_google_CR17107494561246085121.jpg",
+          "video": "",
+          "yt_id": "oz_KKhqo_p4",
+          "dur": 62,
+          "orient": "land"
+        }
+      ],
+      "series_n": 3,
+      "window_n": 3
+    },
+    "meta-dreamina-sd26-christmas-us": {
+      "key": "meta-dreamina-sd26-christmas-us",
+      "brand": "Dreamina",
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "节日/节点",
+      "short_title": "圣诞创意趋势与品牌反转广告",
+      "title": "CapCut（Dreamina）· US：圣诞节点 4 条达人片（反转手表广告 / 圣诞老人吊豪车 / 趋势教程）",
+      "analysis": "为什么做：卡圣诞前一周流量高峰，把 Seedance 2.6 与新版 Canvas 包进圣诞热门题材和品牌广告案例里，并用「$5 体验 / 评论 DREAMINA」收口。\n画面：4 条全部右上角挂 Dreamina Seedance 2.6 标识：① Keren Studio「圣诞夜以为被开除」反转成送名表广告，穿插画布选角界面，结尾落「$5」；② Yuvi Media 圣诞老人用吊车往烟囱塞红色跑车，结尾落「$5 BASIC OFFER」并引导评论 dreamina；③ CORE AI「圣诞老人只扔一次礼物」奇幻大片 + Analyze This Video 拆片流程；④ APEL Ai 演示 Nano Banana 3 出圣诞老人定妆照→Seedance 2.6 生成视频。\n可借鉴：「圣诞夜以为被辞退→原来是送手表」的 3 秒情绪反转非常适合电商广告脚本，比硬讲功能更容易停滑。\n对 Topview：年末/新年节点同样可用「职场/家庭情绪反转→引出商品」结构，用 Topview 生成高转化节日带货片。",
+      "cover": "media/ads_meta_30940438512229651.jpg",
+      "versions": [
+        {
+          "id": "30940438512229651",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "APEL Ai with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=30940438512229651",
+          "cover": "media/ads_meta_30940438512229651.jpg",
+          "video": "media/ads_meta_30940438512229651.mp4",
+          "orient": "port",
+          "dur": 62
+        },
+        {
+          "id": "2016211799371552",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "Keren Studio with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2016211799371552",
+          "cover": "media/ads_meta_2016211799371552.jpg",
+          "video": "media/ads_meta_2016211799371552.mp4",
+          "orient": "port",
+          "dur": 118
+        },
+        {
+          "id": "1820239569270854",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "CORE AI with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1820239569270854",
+          "cover": "media/ads_meta_1820239569270854.jpg",
+          "video": "media/ads_meta_1820239569270854.mp4",
+          "orient": "port",
+          "dur": 60
+        },
+        {
+          "id": "1439762921316528",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "Yuvi Media with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1439762921316528",
+          "cover": "media/ads_meta_1439762921316528.jpg",
+          "video": "media/ads_meta_1439762921316528.mp4",
+          "orient": "port",
+          "dur": 64
+        }
+      ],
+      "series_n": 4,
+      "window_n": 4
+    },
+    "google-dreamina-feature-cards-us": {
+      "key": "google-dreamina-feature-cards-us",
+      "brand": "Dreamina",
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "产品功能演示",
+      "short_title": "极简纯色功能卡：音频/视频/改图",
+      "title": "CapCut（Dreamina）· US：11–12 秒极简纯色功能卡（Seed Audio 1.5 / Seedance / Nano Banana）",
+      "analysis": "为什么做：用低成本短卡批量覆盖搜索与 Shorts 信息流，把音频、视频、改图三大功能拆成单点卖点分别测试。\n画面：3 条均为 11–12 秒极简纯色底竖屏动效卡：① 灰底「AI Music for Videos」推 Seed Audio 1.5，一句话同时出对白、音乐和音效；② 浅蓝底「Create AI Videos with Seedance」中间嵌龙眼视频海报；③ 浅蓝底「Create with Nano Banana」演示 GPT Image / Nano Banana 局部只改一处。\n可借鉴：单点功能 10 秒说清，制作成本极低，适合做再营销和泛流量铺量。\n对 Topview：可批量做 10 秒极简功能卡，把 T1「Seedance 2.5 一样的效果，3.8折的价格」和 Wan 3.0「30 秒 720p 只要 $1.20，365 天无限」做成高对比纯色卡跑再营销。",
+      "cover": "media/ads_google_CR14998279415450828801.jpg",
+      "versions": [
+        {
+          "id": "CR14998279415450828801",
+          "plat": "google",
+          "fs": "2026-12-16",
+          "adv": "Tiktok Pte. Ltd.",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR09122903337233022977/creative/CR14998279415450828801?region=US",
+          "cover": "media/ads_google_CR14998279415450828801.jpg",
+          "video": "media/ads_google_CR14998279415450828801.mp4",
+          "yt_id": "cgXuyvWEHqw",
+          "dur": 12,
+          "orient": "port"
+        },
+        {
+          "id": "CR09733791353380274177",
+          "plat": "google",
+          "fs": "2026-12-16",
+          "adv": "Tiktok Pte. Ltd.",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR09122903337233022977/creative/CR09733791353380274177?region=US",
+          "cover": "media/ads_google_CR09733791353380274177.jpg",
+          "video": "media/ads_google_CR09733791353380274177.mp4",
+          "yt_id": "_piFWKhLdbs",
+          "dur": 11,
+          "orient": "port"
+        },
+        {
+          "id": "CR08396283836702392321",
+          "plat": "google",
+          "fs": "2026-12-16",
+          "adv": "Tiktok Pte. Ltd.",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR09122903337233022977/creative/CR08396283836702392321?region=US",
+          "cover": "media/ads_google_CR08396283836702392321.jpg",
+          "video": "media/ads_google_CR08396283836702392321.mp4",
+          "yt_id": "HFCKplPgG_Q",
+          "dur": 11,
+          "orient": "port"
+        }
+      ],
+      "series_n": 3,
+      "window_n": 3
+    },
+    "google-heygen-avatar-tut-us": {
+      "key": "google-heygen-avatar-tut-us",
+      "brand": "HeyGen",
+      "competitor": "HeyGen",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "UGC 口播与真人",
+      "short_title": "达人长教程：做逼真个人数字人",
+      "title": "HeyGen · US：Jon Law 8 分钟达人教程「一步步做逼真个人 AI 数字人」（仅看封面与标题）",
+      "analysis": "为什么做：用长视频教程承接想克隆自己形象的创作者与企业主，降低上手门槛。\n画面：8 分 12 秒 YouTube 达人教程（本条仅看了封面与标题，网页内嵌播放）：白底封面顶部大字「Realistic AI Videos」，左侧是达人本人、右侧是录屏里的 AI 分身，用黄色箭头把两者连起来，右下角带 HeyGen 标识。\n可借鉴：真人和分身同框对比加箭头指向，一眼传递「像本人」的核心卖点。\n对 Topview：数字人/Avatar 教程封面可复用「真人 vs AI 分身」同框箭头构图。",
+      "cover": "media/ads_google_CR08825383642604765185.jpg",
+      "versions": [
+        {
+          "id": "CR08825383642604765185",
+          "plat": "google",
+          "fs": "2026-12-17",
+          "adv": "HeyGen Technology Inc.",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR00243232596497006593/creative/CR08825383642604765185?region=US",
+          "cover": "media/ads_google_CR08825383642604765185.jpg",
+          "video": "",
+          "yt_id": "UDmHUTI9PHw",
+          "dur": 492,
+          "orient": "land"
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1
+    },
+    "google-framia-anime-battle": {
+      "key": "google-framia-anime-battle",
+      "brand": "Framia",
+      "competitor": "Framia",
+      "regions": [
+        "US",
+        "KR"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "模型或效果对比",
+      "short_title": "一句话生成史诗动漫打斗",
+      "title": "Framia · US/KR：22 秒文生动漫「只用文字做出冰火双龙动漫打斗」（横/竖双版）",
+      "analysis": "为什么做：用高燃日漫打斗画面拉新泛二次元与短片创作者，美韩双区同步测试横竖屏。\n画面：22 秒快剪，开场白发动漫男主拔刀配字幕「What if you could create an epic anime battle with just words?」，中段冰蓝与火红能量碰撞（竖屏版中间穿插一句输入框提示词录屏），高潮为夜空中冰火双龙盘旋城市对峙，结尾落「Framia by Converge AI」。\n可借鉴：开头用动漫角色特写+反问句留人，结尾用双龙大场面给视觉高潮，22 秒完播友好。\n对 Topview：偏泛创作拉新；Topview 若测二次元/游戏类广告，可借鉴这种「单句提问→提示词一闪→大场面高潮」节奏。",
+      "cover": "media/ads_google_CR01455366822348980225.jpg",
+      "versions": [
+        {
+          "id": "CR01455366822348980225",
+          "plat": "google",
+          "fs": "2026-12-19",
+          "adv": "北京坤启无限科技有限公司",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR07859189208445878273/creative/CR01455366822348980225?region=KR",
+          "cover": "media/ads_google_CR01455366822348980225.jpg",
+          "video": "media/ads_google_CR01455366822348980225.mp4",
+          "yt_id": "nv4S3698RfU",
+          "dur": 22,
+          "orient": "port"
+        },
+        {
+          "id": "CR04770649466791264257",
+          "plat": "google",
+          "fs": "2026-12-18",
+          "adv": "北京坤启无限科技有限公司",
+          "regions": [
+            "US"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR07859189208445878273/creative/CR04770649466791264257?region=US",
+          "cover": "media/ads_google_CR04770649466791264257.jpg",
+          "video": "media/ads_google_CR04770649466791264257.mp4",
+          "yt_id": "ClBLZpwsUdA",
+          "dur": 22,
+          "orient": "land"
+        }
+      ],
+      "series_n": 2,
+      "window_n": 2
+    },
+    "kling-45-preview-kr": {
+      "key": "kling-45-preview-kr",
+      "brand": "Kling",
+      "competitor": "Kling",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "模型或效果对比",
+      "short_title": "Kling 4.5 预览版：先 480p 试",
+      "title": "Kling 4.5 Preview · KR：「先 480p 试，满意再升 1080p」+ 超过 30 秒的连贯动作戏（33 秒横屏，韩语字幕）",
+      "analysis": "为什么做：Kling 4.5 Preview 在韩国首发，卖两点：先用便宜的 480p 试很多想法，满意了再升 1080p；动作戏可以超过 30 秒连着做。素材名 adsm_Kling_WEB_KO_Filmmaking_VideoG_Mix_Result_none_Effects。画面：33 秒横屏，上方 KlingAI 4.5 Preview 角标，下方韩语字幕：西装男在高级餐厅，厨师端上寿司（「KlingAI 4.5 Preview 正式上线」）→ 他尝一口皱眉（「先在 480p 试各种想法」）→ 换成牛排满意点头（「有满意的结果了？」）→ 手表亮屏（「升级到 1080p！」）→ 地下长廊狂奔（「复杂动作戏 30 秒不够？」）→ 跳上直升机，屏幕打「30s 时间超过」（「用顺滑的转场」）→ 直升机飞离高楼（「拍得更长」）→ 片尾「The best is yet to come」+ 双商店。可借鉴：用「先低清试、再高清出」帮用户省钱，和「超过 30 秒」两个具体卖点讲新模型，比单纯秀画质好懂。对 Topview：Topview 可以讲同样的「先试再出」省钱逻辑，再接 Wan 3.0「30 秒 720p 只要 $1.20，365 天无限」。",
+      "cover": "media/ads_google_CR05293321285630164993.jpg",
+      "versions": [
+        {
+          "id": "CR05293321285630164993",
+          "plat": "google",
+          "fs": "2026-12-17",
+          "adv": "毕佳璇",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR06703520050051022849/creative/CR05293321285630164993?region=KR",
+          "cover": "media/ads_google_CR05293321285630164993.jpg",
+          "video": "media/ads_google_CR05293321285630164993.mp4",
+          "yt_id": "c1W86vvJqX8",
+          "dur": 40,
+          "orient": "land"
+        },
+        {
+          "id": "CR02741766014910857217",
+          "plat": "google",
+          "fs": "2026-12-14",
+          "adv": "毕佳璇",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR06703520050051022849/creative/CR02741766014910857217?region=KR",
+          "cover": "media/ads_google_CR02741766014910857217.jpg",
+          "video": "media/ads_google_CR02741766014910857217.mp4",
+          "yt_id": "tFZCBDVRqjk",
+          "dur": 33,
+          "orient": "sq"
+        }
+      ],
+      "series_n": 2,
+      "window_n": 2
+    },
+    "google-vidu-q4-kr": {
+      "key": "google-vidu-q4-kr",
+      "brand": "Vidu",
+      "competitor": "Vidu",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "短剧/故事",
+      "short_title": "Vidu Q4：微型悬疑与双人音画同步",
+      "title": "Vidu · KR：Vidu Q4 预览版——16 秒微型悬疑反转 + 双人短剧音画同步（共 4 条）",
+      "analysis": "为什么做：借 Vidu Q4 预览版上线，用「多镜头连贯叙事」和「角色声音参考与情绪口型同步」两个短剧刚需卖点切韩国创作者市场。\n画面：2 支 18–19 秒英语成片各投 2 条创意：① 微型悬疑（19 秒）：暗冷色调室内，红衣女子贴门偷听门外动静，16 秒内多镜头推进完成反转，画面底部叠加「Vidu Q4 Preview · Cinematic multi-shot narrative」及提示词条；② 双人短剧（18 秒）：餐厅男女对手戏，演示同一句台词切不同情绪与口型同步，字幕标「Bring Every Line to Life」，结尾均落 Vidu 视频墙 Logo。\n可借鉴：画面下方直接贴上「参考图 + 提示词」小条，既证明是 AI 真实直出，又能立刻勾起创作者试用的欲望。\n对 Topview：短剧与双人对话口播类素材可借鉴「底部透明提示词条」的真实感包装方式。",
+      "cover": "media/ads_google_CR17090399354457423873.jpg",
+      "versions": [
+        {
+          "id": "CR17090399354457423873",
+          "plat": "google",
+          "fs": "2026-12-16",
+          "adv": "ShengShu AI HK Limited",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR13500956930192965633/creative/CR17090399354457423873?region=KR",
+          "cover": "media/ads_google_CR17090399354457423873.jpg",
+          "video": "media/ads_google_CR17090399354457423873.mp4",
+          "yt_id": "8tBECbZp1MU",
+          "dur": 18,
+          "orient": "land"
+        },
+        {
+          "id": "CR15216761171982942209",
+          "plat": "google",
+          "fs": "2026-12-16",
+          "adv": "ShengShu AI HK Limited",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR13500956930192965633/creative/CR15216761171982942209?region=KR",
+          "cover": "media/ads_google_CR15216761171982942209.jpg",
+          "video": "media/ads_google_CR15216761171982942209.mp4",
+          "yt_id": "8tBECbZp1MU",
+          "dur": 18,
+          "orient": "land"
+        },
+        {
+          "id": "CR17633305210904379393",
+          "plat": "google",
+          "fs": "2026-12-14",
+          "adv": "ShengShu AI HK Limited",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR13500956930192965633/creative/CR17633305210904379393?region=KR",
+          "cover": "media/ads_google_CR17633305210904379393.jpg",
+          "video": "media/ads_google_CR17633305210904379393.mp4",
+          "yt_id": "NascoM9ciMw",
+          "dur": 19,
+          "orient": "land"
+        },
+        {
+          "id": "CR15381505397219131393",
+          "plat": "google",
+          "fs": "2026-12-14",
+          "adv": "ShengShu AI HK Limited",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR13500956930192965633/creative/CR15381505397219131393?region=KR",
+          "cover": "media/ads_google_CR15381505397219131393.jpg",
+          "video": "media/ads_google_CR15381505397219131393.mp4",
+          "yt_id": "NascoM9ciMw",
+          "dur": 19,
+          "orient": "land"
+        }
+      ],
+      "series_n": 4,
+      "window_n": 4
+    },
+    "google-dreamina-kr-cards": {
+      "key": "google-dreamina-kr-cards",
+      "brand": "Dreamina",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "产品功能演示",
+      "short_title": "韩语功能快卡：图生视频/配音/UGC",
+      "title": "CapCut（Dreamina）· KR：4 条 10 秒韩语功能快卡（图生视频 / Nano Banana / Seed Audio 1.5 / AI 数字人 UGC）",
+      "analysis": "为什么做：把 Dreamina 四项核心功能做成完全本地化的 10 秒韩语快卡，在韩国 YouTube/Google 信息流低成本铺量拉新。\n画面：4 条均为 10 秒浅蓝/青色系纯色底动效卡，大字韩文一眼可读：① 「让产品更吸睛（제품을 더욱 돋보이게）」展示「用 AI 数字人制作 UGC 广告」与电商营销界面；② 「图片转视频（이미지를 영상으로 변환）」展示 Seedance 2.0 & 2.5 龙眼和奇幻画面；③ 「在 Dreamina 使用 Nano Banana（Dreamina에서 Nano Banana 활용）」展示一键改图；④ 「Seed Audio 1.5 正式版（Seed Audio 1.5 공식 버전）」主打多语种自然配音与跨场景角色音色一致。\n可借鉴：韩国区专门把「AI 数字人做 UGC 广告」单独拆成一条 10 秒快卡，大字韩文直给利益点，信息密度低、辨识度高。\n对 Topview：韩国区投放可直接对标做 10 秒韩语大字功能卡，把 Topview AI 数字人 UGC 广告和 Wan 3.0「30 秒 720p 只要 $1.20，365 天无限」直接做进第一屏。",
+      "cover": "media/ads_google_CR13563152858412482561.jpg",
+      "versions": [
+        {
+          "id": "CR13563152858412482561",
+          "plat": "google",
+          "fs": "2026-12-17",
+          "adv": "Tiktok Pte. Ltd.",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR09122903337233022977/creative/CR13563152858412482561?region=KR",
+          "cover": "media/ads_google_CR13563152858412482561.jpg",
+          "video": "media/ads_google_CR13563152858412482561.mp4",
+          "yt_id": "L8Y7j7yf-p8",
+          "dur": 10,
+          "orient": "land"
+        },
+        {
+          "id": "CR12567857340763602945",
+          "plat": "google",
+          "fs": "2026-12-17",
+          "adv": "Tiktok Pte. Ltd.",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR09122903337233022977/creative/CR12567857340763602945?region=KR",
+          "cover": "media/ads_google_CR12567857340763602945.jpg",
+          "video": "media/ads_google_CR12567857340763602945.mp4",
+          "yt_id": "Qkeogc2CNFQ",
+          "dur": 10,
+          "orient": "port"
+        },
+        {
+          "id": "CR08560823552775815169",
+          "plat": "google",
+          "fs": "2026-12-17",
+          "adv": "Tiktok Pte. Ltd.",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR09122903337233022977/creative/CR08560823552775815169?region=KR",
+          "cover": "media/ads_google_CR08560823552775815169.jpg",
+          "video": "media/ads_google_CR08560823552775815169.mp4",
+          "yt_id": "Armcz81vxTk",
+          "dur": 10,
+          "orient": "sq"
+        },
+        {
+          "id": "CR03970292138066837505",
+          "plat": "google",
+          "fs": "2026-12-17",
+          "adv": "Tiktok Pte. Ltd.",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR09122903337233022977/creative/CR03970292138066837505?region=KR",
+          "cover": "media/ads_google_CR03970292138066837505.jpg",
+          "video": "media/ads_google_CR03970292138066837505.mp4",
+          "yt_id": "P0ryOOEkvW8",
+          "dur": 10,
+          "orient": "land"
+        }
+      ],
+      "series_n": 4,
+      "window_n": 4
+    },
+    "google-framia-mv-kr": {
+      "key": "google-framia-mv-kr",
+      "brand": "Framia",
+      "competitor": "Framia",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "google"
+      ],
+      "platform": "google",
+      "tactic": "产品功能演示",
+      "short_title": "女团 K-pop 风 AI 音乐 MV 制作",
+      "title": "Framia · KR：30 秒竖屏博主演示用画布做 4 人女团星光舞台 AI 音乐 MV",
+      "analysis": "为什么做：针对韩国 K-pop 与偶像审美偏好，用「自己做女团 MV」的强视觉题材拉新。\n画面：30 秒竖屏，前半段上下分屏——下方金发女博主对麦口播，上方先亮出 4 人粉紫造型女团，再切入 Framia 画布拖拽参考图与分镜流程；后半段全屏展示星光舞台上的 4 人女团唱跳 MV 成片。\n可借鉴：前 3 秒先亮出吸睛成片，再回切画布演示怎么做，最后全屏放高光成片，结构紧凑。\n对 Topview：韩国区对偶像/美妆/时尚类视觉接受度高，可用同款「3 秒高光成片→画布操作→成片」结构展示 Topview 服装/美妆模特广告。",
+      "cover": "media/ads_google_CR10603022090468589569.jpg",
+      "versions": [
+        {
+          "id": "CR10603022090468589569",
+          "plat": "google",
+          "fs": "2026-12-19",
+          "adv": "北京坤启无限科技有限公司",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://adstransparency.google.com/advertiser/AR07859189208445878273/creative/CR10603022090468589569?region=KR",
+          "cover": "media/ads_google_CR10603022090468589569.jpg",
+          "video": "media/ads_google_CR10603022090468589569.mp4",
+          "yt_id": "HJM4OUJtKvM",
+          "dur": 30,
+          "orient": "port"
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1
+    },
     "meta-pollo-mcp-gta": {
       "key": "meta-pollo-mcp-gta",
       "brand": "Pollo AI",
@@ -1900,10 +3292,9 @@
         "US"
       ],
       "platforms": [
-        "google",
         "meta"
       ],
-      "platform": "google",
+      "platform": "meta",
       "tactic": "产品功能演示",
       "short_title": "达人用 MCP + Claude 出片",
       "title": "Pollo MCP × Claude 达人 · US：「GTA VI 在迪拜」「告别 GTA V 三主角」等游戏风短片 + 九五折码",
@@ -1965,81 +3356,10 @@
           "video": "media/ads_meta_29419289167764949.mp4",
           "orient": "port",
           "dur": 42
-        },
-        {
-          "id": "CR02260664806572818433",
-          "plat": "google",
-          "fs": "2026-12-11",
-          "adv": "NEXGENAI LIMITED",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR02260664806572818433?region=US",
-          "cover": "media/ads_google_CR02260664806572818433.jpg",
-          "video": "",
-          "yt_id": "X4YLbVhoxPA",
-          "dur": 672,
-          "orient": "land"
-        },
-        {
-          "id": "2401901890626173",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Iatomiq with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2401901890626173",
-          "cover": "media/ads_meta_2401901890626173.jpg",
-          "video": "media/ads_meta_2401901890626173.mp4",
-          "orient": "port",
-          "dur": 39
-        },
-        {
-          "id": "1832501441176502",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Monsieur Futur with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1832501441176502",
-          "cover": "media/ads_meta_1832501441176502.jpg",
-          "video": "media/ads_meta_1832501441176502.mp4",
-          "orient": "port",
-          "dur": 55
-        },
-        {
-          "id": "1697730805271190",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Griggen with Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1697730805271190",
-          "cover": "media/ads_meta_1697730805271190.jpg",
-          "video": "media/ads_meta_1697730805271190.mp4",
-          "orient": "port",
-          "dur": 34
-        },
-        {
-          "id": "1168596396156533",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Haris Wahid with Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1168596396156533",
-          "cover": "media/ads_meta_1168596396156533.jpg",
-          "video": "media/ads_meta_1168596396156533.mp4",
-          "orient": "port",
-          "dur": 42
         }
       ],
       "series_n": 19,
-      "window_n": 9
+      "window_n": 4
     },
     "meta-arcads-claude-mcp-us": {
       "key": "meta-arcads-claude-mcp-us",
@@ -2581,20 +3901,6 @@
           "dur": 51
         },
         {
-          "id": "1193779936509330",
-          "plat": "meta",
-          "fs": "2026-12-12",
-          "adv": "official_adibeanita_ with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1193779936509330",
-          "cover": "media/ads_meta_1193779936509330.jpg",
-          "video": "media/ads_meta_1193779936509330.mp4",
-          "orient": "port",
-          "dur": 32
-        },
-        {
           "id": "1152604541018128",
           "plat": "meta",
           "fs": "2026-12-12",
@@ -2607,52 +3913,10 @@
           "video": "media/ads_meta_1152604541018128.mp4",
           "orient": "port",
           "dur": 53
-        },
-        {
-          "id": "1868362441037923",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "official_adibeanita_ with Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1868362441037923",
-          "cover": "media/ads_meta_1868362441037923.jpg",
-          "video": "media/ads_meta_1868362441037923.mp4",
-          "orient": "port",
-          "dur": 32
-        },
-        {
-          "id": "1334108878842892",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Chris.creates with Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1334108878842892",
-          "cover": "media/ads_meta_1334108878842892.jpg",
-          "video": "media/ads_meta_1334108878842892.mp4",
-          "orient": "port",
-          "dur": 53
-        },
-        {
-          "id": "1187874303778287",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Incroillable with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1187874303778287",
-          "cover": "media/ads_meta_1187874303778287.jpg",
-          "video": "media/ads_meta_1187874303778287.mp4",
-          "orient": "port",
-          "dur": 50
         }
       ],
       "series_n": 38,
-      "window_n": 8
+      "window_n": 4
     },
     "meta-arcads-gpt-vs-claude-us": {
       "key": "meta-arcads-gpt-vs-claude-us",
@@ -2754,42 +4018,6 @@
           "video": "",
           "yt_id": "R2Wrw5O22Aw",
           "dur": 231,
-          "orient": "land"
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1
-    },
-    "google-flova-happywan-kr": {
-      "key": "google-flova-happywan-kr",
-      "brand": "Flova",
-      "competitor": "Flova",
-      "regions": [
-        "KR"
-      ],
-      "platforms": [
-        "google"
-      ],
-      "platform": "google",
-      "tactic": "价格战/促销",
-      "short_title": "0 积分无限用 HappyWan",
-      "title": "Flova · KR：HappyWan 首发上线 Flova——全程打「0 积分无限用」+ 跑车追逐大片（53 秒横屏）",
-      "analysis": "为什么做：趁 HappyWan 新模型热度，Flova 在韩国区投 53 秒横屏宣传片，直接打「HappyWan on Flova · Unlimited for 0 Credits」（0 积分无限用）的强福利钩子抢尝鲜用户。画面：53 秒横屏（YouTube 标题「HappyWan Is Now on Flova」），左上角全程固定「HappyWan on Flova / Unlimited for 0 Credits」。开场红色跑车在欧式街头腾空飞跃并带出汽车参考图图标 → 航拍视角公路追车叠加 Flova 多素材节点条 → 海滩落日下银色跑车与人物追逐戏并带画中画分镜预览 → 结尾夕阳跑车定格大字「TRY HAPPYWAN FIRST ON Flova.ai」（来 Flova 抢先用 HappyWan）。可借鉴：新模型尝鲜期直接把「0 积分无限用」锁死在画面左上角，同时在动作大片上叠加素材参考图与时间线 UI，让观众边看大片边明白在工具里怎么出。对 Topview：面对 Flova 在韩国区打「0 积分无限」，Topview 可同步用 Seedance 2.5「30 天无限」或 Wan 3.0「30 秒 720p 只要 $1.20，365 天无限」正面承接价格敏感型创作者。",
-      "cover": "media/ads_google_CR18233084405809676289.jpg",
-      "versions": [
-        {
-          "id": "CR18233084405809676289",
-          "plat": "google",
-          "fs": "2026-12-15",
-          "adv": "FLOVA PTE. LTD.",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR12554248788425834497/creative/CR18233084405809676289?region=KR",
-          "cover": "media/ads_google_CR18233084405809676289.jpg",
-          "video": "media/ads_google_CR18233084405809676289.mp4",
-          "yt_id": "0VOrMrDghS4",
-          "dur": 53,
           "orient": "land"
         }
       ],
@@ -3460,80 +4688,10 @@
           "video": "media/ads_meta_1057858437331109.mp4",
           "orient": "port",
           "dur": 75
-        },
-        {
-          "id": "3472968269556569",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=3472968269556569",
-          "cover": "media/ads_meta_3472968269556569.jpg",
-          "video": "media/ads_meta_3472968269556569.mp4",
-          "orient": "port",
-          "dur": 68
-        },
-        {
-          "id": "1462876842114932",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1462876842114932",
-          "cover": "media/ads_meta_1462876842114932.jpg",
-          "video": "media/ads_meta_1462876842114932.mp4",
-          "orient": "port",
-          "dur": 59
-        },
-        {
-          "id": "1410041684342514",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1410041684342514",
-          "cover": "media/ads_meta_1410041684342514.jpg",
-          "video": "media/ads_meta_1410041684342514.mp4",
-          "orient": "port",
-          "dur": 66
-        },
-        {
-          "id": "1386025403496515",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1386025403496515",
-          "cover": "media/ads_meta_1386025403496515.jpg",
-          "video": "media/ads_meta_1386025403496515.mp4",
-          "orient": "port",
-          "dur": 52
-        },
-        {
-          "id": "1137236405780989",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Pollo AI Magic",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1137236405780989",
-          "cover": "media/ads_meta_1137236405780989.jpg",
-          "video": "media/ads_meta_1137236405780989.mp4",
-          "orient": "port",
-          "dur": 52
         }
       ],
       "series_n": 18,
-      "window_n": 9
+      "window_n": 4
     },
     "meta-pollo-dragon-i2v": {
       "key": "meta-pollo-dragon-i2v",
@@ -3672,38 +4830,10 @@
           "video": "media/ads_meta_1231413322870632.mp4",
           "orient": "port",
           "dur": 45
-        },
-        {
-          "id": "2361750561290915",
-          "plat": "meta",
-          "fs": "2026-12-12",
-          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=2361750561290915",
-          "cover": "media/ads_meta_2361750561290915.jpg",
-          "video": "media/ads_meta_2361750561290915.mp4",
-          "orient": "port",
-          "dur": 40
-        },
-        {
-          "id": "1747149677122488",
-          "plat": "meta",
-          "fs": "2026-12-12",
-          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1747149677122488",
-          "cover": "media/ads_meta_1747149677122488.jpg",
-          "video": "media/ads_meta_1747149677122488.mp4",
-          "orient": "port",
-          "dur": 40
         }
       ],
       "series_n": 3,
-      "window_n": 3
+      "window_n": 1
     },
     "kling-4-scenes-us": {
       "key": "kling-4-scenes-us",
@@ -3772,25 +4902,10 @@
           "yt_id": "leFXrraUFBA",
           "dur": 32,
           "orient": "land"
-        },
-        {
-          "id": "CR13181286972527738881",
-          "plat": "google",
-          "fs": "2026-12-11",
-          "adv": "陈世俣",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR13181286972527738881?region=US",
-          "cover": "media/ads_google_CR13181286972527738881.jpg",
-          "video": "media/ads_google_CR13181286972527738881.mp4",
-          "yt_id": "leFXrraUFBA",
-          "dur": 32,
-          "orient": "land"
         }
       ],
       "series_n": 2,
-      "window_n": 2
+      "window_n": 1
     },
     "dreamina-late-1207-us": {
       "key": "dreamina-late-1207-us",
@@ -4011,42 +5126,6 @@
         "2026-12-07"
       ]
     },
-    "kling-45-preview-kr": {
-      "key": "kling-45-preview-kr",
-      "brand": "Kling",
-      "competitor": "Kling",
-      "regions": [
-        "KR"
-      ],
-      "platforms": [
-        "google"
-      ],
-      "platform": "google",
-      "tactic": "模型或效果对比",
-      "short_title": "Kling 4.5 预览版：先 480p 试",
-      "title": "Kling 4.5 Preview · KR：「先 480p 试，满意再升 1080p」+ 超过 30 秒的连贯动作戏（33 秒横屏，韩语字幕）",
-      "analysis": "为什么做：Kling 4.5 Preview 在韩国首发，卖两点：先用便宜的 480p 试很多想法，满意了再升 1080p；动作戏可以超过 30 秒连着做。素材名 adsm_Kling_WEB_KO_Filmmaking_VideoG_Mix_Result_none_Effects。画面：33 秒横屏，上方 KlingAI 4.5 Preview 角标，下方韩语字幕：西装男在高级餐厅，厨师端上寿司（「KlingAI 4.5 Preview 正式上线」）→ 他尝一口皱眉（「先在 480p 试各种想法」）→ 换成牛排满意点头（「有满意的结果了？」）→ 手表亮屏（「升级到 1080p！」）→ 地下长廊狂奔（「复杂动作戏 30 秒不够？」）→ 跳上直升机，屏幕打「30s 时间超过」（「用顺滑的转场」）→ 直升机飞离高楼（「拍得更长」）→ 片尾「The best is yet to come」+ 双商店。可借鉴：用「先低清试、再高清出」帮用户省钱，和「超过 30 秒」两个具体卖点讲新模型，比单纯秀画质好懂。对 Topview：Topview 可以讲同样的「先试再出」省钱逻辑，再接 Wan 3.0「30 秒 720p 只要 $1.20，365 天无限」。",
-      "cover": "media/ads_google_CR02741766014910857217.jpg",
-      "versions": [
-        {
-          "id": "CR02741766014910857217",
-          "plat": "google",
-          "fs": "2026-12-14",
-          "adv": "毕佳璇",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR06703520050051022849/creative/CR02741766014910857217?region=KR",
-          "cover": "media/ads_google_CR02741766014910857217.jpg",
-          "video": "media/ads_google_CR02741766014910857217.mp4",
-          "yt_id": "tFZCBDVRqjk",
-          "dur": 33,
-          "orient": "sq"
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1
-    },
     "meta-higgsfield-kayo-kr": {
       "key": "meta-higgsfield-kayo-kr",
       "brand": "Higgsfield",
@@ -4126,365 +5205,6 @@
           "video": "media/ads_meta_1841548780419064.mp4",
           "orient": "port",
           "dur": 45
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1
-    },
-    "pollo-happywan-launch": {
-      "key": "pollo-happywan-launch",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "google",
-        "meta"
-      ],
-      "platform": "google",
-      "tactic": "模型或效果对比",
-      "short_title": "HappyWan 上线：45 秒一镜到底",
-      "title": "Pollo AI · US：HappyWan 上线主宣片「一次生成 45 秒长镜头」+ 40% OFF（Google、Meta 同片，60 秒横屏）",
-      "analysis": "为什么做：HappyWan 号称第一个单次能生成 45 秒的视频模型，Pollo 抢先挂上，同一支主宣片在 Google（CR15714，12-10 首投）和 Meta（1641453，12-11 首投，文案「最多 70 个多模态参考、输入输出各 45 秒精修」）同时投。画面：60 秒横屏。开场沙漠里机甲飞过「WAN」→ 霓虹大字「INTRODUCING HAPPYWAN · 40% OFF」→「FROM 6 CREDITS / SEC · EXTRA 40% OFF — LIMITED TIME ONLY」（每秒 6 积分起，限时再打六折）→ 片场「LIVE ACTION / ANY STYLE」→ 皮克斯风小女孩跳箱子「PIXAR STYLE」→ 后厨长镜头：火焰、端咖啡的女人穿过厨房、盘子飞起，下方进度条「START → MIDDLE → END」→ 手捏 Pollo 金币 → 抓娃娃机前女孩「LONG CONTINUOUS GENERATION」（长时间连续生成，计时 00:30→00:45）→ 收尾「NOW ON POLLO AI · HAPPYWAN」。可借鉴：卖点是「长」，就用一个进度条 + 计时器把「一镜到底 45 秒」直接演出来；同一个镜头里切写实、皮克斯两种风格。对 Topview：Topview 上新模型时可以照这个结构做「同一镜头从头走到尾」的演示，片尾挂 Seedance 2.5「30 天无限」；Wan 3.0 可以说「30 秒 720p 只要 $1.20，365 天无限」，不跟它比每秒积分。",
-      "cover": "media/ads_meta_1641453390980337.jpg",
-      "versions": [
-        {
-          "id": "1641453390980337",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Pollo AI with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1641453390980337",
-          "cover": "media/ads_meta_1641453390980337.jpg",
-          "video": "media/ads_meta_1641453390980337.mp4",
-          "orient": "sq",
-          "dur": 60
-        },
-        {
-          "id": "CR15714790461342220289",
-          "plat": "google",
-          "fs": "2026-12-10",
-          "adv": "NEXGENAI LIMITED",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR15714790461342220289?region=US",
-          "cover": "media/ads_google_CR15714790461342220289.jpg",
-          "video": "media/ads_google_CR15714790461342220289.mp4",
-          "yt_id": "Qdd_6ntLtl4",
-          "dur": 60,
-          "orient": "land"
-        }
-      ],
-      "series_n": 2,
-      "window_n": 2
-    },
-    "meta-pika-happywan-chatgpt": {
-      "key": "meta-pika-happywan-chatgpt",
-      "brand": "Pika",
-      "competitor": "Pika",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "ChatGPT 里用 HappyWan 出 45 秒",
-      "title": "Pika · US：达人口播「在 ChatGPT 里装 Pika 插件，用 HappyWan 一次出 45 秒」（26 秒竖屏）",
-      "analysis": "为什么做：HappyWan 刚上线，Pika 把它和「ChatGPT 插件」两个热点绑在一起，文案「把 Pika 插件加进 ChatGPT，选 HappyWan、描述你的片子，45 秒一条直接回到聊天里」。画面：26 秒竖屏。戴眼镜女生在彩灯房间口播，大字「45-SECOND」「CHATGPT」→ ChatGPT 输入框「Pika use HappyWan to make a 45-second one-take film with sound: a girl oversleeps…」（用 HappyWan 做一条 45 秒带声音的一镜到底：女孩睡过头……）→ 返回视频卡 → 成片：粉色睡衣女孩从床上惊醒冲出门「IN ONE TAKE」→ ChatGPT「Plugins」页搜 Pika 点 Add →「no extending」（不用续写拼接）→ 红裙舞者成片 →「TRY HAPPYWAN ON PIKA」。可借鉴：真人口播 + 聊天界面 + 成片三段交替，26 秒讲完「在哪用、用哪个模型、能多长」。对 Topview：Pollo、Pika 同一周都在抢「HappyWan 45 秒」和「聊天里出片」，Topview 不必追新模型名，可以讲「一个链接 / 一句话 → 带口播的商品广告」，生成用 Seedance 2.5（30 天无限），对比时说 T1「Seedance 2.5 一样的效果，3.8折的价格」。",
-      "cover": "media/ads_meta_40615591421389602.jpg",
-      "versions": [
-        {
-          "id": "40615591421389602",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Pika_Labs",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=40615591421389602",
-          "cover": "media/ads_meta_40615591421389602.jpg",
-          "video": "media/ads_meta_40615591421389602.mp4",
-          "orient": "port",
-          "dur": 26
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1
-    },
-    "google-pollo-story": {
-      "key": "google-pollo-story",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "短剧/故事",
-      "short_title": "Story Video：一句话出故事片",
-      "title": "Pollo AI Story Video · US：Google 竖版「一句话 / 一张照片出完整故事视频」系列（6 条，17–55 秒）",
-      "analysis": "为什么做：Pollo 在 Google 也铺 Story Video，素材名都带「StoryVideo」，换不同人设和题材测。各条：①CR15144「浪漫小故事真人照版」40 秒：情侣照片 → 选 Story Video → 海边长椅动画；②CR09746「多模型 GPT2+SEE 短片动画」17 秒：Seedance 2.0 标签下的橘猫动画 →「Create your viral videos with Pollo AI」下载页；③CR07648「爷爷也是队友」18 秒：爷孙照片变成 3D 动画；④CR01132「脚本 01 英语」55 秒：大胡子男主持口播 + 小恐龙、火场动画 → 大字「STORY」；⑤CR07333 48 秒《I Gave AI One Idea… It Made a Full Story Video》：戴面罩的男主播口播 + 动画猴子；⑥CR17711 52 秒「Kids Story Video Generator」：儿童绘本风小恐龙 → 收益截图「$17」（拿做儿童故事频道赚钱当卖点）。可借鉴：「一句话 / 一张照片 → 完整故事」的承诺 + 变现截图。对 Topview：带货场景可以借「一句话出完整广告片」的说法。 12-14 Meta 新开投 1 条（3307499，21 秒，主页 Pollo AI Magic）：上方「POLLO AI STORY VIDEO」，奶奶给孙女补毛衣破洞（缝了一颗红心）的 3D 动画逐镜头播，下方同步显示 9 宫格「STORYBOARD」分镜 → Google Play 商店页（Pollo AI: AI Video & Image (Beta)，4.6 分、100 万+ 下载）→ App 里点 Story Video 输入「I want to create an animati…」。可借鉴：成片和分镜上下同屏，一眼看懂「一句话 → 自动分镜 → 成片」。",
-      "cover": "media/ads_meta_3307499312778314.jpg",
-      "versions": [
-        {
-          "id": "3307499312778314",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Pollo AI Magic",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=3307499312778314",
-          "cover": "media/ads_meta_3307499312778314.jpg",
-          "video": "media/ads_meta_3307499312778314.mp4",
-          "orient": "port",
-          "dur": 22
-        }
-      ],
-      "series_n": 7,
-      "window_n": 1
-    },
-    "google-pollo-nanobanana3": {
-      "key": "google-pollo-nanobanana3",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "google"
-      ],
-      "platform": "google",
-      "tactic": "模型或效果对比",
-      "short_title": "Nano Banana 3.0 上线：改图",
-      "title": "Pollo AI · US：Nano Banana 3.0 上线片「精准改图、改什么都行、最高 8K」+ 40% OFF（25 秒横屏，素材名 NANO_BANANA_3_LAUNCH_VIDEO）",
-      "analysis": "为什么做：图片模型 Nano Banana 3.0 刚出，Pollo 当天做上线片投 YouTube，主打「精准编辑」，配 40% OFF。画面：25 秒横屏。哥斯拉在纽约街头、飞艇掠过 →「Pollo.ai Nano Banana 3.0」→「PRECISE EDITING」，一个小猫贴纸把哥斯拉换成巨型小猫 → 黄色出租车车门上框选「NYC TAXI」改成「NYC TAXI 24/7」、再把整辆车描边改色「EDITING EVERYTHING」→ 巨猫低头看马路上的香蕉「WITH 40% OFF」→ 猫眼瞳孔特写「UP TO 8K」→「NOW ON POLLO AI · Nano Banana 3.0 · WITH 40% OFF」。可借鉴：用一个连续场景（同一条纽约街）演示三次编辑：换主体、改文字、改整车，比并排前后图更有看头。对 Topview：Topview 的商品图编辑可以照做「同一张商品图连续改三次（换背景、改包装文字、换颜色）」的 20 秒片，结尾再接 Seedance 2.5（30 天无限）把图变视频。",
-      "cover": "media/ads_google_CR17222276978116132865.jpg",
-      "versions": [
-        {
-          "id": "CR17222276978116132865",
-          "plat": "google",
-          "fs": "2026-12-11",
-          "adv": "NEXGENAI LIMITED",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR14570966049655619585/creative/CR17222276978116132865?region=US",
-          "cover": "media/ads_google_CR17222276978116132865.jpg",
-          "video": "media/ads_google_CR17222276978116132865.mp4",
-          "yt_id": "G7ErePk8Elw",
-          "dur": 25,
-          "orient": "land"
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1
-    },
-    "google-pollo-recast": {
-      "key": "google-pollo-recast",
-      "brand": "Pollo AI",
-      "competitor": "Pollo AI",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "meta"
-      ],
-      "platform": "meta",
-      "tactic": "产品功能演示",
-      "short_title": "Recast：原片 vs 换成 AI 角色",
-      "title": "Pollo Recast · US：「原片 vs 换成 AI 角色」上下对比 + 达人长视频（2 条）",
-      "analysis": "各条：①CR17859（素材名「Pollo_Recast_x_AI_Influencer」，19 秒）：上格标「RECAST」，依次换成毛绒怪、银色金属人、粉色花头等 AI 角色；下格标「ORIGINAL」，是女生靠在车边跳舞的原片，动作一一对上；②CR16490（12-05 发现，YouTube 长视频《I Put My AI Characters Into Viral Videos (Pollo Recast)》）：原片下载未做，只看了封面和标题。可借鉴：「原片 / 换角」上下对比，不用解释就懂。对 Topview：数字人换装、换角色可以用同样的上下对比来讲。 12-14 Meta 新开投 1 条（1843821，16 秒，主页 Pollo AI iOS）：白底「BRING ANY IDEA TO LIFE」，左边小图是普通大胡子男生自拍（ORIGINAL），右边大图是 AI 生成的他当新郎、捧白玫瑰哭的婚礼镜头（AI VIDEO），换了 3 位男生，结尾 App 下载页。",
-      "cover": "media/ads_meta_1843821783992478.jpg",
-      "versions": [
-        {
-          "id": "1843821783992478",
-          "plat": "meta",
-          "fs": "2026-12-11",
-          "adv": "Pollo AI iOS",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1843821783992478",
-          "cover": "media/ads_meta_1843821783992478.jpg",
-          "video": "media/ads_meta_1843821783992478.mp4",
-          "orient": "port",
-          "dur": 16
-        }
-      ],
-      "series_n": 3,
-      "window_n": 1
-    },
-    "dreamina-late-1203-canvas-creators-us": {
-      "key": "dreamina-late-1203-canvas-creators-us",
-      "brand": "Dreamina",
-      "competitor": "CapCut",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "google"
-      ],
-      "platform": "google",
-      "tactic": "产品功能演示",
-      "short_title": "晚收录 · 首投 12-03｜画布达人教程·黑五 $5 七天无限",
-      "title": "【晚收录 · 首投 12-03】Dreamina Canvas · US：达人长视频教程「一个画布做完整套营销活动」「Canvas-first 新创作标准」（2 条，8:32、9:23，广告主 WHATECH MOBILE）",
-      "analysis": "为什么做：和之前展示过的 Dreamina Canvas 达人教程系列同一打法（广告主 WHATECH MOBILE），找 YouTube 科技达人做 8–9 分钟长教程，讲 Dreamina 2.0 画布，挂黑五优惠。两条都是 12-03 首投，12-14 才被扫到。各条差别——①Digital Assets 8:32《How to Make Entire Marketing Campaigns on ONE Canvas (Dreamina Canvas)》（怎样在一个画布上做完整套营销活动）：封面黑金大字「FULL MARKETING CAMPAIGN · 1 CANVAS」，角标「SEEDANCE UNLIMITED」，右下角一张香水产品图；②CAPITAL R 9:23《Dreamina's New AI Video Canvas Is INSANE! 7 Days of Unlimited Seedance for $5》（Dreamina 新 AI 视频画布太强了！$5 七天无限用 Seedance）：封面男达人指向画布界面，大字「CANVAS-FIRST NEW CREATIVE STANDARD」（画布优先，新的创作标准），角标「SEEDANCE UNLIMITED」。简介优惠：CapCut Pro 用户用同一账号登录 Dreamina 领最多 10 次免费 Seedance 2.0 生成，再加 $5 解锁 7 天无限 Seedance 2.0。本地没有视频文件，卡片点开用 YouTube 播放。对 Topview：可以找同类达人做「一个工作台从商品图到成片」的长教程，权益只说 Seedance 2.5、T1「30 天无限」，T1 加「Seedance 2.5 一样的效果，3.8折的价格」，不跟它比 $5。",
-      "cover": "media/ads_google_CR12781030105400999937.jpg",
-      "versions": [
-        {
-          "id": "CR12781030105400999937",
-          "plat": "google",
-          "fs": "2026-12-03",
-          "adv": "WHATECH MOBILE CO., LIMITED",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR10748871423129812993/creative/CR12781030105400999937?region=US",
-          "cover": "media/ads_google_CR12781030105400999937.jpg",
-          "video": "",
-          "yt_id": "yGjNz5ztFCE",
-          "dur": 563,
-          "orient": "land"
-        },
-        {
-          "id": "CR02746306448177758209",
-          "plat": "google",
-          "fs": "2026-12-03",
-          "adv": "WHATECH MOBILE CO., LIMITED",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR10748871423129812993/creative/CR02746306448177758209?region=US",
-          "cover": "media/ads_google_CR02746306448177758209.jpg",
-          "video": "",
-          "yt_id": "ByapXjgNW-M",
-          "dur": 512,
-          "orient": "land"
-        }
-      ],
-      "series_n": 2,
-      "window_n": 2,
-      "late": true,
-      "late_first_shown": [
-        "2026-12-03"
-      ]
-    },
-    "dreamina-late-1203-unlimited-passes-us": {
-      "key": "dreamina-late-1203-unlimited-passes-us",
-      "brand": "Dreamina",
-      "competitor": "CapCut",
-      "regions": [
-        "US"
-      ],
-      "platforms": [
-        "google"
-      ],
-      "platform": "google",
-      "tactic": "UGC 口播与真人",
-      "short_title": "晚收录 · 首投 12-03｜达人口播·Unlimited Passes",
-      "title": "【晚收录 · 首投 12-03】Dreamina · US：达人竖屏口播「Unlimited Passes」圣诞素材 + 无限生成（1:40，广告主 陈世俣）",
-      "analysis": "为什么做：Dreamina 用女达人对镜口播推「Unlimited Passes」（无限通行证），把圣诞素材和无限生成绑在一起讲。画面：竖屏 1:40，开头像素故障转场，黄字「EXPERIMENT」→ 达人手持小麦克风讲解，右上角一直挂「Dreamina AI · UNLIMITED PASSES」角标 → 一屏圣诞贺卡 / 圣诞树素材，黄字「RESOURCES」→ 手举牌子「Get 1-day unlimited access for $60 or 3 days for $140」（1 天无限 $60，或 3 天无限 $140）→ Dreamina 界面录屏：模型列表里 Seedance 系列标着 Free、生成次数用量、$17,000 Unlimited Passes 方案、前后对比滑杆。对 Topview：可以做同款达人口播「圣诞素材一键出 + Seedance 2.5、T1 30 天无限」，比它的按天通行证更划算，T1 加「Seedance 2.5 一样的效果，3.8折的价格」。",
-      "cover": "media/ads_google_CR02556222877967843329.jpg",
-      "versions": [
-        {
-          "id": "CR02556222877967843329",
-          "plat": "google",
-          "fs": "2026-12-03",
-          "adv": "陈世俣",
-          "regions": [
-            "US"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR02818762168504156161/creative/CR02556222877967843329?region=US",
-          "cover": "media/ads_google_CR02556222877967843329.jpg",
-          "video": "media/ads_google_CR02556222877967843329.mp4",
-          "yt_id": "evz0LKZuehg",
-          "dur": 100,
-          "orient": "port"
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1,
-      "late": true,
-      "late_first_shown": [
-        "2026-12-03"
-      ]
-    },
-    "single-CR18272213825618968577": {
-      "key": "single-CR18272213825618968577",
-      "brand": "Higgsfield",
-      "competitor": "Higgsfield",
-      "regions": [
-        "KR"
-      ],
-      "platforms": [
-        "google"
-      ],
-      "platform": "google",
-      "tactic": "模型或效果对比",
-      "short_title": "达人评测：HappyWan 对比 Seedance 2.5",
-      "title": "Higgsfield · KR：韩国达人付费评测「新 AI 视频模型测试」· HappyWan 对比 Seedance 2.5 做 45 秒室内建筑片（韩语横版，7 分 31 秒）",
-      "analysis": "画面：7 分 31 秒横屏韩语评测，标题「새 AI 영상 모델을 테스트 해봤습니다!」（我测试了新的 AI 视频模型！），简介写明「이 영상은 힉스필드(Higgsfield)의 유료광고를 포함합니다」（本视频含 Higgsfield 付费广告）。开头是建筑模型沙盘和一栋房子的室内漫游；中间讲工作流（Workflow 界面）、「동선·프롬프트 설정」（动线、提示词设置）的场景提示词；然后分别用 HappyWan（해피완）和 Seedance 2.5（씨댄스 2.5）各做一条 45 秒的面包店 / 室内建筑漫游视频，并排对比「어느 쪽이 더 자연스러울까?」（哪边更自然？），再比生成时间和费用表；结尾是优惠码 HIGGSGIFT_75（75% 折扣，限前 1,000 名）。广告主 주식회사 에프에스랩，首投 12-11，YouTube 频道 feeel.d。注意：这是 7 分半的长评测，不是 60 秒以内的广告片。可借鉴：用「同一个题目（45 秒室内漫游）两个模型并排比」做证据，比单说“效果好”更可信；流程截图 + 对比表 + 限量优惠码。对 Topview：Topview 在同一平台同时有 Seedance 2.5 和 T1，可以做韩语「同一句提示词，Seedance 2.5 和 T1 并排」的对比片：画面一样，价格不一样，结尾「Seedance 2.5 一样的效果，3.8折的价格（T1）」，再加「Seedance 2.5、T1 30 天无限」，不跟它比折扣百分比。",
-      "cover": "media/ads_google_CR18272213825618968577.jpg",
-      "versions": [
-        {
-          "id": "CR18272213825618968577",
-          "plat": "google",
-          "fs": "2026-12-11",
-          "adv": "주식회사 에프에스랩",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR08998283984966254593/creative/CR18272213825618968577?region=KR",
-          "cover": "media/ads_google_CR18272213825618968577.jpg",
-          "video": "",
-          "yt_id": "OmUQiGulWhk",
-          "dur": 451,
-          "orient": "land"
-        }
-      ],
-      "series_n": 1,
-      "window_n": 1
-    },
-    "single-CR02936965612724813825": {
-      "key": "single-CR02936965612724813825",
-      "brand": "Vidu",
-      "competitor": "Vidu",
-      "regions": [
-        "KR"
-      ],
-      "platforms": [
-        "google"
-      ],
-      "platform": "google",
-      "tactic": "节日/节点",
-      "short_title": "圣诞短片：猫和圣诞礼物",
-      "title": "Vidu · KR：圣诞短片「用 Vidu 做你的圣诞视频」· 戴圣诞帽的猫和圣诞礼物（英文横版，22 秒）",
-      "analysis": "画面：22 秒横屏英文。开头女孩抱着猫的照片 + 视频提示词框，界面字幕「Create Anything You Imagine」（想象什么都能做）；接着雪夜小屋前，一只戴圣诞帽的橘猫在一堆红色礼盒中间张望，礼盒特写；猫盯着礼物；镜头拉远到雪夜；结尾女孩站在温暖的室内抱着礼盒，字幕「Create your Christmas video with Vidu」（用 Vidu 做你的圣诞视频），最后 Vidu 标志 + www.vidu.com。素材名「Vidu Q4-视频-圣诞短片-MY-261203-GG-横」。首投 12-09，Google 透明度中心 12-14 才收录。可借鉴：用节日题材的成片本身当广告，前半段露一下“照片 + 提示词”界面说明是 AI 做的，结尾一句节日号召，不讲价格。对 Topview：圣诞前做韩语「一张宠物照 / 商品图 → 一条圣诞短片」：同一张照片在 Topview 里出圣诞版、跨年版各一条，结尾「Seedance 2.5 30 天无限」，价格版加「Seedance 2.5 一样的效果，3.8折的价格（T1）」。",
-      "cover": "media/ads_google_CR02936965612724813825.jpg",
-      "versions": [
-        {
-          "id": "CR02936965612724813825",
-          "plat": "google",
-          "fs": "2026-12-09",
-          "adv": "ShengShu AI HK Limited",
-          "regions": [
-            "KR"
-          ],
-          "link": "https://adstransparency.google.com/advertiser/AR13500956930192965633/creative/CR02936965612724813825?region=KR",
-          "cover": "media/ads_google_CR02936965612724813825.jpg",
-          "video": "media/ads_google_CR02936965612724813825.mp4",
-          "yt_id": "COVKqdyGjJk",
-          "dur": 22,
-          "orient": "land"
         }
       ],
       "series_n": 1,
