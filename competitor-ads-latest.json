@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "timezone": "Asia/Shanghai",
   "baseline": false,
   "platform_status": {
-    "Google": "部分可行（Playwright 调公开 SearchCreatives RPC，format=VIDEO）；今日取到 218 条视频创意",
-    "Meta": "部分可行（无 API token；Playwright 公开页）；今日取到 448 条。官方 API 待 token。",
-    "TikTok": "部分可行（Playwright 拦截 Top Ads 列表；未登录无品牌关键词搜）；列表素材 {'US': 19, 'KR': 4}，命中竞品 0 条"
+    "Google": "部分可行（Playwright 调公开 SearchCreatives RPC，format=VIDEO）；今日取到 200 条视频创意",
+    "Meta": "部分可行（无 API token；Playwright 公开页）；今日取到 513 条。官方 API 待 token。",
+    "TikTok": "部分可行（Playwright 拦截 Top Ads 列表；未登录无品牌关键词搜）；列表素材 {'US': 20, 'KR': 3}，命中竞品 0 条"
   },
   "items": [],
   "window_days": 7,
@@ -34,18 +34,18 @@
       "platform": "google"
     },
     {
-      "key": "meta-arcads-claude-code",
-      "title": "Arcads × Claude Code 达人 · US：「UGC 创作者要失业了，Claude Code 帮你整条做完」",
-      "first_shown": "2026-12-04",
-      "competitor": "Arcads",
-      "platform": "meta"
-    },
-    {
       "key": "flova-cli",
       "title": "Flova CLI · US/KR：「让 Agent 帮你出视频」系列（共 2 条，约 50 秒）",
       "first_shown": "2026-08-10",
       "competitor": "Flova",
       "platform": "google"
+    },
+    {
+      "key": "meta-runway-seedance-vs-kling",
+      "title": "Runway · US：「同一件商品，Seedance 2.5 vs Kling 4 每个镜头上下对比」系列 15 秒",
+      "first_shown": "2026-10-26",
+      "competitor": "Runway",
+      "platform": "meta"
     },
     {
       "key": "heygen-ugc-kr",
@@ -62,27 +62,6 @@
       "platform": "google"
     },
     {
-      "key": "meta-pollo-story-drama",
-      "title": "Pollo AI Story Video · US：「评论 STORY 拍你的第一集短剧」官方口播系列 52 秒",
-      "first_shown": "2026-11-25",
-      "competitor": "Pollo AI",
-      "platform": "meta"
-    },
-    {
-      "key": "meta-krea-chatgpt-offer",
-      "title": "Krea × ChatGPT · US：「六句话导演一部片」Seedance 2.5 灯塔救鸟短片 + 首月五折（12-08 新开投）",
-      "first_shown": "2026-12-04",
-      "competitor": "Krea",
-      "platform": "meta"
-    },
-    {
-      "key": "creatify-boreal-creators",
-      "title": "Creatify × 达人 · US：YouTube 长测评系列「一张产品图出 8 条广告 / Boreal-H3」（共 3 条，8–12 分钟）",
-      "first_shown": "2026-11-08",
-      "competitor": "Creatify",
-      "platform": "google"
-    },
-    {
       "key": "single-CR10284962788489035777",
       "title": "Higgsfield · KR：拿达人 Chris Machowski 的 AI 短片当广告投（《Two Ravens》动画 7:12 + 惊悚短片《SKIM》1:38）",
       "first_shown": "2026-12-03",
@@ -90,18 +69,25 @@
       "platform": "google"
     },
     {
-      "key": "meta-invideo-mcp",
-      "title": "invideo MCP · US：「在 Claude / ChatGPT 里一句话做解说片、品牌片、UGC 广告」官方系列（12-07 新开投）",
-      "first_shown": "2026-11-20",
-      "competitor": "InVideo",
+      "key": "meta-pollo-story-drama",
+      "title": "Pollo AI Story Video · US：「评论 STORY 拍你的第一集短剧」官方口播系列 52 秒",
+      "first_shown": "2026-11-25",
+      "competitor": "Pollo AI",
       "platform": "meta"
     },
     {
-      "key": "meta-runway-chat-product-ads",
-      "title": "Runway in ChatGPT / Claude · US：「一张产品图 + 一句话 = 一整套广告」系列（眼镜、水壶、围巾、相机等）",
-      "first_shown": "2026-11-09",
-      "competitor": "Runway",
-      "platform": "meta"
+      "key": "google-framia-canvas-us",
+      "title": "Framia · US：「一个画布」从角色、服装、分镜到成片《Monday Morning》（65 秒竖屏，界面里用 Seedance 2.5 + Nano Banana Pro）",
+      "first_shown": "2026-12-14",
+      "competitor": "Framia",
+      "platform": "google"
+    },
+    {
+      "key": "creatify-boreal-creators",
+      "title": "Creatify × 达人 · US：YouTube 长测评系列「一张产品图出 8 条广告 / Boreal-H3」（共 3 条，8–12 分钟）",
+      "first_shown": "2026-11-08",
+      "competitor": "Creatify",
+      "platform": "google"
     },
     {
       "key": "meta-pika-happywan-chatgpt",
@@ -132,38 +118,17 @@
       "platform": "google"
     },
     {
-      "key": "meta-heygen-realtor-avatar",
-      "title": "HeyGen Personal Avatar 达人 · US：房产经纪「录 15 秒，数字人替我天天更新」合作矩阵（另含理财博主）",
-      "first_shown": "2026-11-18",
-      "competitor": "HeyGen",
+      "key": "meta-runway-chat-product-ads",
+      "title": "Runway in ChatGPT / Claude · US：「一张产品图 + 一句话 = 一整套广告」系列（眼镜、水壶、围巾、相机等）",
+      "first_shown": "2026-11-09",
+      "competitor": "Runway",
       "platform": "meta"
     },
     {
-      "key": "meta-vidu-s3",
-      "title": "Vidu S3 开源 · US：「实时交互与编辑模型 Vidu S3 开源」横屏发布片（12-08 新开投）",
-      "first_shown": "2026-12-08",
+      "key": "single-CR02936965612724813825",
+      "title": "Vidu · KR：圣诞短片「用 Vidu 做你的圣诞视频」· 戴圣诞帽的猫和圣诞礼物（英文横版，22 秒）",
+      "first_shown": "2026-12-09",
       "competitor": "Vidu",
-      "platform": "meta"
-    },
-    {
-      "key": "meta-pollo-story-creators",
-      "title": "Pollo AI 达人矩阵 · US：多语种达人「一句话做一部动画/短剧」（土耳其语、德语、西语、阿语、法语）",
-      "first_shown": "2026-11-17",
-      "competitor": "Pollo AI",
-      "platform": "meta"
-    },
-    {
-      "key": "meta-krea-jamey-moodboard",
-      "title": "Krea 达人 Jamey · US：「一个词提示也能出不同风格——用 Moodboard 和风格参考」系列（12-08 新开投）",
-      "first_shown": "2026-12-08",
-      "competitor": "Krea",
-      "platform": "meta"
-    },
-    {
-      "key": "google-creatify-guide-us",
-      "title": "Creatify · US：YouTube 达人教程「They are not REAL」——贴商品网址一键出 AI 真人口播商业广告（3:51）",
-      "first_shown": "2026-12-11",
-      "competitor": "Creatify",
       "platform": "google"
     },
     {
@@ -174,11 +139,18 @@
       "platform": "google"
     },
     {
-      "key": "meta-invideo-annual-50",
-      "title": "invideo · US：「年付最高五折，评论 INVIDEO 领链接」横屏促销 23 秒",
-      "first_shown": "2026-11-23",
-      "competitor": "InVideo",
+      "key": "meta-pollo-story-creators",
+      "title": "Pollo AI 达人矩阵 · US：多语种达人「一句话做一部动画/短剧」（土耳其语、德语、西语、阿语、法语）",
+      "first_shown": "2026-11-17",
+      "competitor": "Pollo AI",
       "platform": "meta"
+    },
+    {
+      "key": "google-creatify-guide-us",
+      "title": "Creatify · US：YouTube 达人教程「They are not REAL」——贴商品网址一键出 AI 真人口播商业广告（3:51）",
+      "first_shown": "2026-12-11",
+      "competitor": "Creatify",
+      "platform": "google"
     },
     {
       "key": "cc-worldcup-us",
@@ -202,16 +174,16 @@
       "platform": "google"
     },
     {
-      "key": "meta-heygen-avatar6",
-      "title": "HeyGen Avatar 6 达人 · US：「录一次，无限出视频」律师妈妈、Growithrobin 等（12-07、12-08 新开投）",
-      "first_shown": "2026-11-30",
-      "competitor": "HeyGen",
+      "key": "meta-runway-happywan",
+      "title": "Runway × HappyWan · US：「在 ChatGPT 里用 HappyWan，最长 45 秒带声音，主角都是你」30 秒（12-08 新开投）",
+      "first_shown": "2026-12-08",
+      "competitor": "Runway",
       "platform": "meta"
     },
     {
-      "key": "single-CR02936965612724813825",
-      "title": "Vidu · KR：圣诞短片「用 Vidu 做你的圣诞视频」· 戴圣诞帽的猫和圣诞礼物（英文横版，22 秒）",
-      "first_shown": "2026-12-09",
+      "key": "google-vidu-q4-kr",
+      "title": "Vidu · KR：Vidu Q4 预览版——16 秒微型悬疑反转 + 双人短剧音画同步（共 4 条）",
+      "first_shown": "2026-12-14",
       "competitor": "Vidu",
       "platform": "google"
     },
@@ -235,6 +207,13 @@
       "first_shown": "2026-09-28",
       "competitor": "Kling",
       "platform": "google"
+    },
+    {
+      "key": "meta-runway-creators",
+      "title": "Runway 达人合作 · US：「评论 RUNWAY 领首月五折」达人矩阵（Awa K.、AI Savvy、stephaniechungxh、jthalmann_）",
+      "first_shown": "2026-11-23",
+      "competitor": "Runway",
+      "platform": "meta"
     },
     {
       "key": "cc-pc-bf60-us",
@@ -328,9 +307,9 @@
       "platform": "google"
     },
     {
-      "key": "dreamina-haven-us",
-      "title": "Dreamina · US：品牌案例横屏「商家无限用 Seedance 2.5」系列（HAVEN、JoJo Siwa、LINA 等，26–32 秒）",
-      "first_shown": "2026-12-02",
+      "key": "single-CR00382516427401199617",
+      "title": "Dreamina SeedAudio 1.5 · US：「便利店老奶奶反抢劫」AI 短剧演示一键配音 / 音效 / 配乐 58 秒（横屏）",
+      "first_shown": "2026-12-07",
       "competitor": "CapCut",
       "platform": "google"
     },
@@ -342,22 +321,8 @@
       "platform": "meta"
     },
     {
-      "key": "single-CR00382516427401199617",
-      "title": "Dreamina SeedAudio 1.5 · US：「便利店老奶奶反抢劫」AI 短剧演示一键配音 / 音效 / 配乐 58 秒（横屏）",
-      "first_shown": "2026-12-07",
-      "competitor": "CapCut",
-      "platform": "google"
-    },
-    {
       "key": "meta-kling-mcp-us",
       "title": "Kling MCP & CLI · US：「在任何 Agent 里用 Kling」29 秒",
-      "first_shown": "2026-11-23",
-      "competitor": "Kling",
-      "platform": "meta"
-    },
-    {
-      "key": "meta-kling-4-kr",
-      "title": "Kling 4.0 · KR：韩语「30 秒视频一次生成」3D 动画演示 24 秒（Kling 4.0 发布，韩国区）",
       "first_shown": "2026-11-23",
       "competitor": "Kling",
       "platform": "meta"
@@ -370,25 +335,11 @@
       "platform": "google"
     },
     {
-      "key": "meta-kling-hdr-kr",
-      "title": "Kling 4.0 10-bit HDR 达人 · KR：「哭到每一滴眼泪都清楚」恋爱小剧 + SDR/HDR 对比（Aivitaminc、from.vincan 等）",
-      "first_shown": "2026-11-30",
+      "key": "meta-kling-4-kr",
+      "title": "Kling 4.0 · KR：韩语「30 秒视频一次生成」3D 动画演示 24 秒（Kling 4.0 发布，韩国区）",
+      "first_shown": "2026-11-23",
       "competitor": "Kling",
       "platform": "meta"
-    },
-    {
-      "key": "dreamina-late-1207-us",
-      "title": "Dreamina · US：品牌案例横屏「真实创始人好评」商家无限用 Seedance 2.5（36 秒，2 个素材 ID 同一支片）",
-      "first_shown": "2026-12-07",
-      "competitor": "CapCut",
-      "platform": "google"
-    },
-    {
-      "key": "dreamina-late-1202-topmodels-us",
-      "title": "Dreamina · US：品牌横屏「二剪·商业质感与大屏背书」头部商家（32 秒，蓝发眼镜女生 + 水晶花，UNLIMITED TOP MODELS · Seedance 系列最长 30 天无限）",
-      "first_shown": "2026-12-02",
-      "competitor": "CapCut",
-      "platform": "google"
     },
     {
       "key": "dreamina-late-1203-canvas-creators-us",
@@ -398,6 +349,13 @@
       "platform": "google"
     },
     {
+      "key": "meta-kling-hdr-kr",
+      "title": "Kling 4.0 10-bit HDR 达人 · KR：「哭到每一滴眼泪都清楚」恋爱小剧 + SDR/HDR 对比（Aivitaminc、from.vincan 等）",
+      "first_shown": "2026-11-30",
+      "competitor": "Kling",
+      "platform": "meta"
+    },
+    {
       "key": "dreamina-late-1203-unlimited-passes-us",
       "title": "Dreamina · US：达人竖屏口播「Unlimited Passes」圣诞素材 + 无限生成（1:40，广告主 陈世俣）",
       "first_shown": "2026-12-03",
@@ -405,9 +363,37 @@
       "platform": "google"
     },
     {
+      "key": "kling-4-scenes-us",
+      "title": "Kling 4.0 · US：同一个人一秒换 6 个荒诞场景「손가락 한 번 튕기면 완전히 새로운 세상」（打个响指就是新世界）20 秒横屏，韩语字幕",
+      "first_shown": "2026-12-14",
+      "competitor": "Kling",
+      "platform": "google"
+    },
+    {
       "key": "google-dreamina-seedaudio-us",
       "title": "Dreamina · US：SeedAudio 1.5「一键给视频配 30 种语言」——巴别塔前一群贵族吵架，每句话换一种语言（38 秒，YouTube 素材名 Dreamina SeedAudio 1.5 | Every story, in more than one language）",
       "first_shown": "2026-12-10",
+      "competitor": "CapCut",
+      "platform": "google"
+    },
+    {
+      "key": "kling-45-preview-kr",
+      "title": "Kling 4.5 Preview · KR：「先 480p 试，满意再升 1080p」+ 超过 30 秒的连贯动作戏（33 秒横屏，韩语字幕）",
+      "first_shown": "2026-12-14",
+      "competitor": "Kling",
+      "platform": "google"
+    },
+    {
+      "key": "kling-45-preview-us",
+      "title": "Kling · US：Kling 4.5 Preview 会员抢先用——一次最长 45 秒、Draft Mode 先 480p 试再出 1080p（Meta 3 条 + Google 2 条）",
+      "first_shown": "2026-12-14",
+      "competitor": "Kling",
+      "platform": "meta"
+    },
+    {
+      "key": "cc-chatgpt-plugin",
+      "title": "CapCut × ChatGPT 插件 · US/KR：达人教程系列（共 16 条）",
+      "first_shown": "2026-11-23",
       "competitor": "CapCut",
       "platform": "google"
     },
@@ -419,11 +405,11 @@
       "platform": "google"
     },
     {
-      "key": "cc-chatgpt-plugin",
-      "title": "CapCut × ChatGPT 插件 · US/KR：达人教程系列（共 16 条）",
-      "first_shown": "2026-11-23",
-      "competitor": "CapCut",
-      "platform": "google"
+      "key": "meta-arcads-chatgpt",
+      "title": "Arcads in ChatGPT · US：「输入 @Arcads，聊天里直接出 UGC 视频广告」口播拼剪 1:49（同素材 17 个广告 ID）",
+      "first_shown": "2026-12-01",
+      "competitor": "Arcads",
+      "platform": "meta"
     },
     {
       "key": "flova-sd25-us",
@@ -433,10 +419,10 @@
       "platform": "google"
     },
     {
-      "key": "meta-runway-seedance-vs-kling",
-      "title": "Runway · US：「同一件商品，Seedance 2.5 vs Kling 4 每个镜头上下对比」系列 15 秒",
-      "first_shown": "2026-10-26",
-      "competitor": "Runway",
+      "key": "meta-heygen-realtor-avatar",
+      "title": "HeyGen Personal Avatar 达人 · US：房产经纪「录 15 秒，数字人替我天天更新」合作矩阵（另含理财博主）",
+      "first_shown": "2026-11-18",
+      "competitor": "HeyGen",
       "platform": "meta"
     },
     {
@@ -447,10 +433,10 @@
       "platform": "google"
     },
     {
-      "key": "meta-arcads-chatgpt",
-      "title": "Arcads in ChatGPT · US：「输入 @Arcads，聊天里直接出 UGC 视频广告」口播拼剪 1:49（同素材 17 个广告 ID）",
-      "first_shown": "2026-12-01",
-      "competitor": "Arcads",
+      "key": "meta-krea-chatgpt-offer",
+      "title": "Krea × ChatGPT · US：「六句话导演一部片」Seedance 2.5 灯塔救鸟短片 + 首月五折（12-08 新开投）",
+      "first_shown": "2026-12-04",
+      "competitor": "Krea",
       "platform": "meta"
     },
     {
@@ -468,6 +454,13 @@
       "platform": "meta"
     },
     {
+      "key": "meta-invideo-mcp",
+      "title": "invideo MCP · US：「在 Claude / ChatGPT 里一句话做解说片、品牌片、UGC 广告」官方系列（12-07 新开投）",
+      "first_shown": "2026-11-20",
+      "competitor": "InVideo",
+      "platform": "meta"
+    },
+    {
       "key": "meta-pika-seedance-api",
       "title": "Pika API · US：「同样的 Seedance 2.5，更小的账单」1/100/1000 条报价对比 fal.ai、Runway 20 秒",
       "first_shown": "2026-12-04",
@@ -475,17 +468,10 @@
       "platform": "meta"
     },
     {
-      "key": "meta-heygen-agent",
-      "title": "HeyGen 官方 · US：「在任何 AI Agent 里要一条视频，原对话里就给你做好」生活化口播 47 秒",
-      "first_shown": "2026-11-25",
-      "competitor": "HeyGen",
-      "platform": "meta"
-    },
-    {
-      "key": "meta-pollo-festive-dance",
-      "title": "Pollo AI iOS · US：「上传照片一键做圣诞舞蹈视频」15 秒（12-08 新开投）",
+      "key": "meta-vidu-s3",
+      "title": "Vidu S3 开源 · US：「实时交互与编辑模型 Vidu S3 开源」横屏发布片（12-08 新开投）",
       "first_shown": "2026-12-08",
-      "competitor": "Pollo AI",
+      "competitor": "Vidu",
       "platform": "meta"
     },
     {
@@ -496,6 +482,20 @@
       "platform": "google"
     },
     {
+      "key": "meta-pollo-festive-dance",
+      "title": "Pollo AI iOS · US：「上传照片一键做圣诞舞蹈视频」15 秒（12-08 新开投）",
+      "first_shown": "2026-12-08",
+      "competitor": "Pollo AI",
+      "platform": "meta"
+    },
+    {
+      "key": "meta-arcads-claude-code",
+      "title": "Arcads × Claude Code 达人 · US：「UGC 创作者要失业了，Claude Code 帮你整条做完」",
+      "first_shown": "2026-12-04",
+      "competitor": "Arcads",
+      "platform": "meta"
+    },
+    {
       "key": "flova-vid-kr",
       "title": "Flova · KR：「flova.ai-0930-EN-vid」竖/横版系列（共 2 条，38–41 秒）",
       "first_shown": "2026-11-04",
@@ -503,17 +503,17 @@
       "platform": "google"
     },
     {
-      "key": "meta-runway-happywan",
-      "title": "Runway × HappyWan · US：「在 ChatGPT 里用 HappyWan，最长 45 秒带声音，主角都是你」30 秒（12-08 新开投）",
-      "first_shown": "2026-12-08",
-      "competitor": "Runway",
+      "key": "meta-heygen-avatar6",
+      "title": "HeyGen Avatar 6 达人 · US：「录一次，无限出视频」律师妈妈、Growithrobin 等（12-07、12-08 新开投）",
+      "first_shown": "2026-11-30",
+      "competitor": "HeyGen",
       "platform": "meta"
     },
     {
-      "key": "meta-arcads-lighting-list",
-      "title": "Arcads 达人 · US：「AI 拍片必会的 25–28 种布光」清单口播（英语 / 西语 / 土耳其语三位达人，22–43 秒竖屏）",
-      "first_shown": "2026-12-09",
-      "competitor": "Arcads",
+      "key": "meta-krea-jamey-moodboard",
+      "title": "Krea 达人 Jamey · US：「一个词提示也能出不同风格——用 Moodboard 和风格参考」系列（12-08 新开投）",
+      "first_shown": "2026-12-08",
+      "competitor": "Krea",
       "platform": "meta"
     },
     {
@@ -531,6 +531,13 @@
       "platform": "meta"
     },
     {
+      "key": "meta-invideo-annual-50",
+      "title": "invideo · US：「年付最高五折，评论 INVIDEO 领链接」横屏促销 23 秒",
+      "first_shown": "2026-11-23",
+      "competitor": "InVideo",
+      "platform": "meta"
+    },
+    {
       "key": "meta-pika-studio",
       "title": "Pika · US：「不信 AI 视频？试一次就做出健身 vlog、谍战片、时装片」+ Video Studio / Short Film / Camera Director 系列",
       "first_shown": "2026-11-23",
@@ -545,6 +552,13 @@
       "platform": "google"
     },
     {
+      "key": "meta-arcads-lighting-list",
+      "title": "Arcads 达人 · US：「AI 拍片必会的 25–28 种布光」清单口播（英语 / 西语 / 土耳其语三位达人，22–43 秒竖屏）",
+      "first_shown": "2026-12-09",
+      "competitor": "Arcads",
+      "platform": "meta"
+    },
+    {
       "key": "single-CR12352629588893892609",
       "title": "Flova · US/KR：AI 主持人口播「Flova 1.5 上线 · 买一年送一年」47 秒（英文横版）",
       "first_shown": "2026-12-01",
@@ -552,17 +566,17 @@
       "platform": "google"
     },
     {
-      "key": "meta-runway-creators",
-      "title": "Runway 达人合作 · US：「评论 RUNWAY 领首月五折」达人矩阵（Awa K.、AI Savvy、stephaniechungxh、jthalmann_）",
-      "first_shown": "2026-11-23",
-      "competitor": "Runway",
+      "key": "meta-heygen-agent",
+      "title": "HeyGen 官方 · US：「在任何 AI Agent 里要一条视频，原对话里就给你做好」生活化口播 47 秒",
+      "first_shown": "2026-11-25",
+      "competitor": "HeyGen",
       "platform": "meta"
     },
     {
-      "key": "meta-arcads-deniz",
-      "title": "Arcads 达人 deniz.akkabak · US：「AI 达人拿球鞋口播」+「降世神通 Aang 逛伊斯坦布尔」两条（65–79 秒竖屏）",
-      "first_shown": "2026-12-09",
-      "competitor": "Arcads",
+      "key": "meta-krea-chatgpt-walkthrough",
+      "title": "Krea × ChatGPT · US：「建筑师们：ChatGPT 现在能做漫游视频了」——ChatGPT 里加 Krea 插件，用 Seedance 2.5 出建筑漫游（20 秒，2 条）",
+      "first_shown": "2026-12-14",
+      "competitor": "Krea",
       "platform": "meta"
     },
     {
@@ -573,10 +587,24 @@
       "platform": "google"
     },
     {
+      "key": "meta-arcads-deniz",
+      "title": "Arcads 达人 deniz.akkabak · US：「AI 达人拿球鞋口播」+「降世神通 Aang 逛伊斯坦布尔」两条（65–79 秒竖屏）",
+      "first_shown": "2026-12-09",
+      "competitor": "Arcads",
+      "platform": "meta"
+    },
+    {
       "key": "single-CR09239138114474082305",
       "title": "Flova · KR：达人用 Flova 1.5 剧本生视频做原创短片《去 3000 年的列车》（7:40）",
       "first_shown": "2026-12-01",
       "competitor": "Flova",
+      "platform": "google"
+    },
+    {
+      "key": "dreamina-haven-us",
+      "title": "Dreamina · US：品牌案例横屏「商家无限用 Seedance 2.5」系列（HAVEN、JoJo Siwa、LINA 等，26–32 秒）",
+      "first_shown": "2026-12-02",
+      "competitor": "CapCut",
       "platform": "google"
     },
     {
@@ -678,11 +706,39 @@
       "platform": "meta"
     },
     {
+      "key": "google-pollo-wan3-i2v",
+      "title": "Pollo AI · US：Wan 3.0 图生视频「上传一张照片 + 打一句提示词」卡洗衣机梗短剧（30 秒竖屏，素材名 ori-wan3.0 ai image to video generator）",
+      "first_shown": "2026-12-14",
+      "competitor": "Pollo AI",
+      "platform": "google"
+    },
+    {
       "key": "meta-dreamina-motion-kr",
       "title": "Dreamina 达人 · KR：「播放过亿的螃蟹舞，让西装男照跳」Motion Capture 动作迁移系列（另有 GTA 首尔版、高中小丑等）",
       "first_shown": "2026-12-03",
       "competitor": "CapCut",
       "platform": "meta"
+    },
+    {
+      "key": "meta-pollo-dragon-i2v",
+      "title": "Pollo AI iOS · US：3D 动画小剧「小龙生日吹蜡烛打喷嚏，喷出雪」——App 里「Image to Video」一句提示词出片（30 秒）",
+      "first_shown": "2026-12-14",
+      "competitor": "Pollo AI",
+      "platform": "meta"
+    },
+    {
+      "key": "dreamina-late-1207-us",
+      "title": "Dreamina · US：品牌案例横屏「真实创始人好评」商家无限用 Seedance 2.5（36 秒，2 个素材 ID 同一支片）",
+      "first_shown": "2026-12-07",
+      "competitor": "CapCut",
+      "platform": "google"
+    },
+    {
+      "key": "dreamina-late-1202-topmodels-us",
+      "title": "Dreamina · US：品牌横屏「二剪·商业质感与大屏背书」头部商家（32 秒，蓝发眼镜女生 + 水晶花，UNLIMITED TOP MODELS · Seedance 系列最长 30 天无限）",
+      "first_shown": "2026-12-02",
+      "competitor": "CapCut",
+      "platform": "google"
     },
     {
       "key": "meta-topview-3p-jordan",
@@ -707,6 +763,33 @@
         "US"
       ],
       "title": "Higgsfield · US：达人 Gordon Ly 实测 Muse Video 2，评论「MUSE」新用户免费试 7 天",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "Runway",
+      "regions": [
+        "US"
+      ],
+      "title": "Runway in Claude · US：达人「连上 Runway，把自己放进奇幻场景」口播 2 条（27–30 秒）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "title": "CapCut · US：圣诞温情 3D 动画短片《A Hero's Christmas》——全片挂「CapCut SEEDANCE 2.5 4K」水印（1:28）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "title": "CapCut · US：达人演示自定义 Skill「一张照片变东京/迪拜/巴黎三城开放世界游戏任务」+ 挑战赛（44 秒）",
       "reason": "no_video:Meta 没有本地视频"
     },
     {
@@ -756,105 +839,6 @@
     },
     {
       "link": null,
-      "competitor": "Arcads",
-      "regions": [
-        "US"
-      ],
-      "title": "Arcads · US：「ChatGPT / Claude / Grok 帮我建了整个营销团队」——接一次 Arcads MCP，聊天里出脚本、UGC 视频、配音（代投放为主，50 秒–1:29）",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
-      "competitor": "Arcads",
-      "regions": [
-        "US"
-      ],
-      "title": "Arcads · US：反向钩子「我讨厌 AI 广告 / 3 个不用 Arcads 的理由 / 我们完蛋了，这条广告 100% 是 AI」达人反应口播（代投放，1:26–1:58）",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
-      "competitor": "Krea",
-      "regions": [
-        "US"
-      ],
-      "title": "Krea × ChatGPT · US：「建筑师们：ChatGPT 现在能做漫游视频了」——ChatGPT 里加 Krea 插件，用 Seedance 2.5 出建筑漫游（20 秒，2 条）",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
-      "competitor": "Arcads",
-      "regions": [
-        "US"
-      ],
-      "title": "Arcads · US：「Claude 接上 Arcads = 广告工厂」——查竞品广告库 → 克隆爆款 → AI 演员出 UGC → 发到 Meta（官方 Newsletter 主页 + Solocreatorhub 代投放，1:21–1:55）",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
-      "competitor": "HeyGen",
-      "regions": [
-        "US"
-      ],
-      "title": "HeyGen · US：「你的课件已经做完了最难的部分」PPT 变 AI 讲师培训视频 17 秒（白底竖版）",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
-      "competitor": "Arcads",
-      "regions": [
-        "US"
-      ],
-      "title": "Arcads · US：「AI 分身」——拍一段自拍就生成会说话的数字人，换场景、换语言、换造型（官方 + 达人合作 + 代投放，34 秒–53 秒）",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
-      "competitor": "Arcads",
-      "regions": [
-        "US"
-      ],
-      "title": "Arcads · US：画布工作流 + 多家模型——GPT Image 2 + Seedance 2 做 Alo 风格广告、Kling 3.0 做热门 Reels、Nano Banana Pro 出 UGC 角色（达人合作为主，10 秒–3:44）",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
-      "competitor": "Arcads",
-      "regions": [
-        "US"
-      ],
-      "title": "Arcads · US：代投放盲测「ChatGPT vs Claude 谁做的电影感商品广告更好」（Ashwagandha 软糖，1:32）",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
-      "competitor": "Kling",
-      "regions": [
-        "US"
-      ],
-      "title": "Kling · US：Kling 4.5 Preview 会员抢先用——一次最长 45 秒、Draft Mode 先 480p 试再出 1080p（Meta 3 条 + Google 2 条）",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
-      "competitor": "CapCut",
-      "regions": [
-        "US"
-      ],
-      "title": "CapCut · US：圣诞温情 3D 动画短片《A Hero's Christmas》——全片挂「CapCut SEEDANCE 2.5 4K」水印（1:28）",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
-      "competitor": "CapCut",
-      "regions": [
-        "US"
-      ],
-      "title": "CapCut · US：达人演示自定义 Skill「一张照片变东京/迪拜/巴黎三城开放世界游戏任务」+ 挑战赛（44 秒）",
-      "reason": "no_video:Meta 没有本地视频"
-    },
-    {
-      "link": null,
       "competitor": "Higgsfield",
       "regions": [
         "KR"
@@ -891,20 +875,65 @@
     },
     {
       "link": null,
-      "competitor": "Runway",
+      "competitor": "HeyGen",
       "regions": [
         "US"
       ],
-      "title": "Runway in Claude · US：达人「连上 Runway，把自己放进奇幻场景」口播 2 条（27–30 秒）",
+      "title": "HeyGen · US：「你的课件已经做完了最难的部分」PPT 变 AI 讲师培训视频 17 秒（白底竖版）",
       "reason": "no_video:Meta 没有本地视频"
     },
     {
       "link": null,
-      "competitor": "Pollo AI",
+      "competitor": "Arcads",
       "regions": [
         "US"
       ],
-      "title": "Pollo AI iOS · US：3D 动画小剧「小龙生日吹蜡烛打喷嚏，喷出雪」——App 里「Image to Video」一句提示词出片（30 秒）",
+      "title": "Arcads · US：「ChatGPT / Claude / Grok 帮我建了整个营销团队」——接一次 Arcads MCP，聊天里出脚本、UGC 视频、配音（代投放为主，50 秒–1:29）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
+      "title": "Arcads · US：反向钩子「我讨厌 AI 广告 / 3 个不用 Arcads 的理由 / 我们完蛋了，这条广告 100% 是 AI」达人反应口播（代投放，1:26–1:58）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
+      "title": "Arcads · US：「Claude 接上 Arcads = 广告工厂」——查竞品广告库 → 克隆爆款 → AI 演员出 UGC → 发到 Meta（官方 Newsletter 主页 + Solocreatorhub 代投放，1:21–1:55）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
+      "title": "Arcads · US：「AI 分身」——拍一段自拍就生成会说话的数字人，换场景、换语言、换造型（官方 + 达人合作 + 代投放，34 秒–53 秒）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
+      "title": "Arcads · US：画布工作流 + 多家模型——GPT Image 2 + Seedance 2 做 Alo 风格广告、Kling 3.0 做热门 Reels、Nano Banana Pro 出 UGC 角色（达人合作为主，10 秒–3:44）",
+      "reason": "no_video:Meta 没有本地视频"
+    },
+    {
+      "link": null,
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
+      "title": "Arcads · US：代投放盲测「ChatGPT vs Claude 谁做的电影感商品广告更好」（Ashwagandha 软糖，1:32）",
       "reason": "no_video:Meta 没有本地视频"
     },
     {
@@ -926,8 +955,503 @@
       "reason": "no_video:Meta 没有本地视频"
     }
   ],
-  "note": "网页仅展示有可用本地封面的条目；跳过 11 条；网页仅展示有可用本地封面的条目；跳过 23 条",
+  "note": "网页仅展示有可用本地封面的条目；跳过 18 条",
   "days": [
+    {
+      "date": "2026-12-22",
+      "regions": {
+        "overseas": {
+          "n": 16,
+          "blocks": [
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-1708238660759902",
+                  "n": 1,
+                  "ids": [
+                    "1708238660759902"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-1158435836966918",
+                  "n": 1,
+                  "ids": [
+                    "1158435836966918"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-1446774265196772",
+                  "n": 1,
+                  "ids": [
+                    "1446774265196772"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-1764205358557323",
+                  "n": 1,
+                  "ids": [
+                    "1764205358557323"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            }
+          ],
+          "topview": "",
+          "no_video": [
+            {
+              "brand": "CapCut",
+              "n": 10
+            },
+            {
+              "brand": "Flova",
+              "n": 1
+            },
+            {
+              "brand": "Framia",
+              "n": 1
+            }
+          ],
+          "excluded_n": 0,
+          "excluded": []
+        },
+        "korea": {
+          "n": 37,
+          "blocks": [
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-1012282514902905",
+                  "n": 1,
+                  "ids": [
+                    "1012282514902905"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-1082266304899586",
+                  "n": 1,
+                  "ids": [
+                    "1082266304899586"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-1687700809720131",
+                  "n": 1,
+                  "ids": [
+                    "1687700809720131"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-2483030322510305",
+                  "n": 1,
+                  "ids": [
+                    "2483030322510305"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-1034993382463023",
+                  "n": 1,
+                  "ids": [
+                    "1034993382463023"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-2249326929333051",
+                  "n": 1,
+                  "ids": [
+                    "2249326929333051"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-1613952615126072",
+                  "n": 1,
+                  "ids": [
+                    "1613952615126072"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-3461849070674579",
+                  "n": 1,
+                  "ids": [
+                    "3461849070674579"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-1690029532673617",
+                  "n": 1,
+                  "ids": [
+                    "1690029532673617"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-4399574153639969",
+                  "n": 1,
+                  "ids": [
+                    "4399574153639969"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-2308257533063568",
+                  "n": 1,
+                  "ids": [
+                    "2308257533063568"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-1849591386285020",
+                  "n": 1,
+                  "ids": [
+                    "1849591386285020"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-1568651738431246",
+                  "n": 1,
+                  "ids": [
+                    "1568651738431246"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-958674980543337",
+                  "n": 1,
+                  "ids": [
+                    "958674980543337"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-2033786880925992",
+                  "n": 1,
+                  "ids": [
+                    "2033786880925992"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-2333812494127599",
+                  "n": 1,
+                  "ids": [
+                    "2333812494127599"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-1077633422017014",
+                  "n": 1,
+                  "ids": [
+                    "1077633422017014"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-1756453012707868",
+                  "n": 1,
+                  "ids": [
+                    "1756453012707868"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-2120505021950701",
+                  "n": 1,
+                  "ids": [
+                    "2120505021950701"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-2434912807279331",
+                  "n": 1,
+                  "ids": [
+                    "2434912807279331"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            },
+            {
+              "kind": "auto",
+              "label": "",
+              "text": "CapCut：新素材（待补看片）",
+              "cards": [
+                {
+                  "key": "auto-1073021505824544",
+                  "n": 1,
+                  "ids": [
+                    "1073021505824544"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "CapCut"
+              ]
+            }
+          ],
+          "topview": "",
+          "no_video": [
+            {
+              "brand": "CapCut",
+              "n": 15
+            },
+            {
+              "brand": "Flova",
+              "n": 1
+            }
+          ],
+          "excluded_n": 0,
+          "excluded": []
+        }
+      }
+    },
     {
       "date": "2026-12-21",
       "regions": {
@@ -1937,84 +2461,909 @@
           "excluded": []
         }
       }
-    },
-    {
-      "date": "2026-12-15",
-      "regions": {
-        "overseas": {
-          "n": 2,
-          "blocks": [
-            {
-              "kind": "single",
-              "label": "",
-              "text": "Pollo AI 投了 1 条「接进 Claude 出片」达人素材：Haris Wahid 一句提示词让 Claude 写剧本、建角色、出一段雪夜小女孩救小猫的 3D 动画，评论「MCP」送系统提示词。和昨天同一支片，换到安卓 App 主页加投。",
-              "cards": [
-                {
-                  "key": "meta-pollo-mcp-gta",
-                  "n": 1,
-                  "ids": [
-                    "29419289167764949"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pollo AI"
-              ]
-            },
-            {
-              "kind": "single",
-              "label": "",
-              "text": "Pollo AI 投了 1 条 Story Video 达人圣诞动画：Chris.creates 口播「一个想法变成圣诞动画」，金毛、小女孩和雪夜小屋，码 CHRIS10。也是昨天同一支，改挂安卓主页、落地 Google Play。",
-              "cards": [
-                {
-                  "key": "meta-pollo-story-creators",
-                  "n": 1,
-                  "ids": [
-                    "1152604541018128"
-                  ]
-                }
-              ],
-              "n": 1,
-              "brands": [
-                "Pollo AI"
-              ]
-            }
-          ],
-          "topview": "今天海外只有 Pollo AI 2 条，都是昨天跑过的达人片换到安卓主页加投（MCP 接 Claude 出动画、圣诞动画），没有新打法。Topview 先跟圣诞节点：做「一张家人 / 宠物照 → 30 秒圣诞动画」的达人口播，iOS、安卓两边一起投，第一屏放 Seedance 2.5「30 天无限」。",
-          "no_video": [],
-          "excluded_n": 2,
-          "excluded": [
-            {
-              "id": "CR17274569751133159425",
-              "brand": "Creatify",
-              "regions": [
-                "US"
-              ],
-              "reason": "首投 11-29，距当天 16 天，超出 7 天窗口（Google 透明度中心晚收录）；超过 14 天，暂不自动放出"
-            },
-            {
-              "id": "CR00084048498483265537",
-              "brand": "Creatify",
-              "regions": [
-                "US"
-              ],
-              "reason": "首投 11-21，距当天 24 天，超出 7 天窗口（Google 透明度中心晚收录）；超过 14 天，暂不自动放出"
-            }
-          ]
-        },
-        "korea": {
-          "n": 0,
-          "blocks": [],
-          "topview": "韩国区今天没有竞品新开投（Google、Meta、TikTok 都没有首投 7 天内的新素材）。Topview 照昨天的方向，先备韩语「宠物照 / 商品图 → 圣诞短片」，结尾「Seedance 2.5 30 天无限」。",
-          "no_video": [],
-          "excluded_n": 0,
-          "excluded": []
-        }
-      }
     }
   ],
   "cards": {
+    "auto-1708238660759902": {
+      "key": "auto-1708238660759902",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "One bottle of pe",
+      "title": "One bottle of perfume, one first date, and half of Paris decided to follow. Made",
+      "analysis": "（还没看片、没写分析）One bottle of perfume, one first date, and half of Paris decided to follow. Made with Dreamina MCP·CLI, all inside Claude, no switching tabs. Nano Banana 3 made the images, HappyWan turned them into clips on the Canvas, and Motion Capture handled the runway walk. One more message got me a second version: Rose de Minuit. Seedance 2.6 is coming soon, and Dreamina is the first official place to try it. Nano Banana 3, HappyWan, PixVerse V7 and more are already in one place. On the $5 Basic plan you get 7 days of unlimited Nano Banana 3 images, then you can animate them with HappyWan at 720p for $0.048/sec. That's 77% less than Higgsfield's $0.206/sec. I've got an exclusive Dreamina offer for my followers! Sign in through my exclusive link to claim up to 10 free Seedance 2.0 video generations. For just $5 more, unlock 7 days of unlimited access to the Seedance 2.0 and Nano Banana 3 lineup. There are more perks, too! Check them out on Dreamina's website through the link in my bio! Comment \"dreamina\" and I'll DM you the link. #Dreamina #DreaminaMCP #DreaminaCLI #Seedance #DreaminaPartner Low impression count 0:00 / 1:50 DREAMINA.CAPCUT.COM Adit cikal basae",
+      "cover": "media/ads_meta_1708238660759902.jpg",
+      "versions": [
+        {
+          "id": "1708238660759902",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "Adit cikal basae with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1708238660759902",
+          "cover": "media/ads_meta_1708238660759902.jpg",
+          "video": "media/ads_meta_1708238660759902.mp4",
+          "orient": "land",
+          "dur": 110
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-1158435836966918": {
+      "key": "auto-1158435836966918",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "2 a.m. Six snack",
+      "title": "2 a.m. Six snack ads delivered. Then the client: \"can we make it a studio shoot?",
+      "analysis": "（还没看片、没写分析）2 a.m. Six snack ads delivered. Then the client: \"can we make it a studio shoot?\" 😮‍💨 So I let my AI agent handle the revision. Good timing, though: Dreamina, ByteDance's proprietary AI product, unveils the world-first global launch of Dreamina Seedance 2.6, the upgraded version of Dreamina Seedance 2.5 🚀 Dreamina is offering up to 10 free Seedance 2.0 video generations through my link—no paid membership needed. Dreamina members also get 5 extra Seedance 2.5 video generations at 720p for free by using the model through Dreamina CLI in Codex or another AI agent. Tap the link in my bio to see all the perks! 🎁 MCP · CLI bonus (from Dec 18, only when you call the model through Dreamina CLI in an AI agent, not on Canvas or the website): • Members: 5 × Seedance 2.5 videos at 720p (5 sec) + 100 × Seedream 5.5 images",
+      "cover": "media/ads_meta_1158435836966918.jpg",
+      "versions": [
+        {
+          "id": "1158435836966918",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "farhan_asrori with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1158435836966918",
+          "cover": "media/ads_meta_1158435836966918.jpg",
+          "video": "media/ads_meta_1158435836966918.mp4",
+          "orient": "port",
+          "dur": 77
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-1446774265196772": {
+      "key": "auto-1446774265196772",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "🚨 Seedance 2.6 i",
+      "title": "🚨 Seedance 2.6 is coming soon! Dreamina will be the first official platform wher",
+      "analysis": "（还没看片、没写分析）🚨 Seedance 2.6 is coming soon! Dreamina will be the first official platform where you can try the full version of Seedance 2.6. Dreamina's lineup is stacked: Nano Banana 3, HappyWan, PixVerse V7, and more of the hottest AI models—all in one place. Unlimited Nano Banana 3 for 7 days with Dreamina's $5 Basic plan. And HappyWan at 720p costs 77% less on Dreamina than on Higgsfield: $0.048/sec vs. $0.206/sec. Try a few looks with Nano Banana 3, then animate your favorite with HappyWan. He chased her all over Bandung... and lost every single time 😭💍 Every shot in this story was generated with PixVerse V7, now on Dreamina: a major video-quality upgrade approaching Seedance 2.5, plus the new Sample Mode. It also supports videos up to 45 seconds and better local language support. 🎁 New to Dreamina? Sign in through my exclusive link in bio to join the reward draw, with rewards including up to 10 free Seedance 2.0 video generations. No CapCut Pro needed. Comment \"Dreamina\" and I'll send you the link, plus the full PDF tutorial and all my prompts #Dreamina #DreaminaCanvas #Seedance #DreaminaPartner",
+      "cover": "media/ads_meta_1446774265196772.jpg",
+      "versions": [
+        {
+          "id": "1446774265196772",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "farhan_asrori with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1446774265196772",
+          "cover": "media/ads_meta_1446774265196772.jpg",
+          "video": "media/ads_meta_1446774265196772.mp4",
+          "orient": "port",
+          "dur": 69
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-1764205358557323": {
+      "key": "auto-1764205358557323",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "Seedance 2.6 is ",
+      "title": "Seedance 2.6 is coming soon, and Dreamina will be the first official platform to",
+      "analysis": "（还没看片、没写分析）Seedance 2.6 is coming soon, and Dreamina will be the first official platform to offer the full experience! In the meantime, you can explore Dreamina’s lineup of AI video models, including PixVerse V7. With improved video quality, more realistic motion, up to 45-second video generation, and better language support, there’s a lot to explore. I tested it across different scenes, including product reveals, rainy streets, and Japanese voice generation. Want to try it yourself? Comment DREAM and I’ll send you the link. #Dreamina #DreaminaCanvas #Seedance #DreaminaPartner #viral Low impression count 0:00 / 1:08 DREAMINA.CAPCUT.COM Kemx AI See details ​ Active Low impression count ​",
+      "cover": "media/ads_meta_1764205358557323.jpg",
+      "versions": [
+        {
+          "id": "1764205358557323",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "Kemx AI with Dreamina",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1764205358557323",
+          "cover": "media/ads_meta_1764205358557323.jpg",
+          "video": "media/ads_meta_1764205358557323.mp4",
+          "orient": "port",
+          "dur": 68
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-1012282514902905": {
+      "key": "auto-1012282514902905",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "광고 | 에단의 손짓 하나면 ",
+      "title": "광고 | 에단의 손짓 하나면 케이크가 청소솔이 되. 🧹 이렇게 쉬운 교체? Dreamina Canvas에서 노트 하나 교체하면 아주 쉽게 가능!",
+      "analysis": "（还没看片、没写分析）광고 | 에단의 손짓 하나면 케이크가 청소솔이 되. 🧹 이렇게 쉬운 교체? Dreamina Canvas에서 노트 하나 교체하면 아주 쉽게 가능! 곧 드리미나에서 Seedance 2.6 공식 풀버전을 가장 먼저 만나보실 수 있어요! 🚀 ✔️ 숏드라마 전체를 Canvas 한 곳에서 제작 ✔️ 캐릭터 시트로 얼굴·의상 일관성 유지 ✔️ Dreamina CLI를 Claude·Codex에 연결하면 수정과 다른 버전 제작도 에이전트가 알아서 해줘요 🎁 팔로워 전용 Fans Exclusive 혜택 프로필 링크의 SEON 전용 링크로 로그인하면 Seedance 2.0 영상 최대 10개 무료! 5달러만 더 내면 7일 동안 Seedance 무제한(Unlimited Seedance)으로 쓸 수 있어요. 선우가 사용해본 CLI, Dreamina 공식 사이트에서 설치 가이드 확인하고 쉽게 설치해보세요! #Dreamina #DreaminaCanvas #DreaminaPartner #드리미나 #드리미나파트너 0:00 / 0:49 DREAMINA.CAPCUT.COM SEON Ai Studio See details ​ Active",
+      "cover": "media/ads_meta_1012282514902905.jpg",
+      "versions": [
+        {
+          "id": "1012282514902905",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "SEON Ai Studio with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1012282514902905",
+          "cover": "media/ads_meta_1012282514902905.jpg",
+          "video": "media/ads_meta_1012282514902905.mp4",
+          "orient": "port",
+          "dur": 49
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-1082266304899586": {
+      "key": "auto-1082266304899586",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "딸기 훔쳐 먹고 시치미 떼는 ",
+      "title": "딸기 훔쳐 먹고 시치미 떼는 고양이 사장님🍓 Dreamina MCP·CLI로 연결한 Codex에 한 번 부탁했더니, 나노바나나 3로 이미지를 만",
+      "analysis": "（还没看片、没写分析）딸기 훔쳐 먹고 시치미 떼는 고양이 사장님🍓 Dreamina MCP·CLI로 연결한 Codex에 한 번 부탁했더니, 나노바나나 3로 이미지를 만들고 해피완으로 영상까지 만들어 줬어요. 캔버스의 '이 동영상 분석하기'로 프롬프트도 거꾸로 뽑을 수 있어요. Seedance 2.6이 곧 나와요. 가장 먼저 공식으로 써 볼 수 있는 곳이 드리미나예요. Nano Banana 3, HappyWan, PixVerse V7까지 한곳에 모여 있어요. 5달러 베이직 플랜이면 Nano Banana 3로 7일 동안 이미지를 무제한으로 만들 수 있고, 마음에 드는 컷은 HappyWan 720p로 초당 0.048달러에 영상으로 바꿀 수 있어요. 🎁 팔로워 전용 혜택",
+      "cover": "media/ads_meta_1082266304899586.jpg",
+      "versions": [
+        {
+          "id": "1082266304899586",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "2mingbg with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1082266304899586",
+          "cover": "media/ads_meta_1082266304899586.jpg",
+          "video": "media/ads_meta_1082266304899586.mp4",
+          "orient": "port",
+          "dur": 72
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-1687700809720131": {
+      "key": "auto-1687700809720131",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "👉 https://dreami",
+      "title": "👉 https://dreamina.capcut.com/sv2/ZSGfDb54m/ 당근인 줄 알고 뽑았는데 눈사람 코였어요 🥕⛄ (광고 / Ad)",
+      "analysis": "（还没看片、没写分析）👉 https://dreamina.capcut.com/sv2/ZSGfDb54m/ 당근인 줄 알고 뽑았는데 눈사람 코였어요 🥕⛄ (광고 / Ad) Seedance 2.6이 드리미나에 막 공개됐어요. 2.6 풀버전을 공식 플랫폼 중 가장 먼저 만날 수 있는 곳이 드리미나예요. 저는 2.6을 먼저 써 봤는데, 같은 프롬프트로 뽑아 보니 뒤쪽 괴물 떼까지 2.5보다 훨씬 꽉 차게 나왔어요. Nano Banana 3, HappyWan, PixVerse V7까지 한곳에 다 모여 있고요. 5달러 Basic으로 Nano Banana 3 이미지를 7일 동안 무제한으로 뽑고, 마음에 드는 이미지는 HappyWan 720p로 초당 $0.048에 영상으로 움직여 보세요. Higgsfield의 초당 $0.206보다 77% 저렴해요($5 Basic 기준). 팔로워분들께만 드리는 드리미나 혜택이에요. 신규 가입자는 제 전용 링크로 로그인하면 추첨으로 Seedance 2.0 영상을 최대 10번까지 무료로 만들 수 있어요(최대 10번이며 모두에게 보장되지는 않아요). 5달러 Basic을 따로 구매하면 Seedance 2.0과 Nano Banana 3를 7일 동안 무제한으로 쓸 수 있어요. 다른 혜택은 프로필 링크로 드리미나 사이트에서 확인해 보세요. [MCP·CLI 무료 생성 혜택] Codex 같은 AI 에이전트에서 드리미나 CLI로 2.6을 쓰면, 회원은 720p 영상 5개를 추가로 받아요. 비회원: Seedance Mini 720p 영상 1개 + Seedream 5.5 이미지 4장",
+      "cover": "media/ads_meta_1687700809720131.jpg",
+      "versions": [
+        {
+          "id": "1687700809720131",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "eotte with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1687700809720131",
+          "cover": "media/ads_meta_1687700809720131.jpg",
+          "video": "media/ads_meta_1687700809720131.mp4",
+          "orient": "port",
+          "dur": 105
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-2483030322510305": {
+      "key": "auto-2483030322510305",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "[광고] 내 번호로 영상통화가",
+      "title": "[광고] 내 번호로 영상통화가 왔는데, 받아 보니까 내일의 나야 ”지금 운전하는 사람, 믿지 마.“ 이 드라마, 드리미나 MCP · CLI를 연",
+      "analysis": "（还没看片、没写分析）[광고] 내 번호로 영상통화가 왔는데, 받아 보니까 내일의 나야 ”지금 운전하는 사람, 믿지 마.“ 이 드라마, 드리미나 MCP · CLI를 연결한 에이전트한테 말로 시켜서 만들었어. 그리고 Seedance 2.6이 곧 나와. 풀버전을 제일 먼저 여는 공식 플랫폼이 드리미나야. 나오자마자 써 보고 싶으면 드리미나 팔로우해 둬. 기다리는 동안 써 볼 것도 많아. Nano Banana 3, HappyWan, PixVerse V7까지 전부 드리미나 한곳에 있거든.",
+      "cover": "media/ads_meta_2483030322510305.jpg",
+      "versions": [
+        {
+          "id": "2483030322510305",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "wadda studio with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2483030322510305",
+          "cover": "media/ads_meta_2483030322510305.jpg",
+          "video": "media/ads_meta_2483030322510305.mp4",
+          "orient": "port",
+          "dur": 84
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-1034993382463023": {
+      "key": "auto-1034993382463023",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "〈꿈꾸는 선물이 되었나요?〉 ",
+      "title": "〈꿈꾸는 선물이 되었나요?〉 🎅🎁 여러분은 산타에게 어떤 선물을 받고 싶으신가요? 이런 재미있는 영상, 여러분도 Dreamina로 직접 만들어 ",
+      "analysis": "（还没看片、没写分析）〈꿈꾸는 선물이 되었나요?〉 🎅🎁 여러분은 산타에게 어떤 선물을 받고 싶으신가요? 이런 재미있는 영상, 여러분도 Dreamina로 직접 만들어 보세요! ✨ Nano Banana 3 — 원하는 이미지 생성 ✨ Analyze This Video — 영상 분석 및 프롬프트 추출",
+      "cover": "media/ads_meta_1034993382463023.jpg",
+      "versions": [
+        {
+          "id": "1034993382463023",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "uns_hit_lab with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1034993382463023",
+          "cover": "media/ads_meta_1034993382463023.jpg",
+          "video": "media/ads_meta_1034993382463023.mp4",
+          "orient": "port",
+          "dur": 48
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-2249326929333051": {
+      "key": "auto-2249326929333051",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "🎄유진이와 우연이의 크리스마스",
+      "title": "🎄유진이와 우연이의 크리스마스 이브!🎁 이번 영상은 Dreamina MCP / CLI를 활용해 봤는데요! Codex 채팅창을 벗어나지 않고도 바",
+      "analysis": "（还没看片、没写分析）🎄유진이와 우연이의 크리스마스 이브!🎁 이번 영상은 Dreamina MCP / CLI를 활용해 봤는데요! Codex 채팅창을 벗어나지 않고도 바로 이미지와 영상을 생성할 수 있고, Nano Banana 3, HappyWan, Seedance 등 다양한 모델을 선택해서 제작할 수 있어서 편해요! 🧷제 프로필(바이오)에 등록된 링크를 통해 신규 가입 후 Codex에서 Dreamina를 호출하면 무료 생성 기회 5회도 받아보실 수 있답니다! ☑ 댓글에 '드리미나'를 남기시거나, DM 주시면 전용 링크 보내드립니다! 모두 미리 메리 크리스마스! 🎄 #드리미나 #드리미나파트너 #dreamina #dreaminacli #dreaminapartner Low impression count 0:00 / 1:46 DREAMINA.CAPCUT.COM onetwofive125_kr See details ​ Active",
+      "cover": "media/ads_meta_2249326929333051.jpg",
+      "versions": [
+        {
+          "id": "2249326929333051",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "onetwofive125_kr with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2249326929333051",
+          "cover": "media/ads_meta_2249326929333051.jpg",
+          "video": "media/ads_meta_2249326929333051.mp4",
+          "orient": "port",
+          "dur": 106
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-1613952615126072": {
+      "key": "auto-1613952615126072",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "AI 너무 많아서 뭐 써야할지",
+      "title": "AI 너무 많아서 뭐 써야할지 모르겠으면? 한 곳에서 전부 써보고 골라보기😆 드리미나에는 Nano Banana 3, HappyWan, PixVe",
+      "analysis": "（还没看片、没写分析）AI 너무 많아서 뭐 써야할지 모르겠으면? 한 곳에서 전부 써보고 골라보기😆 드리미나에는 Nano Banana 3, HappyWan, PixVerse V7까지 최신 ai를 전부 사용해보고 이미지 생성+영상 제작까지 해볼 수 있어요!! 댓글에 '드리미나' 쓰면 어떤 ai써야 좋은지 보내드릴께요❤️ #드리미나 #드리미나파트너 #NanoBanana #HappyWan #PixVerse 0:00 / 0:27 DREAMINA.CAPCUT.COM 나롱 See details ​ Active",
+      "cover": "media/ads_meta_1613952615126072.jpg",
+      "versions": [
+        {
+          "id": "1613952615126072",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "나롱 with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1613952615126072",
+          "cover": "media/ads_meta_1613952615126072.jpg",
+          "video": "media/ads_meta_1613952615126072.mp4",
+          "orient": "port",
+          "dur": 27
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-3461849070674579": {
+      "key": "auto-3461849070674579",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "한밤중 치킨 한 입… 이 숏드",
+      "title": "한밤중 치킨 한 입… 이 숏드라마, 전부 Dreamina 캔버스 하나로 만들었어요 🍗 여러 툴 오갈 필요 없이 Seedance 2.6으로 바로 ",
+      "analysis": "（还没看片、没写分析）한밤중 치킨 한 입… 이 숏드라마, 전부 Dreamina 캔버스 하나로 만들었어요 🍗 여러 툴 오갈 필요 없이 Seedance 2.6으로 바로 영상까지! 🎁 제 전용 링크로 로그인하면 Seedance 2.0 최대 10회 무료 💛 $5만 더 내면 Seedance 2.0 + Banana 3 7일 무제한 👉 프로필 링크에서 확인하세요 #드리미나 #드리미나파트너 #Dreamina #DreaminaCanvas #DreaminaPartner 0:00 / 0:58 DREAMINA.CAPCUT.COM leftright_st See details ​ Active",
+      "cover": "media/ads_meta_3461849070674579.jpg",
+      "versions": [
+        {
+          "id": "3461849070674579",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "leftright_st with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=3461849070674579",
+          "cover": "media/ads_meta_3461849070674579.jpg",
+          "video": "media/ads_meta_3461849070674579.mp4",
+          "orient": "land",
+          "dur": 58
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-1690029532673617": {
+      "key": "auto-1690029532673617",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "AI 에이전트에게 줄거리만 말",
+      "title": "AI 에이전트에게 줄거리만 말했더니 스키장 로맨스가 나왔습니다 ⛷️ 드리미나 캔버스에 등장인물 사진과 배경 사진을 먼저 저장해 두고 장면을 만들",
+      "analysis": "（还没看片、没写分析）AI 에이전트에게 줄거리만 말했더니 스키장 로맨스가 나왔습니다 ⛷️ 드리미나 캔버스에 등장인물 사진과 배경 사진을 먼저 저장해 두고 장면을 만들 때마다 그 사진을 선으로 이어 주면 스키장에서 실내로 장소가 바뀌어도 얼굴과 옷이 처음 그대로 따라와요. 긴 프롬프트는 드리미나에 연결해 둔 AI 에이전트가 줄거리만 듣고 대신 작성해 주고",
+      "cover": "media/ads_meta_1690029532673617.jpg",
+      "versions": [
+        {
+          "id": "1690029532673617",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "jae with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1690029532673617",
+          "cover": "media/ads_meta_1690029532673617.jpg",
+          "video": "media/ads_meta_1690029532673617.mp4",
+          "orient": "port",
+          "dur": 85
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-4399574153639969": {
+      "key": "auto-4399574153639969",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "[Okie, Dad] EP.7",
+      "title": "[Okie, Dad] EP.74 — The Villain: Season 2 🍗🎬 Dad tried to film a K-drama the old",
+      "analysis": "（还没看片、没写分析）[Okie, Dad] EP.74 — The Villain: Season 2 🍗🎬 Dad tried to film a K-drama the old way. Turns out Okie made the whole thing on the computer. Even the part where Dad was filming. 💀 Season 3… made by Dad? 👀 아빠는 K-드라마를 직접 찍으려 했는데… 알고 보니 찍는 장면까지 전부 오키가 컴퓨터로 만든 거였다. 💀 시즌3는… 아빠가? 👀 🎬 Made with @dreamina_ai seedance2.6 👉 https://dreamina.capcut.com/sv2/ZSGH6wBbu/ #드리미나 #드리미나파트너 #Dreamina #DreaminaCLI #DreaminaPartner 0:00 / 1:06 DREAMINA.CAPCUT.COM silentframe.film See details ​ Active",
+      "cover": "media/ads_meta_4399574153639969.jpg",
+      "versions": [
+        {
+          "id": "4399574153639969",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "silentframe.film with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=4399574153639969",
+          "cover": "media/ads_meta_4399574153639969.jpg",
+          "video": "media/ads_meta_4399574153639969.mp4",
+          "orient": "port",
+          "dur": 66
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-2308257533063568": {
+      "key": "auto-2308257533063568",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "협찬/ 🎄 이 크리스마스 애니",
+      "title": "협찬/ 🎄 이 크리스마스 애니메이션, 제가 직접 만든 게 아니에요! 드리미나가 2.0으로 업그레이드되면서 이제 영상 제작도 자동화할 수 있다는 ",
+      "analysis": "（还没看片、没写分析）협찬/ 🎄 이 크리스마스 애니메이션, 제가 직접 만든 게 아니에요! 드리미나가 2.0으로 업그레이드되면서 이제 영상 제작도 자동화할 수 있다는 사실! Dreamina MCP·CLI를 코덱스와 연결하고 원하는 스토리를 전달했더니 캐릭터부터 스토리보드, 영상 생성, 캔버스 타임라인 구성까지 알아서 척척! 마음에 들지 않는 장면도 대화로 수정 요청하면 끝! 복잡한 영상 제작이 이렇게 편해지다니!🤭",
+      "cover": "media/ads_meta_2308257533063568.jpg",
+      "versions": [
+        {
+          "id": "2308257533063568",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "무한엄양 with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2308257533063568",
+          "cover": "media/ads_meta_2308257533063568.jpg",
+          "video": "media/ads_meta_2308257533063568.mp4",
+          "orient": "port",
+          "dur": 49
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-1849591386285020": {
+      "key": "auto-1849591386285020",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "완두콩 한 알 때문에 잠 못 ",
+      "title": "완두콩 한 알 때문에 잠 못 든 공주, 진주 베개 하나로 꿀잠 🫛 코덱스 + 드리미나 MCP·CLI로 만든 상품 광고 숏드라마예요. A prin",
+      "analysis": "（还没看片、没写分析）완두콩 한 알 때문에 잠 못 든 공주, 진주 베개 하나로 꿀잠 🫛 코덱스 + 드리미나 MCP·CLI로 만든 상품 광고 숏드라마예요. A princess kept awake by one pea finally sleeps on a pearl pillow 🫛 a short-drama product ad made with Codex + Dreamina MCP·CLI. 🚀 Seedance 2.6 곧 출시! 드리미나는 Seedance 2.6 정식 버전을 제공하는 첫 번째 공식 플랫폼이 될 예정이에요. 출시되자마자 써 보려면 드리미나를 팔로우하세요! Nano Banana 3, HappyWan, PixVerse V7 등을 한곳에서! $5 Basic 플랜이면 7일 동안 Nano Banana 3로 이미지를 무제한 만들고, 마음에 드는 걸 HappyWan 720p로 초당 $0.048에 움직일 수 있어요. Higgsfield(초당 $0.206)보다 77% 저렴해요! 🚀 Seedance 2.6 is coming soon! Dreamina will be the first official platform to offer the full version of Seedance 2.6. Follow Dreamina to try it as soon as it launches!",
+      "cover": "media/ads_meta_1849591386285020.jpg",
+      "versions": [
+        {
+          "id": "1849591386285020",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "승희쌤 with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1849591386285020",
+          "cover": "media/ads_meta_1849591386285020.jpg",
+          "video": "media/ads_meta_1849591386285020.mp4",
+          "orient": "port",
+          "dur": 82
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-1568651738431246": {
+      "key": "auto-1568651738431246",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "인스타 트렌드, 하나 따라 하",
+      "title": "인스타 트렌드, 하나 따라 하고 끝내지 마세요 🎂 조회수 547만 제 릴스의 공식 그대로, 공주만 바꿔 4편을 한 번에! 캔버스 프롬프트 역설계",
+      "analysis": "（还没看片、没写分析）인스타 트렌드, 하나 따라 하고 끝내지 마세요 🎂 조회수 547만 제 릴스의 공식 그대로, 공주만 바꿔 4편을 한 번에! 캔버스 프롬프트 역설계로 원본의 컷 구성·캐릭터·스타일을 표로 뽑고, 드리미나 MCP·CLI로 에이전트에 한 마디 → Nano Banana 3 키프레임 8장 → HappyWan 10초 영상 4편. Same 5.47M-view formula, four new princesses: Canvas Prompt Reverse Engineering → one line to my agent via Dreamina MCP·CLI → 8 Nano Banana 3 keyframes → four 10s HappyWan videos. 🚀 Seedance 2.6이 곧 출시되며, Dreamina는 출시 당일 Seedance 2.6을 온전히 체험할 수 있는 최초의 공식 플랫폼이에요! Nano Banana 3, HappyWan, PixVerse V7까지 한곳에, HappyWan 720p는 Higgsfield보다 77% 저렴해요. Seedance 2.6 is coming soon — Dreamina is the first official platform to fully experience it on launch day!",
+      "cover": "media/ads_meta_1568651738431246.jpg",
+      "versions": [
+        {
+          "id": "1568651738431246",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "승희쌤 with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1568651738431246",
+          "cover": "media/ads_meta_1568651738431246.jpg",
+          "video": "media/ads_meta_1568651738431246.mp4",
+          "orient": "port",
+          "dur": 90
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-958674980543337": {
+      "key": "auto-958674980543337",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "안녕하세요! Dreamina의",
+      "title": "안녕하세요! Dreamina의 지원으로 “바이럴 영상” 따라서 나만의 영상으로 만드는 방법에 대해 짧게 소개드립니다! 각자 가지고 있는 머릿속의",
+      "analysis": "（还没看片、没写分析）안녕하세요! Dreamina의 지원으로 “바이럴 영상” 따라서 나만의 영상으로 만드는 방법에 대해 짧게 소개드립니다! 각자 가지고 있는 머릿속의 상상을 현실로 만들어봐요! 💌아무 댓글 남겨주시면 프롬프트와 무료 혜택 링크 보내드릴게요!💌 #드리미나 #드리미나파트너 #Dreamina #DreaminaCanvas DreaminaPartner 0:00 / 0:58 DREAMINA.CAPCUT.COM 김대리가말아주는만약에말이야 See details ​ Active",
+      "cover": "media/ads_meta_958674980543337.jpg",
+      "versions": [
+        {
+          "id": "958674980543337",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "김대리가말아주는만약에말이야 with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=958674980543337",
+          "cover": "media/ads_meta_958674980543337.jpg",
+          "video": "media/ads_meta_958674980543337.mp4",
+          "orient": "port",
+          "dur": 58
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-2033786880925992": {
+      "key": "auto-2033786880925992",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "The moment B&W t",
+      "title": "The moment B&W turns to color 🎞️ Made entirely with Dreamina Canvas + Seedance 2",
+      "analysis": "（还没看片、没写分析）The moment B&W turns to color 🎞️ Made entirely with Dreamina Canvas + Seedance 2.6. Comment \"DREAMINA\" for my exclusive link 💌 Video Made by @Dreamina_AI #드리미나 #드리미나파트너 #Dreamina #DreaminaCanvas #DreaminaPartner 0:00 / 1:04 DREAMINA.CAPCUT.COM 곰감독 See details ​ Active",
+      "cover": "media/ads_meta_2033786880925992.jpg",
+      "versions": [
+        {
+          "id": "2033786880925992",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "곰감독 with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2033786880925992",
+          "cover": "media/ads_meta_2033786880925992.jpg",
+          "video": "media/ads_meta_2033786880925992.mp4",
+          "orient": "land",
+          "dur": 64
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-2333812494127599": {
+      "key": "auto-2333812494127599",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "[광고] 트렌드 하나에 영상 ",
+      "title": "[광고] 트렌드 하나에 영상 하나만 만들고 끝내? Seedance 2.6 출시 전에 초기 체험단으로 먼저 써 봤어. Codex 같은 에이전트에 ",
+      "analysis": "（还没看片、没写分析）[광고] 트렌드 하나에 영상 하나만 만들고 끝내? Seedance 2.6 출시 전에 초기 체험단으로 먼저 써 봤어. Codex 같은 에이전트에 드리미나 CLI 연결하고 말로 시키면, 교문 장면 원본 하나로 인물 세 번, 배경 한 번 바꾼 버전이 한 번에 나와. 2.5보다 빠른 동작이랑 컷 간 일관성이 확 좋아져서, 여러 버전을 한꺼번에 돌려도 얼굴이 그대로야. 🎁 12월 18일 Seedance 2.6 출시 후, Agent에서 MCP·CLI로 호출하면 전용 혜택 오픈 · 비회원: Seedance Mini 720P 영상 1편 + Seedream 5.5 이미지 4장 무료, Seedance 2.6 크레딧 20% 할인 · 회원 추가: Seedance 2.5 720P 5초 영상 5편 + Seedream 5.5 이미지 100장 무료, Seedance 2.6 크레딧 20% 할인 ※ 공식 웹사이트 캔버스·직접 모드에는 적용 안 돼. 댓글이나 DM으로 \"CLI\" 남겨. 전용 링크 보내 줄게. Video Made by @dreamina_ai #드리미나 #드리미나파트너 #Dreamina #DreaminaCLI #DreaminaPartner #초능력소녀세아 0:00 / 1:26 DREAMINA.CAPCUT.COM seoa.superverse See details ​ Active",
+      "cover": "media/ads_meta_2333812494127599.jpg",
+      "versions": [
+        {
+          "id": "2333812494127599",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "seoa.superverse with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2333812494127599",
+          "cover": "media/ads_meta_2333812494127599.jpg",
+          "video": "media/ads_meta_2333812494127599.mp4",
+          "orient": "port",
+          "dur": 86
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-1077633422017014": {
+      "key": "auto-1077633422017014",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "드라마 숏 「닳아버린 무도화」",
+      "title": "드라마 숏 「닳아버린 무도화」 🩰 밤마다 몰래 기사와 춤을 춘 공주 드리미나 MCP·CLI로 코덱스에 한 마디 → Nano Banana 3 엔딩",
+      "analysis": "（还没看片、没写分析）드라마 숏 「닳아버린 무도화」 🩰 밤마다 몰래 기사와 춤을 춘 공주 드리미나 MCP·CLI로 코덱스에 한 마디 → Nano Banana 3 엔딩 컷 → HappyWan 5초 영상. 캔버스 Motion Capture로 왈츠 동작과 공간 깊이도 뽑았어요. Codex + Dreamina MCP·CLI: one line → a Nano Banana 3 ending shot → a 5s HappyWan video. Canvas Motion Capture pulls the waltz's motion and depth. 🚀 Seedance 2.6이 곧 출시되며, Dreamina는 출시 당일 Seedance 2.6을 온전히 체험할 수 있는 최초의 공식 플랫폼이에요! Seedance 2.6 is coming soon — Dreamina is the first official platform to fully experience Seedance 2.6 on launch day!",
+      "cover": "media/ads_meta_1077633422017014.jpg",
+      "versions": [
+        {
+          "id": "1077633422017014",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "승희쌤 with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1077633422017014",
+          "cover": "media/ads_meta_1077633422017014.jpg",
+          "video": "media/ads_meta_1077633422017014.mp4",
+          "orient": "port",
+          "dur": 89
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-1756453012707868": {
+      "key": "auto-1756453012707868",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "드라마 한 편, 클로드한테 말",
+      "title": "드라마 한 편, 클로드한테 말로만 시켜서 만들었어요 Dreamina 왼쪽 메뉴 MCP·CLI에서 설치 문구를 복사해 Claude에 붙여넣으면 연",
+      "analysis": "（还没看片、没写分析）드라마 한 편, 클로드한테 말로만 시켜서 만들었어요 Dreamina 왼쪽 메뉴 MCP·CLI에서 설치 문구를 복사해 Claude에 붙여넣으면 연결 끝이에요. Nano Banana 3로 두 배우 얼굴을 만들고, 같은 얼굴로 장면 5컷을 뽑은 뒤 HappyWan으로 영상까지 만들었어요. 캔버스 모션 캡처를 쓰면 원본 영상에서 사람 동작만 뽑아 원하는 동작을 따라 하게 할 수 있어요. Nano Banana 3, HappyWan, PixVerse까지 좋은 모델을 Dreamina 안에서 바꿔 가며 쓸 수 있어요. 그리고 Seedance 2.6이 곧 출시돼요. 출시 당일 Seedance 2.6을 가장 먼저 제대로 써 볼 수 있는 공식 장소가 Dreamina예요. 지금 제 링크로 로그인하면 Seedance 2.0 영상 최대 10번 무료 추첨이 있고, 이와 별도로 $5면 7일 무제한이에요. 댓글에 dreamina 남겨주시면 링크를 보내드릴게요. 프로필 링크 확인하셔도 됩니다. #드리미나 #드리미나파트너 #Dreamina #DreaminaCLI #DreaminaPartner 0:00 / 0:45 DREAMINA.CAPCUT.COM Moodmode.ai See details ​ Active",
+      "cover": "media/ads_meta_1756453012707868.jpg",
+      "versions": [
+        {
+          "id": "1756453012707868",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "Moodmode.ai with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1756453012707868",
+          "cover": "media/ads_meta_1756453012707868.jpg",
+          "video": "media/ads_meta_1756453012707868.mp4",
+          "orient": "port",
+          "dur": 45
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-2120505021950701": {
+      "key": "auto-2120505021950701",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "[광고] Seedance 2.",
+      "title": "[광고] Seedance 2.6이 곧 출시돼요. 공식으로 가장 먼저 써 볼 수 있는 곳이 Dreamina이고, Nano Banana 3, Hap",
+      "analysis": "（还没看片、没写分析）[광고] Seedance 2.6이 곧 출시돼요. 공식으로 가장 먼저 써 볼 수 있는 곳이 Dreamina이고, Nano Banana 3, HappyWan, PixVerse V7 같은 새 모델도 한곳에서 쓸 수 있어요. 비 오는 밤, 선물을 건네는 장면을 방구석에서 연출했습니다. AI 에이전트에게 장면을 부탁하면 Dreamina MCP·CLI가 Canvas에 기준 컷을 만들고, 거기서 영상 세 갈래를 이어서 생성해요. 구도는 3D 디렉터에서 먼저 잡았습니다. 시네마틱 영상과 숏드라마에는 Seedance와 HappyWan, 이미지 제작에는 Nano Banana 3, 이커머스·SNS용 영상에는 PixVerse V7을 활용할 수 있어요. $5 Basic 멤버십이면 7일간 Nano Banana 3로 이미지를 무제한 만들고, 마음에 드는 이미지를 HappyWan 720p 영상으로 움직여 볼 수 있어요. HappyWan은 초당 $0.048로, 초당 $0.206인 Higgsfield보다 77% 저렴합니다. 팔로워를 위한 Dreamina 전용 혜택도 있어요! 제 전용 링크로 로그인한 신규 이용자는 추첨으로 Seedance 2.0 영상을 최대 10회 무료로 생성할 수 있어요. 여기에 $5만 추가하면 Seedance 2.0과 Nano Banana 3 라인업을 7일간 무제한으로 쓸 수 있습니다. 댓글에 Dreamina를 남겨 주시면 DM으로 링크를 보내 드려요. 더 많은 혜택은 프로필 링크에서 확인해 주세요! #드리미나 #드리미나파트너 #Dreamina #DreaminaCLI #DreaminaPartner 0:00 / 1:00 DREAMINA.CAPCUT.COM Bot.topia See details",
+      "cover": "media/ads_meta_2120505021950701.jpg",
+      "versions": [
+        {
+          "id": "2120505021950701",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "Bot.topia with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2120505021950701",
+          "cover": "media/ads_meta_2120505021950701.jpg",
+          "video": "media/ads_meta_2120505021950701.mp4",
+          "orient": "port",
+          "dur": 60
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-2434912807279331": {
+      "key": "auto-2434912807279331",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "[광고]Seedance 2.6",
+      "title": "[광고]Seedance 2.6이 Dreamina에 출시됐어요! 풀 모델을 가장 먼저 쓸 수 있는 곳 🔥 🎁 지금 받을 수 있는 혜택 · 제 링크",
+      "analysis": "（还没看片、没写分析）[광고]Seedance 2.6이 Dreamina에 출시됐어요! 풀 모델을 가장 먼저 쓸 수 있는 곳 🔥 🎁 지금 받을 수 있는 혜택 · 제 링크로 Dreamina에 가입/로그인하면 유료 멤버십 없이 Seedance 2.0 영상 최대 10회 무료 · Seedance 2.6은 Dreamina에서 Higgsfield보다 생성 1회당 최대 58% 저렴 · 멤버는 Codex 같은 AI 에이전트에서 Dreamina CLI로 돌리면 Seedance 2.5 영상(720p) 5회 추가 무료 이 액션 영상, Dreamina MCP & CLI를 AI 에이전트에 연결해서 말 한마디로 뽑았어요. 🛠 연결 방법 1. Dreamina 왼쪽 메뉴에서 MCP & CLI 열고 설치 명령어 복사 2. 복사한 걸 AI 에이전트(Claude)에 붙여넣기 3. 알려주는 명령어 한 줄을 파워셸에 붙여넣고 엔터 4. auth login 입력 → Agree 누르면 계정 연결 끝 5. \"멋진 영상 만들어줘\" 한마디면 캐릭터 시트랑 프롬프트로 Seedance 2.6 생성 같은 프롬프트로 Seedance 2.0, 2.5, 2.6을 돌린 비교는 영상에서 확인하세요. 📋 CLI 혜택 자세히 · 비멤버: Seedance Mini 영상 1회(720p) + Seedream 5.5 이미지 4장 무료 · 멤버: Seedance 2.5 영상 5회(5초, 720p) + Seedream 5.5 이미지 100장 무료 · 공통: Seedance 2.6 크레딧 20% 할인 · 적용 방법: Codex, Claude Code 같은 AI 에이전트에서 Dreamina CLI로 모델을 돌려야 해요. 웹이나 Canvas에서 직접 생성하면 적용되지 않아요. 💬 댓글에 \"Dreamina\" 남겨주시면 링크 DM으로 보내드려요. 프로필 링크에서 혜택을 전부 확인할 수 있어요! #드리미나 #드리미나파트너 #Dreamina #DreaminaCLI #DreaminaPartner 0:00 / 1:07 DREAMINA.CAPCUT.COM Henryxlia See details",
+      "cover": "media/ads_meta_2434912807279331.jpg",
+      "versions": [
+        {
+          "id": "2434912807279331",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "Henryxlia with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2434912807279331",
+          "cover": "media/ads_meta_2434912807279331.jpg",
+          "video": "media/ads_meta_2434912807279331.mp4",
+          "orient": "port",
+          "dur": 67
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
+    "auto-1073021505824544": {
+      "key": "auto-1073021505824544",
+      "brand": "CapCut",
+      "competitor": "CapCut",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "🎁 신규 유저는 제 전용 링크",
+      "title": "🎁 신규 유저는 제 전용 링크로 Seedance 2.0 무료 비디오 생성 최대 10회 추첨! 단 $5만 더하면 Seedance 2.0·Nano ",
+      "analysis": "（还没看片、没写分析）🎁 신규 유저는 제 전용 링크로 Seedance 2.0 무료 비디오 생성 최대 10회 추첨! 단 $5만 더하면 Seedance 2.0·Nano Banana 3 라인업 7일 무제한 밀어낸 작업복 노인이 회장이었다. 「오피스 사이다」 1화 「13층에서 멈춘 엘리베이터」 이번 화는 드리미나 MCP·CLI로 AI 에이전트를 연결해서 채팅창 안에서 만들었어요. Nano Banana 3로 인물 시트 3장, 엘리베이터 세트, 반전 컷 이미지를 뽑고 그 이미지를 그대로 새 영상 모델 HappyWan에 넘겨서 대사까지 있는 클립으로 만들었어요. 결과는 Canvas에 노드로 정리되고, 컷 구도는 Canvas 3D Director Console에서 그레이박스와 카메라 3대 프리비즈로 먼저 잡았어요.",
+      "cover": "media/ads_meta_1073021505824544.jpg",
+      "versions": [
+        {
+          "id": "1073021505824544",
+          "plat": "meta",
+          "fs": "2026-12-19",
+          "adv": "아린 with Dreamina",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1073021505824544",
+          "cover": "media/ads_meta_1073021505824544.jpg",
+          "video": "media/ads_meta_1073021505824544.mp4",
+          "orient": "port",
+          "dur": 124
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1,
+      "auto": true
+    },
     "google-dreamina-codex-canvas-us": {
       "key": "google-dreamina-codex-canvas-us",
       "brand": "Dreamina",
@@ -3342,24 +4691,10 @@
           "video": "media/ads_meta_1250817637530683.mp4",
           "orient": "port",
           "dur": 43
-        },
-        {
-          "id": "29419289167764949",
-          "plat": "meta",
-          "fs": "2026-12-12",
-          "adv": "Haris Wahid with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=29419289167764949",
-          "cover": "media/ads_meta_29419289167764949.jpg",
-          "video": "media/ads_meta_29419289167764949.mp4",
-          "orient": "port",
-          "dur": 42
         }
       ],
       "series_n": 19,
-      "window_n": 4
+      "window_n": 3
     },
     "meta-arcads-claude-mcp-us": {
       "key": "meta-arcads-claude-mcp-us",
@@ -3899,24 +5234,10 @@
           "video": "media/ads_meta_1068465522952726.mp4",
           "orient": "port",
           "dur": 51
-        },
-        {
-          "id": "1152604541018128",
-          "plat": "meta",
-          "fs": "2026-12-12",
-          "adv": "Chris.creates with Polloai-AI Video & Imgae-B",
-          "regions": [
-            "US"
-          ],
-          "link": "https://www.facebook.com/ads/library/?id=1152604541018128",
-          "cover": "media/ads_meta_1152604541018128.jpg",
-          "video": "media/ads_meta_1152604541018128.mp4",
-          "orient": "port",
-          "dur": 53
         }
       ],
       "series_n": 38,
-      "window_n": 4
+      "window_n": 3
     },
     "meta-arcads-gpt-vs-claude-us": {
       "key": "meta-arcads-gpt-vs-claude-us",

@@ -1,0 +1,254 @@
+{
+ "updated": "2026-12-22",
+ "market": "overseas",
+ "timezone": "Asia/Shanghai",
+ "collected_at": "2026-12-22 07:16–08:25（北京时间）",
+ "window": "YouTube 采集（海外 173 条）+ 元数据复核",
+ "source": "overseas-daily-1222",
+ "themes": [
+  {
+   "id": "t1",
+   "badge": "爆发",
+   "title": "AI 动物跳舞与极地萌宠救援持续霸榜 Shorts",
+   "judgment": "Kennyslowbird 同日再发两支 Higgsfield 跳舞鹦鹉分获 162.2 万与 72.3 万播放，Zenvyro 雪地孤狼救小狐狸（33.8 万）与 KlingAICom 官方扫地熊（29.0 万）紧随其后。10–30 秒极短卡点循环仍是 Shorts 最高完播形态，对 Topview：宠物/家居清洁品牌广告可借萌宠动作卡点做 10 秒强吸睛开场。",
+   "evidence": [
+    {
+     "id": "-slHKnq4mdE",
+     "title": "Birds dancing: Soba Que Soba（Higgsfield 跳舞鹦鹉）",
+     "channel": "Kennyslowbird",
+     "url": "https://www.youtube.com/watch?v=-slHKnq4mdE",
+     "views": 1621836,
+     "views_label": "162.2万",
+     "duration": "0:10",
+     "uploaded": "12-21",
+     "stats": "162.2万播放 · 0:10 · 12-21 · Kennyslowbird",
+     "thumb": "https://i.ytimg.com/vi/-slHKnq4mdE/hqdefault.jpg",
+     "why": "评论 258（0.016%）；10 秒极高循环完播"
+    },
+    {
+     "id": "D6kFnaZLWHw",
+     "title": "My parrots are dancing: Soba Que Soba（同系列变体）",
+     "channel": "Kennyslowbird",
+     "url": "https://www.youtube.com/watch?v=D6kFnaZLWHw",
+     "views": 723129,
+     "views_label": "72.3万",
+     "duration": "0:11",
+     "uploaded": "12-21",
+     "stats": "72.3万播放 · 0:11 · 12-21 · Kennyslowbird",
+     "thumb": "https://i.ytimg.com/vi/D6kFnaZLWHw/hqdefault.jpg",
+     "why": "评论 206（0.028%）；同模板多变体矩阵收割"
+    },
+    {
+     "id": "iQLKNi0fHfM",
+     "title": "Wolf Rescues Baby Fox From Snowstorm（雪地狼救小狐狸）",
+     "channel": "Zenvyro",
+     "url": "https://www.youtube.com/watch?v=iQLKNi0fHfM",
+     "views": 338333,
+     "views_label": "33.8万",
+     "duration": "0:10",
+     "uploaded": "12-21",
+     "stats": "33.8万播放 · 0:10 · 12-21 · Zenvyro",
+     "thumb": "https://i.ytimg.com/vi/iQLKNi0fHfM/hqdefault.jpg",
+     "why": "极地萌宠救援情感钩子，10 秒快节奏"
+    },
+    {
+     "id": "WJ0Voq_qvgk",
+     "title": "The Cleaning Bear（Kling 官方扫地熊）",
+     "channel": "KlingAICom",
+     "url": "https://www.youtube.com/shorts/WJ0Voq_qvgk",
+     "views": 290267,
+     "views_label": "29.0万",
+     "duration": "0:30",
+     "uploaded": "12-21",
+     "stats": "29.0万播放 · 0:30 · 12-21 · KlingAICom",
+     "thumb": "https://i.ytimg.com/vi/WJ0Voq_qvgk/hqdefault.jpg",
+     "why": "竞品官方号用萌宠拟人做品牌破圈"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "badge": "分化",
+   "title": "超现实 AI 艺术与微短剧两极分化：精品高互动 vs 高播低评",
+   "judgment": "一边是 DAILY SHORT DOSE AI 靠高饱和反转 30 秒冲到 142.9 万但评论率仅 0.004%（疑似投流降权）；另一边是 Gossip Goblin 138 秒超现实艺术短片《Synthetic Jesters》以 0.383% 超高评论率破 10 万、765 订阅小号 AI Talk Room 街头反转喜剧跑出 30.8 万。对 Topview：自然转化看互动质量，180 秒精品叙事与 24 秒生活喜剧均具高参考价值。",
+   "evidence": [
+    {
+     "id": "8sjqsCXeAIk",
+     "title": "She Mocked the Maid’s Love… Big Mistake!（奇幻反转短剧）",
+     "channel": "DAILY SHORT DOSE AI",
+     "url": "https://www.youtube.com/shorts/8sjqsCXeAIk",
+     "views": 1429133,
+     "views_label": "142.9万",
+     "duration": "0:30",
+     "uploaded": "12-21",
+     "stats": "142.9万播放 · 0:30 · 12-21 · DAILY SHORT DOSE AI",
+     "thumb": "https://i.ytimg.com/vi/8sjqsCXeAIk/hqdefault.jpg",
+     "why": "仅 51 评论（0.004% ⚠️疑似投流降权）"
+    },
+    {
+     "id": "mwF6I27PKX4",
+     "title": "She too fast to judge 😂（公交站误会喜剧）",
+     "channel": "AI Talk Room",
+     "url": "https://www.youtube.com/shorts/mwF6I27PKX4",
+     "views": 308320,
+     "views_label": "30.8万",
+     "duration": "0:24",
+     "uploaded": "12-19",
+     "stats": "30.8万播放 · 0:24 · 12-19 · AI Talk Room",
+     "thumb": "https://i.ytimg.com/vi/mwF6I27PKX4/hqdefault.jpg",
+     "why": "765 订阅小号，评论 105（0.034%）"
+    },
+    {
+     "id": "_Ju_Gu5B7AM",
+     "title": "Comment ur fav DRAGONs（Aicines 魔幻龙特效合集）",
+     "channel": "Sadik",
+     "url": "https://www.youtube.com/shorts/_Ju_Gu5B7AM",
+     "views": 277253,
+     "views_label": "27.7万",
+     "duration": "0:45",
+     "uploaded": "12-20",
+     "stats": "27.7万播放 · 0:45 · 12-20 · Sadik",
+     "thumb": "https://i.ytimg.com/vi/_Ju_Gu5B7AM/hqdefault.jpg",
+     "why": "评论 31（0.011%）；引导评论区互动留词"
+    },
+    {
+     "id": "zeMmSRdOEi8",
+     "title": "Synthetic Jesters（金色机械小丑超现实短片）",
+     "channel": "Gossip Goblin",
+     "url": "https://www.youtube.com/shorts/zeMmSRdOEi8",
+     "views": 102877,
+     "views_label": "10.3万",
+     "duration": "2:18",
+     "uploaded": "12-21",
+     "stats": "10.3万播放 · 2:18 · 12-21 · Gossip Goblin",
+     "thumb": "https://i.ytimg.com/vi/zeMmSRdOEi8/hqdefault.jpg",
+     "why": "评论 394（0.383% 超高自然互动）；入今日主榜"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "badge": "持续",
+   "title": "AI 游戏实况与 Vibe Coding 长视频稳定破 20 万",
+   "judgment": "Roblox AI 模仿玩家（squareheads 32.7 万）、GTA 6 AI 画质对比与互动（Hidden Sphere 30.1 万、Brecci Plays 12.3 万）以及 xQc 的 Vibe Coding 集锦（23.5 万）继续在 YouTube 横屏长视频稳定收割。对 Topview：游戏垂类是 YouTube 16:9 的核心高客单赛道，可用“游戏概念实机感宣传片”切入独立游戏开发者。",
+   "evidence": [
+    {
+     "id": "Q2xOU97qBdU",
+     "title": "This Roblox Game uses AI to MIMIC you... (Skinwalker)",
+     "channel": "squareheads",
+     "url": "https://www.youtube.com/watch?v=Q2xOU97qBdU",
+     "views": 326984,
+     "views_label": "32.7万",
+     "duration": "27:38",
+     "uploaded": "12-20",
+     "stats": "32.7万播放 · 27:38 · 12-20 · squareheads",
+     "thumb": "https://i.ytimg.com/vi/Q2xOU97qBdU/hqdefault.jpg",
+     "why": "评论 318；AI NPC 恐怖互动长实况"
+    },
+    {
+     "id": "DiYrPA-ILN8",
+     "title": "GTA 6 vs GTA 5 Enhanced（画质细节对比）",
+     "channel": "Hidden Sphere",
+     "url": "https://www.youtube.com/watch?v=DiYrPA-ILN8",
+     "views": 300661,
+     "views_label": "30.1万",
+     "duration": "9:38",
+     "uploaded": "12-21",
+     "stats": "30.1万播放 · 9:38 · 12-21 · Hidden Sphere",
+     "thumb": "https://i.ytimg.com/vi/DiYrPA-ILN8/hqdefault.jpg",
+     "why": "评论 112；游戏视觉升级对比长视频"
+    },
+    {
+     "id": "c1mZgqUpcbY",
+     "title": "xQc's Most OUTRAGEOUS Vibe Coding Moments",
+     "channel": "xQc",
+     "url": "https://www.youtube.com/watch?v=c1mZgqUpcbY",
+     "views": 234962,
+     "views_label": "23.5万",
+     "duration": "20:12",
+     "uploaded": "12-21",
+     "stats": "23.5万播放 · 20:12 · 12-21 · xQc",
+     "thumb": "https://i.ytimg.com/vi/c1mZgqUpcbY/hqdefault.jpg",
+     "why": "评论 181；大主播持续带火 AI 写游戏话题"
+    },
+    {
+     "id": "YWuecSVgh68",
+     "title": "Can I Convince AI I'm Stealing a REAL Plane in GTA 6?",
+     "channel": "Brecci Plays",
+     "url": "https://www.youtube.com/watch?v=YWuecSVgh68",
+     "views": 123065,
+     "views_label": "12.3万",
+     "duration": "13:48",
+     "uploaded": "12-21",
+     "stats": "12.3万播放 · 13:48 · 12-21 · Brecci Plays",
+     "thumb": "https://i.ytimg.com/vi/YWuecSVgh68/hqdefault.jpg",
+     "why": "评论 81；AI 对话整蛊游戏实况"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "badge": "圣诞节点",
+   "title": "圣诞档 AI 恶搞与 90 年代复古浪漫短剧进入高峰",
+   "judgment": "临近圣诞节，圣诞老人被警察拦车反杀（OG Gremlin 34.8 万）领跑搞笑短片，同时 90 年代复古圣诞家庭伦理剧（Nostalgic Series 7.5 万）及圣诞特辑 AI 短剧（Nocturne / Beluluga 各 2.1 万）集中上新。对 Topview：最后 3 天圣诞促销广告可用“圣诞老人反转喜剧”或“90s 胶片温情风”，配合 T1 3.8 折快速出片。",
+   "evidence": [
+    {
+     "id": "qvb3Uq-VEXs",
+     "title": "Cop Pulls Over Santa and Immediately Regrets It（警察拦圣诞老人）",
+     "channel": "OG Gremlin",
+     "url": "https://www.youtube.com/shorts/qvb3Uq-VEXs",
+     "views": 348089,
+     "views_label": "34.8万",
+     "duration": "0:15",
+     "uploaded": "12-20",
+     "stats": "34.8万播放 · 0:15 · 12-20 · OG Gremlin",
+     "thumb": "https://i.ytimg.com/vi/qvb3Uq-VEXs/hqdefault.jpg",
+     "why": "15 秒节日强反差恶搞短片"
+    },
+    {
+     "id": "Ffc0EIFe5-Y",
+     "title": "HER KIDS CHOSE THEIR RICH STEPMOTHER FOR CHRISTMAS（90s 圣诞短剧）",
+     "channel": "Nostalgic Series by Anastasia",
+     "url": "https://www.youtube.com/shorts/Ffc0EIFe5-Y",
+     "views": 74662,
+     "views_label": "7.5万",
+     "duration": "0:43",
+     "uploaded": "12-21",
+     "stats": "7.5万播放 · 0:43 · 12-21 · Nostalgic Series by Anastasia",
+     "thumb": "https://i.ytimg.com/vi/Ffc0EIFe5-Y/hqdefault.jpg",
+     "why": "评论 56（0.075%）；90 年代复古圣诞狗血剧"
+    },
+    {
+     "id": "dydJerp_O38",
+     "title": "I Hired a Fake Girlfriend for Christmas Season 2",
+     "channel": "Nocturne GL Studio",
+     "url": "https://www.youtube.com/watch?v=dydJerp_O38",
+     "views": 21050,
+     "views_label": "2.1万",
+     "duration": "1:55",
+     "uploaded": "12-21",
+     "stats": "2.1万播放 · 1:55 · 12-21 · Nocturne GL Studio",
+     "thumb": "https://i.ytimg.com/vi/dydJerp_O38/hqdefault.jpg",
+     "why": "近 2 分钟圣诞恋爱连载 AI 短剧"
+    },
+    {
+     "id": "eQy8WxVIG9E",
+     "title": "Official Teaser🎄 RUNWAY BABY × NOCTURNE Christmas Special",
+     "channel": "Beluluga Film",
+     "url": "https://www.youtube.com/watch?v=eQy8WxVIG9E",
+     "views": 20678,
+     "views_label": "2.1万",
+     "duration": "0:42",
+     "uploaded": "12-21",
+     "stats": "2.1万播放 · 0:42 · 12-21 · Beluluga Film",
+     "thumb": "https://i.ytimg.com/vi/eQy8WxVIG9E/hqdefault.jpg",
+     "why": "评论 51（0.247%）；圣诞特别篇预告片"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "theme_cards": 4,
+  "evidence_videos": 16
+ }
+}
