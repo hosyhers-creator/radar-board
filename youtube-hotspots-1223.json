@@ -1,0 +1,250 @@
+{
+ "updated": "2026-12-23",
+ "market": "overseas",
+ "timezone": "Asia/Shanghai",
+ "collected_at": "2026-12-23 07:00–07:26（北京时间）",
+ "window": "YouTube 采集（海外 149 条，新收 105 条）+ 元数据复核",
+ "source": "overseas-daily-1223",
+ "themes": [
+  {
+   "id": "t1",
+   "badge": "爆发",
+   "title": "圣诞节点 AI 情感/伦理反转短剧集中放量（需甄别疑似投流）",
+   "judgment": "临近圣诞，欧美 Shorts 涌现大量 20–45 秒圣诞题材 AI 家庭/恋爱反转剧：Ever After Scenes《小女孩去圣诞商场给妈妈买丈夫》65.6 万、Cute Paw Moments 圣诞小猫送礼 41.0 万、Hanna N Visuals《恶婆婆圣诞喜剧》37.4 万（评论率 0.009% ⚠️疑似投流）。对 Topview：节日/礼品/消费品牌可借「圣诞反转冲突」做 30 秒情感广告，注意避开低评投流号、只学高自然互动脚本。",
+   "evidence": [
+    {
+     "id": "lJABYY8j65Q",
+     "title": "Little Girl Goes Christmas Shopping for a Husband for Her Mom（小女孩给妈妈圣诞挑丈夫）",
+     "channel": "Ever After Scenes",
+     "url": "https://www.youtube.com/shorts/lJABYY8j65Q",
+     "views": 655503,
+     "views_label": "65.6万",
+     "duration": "0:30",
+     "uploaded": "12-22",
+     "stats": "65.6万播放 · 0:30 · 12-22 · Ever After Scenes",
+     "thumb": "https://i.ytimg.com/vi/lJABYY8j65Q/hqdefault.jpg",
+     "why": "评论 92（0.014%），圣诞家庭幽默钩子自然破圈"
+    },
+    {
+     "id": "788eowcD41g",
+     "title": "A curious cat surprises a sleepy kitten with a Christmas gift（好奇猫给瞌睡小猫送圣诞礼）",
+     "channel": "Cute Paw Moments",
+     "url": "https://www.youtube.com/shorts/788eowcD41g",
+     "views": 410325,
+     "views_label": "41.0万",
+     "duration": "0:20",
+     "uploaded": "12-21",
+     "stats": "41.0万播放 · 0:20 · 12-21 · Cute Paw Moments",
+     "thumb": "https://i.ytimg.com/vi/788eowcD41g/hqdefault.jpg",
+     "why": "评论 66（0.016%），20 秒圣诞萌宠温情高完播"
+    },
+    {
+     "id": "ABKOp2u6J7E",
+     "title": "Toxic Mother in Law Called Her a Gold Digger 😳 Christmas Rom-Com（恶婆婆圣诞爱情喜剧）",
+     "channel": "Hanna N Visuals",
+     "url": "https://www.youtube.com/shorts/ABKOp2u6J7E",
+     "views": 373967,
+     "views_label": "37.4万",
+     "duration": "0:35",
+     "uploaded": "12-22",
+     "stats": "37.4万播放 · 0:35 · 12-22 · Hanna N Visuals",
+     "thumb": "https://i.ytimg.com/vi/ABKOp2u6J7E/hqdefault.jpg",
+     "why": "评论 35（0.009% ⚠️疑似投流），圣诞婆媳冲突模版"
+    },
+    {
+     "id": "nxm6rzNXp18",
+     "title": "KIDS MOCKED MOM'S CHRISTMAS DINNER Ep. 2（90年代圣诞家庭剧第2集）",
+     "channel": "Nostalgic Series by Anastasia",
+     "url": "https://www.youtube.com/shorts/nxm6rzNXp18",
+     "views": 66371,
+     "views_label": "6.6万",
+     "duration": "0:41",
+     "uploaded": "12-22",
+     "stats": "6.6万播放 · 0:41 · 12-22 · Nostalgic Series by Anastasia",
+     "thumb": "https://i.ytimg.com/vi/nxm6rzNXp18/hqdefault.jpg",
+     "why": "评论 36（0.054%），高互动复古圣诞连载剧"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "badge": "持续",
+   "title": "AI 动物跳舞与极地萌宠救援仍在冲量（单日暴涨超百万）",
+   "judgment": "Kennyslowbird 跳舞鹦鹉从昨日 72.3 万暴涨至 191.9 万（+119.6 万/日），Zenvyro 雪地孤狼救小狐狸涨至 60.9 万（+27.1 万/日，评论率偏低标⚠️疑似投流），KlingAICom 扫地熊 30.3 万。10–30 秒无对白萌宠动作循环在 Shorts 仍有极强长尾。注：海外主榜⑥动物族处于 12-17 后 7 天冷却期，本批仅在主题卡与折叠区跟踪。",
+   "evidence": [
+    {
+     "id": "D6kFnaZLWHw",
+     "title": "My parrots are dancing: Soba Que Soba（跳舞鹦鹉）",
+     "channel": "Kennyslowbird",
+     "url": "https://www.youtube.com/watch?v=D6kFnaZLWHw",
+     "views": 1919177,
+     "views_label": "191.9万",
+     "duration": "0:11",
+     "uploaded": "12-21",
+     "stats": "191.9万播放 · 0:11 · 12-21 · Kennyslowbird",
+     "thumb": "https://i.ytimg.com/vi/D6kFnaZLWHw/hqdefault.jpg",
+     "why": "评论 401（0.021%）；较昨日暴涨 +119.6 万"
+    },
+    {
+     "id": "iQLKNi0fHfM",
+     "title": "Wolf Rescues Baby Fox From Snowstorm（雪地狼救小狐狸）",
+     "channel": "Zenvyro",
+     "url": "https://www.youtube.com/watch?v=iQLKNi0fHfM",
+     "views": 609309,
+     "views_label": "60.9万",
+     "duration": "0:10",
+     "uploaded": "12-21",
+     "stats": "60.9万播放 · 0:10 · 12-21 · Zenvyro",
+     "thumb": "https://i.ytimg.com/vi/iQLKNi0fHfM/hqdefault.jpg",
+     "why": "评论 18（0.003% ⚠️疑似投流）；较昨日增 +27.1 万"
+    },
+    {
+     "id": "WJ0Voq_qvgk",
+     "title": "The Cleaning Bear（Kling 官方扫地熊）",
+     "channel": "KlingAICom",
+     "url": "https://www.youtube.com/shorts/WJ0Voq_qvgk",
+     "views": 302620,
+     "views_label": "30.3万",
+     "duration": "0:30",
+     "uploaded": "12-21",
+     "stats": "30.3万播放 · 0:30 · 12-21 · KlingAICom",
+     "thumb": "https://i.ytimg.com/vi/WJ0Voq_qvgk/hqdefault.jpg",
+     "why": "评论 7（0.002% ⚠️疑似投流）；Kling 官方账号展示"
+    },
+    {
+     "id": "xZXBRSNuKhY",
+     "title": "A loving cat puts the phone away to cuddle its sleepy little kitten（猫咪放下手机哄小猫）",
+     "channel": "Cute Paw Moments",
+     "url": "https://www.youtube.com/shorts/xZXBRSNuKhY",
+     "views": 279676,
+     "views_label": "28.0万",
+     "duration": "0:20",
+     "uploaded": "12-22",
+     "stats": "28.0万播放 · 0:20 · 12-22 · Cute Paw Moments",
+     "thumb": "https://i.ytimg.com/vi/xZXBRSNuKhY/hqdefault.jpg",
+     "why": "评论 14（0.005% ⚠️疑似投流）；20 秒拟人治愈"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "badge": "升温",
+   "title": "AI 动漫跨界打斗与 16:9 奇幻影视大片评论率领跑",
+   "judgment": "非伦理剧赛道中，动漫跨界打斗与奇幻史诗大片呈现最高自然讨论度：Anime Synced《西索 vs 尼特罗》35.4 万（0.090% 评论率）、Saiyan Of Legend《悟空救祢豆子》23.2 万（0.164%）、昨日主榜 Gossip Goblin《Synthetic Jesters》单日翻倍至 20.7 万（0.262%），Mason Drake 16:9 兽人军团战争短片 6.4 万入选今日主榜。对 Topview：横屏 16:9 电影感与高燃打斗是游戏/影视 App 买量王牌。",
+   "evidence": [
+    {
+     "id": "llN7ONH1c7M",
+     "title": "Hisoka vs Netero - Who Actually Wins?（全职猎人 AI 打斗）",
+     "channel": "Anime Synced",
+     "url": "https://www.youtube.com/shorts/llN7ONH1c7M",
+     "views": 354014,
+     "views_label": "35.4万",
+     "duration": "0:43",
+     "uploaded": "12-22",
+     "stats": "35.4万播放 · 0:43 · 12-22 · Anime Synced",
+     "thumb": "https://i.ytimg.com/vi/llN7ONH1c7M/hqdefault.jpg",
+     "why": "评论 318（0.090%）；IP 打斗高讨论度"
+    },
+    {
+     "id": "mXNpoe8OADI",
+     "title": "Goku saves Nezuko (AI Anime Fight)（悟空救祢豆子 16:9）",
+     "channel": "Saiyan Of Legend",
+     "url": "https://www.youtube.com/watch?v=mXNpoe8OADI",
+     "views": 231677,
+     "views_label": "23.2万",
+     "duration": "0:40",
+     "uploaded": "12-21",
+     "stats": "23.2万播放 · 0:40 · 12-21 · Saiyan Of Legend",
+     "thumb": "https://i.ytimg.com/vi/mXNpoe8OADI/hqdefault.jpg",
+     "why": "评论 380（0.164%）；跨界 IP 16:9 高燃打斗"
+    },
+    {
+     "id": "zeMmSRdOEi8",
+     "title": "Synthetic Jesters（金色机械小丑超现实短片）",
+     "channel": "Gossip Goblin",
+     "url": "https://www.youtube.com/shorts/zeMmSRdOEi8",
+     "views": 206768,
+     "views_label": "20.7万",
+     "duration": "2:18",
+     "uploaded": "12-21",
+     "stats": "20.7万播放 · 2:18 · 12-21 · Gossip Goblin",
+     "thumb": "https://i.ytimg.com/vi/zeMmSRdOEi8/hqdefault.jpg",
+     "why": "评论 542（0.262%）；昨日主榜，单日翻倍 +10.4 万"
+    },
+    {
+     "id": "93vMNeJNzTI",
+     "title": "The Cavalry Charge Against an Orc Army（奇幻骑兵冲锋兽人军团 16:9）",
+     "channel": "Mason Drake",
+     "url": "https://www.youtube.com/watch?v=93vMNeJNzTI",
+     "views": 63767,
+     "views_label": "6.4万",
+     "duration": "2:21",
+     "uploaded": "12-22",
+     "stats": "6.4万播放 · 2:21 · 12-22 · Mason Drake",
+     "thumb": "https://i.ytimg.com/vi/93vMNeJNzTI/hqdefault.jpg",
+     "why": "评论 27（0.042%）；入选今日主榜，16:9 史诗战争质感"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "badge": "工具实测",
+   "title": "GPT-6.3 Astra / Opus 5.6 写游戏 + AI 商品广告实测升温",
+   "judgment": "YouTube 长视频区工具实测聚焦两大方向：一是大模型直出游戏（xQc 直播测 Claude Opus 5.6 获 18.1 万、Cryptopiy 用 GPT-6.3 Astra 10 分钟造出 METRO 2039 风格游戏获 12.4 万 / 396 评论）；二是 AI 商品广告教程（Shark Numbers 手机废片变商品广告 3.4 万 / 170 评论，AI Ravixo 单图生成 3 条广告 2.0 万）。对 Topview：电商卖家和游戏团队正在主动搜「单图/废片直出商业广告」教程，适合做 16:9 痛点对比广告截流。",
+   "evidence": [
+    {
+     "id": "8JgklFfu6uU",
+     "title": "xQc Tests Out the NEW Claude Opus 5.6 Model（头部游戏主播实测 Opus 5.6）",
+     "channel": "xQc Gaming",
+     "url": "https://www.youtube.com/watch?v=8JgklFfu6uU",
+     "views": 181011,
+     "views_label": "18.1万",
+     "duration": "190:22",
+     "uploaded": "12-22",
+     "stats": "18.1万播放 · 长直播 · 12-22 · xQc Gaming",
+     "thumb": "https://i.ytimg.com/vi/8JgklFfu6uU/hqdefault.jpg",
+     "why": "评论 202；大众游戏圈破圈关注 AI 模型能力"
+    },
+    {
+     "id": "pEdQ6d3UptA",
+     "title": "GPT 6.3 ASTRA 10 分钟造出 METRO 2039 风格游戏",
+     "channel": "Cryptopiy",
+     "url": "https://www.youtube.com/watch?v=pEdQ6d3UptA",
+     "views": 124359,
+     "views_label": "12.4万",
+     "duration": "15:35",
+     "uploaded": "12-22",
+     "stats": "12.4万播放 · 15:35 · 12-22 · Cryptopiy",
+     "thumb": "https://i.ytimg.com/vi/pEdQ6d3UptA/hqdefault.jpg",
+     "why": "评论 396（0.318%）；16:9 游戏生成实测高互动"
+    },
+    {
+     "id": "mKSvKP-QVbc",
+     "title": "AI Turned My Worst Phone Clip Into a Product Ad（手机废片变商品广告）",
+     "channel": "Shark Numbers",
+     "url": "https://www.youtube.com/watch?v=mKSvKP-QVbc",
+     "views": 34152,
+     "views_label": "3.4万",
+     "duration": "12:28",
+     "uploaded": "12-22",
+     "stats": "3.4万播放 · 12:28 · 12-22 · Shark Numbers",
+     "thumb": "https://i.ytimg.com/vi/mKSvKP-QVbc/hqdefault.jpg",
+     "why": "评论 170（0.498%）；直击电商卖家拍片痛点"
+    },
+    {
+     "id": "nHE-pTCMOas",
+     "title": "I Turned 1 Product Photo Into 3 Stunning Video Ads with Dreamina（1 张商品图出 3 条广告）",
+     "channel": "AI Ravixo",
+     "url": "https://www.youtube.com/watch?v=nHE-pTCMOas",
+     "views": 19813,
+     "views_label": "2.0万",
+     "duration": "4:53",
+     "uploaded": "12-22",
+     "stats": "2.0万播放 · 4:53 · 12-22 · AI Ravixo",
+     "thumb": "https://i.ytimg.com/vi/nHE-pTCMOas/hqdefault.jpg",
+     "why": "评论 35（0.177%）；竞品 Dreamina 电商教程热度"
+    }
+   ]
+  }
+ ]
+}
