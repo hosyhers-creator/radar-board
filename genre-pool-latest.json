@@ -72,24 +72,25 @@
    },
    "hist": {
     "days": 7,
-    "total": 34,
+    "total": 35,
     "counts": {
-     "food": 1,
-     "drama": 10,
-     "bl": 4,
-     "family": 5,
      "animal": 2,
+     "drama": 9,
+     "family": 4,
      "product": 2,
-     "reveal": 3,
+     "reveal": 4,
+     "bl": 3,
      "build": 1,
-     "meme": 1,
+     "meme": 2,
      "ugc": 1,
      "anime": 1,
      "baby": 1,
      "comedy": 1,
-     "cinema": 1
+     "cinema": 2,
+     "senior": 1,
+     "mv": 1
     },
-    "range": "12-14～12-23"
+    "range": "12-15～12-24"
    }
   }
  }
