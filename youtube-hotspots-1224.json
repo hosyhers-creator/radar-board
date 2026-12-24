@@ -1,0 +1,254 @@
+{
+ "updated": "2026-12-24",
+ "market": "overseas",
+ "timezone": "Asia/Shanghai",
+ "collected_at": "2026-12-24 07:17–08:30（北京时间）",
+ "window": "YouTube 采集（海外 160 条）+ RSS 复核",
+ "source": "overseas-daily-1224",
+ "themes": [
+  {
+   "id": "t1",
+   "badge": "持续",
+   "title": "平安夜前圣诞 AI 短剧继续放量（要甄别疑似投流）",
+   "judgment": "Ever After Scenes 小女孩圣诞替妈妈找丈夫 150.5 万领跑，Nicollusion 香水误会反转 28.7 万；Zenvyro 圣诞饼干 8.8 万和 Ever After Scenes 制服反转 5.9 万评论率约 0.010%，⚠️疑似投流。对 Topview：圣诞当天前后的节日情感 / 反转短剧仍是 Shorts 主力，可用 Seedance 2.5「30 天无限」批量测节日版本。",
+   "evidence": [
+    {
+     "id": "lJABYY8j65Q",
+     "title": "Little Girl Goes Christmas Shopping for a Husband for Her Mom（圣诞替妈妈找丈夫）",
+     "channel": "Ever After Scenes",
+     "url": "https://www.youtube.com/shorts/lJABYY8j65Q",
+     "views": 1504589,
+     "views_label": "150.5万",
+     "duration": "0:30",
+     "uploaded": "12-22",
+     "stats": "150.5万播放 · 0:30 · 12-22 · Ever After Scenes",
+     "thumb": "https://i.ytimg.com/vi/lJABYY8j65Q/hqdefault.jpg",
+     "why": "评论 193（0.013%）"
+    },
+    {
+     "id": "XlmPL0d9aPA",
+     "title": "She Smelled Another Woman’s Perfume on Him… But There Was a Plot Twist（香水误会反转）",
+     "channel": "Nicollusion",
+     "url": "https://www.youtube.com/shorts/XlmPL0d9aPA",
+     "views": 286629,
+     "views_label": "28.7万",
+     "duration": "0:30",
+     "uploaded": "12-23",
+     "stats": "28.7万播放 · 0:30 · 12-23 · Nicollusion",
+     "thumb": "https://i.ytimg.com/vi/XlmPL0d9aPA/hqdefault.jpg",
+     "why": "评论 35（0.012%）"
+    },
+    {
+     "id": "O2yrLeXM0tE",
+     "title": "He Gave Santa His Only Cookie（把唯一饼干给圣诞老人）",
+     "channel": "Zenvyro",
+     "url": "https://www.youtube.com/watch?v=O2yrLeXM0tE",
+     "views": 87925,
+     "views_label": "8.8万",
+     "duration": "0:10",
+     "uploaded": "12-22",
+     "stats": "8.8万播放 · 0:10 · 12-22 · Zenvyro",
+     "thumb": "https://i.ytimg.com/vi/O2yrLeXM0tE/hqdefault.jpg",
+     "why": "评论 9（0.010%）⚠️疑似投流"
+    },
+    {
+     "id": "kFhXLb4Zk0A",
+     "title": "She judged him by his uniform. Little did she know…（以制服取人反转）",
+     "channel": "Ever After Scenes",
+     "url": "https://www.youtube.com/shorts/kFhXLb4Zk0A",
+     "views": 58519,
+     "views_label": "5.9万",
+     "duration": "0:30",
+     "uploaded": "12-23",
+     "stats": "5.9万播放 · 0:30 · 12-23 · Ever After Scenes",
+     "thumb": "https://i.ytimg.com/vi/kFhXLb4Zk0A/hqdefault.jpg",
+     "why": "评论 6（0.010%）⚠️疑似投流"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "badge": "上升",
+   "title": "AI 游戏城市 / GTA 真人化和「AI 写游戏」继续升温",
+   "judgment": "The Diff《GTA Should Be Scared Of This AI City》8.8 万（评论率 0.124%），Hidden Sphere GTA 3 NPC 真人化 4.7 万；xQc 直播用 AI 从零做街机游戏 2.5 万，切片「xQc 用 AI 做了个游戏」2.7 万。对 Topview：游戏概念片和「AI 做游戏」话题适合 16:9 YouTube 内容。",
+   "evidence": [
+    {
+     "id": "-6dBVHCvs5o",
+     "title": "GTA Should Be Scared Of This AI City（AI 城市实测，真人解说）",
+     "channel": "The Diff",
+     "url": "https://www.youtube.com/shorts/-6dBVHCvs5o",
+     "views": 87863,
+     "views_label": "8.8万",
+     "duration": "0:52",
+     "uploaded": "12-23",
+     "stats": "8.8万播放 · 0:52 · 12-23 · The Diff",
+     "thumb": "https://i.ytimg.com/vi/-6dBVHCvs5o/hqdefault.jpg",
+     "why": "评论 109（0.124%）"
+    },
+    {
+     "id": "-cab1CSfKWg",
+     "title": "GTA 3 NPCs But They're Actually Real!（GTA 3 NPC 真人化）",
+     "channel": "Hidden Sphere",
+     "url": "https://www.youtube.com/shorts/-cab1CSfKWg",
+     "views": 46793,
+     "views_label": "4.7万",
+     "duration": "0:20",
+     "uploaded": "12-23",
+     "stats": "4.7万播放 · 0:20 · 12-23 · Hidden Sphere",
+     "thumb": "https://i.ytimg.com/vi/-cab1CSfKWg/hqdefault.jpg",
+     "why": "评论 6"
+    },
+    {
+     "id": "xzOcuH_OAWc",
+     "title": "xQc Made A Game With AI And It's Actually Good（xQc 用 AI 做游戏切片）",
+     "channel": "ok hear me out",
+     "url": "https://www.youtube.com/shorts/xzOcuH_OAWc",
+     "views": 27012,
+     "views_label": "2.7万",
+     "duration": "0:31",
+     "uploaded": "12-23",
+     "stats": "2.7万播放 · 0:31 · 12-23 · ok hear me out",
+     "thumb": "https://i.ytimg.com/vi/xzOcuH_OAWc/hqdefault.jpg",
+     "why": "评论 12"
+    },
+    {
+     "id": "fu7hDlDqiHY",
+     "title": "xQc Vibe Codes an ENTIRE Arcade From Scratch Using AI（直播用 AI 做街机游戏）",
+     "channel": "xQc",
+     "url": "https://www.youtube.com/watch?v=fu7hDlDqiHY",
+     "views": 25018,
+     "views_label": "2.5万",
+     "duration": "59:33",
+     "uploaded": "12-24",
+     "stats": "2.5万播放 · 59:33 · 12-24 · xQc",
+     "thumb": "https://i.ytimg.com/vi/fu7hDlDqiHY/hqdefault.jpg",
+     "why": "评论 74"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "badge": "新出路",
+   "title": "「代码就是新相机」：GPT-Ada / Opus 5.6 代码生成视频与 AI 商品广告实测",
+   "judgment": "Theoretically Media 讲解 GPT-Ada 与 Opus 5.6「代码就是新相机」6.9 万（评论率 0.202%）；xQc 测 Claude Opus 5.6 直播 26.0 万；Shark Numbers 把手机废片变成商品广告 7.3 万（评论率 0.236%）；Kingy AI 用 GPT-6.3 Astra 把 3 段素材做成 6 秒广告 4.7 万。对 Topview：用 T1「Seedance 2.5 一样的效果，3.8折的价格」接住「低成本出广告片」的需求。",
+   "evidence": [
+    {
+     "id": "8JgklFfu6uU",
+     "title": "xQc Tests Out the NEW Claude Opus 5.6 Model（xQc 实测 Opus 5.6）",
+     "channel": "xQc Gaming",
+     "url": "https://www.youtube.com/watch?v=8JgklFfu6uU",
+     "views": 260248,
+     "views_label": "26.0万",
+     "duration": "3:10:22",
+     "uploaded": "12-22",
+     "stats": "26.0万播放 · 3:10:22 · 12-22 · xQc Gaming",
+     "thumb": "https://i.ytimg.com/vi/8JgklFfu6uU/hqdefault.jpg",
+     "why": "评论 239"
+    },
+    {
+     "id": "mKSvKP-QVbc",
+     "title": "AI Turned My Worst Phone Clip Into a Product Ad（手机废片变商品广告）",
+     "channel": "Shark Numbers",
+     "url": "https://www.youtube.com/watch?v=mKSvKP-QVbc",
+     "views": 72854,
+     "views_label": "7.3万",
+     "duration": "12:28",
+     "uploaded": "12-22",
+     "stats": "7.3万播放 · 12:28 · 12-22 · Shark Numbers",
+     "thumb": "https://i.ytimg.com/vi/mKSvKP-QVbc/hqdefault.jpg",
+     "why": "评论 172（0.236%）"
+    },
+    {
+     "id": "OZWVFQt2qSo",
+     "title": "Code Is the New Camera? (GPT-Ada and Opus 5.6) & Seedance 2.6 Hacks",
+     "channel": "Theoretically Media",
+     "url": "https://www.youtube.com/watch?v=OZWVFQt2qSo",
+     "views": 69238,
+     "views_label": "6.9万",
+     "duration": "16:21",
+     "uploaded": "12-23",
+     "stats": "6.9万播放 · 16:21 · 12-23 · Theoretically Media",
+     "thumb": "https://i.ytimg.com/vi/OZWVFQt2qSo/hqdefault.jpg",
+     "why": "评论 140（0.202%）"
+    },
+    {
+     "id": "EwBJy1-lx7M",
+     "title": "I Used GPT-6.3 Astra to Turn 3 Clips Into a 6-Second Ad（3 段素材做 6 秒广告）",
+     "channel": "Kingy AI",
+     "url": "https://www.youtube.com/watch?v=EwBJy1-lx7M",
+     "views": 47214,
+     "views_label": "4.7万",
+     "duration": "5:38",
+     "uploaded": "12-23",
+     "stats": "4.7万播放 · 5:38 · 12-23 · Kingy AI",
+     "thumb": "https://i.ytimg.com/vi/EwBJy1-lx7M/hqdefault.jpg",
+     "why": "评论 14"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "badge": "持续",
+   "title": "AI 动物 / 萌宠短片仍在冲量，但评论率普遍偏低",
+   "judgment": "kids and AI 生气小宝宝 699.3 万（从 IG 搬运，涉及儿童肖像风险）；Zenvyro 狼救冻僵的小狐狸 75.4 万（评论 2，⚠️疑似投流）；Kennyslowbird 跳舞鹦鹉新一条 53.1 万；Cute Paw Moments 小猫抱小鸡 21.5 万。动物族近期主榜出现过，今天只作主题卡证据。",
+   "evidence": [
+    {
+     "id": "JcE-55sZtg0",
+     "title": "engry baby（AI 萌娃，IG 搬运）",
+     "channel": "kids and AI",
+     "url": "https://www.youtube.com/shorts/JcE-55sZtg0",
+     "views": 6992585,
+     "views_label": "699.3万",
+     "duration": "0:29",
+     "uploaded": "12-22",
+     "stats": "699.3万播放 · 0:29 · 12-22 · kids and AI",
+     "thumb": "https://i.ytimg.com/vi/JcE-55sZtg0/hqdefault.jpg",
+     "why": "评论 833；儿童肖像风险"
+    },
+    {
+     "id": "lq2BKd_5ygQ",
+     "title": "Lost Baby Fox Was Freezing… Then a Wolf Came（狼救冻僵小狐狸）",
+     "channel": "Zenvyro",
+     "url": "https://www.youtube.com/watch?v=lq2BKd_5ygQ",
+     "views": 753849,
+     "views_label": "75.4万",
+     "duration": "0:10",
+     "uploaded": "12-23",
+     "stats": "75.4万播放 · 0:10 · 12-23 · Zenvyro",
+     "thumb": "https://i.ytimg.com/vi/lq2BKd_5ygQ/hqdefault.jpg",
+     "why": "评论 2 ⚠️疑似投流"
+    },
+    {
+     "id": "OSreWl2iKbA",
+     "title": "Dancing birds to the sound of \"Soba que soba\"（跳舞鹦鹉）",
+     "channel": "Kennyslowbird",
+     "url": "https://www.youtube.com/watch?v=OSreWl2iKbA",
+     "views": 530531,
+     "views_label": "53.1万",
+     "duration": "0:11",
+     "uploaded": "12-24",
+     "stats": "53.1万播放 · 0:11 · 12-24 · Kennyslowbird",
+     "thumb": "https://i.ytimg.com/vi/OSreWl2iKbA/hqdefault.jpg",
+     "why": "评论 134"
+    },
+    {
+     "id": "GvTTwCGd8A4",
+     "title": "Two fluffy kittens take turns cuddling a tiny yellow chick（小猫抱小鸡）",
+     "channel": "Cute Paw Moments",
+     "url": "https://www.youtube.com/shorts/GvTTwCGd8A4",
+     "views": 215141,
+     "views_label": "21.5万",
+     "duration": "0:20",
+     "uploaded": "12-23",
+     "stats": "21.5万播放 · 0:20 · 12-23 · Cute Paw Moments",
+     "thumb": "https://i.ytimg.com/vi/GvTTwCGd8A4/hqdefault.jpg",
+     "why": "评论 66"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "theme_cards": 4,
+  "evidence_videos": 16
+ }
+}
