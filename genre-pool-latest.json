@@ -73,23 +73,24 @@
     "days": 7,
     "total": 35,
     "counts": {
-     "animal": 2,
-     "drama": 9,
-     "family": 4,
-     "product": 2,
-     "reveal": 4,
+     "reveal": 3,
      "bl": 3,
      "build": 1,
-     "meme": 2,
+     "animal": 2,
+     "product": 1,
+     "family": 3,
+     "drama": 8,
+     "meme": 3,
      "ugc": 1,
      "anime": 1,
      "baby": 1,
      "comedy": 1,
-     "cinema": 2,
-     "senior": 1,
-     "mv": 1
+     "cinema": 3,
+     "senior": 2,
+     "mv": 1,
+     "tutorial": 1
     },
-    "range": "12-15～12-24"
+    "range": "12-16～12-25"
    }
   }
  }
