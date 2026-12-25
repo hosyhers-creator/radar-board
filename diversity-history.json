@@ -1937,5 +1937,33 @@
   "genre": "mv",
   "pattern": "AI 虚拟歌手韩国演歌（트로트）新歌 MV：韩素莉《我的世界》，50 秒 5.8 万",
   "title": "역전트로트 的 AI 音乐 MV：《韩素莉 - 我的世界（AI 新歌）》（한소리 - 내 세상 (AI 신곡)）。50 "
+ },
+ {
+  "date": "12-25",
+  "market": "overseas",
+  "genre": "drama",
+  "pattern": "复古滤镜圣诞情感反转：闻到陌生女人香水味 → 圣诞树前反转",
+  "title": "《She Smelled Another Woman's Perfume on Him… But There Was a"
+ },
+ {
+  "date": "12-25",
+  "market": "overseas",
+  "genre": "horror",
+  "pattern": "深夜铁道口红灯闪烁 + 前景少女直视镜头 + 后景歪头白衣女鬼",
+  "title": "《踏切ホラー》：45 秒日式深夜铁道口灵异恐怖短片"
+ },
+ {
+  "date": "12-25",
+  "market": "overseas",
+  "genre": "product",
+  "pattern": "手机对话界面上传 3 张参考图 + 1 句提示词 → 对比工作室耗时数月",
+  "title": "《3 images and one prompt》：极简对话界面做出工作室级 AI 打斗"
+ },
+ {
+  "date": "12-25",
+  "market": "overseas",
+  "genre": "cinema",
+  "pattern": "16:9 极简冷白科幻实验室美学 + 「一晚 140 条提示词」量化叙事",
+  "title": "《2027 奇点之年》：Opus 5.6 一晚 140 条提示词全 AI 科幻短片"
  }
 ]

@@ -1,0 +1,254 @@
+{
+ "updated": "2026-12-25",
+ "market": "overseas",
+ "timezone": "Asia/Shanghai",
+ "collected_at": "2026-12-25 07:05–08:30（北京时间）",
+ "window": "YouTube 采集（海外 145 条）",
+ "source": "overseas-daily-1225",
+ "themes": [
+  {
+   "id": "t1",
+   "badge": "持续",
+   "title": "圣诞节当天 AI 节日短剧与恶搞集中爆发",
+   "judgment": "God Ares AI 姆巴佩圣诞恶搞 154.4 万领跑（名人肖像风险，不进主榜），Nicollusion 香水误会反转涨至 35.6 万（今日主榜）；Vattayappam 31.5 万与 DAILY SHORT DOSE AI 27.2 万评论率均 ≤0.001%（⚠️疑似投流）。对 Topview：节日情绪反转 30 秒短剧仍是 Shorts 最稳的买量壳子。",
+   "evidence": [
+    {
+     "id": "bVMZitLtke0",
+     "title": "Mbappé STOLE CHRISTMAS! | Part 1（姆巴佩圣诞恶搞）",
+     "channel": "God Ares AI",
+     "url": "https://www.youtube.com/shorts/bVMZitLtke0",
+     "views": 1544024,
+     "views_label": "154.4万",
+     "duration": "2:32",
+     "uploaded": "12-24",
+     "stats": "154.4万播放 · 2:32 · 12-24 · God Ares AI",
+     "thumb": "https://i.ytimg.com/vi/bVMZitLtke0/hqdefault.jpg",
+     "why": "评论 1,000（0.065%）；名人肖像风险"
+    },
+    {
+     "id": "XlmPL0d9aPA",
+     "title": "She Smelled Another Woman's Perfume on Him…（复古圣诞反转）",
+     "channel": "Nicollusion",
+     "url": "https://www.youtube.com/shorts/XlmPL0d9aPA",
+     "views": 356105,
+     "views_label": "35.6万",
+     "duration": "0:30",
+     "uploaded": "12-23",
+     "stats": "35.6万播放 · 0:30 · 12-23 · Nicollusion",
+     "thumb": "https://i.ytimg.com/vi/XlmPL0d9aPA/hqdefault.jpg",
+     "why": "评论 41（0.012%）；单日 +6.9 万"
+    },
+    {
+     "id": "D_9SxcOI2xI",
+     "title": "Santa Wore His Sister's Leggings!（圣诞老人搞笑）",
+     "channel": "Vattayappam",
+     "url": "https://www.youtube.com/shorts/D_9SxcOI2xI",
+     "views": 315179,
+     "views_label": "31.5万",
+     "duration": "0:21",
+     "uploaded": "12-24",
+     "stats": "31.5万播放 · 0:21 · 12-24 · Vattayappam",
+     "thumb": "https://i.ytimg.com/vi/D_9SxcOI2xI/hqdefault.jpg",
+     "why": "评论 3（0.001%）⚠️疑似投流"
+    },
+    {
+     "id": "Lq2mmtHcULw",
+     "title": "Be Our Christmas Tree — Maid's Stunning Dress Twist!",
+     "channel": "DAILY SHORT DOSE AI",
+     "url": "https://www.youtube.com/shorts/Lq2mmtHcULw",
+     "views": 271540,
+     "views_label": "27.2万",
+     "duration": "0:15",
+     "uploaded": "12-24",
+     "stats": "27.2万播放 · 0:15 · 12-24 · DAILY SHORT DOSE AI",
+     "thumb": "https://i.ytimg.com/vi/Lq2mmtHcULw/hqdefault.jpg",
+     "why": "评论 1（0.000%）⚠️疑似投流"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "badge": "持续",
+   "title": "Kling 4.5 驱动动漫 IP 同人打斗与跨界大乱斗高互动",
+   "judgment": "Op Anime 海贼王同人 79.1 万、Xeno Kakarot 龙珠 SSJ5 23.0 万、Neural Derp 漫威角色上 Dr. Phil 14.1 万均保持 0.07%–0.15% 高评论率。对 Topview：高帧率打斗与跨界对峙极具传播力，广告需避开版权 IP，改用原创角色。",
+   "evidence": [
+    {
+     "id": "1fGcir9tmGs",
+     "title": "What If Garp Saved Ace at Marineford（海贼王同人）",
+     "channel": "Op Anime",
+     "url": "https://www.youtube.com/shorts/1fGcir9tmGs",
+     "views": 791068,
+     "views_label": "79.1万",
+     "duration": "0:40",
+     "uploaded": "12-24",
+     "stats": "79.1万播放 · 0:40 · 12-24 · Op Anime",
+     "thumb": "https://i.ytimg.com/vi/1fGcir9tmGs/hqdefault.jpg",
+     "why": "评论 580（0.073%）"
+    },
+    {
+     "id": "0obfabYxLJ8",
+     "title": "CAN BEERUS AND WHIS STOP SSJ5 GOKU?!（龙珠同人）",
+     "channel": "Xeno Kakarot",
+     "url": "https://www.youtube.com/shorts/0obfabYxLJ8",
+     "views": 229767,
+     "views_label": "23.0万",
+     "duration": "1:01",
+     "uploaded": "12-24",
+     "stats": "23.0万播放 · 1:01 · 12-24 · Xeno Kakarot",
+     "thumb": "https://i.ytimg.com/vi/0obfabYxLJ8/hqdefault.jpg",
+     "why": "评论 228（0.099%）"
+    },
+    {
+     "id": "3KzkFoj2NJs",
+     "title": "Dr. Doom on Dr. Phil is pure chaos! | Part 1 of 2",
+     "channel": "Neural Derp",
+     "url": "https://www.youtube.com/watch?v=3KzkFoj2NJs",
+     "views": 140650,
+     "views_label": "14.1万",
+     "duration": "2:38",
+     "uploaded": "12-24",
+     "stats": "14.1万播放 · 2:38 · 12-24 · Neural Derp",
+     "thumb": "https://i.ytimg.com/vi/3KzkFoj2NJs/hqdefault.jpg",
+     "why": "评论 206（0.146%）"
+    },
+    {
+     "id": "4EjGnsKwQyc",
+     "title": "Solo Leveling Chapter 112 - Part 3（我独自升级同人）",
+     "channel": "KagamiVerse",
+     "url": "https://www.youtube.com/watch?v=4EjGnsKwQyc",
+     "views": 51983,
+     "views_label": "5.2万",
+     "duration": "2:07",
+     "uploaded": "12-24",
+     "stats": "5.2万播放 · 2:07 · 12-24 · KagamiVerse",
+     "thumb": "https://i.ytimg.com/vi/4EjGnsKwQyc/hqdefault.jpg",
+     "why": "评论 7（0.013%）"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "badge": "新苗头",
+   "title": "AI 商业广告实操与长片工作流教程升温",
+   "judgment": "Hemant 17 分钟科幻片 37.5 万，Cagoule Ai《1 Photo, 2 Ads, 1 Client Change》6.5 万与 AI EXPLORE《Codex + Seedance 2.6 做 3 条产品广告》3.5 万（评论率 0.718%）直接围绕商业广告交付展开。对 Topview：「1 张图出多条广告 + 快速改客户需求」是极佳的 16:9 产品功能宣发切口。",
+   "evidence": [
+    {
+     "id": "MYQGssn2azk",
+     "title": "I Asked Claude What the Future Would Be Like",
+     "channel": "Hemant",
+     "url": "https://www.youtube.com/watch?v=MYQGssn2azk",
+     "views": 374983,
+     "views_label": "37.5万",
+     "duration": "17:39",
+     "uploaded": "12-24",
+     "stats": "37.5万播放 · 17:39 · 12-24 · Hemant",
+     "thumb": "https://i.ytimg.com/vi/MYQGssn2azk/hqdefault.jpg",
+     "why": "评论 342（0.091%）"
+    },
+    {
+     "id": "6X8fgDmwF68",
+     "title": "I Spent 14 Billion Claude Opus 5.6 Tokens To Make This Crazy Game",
+     "channel": "Stefan 3D AI",
+     "url": "https://www.youtube.com/watch?v=6X8fgDmwF68",
+     "views": 93370,
+     "views_label": "9.3万",
+     "duration": "14:16",
+     "uploaded": "12-24",
+     "stats": "9.3万播放 · 14:16 · 12-24 · Stefan 3D AI",
+     "thumb": "https://i.ytimg.com/vi/6X8fgDmwF68/hqdefault.jpg",
+     "why": "评论 229（0.245%）；挂 Higgsfield 链接"
+    },
+    {
+     "id": "rbdIX-_Proo",
+     "title": "1 Photo, 2 Ads, 1 Client Change: Seedance 2.6 on Dreamina Canvas",
+     "channel": "Cagoule Ai",
+     "url": "https://www.youtube.com/watch?v=rbdIX-_Proo",
+     "views": 65383,
+     "views_label": "6.5万",
+     "duration": "10:44",
+     "uploaded": "12-24",
+     "stats": "6.5万播放 · 10:44 · 12-24 · Cagoule Ai",
+     "thumb": "https://i.ytimg.com/vi/rbdIX-_Proo/hqdefault.jpg",
+     "why": "评论 69（0.106%）"
+    },
+    {
+     "id": "b1uRGlurYoU",
+     "title": "I Created 3 Product Ads With Codex and Dreamina Seedance 2.6",
+     "channel": "AI EXPLORE",
+     "url": "https://www.youtube.com/watch?v=b1uRGlurYoU",
+     "views": 34945,
+     "views_label": "3.5万",
+     "duration": "6:08",
+     "uploaded": "12-24",
+     "stats": "3.5万播放 · 6:08 · 12-24 · AI EXPLORE",
+     "thumb": "https://i.ytimg.com/vi/b1uRGlurYoU/hqdefault.jpg",
+     "why": "评论 251（0.718%）"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "badge": "持续",
+   "title": "动物跳舞与萌宠圣诞救援继续刷屏，需防低评论疑似投流",
+   "judgment": "Kennyslowbird 跳舞鹦鹉单日暴涨 +139.7 万至 192.8 万（今日仍在爆），但 Zenvyro 21.6 万（评论 4）与 AI Masti 10.2 万（评论 1）均为 ⚠️疑似投流。动物族今日不放主榜，仅保留在仍在爆与主题卡观察。",
+   "evidence": [
+    {
+     "id": "OSreWl2iKbA",
+     "title": "Dancing birds to the sound of \"Soba que soba\"（跳舞鹦鹉）",
+     "channel": "Kennyslowbird",
+     "url": "https://www.youtube.com/watch?v=OSreWl2iKbA",
+     "views": 1927556,
+     "views_label": "192.8万",
+     "duration": "0:11",
+     "uploaded": "12-24",
+     "stats": "192.8万播放 · 0:11 · 12-24 · Kennyslowbird",
+     "thumb": "https://i.ytimg.com/vi/OSreWl2iKbA/hqdefault.jpg",
+     "why": "评论 451（0.023%）；单日 +139.7 万"
+    },
+    {
+     "id": "cw2hFZUf9hM",
+     "title": "Santa Got STUCK… Can This Puppy Save Christmas?",
+     "channel": "Zenvyro",
+     "url": "https://www.youtube.com/watch?v=cw2hFZUf9hM",
+     "views": 216009,
+     "views_label": "21.6万",
+     "duration": "0:10",
+     "uploaded": "12-24",
+     "stats": "21.6万播放 · 0:10 · 12-24 · Zenvyro",
+     "thumb": "https://i.ytimg.com/vi/cw2hFZUf9hM/hqdefault.jpg",
+     "why": "评论 4（0.002%）⚠️疑似投流"
+    },
+    {
+     "id": "Giyj5M86rbQ",
+     "title": "Monkey Saves Baby Deer Again! Part 2",
+     "channel": "AI Masti",
+     "url": "https://www.youtube.com/watch?v=Giyj5M86rbQ",
+     "views": 102402,
+     "views_label": "10.2万",
+     "duration": "0:10",
+     "uploaded": "12-24",
+     "stats": "10.2万播放 · 0:10 · 12-24 · AI Masti",
+     "thumb": "https://i.ytimg.com/vi/Giyj5M86rbQ/hqdefault.jpg",
+     "why": "评论 1（0.001%）⚠️疑似投流"
+    },
+    {
+     "id": "L8F6GAObaKM",
+     "title": "Orange Cat's NOODLE DISASTER!（橘猫吃面翻车）",
+     "channel": "MeowMates🐾",
+     "url": "https://www.youtube.com/watch?v=L8F6GAObaKM",
+     "views": 80886,
+     "views_label": "8.1万",
+     "duration": "0:10",
+     "uploaded": "12-24",
+     "stats": "8.1万播放 · 0:10 · 12-24 · MeowMates🐾",
+     "thumb": "https://i.ytimg.com/vi/L8F6GAObaKM/hqdefault.jpg",
+     "why": "评论 9（0.011%）"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "theme_cards": 4,
+  "evidence_videos": 16
+ }
+}
