@@ -1,0 +1,347 @@
+{
+  "updated": "2026-12-28",
+  "market": "weekly",
+  "timezone": "Asia/Shanghai",
+  "collected_at": "2026-12-28 上午（北京时间，播放与评论经今日实测）",
+  "window": "2026-12-21 ～ 2026-12-27",
+  "source": "本周日报热点 + 周报补搜 + 今日实测",
+  "themes": [
+    {
+      "id": "anime-what-if",
+      "badge": "上升速",
+      "title": "动漫「如果」改写与跨作品同人",
+      "judgment": "粉丝向 AI 动画把遗憾结局改成圆满，或让两个作品的角色碰面。评论在讨论剧情本身。对 Topview：可借“如果当时……”的结构，官方广告不要直接使用受版权保护的角色。",
+      "evidence": [
+        {
+          "title": "如果卡普在顶上战争救了艾斯",
+          "url": "https://www.youtube.com/watch?v=1fGcir9tmGs",
+          "id": "1fGcir9tmGs",
+          "channel": "Op Anime",
+          "views": 2245138,
+          "views_label": "224.5万",
+          "duration_label": "0:40",
+          "upload_date": "12-23",
+          "stats": "224.5万播放 · 0:40 · 12-23 · Op Anime",
+          "thumb": "media/yt_1fGcir9tmGs.jpg",
+          "portrait": true,
+          "why": "评论 1,300（0.058%）。12-25 为 79.1 万，后劲明显。",
+          "sponsored": false
+        },
+        {
+          "title": "比鲁斯和维斯能阻止超五悟空吗？",
+          "url": "https://www.youtube.com/watch?v=0obfabYxLJ8",
+          "id": "0obfabYxLJ8",
+          "channel": "Xeno Kakarot",
+          "views": 1050524,
+          "views_label": "105.1万",
+          "duration_label": "1:01",
+          "upload_date": "12-24",
+          "stats": "105.1万播放 · 1:01 · 12-24 · Xeno Kakarot",
+          "thumb": "media/yt_0obfabYxLJ8.jpg",
+          "portrait": true,
+          "why": "评论 784（0.075%）。12-25 热点证据时 23.0 万。",
+          "sponsored": false
+        },
+        {
+          "title": "五条悟面前出现了蜡笔小新（韩国本地）",
+          "url": "https://www.youtube.com/watch?v=IYvpAk4W_jU",
+          "id": "IYvpAk4W_jU",
+          "channel": "만약애니",
+          "views": 1772625,
+          "views_label": "177.3万",
+          "duration_label": "0:44",
+          "upload_date": "12-25",
+          "stats": "177.3万播放 · 0:44 · 12-25 · 만약애니",
+          "thumb": "media/yt_IYvpAk4W_jU.jpg",
+          "portrait": true,
+          "why": "评论 284（0.016%）。12-27 为 91.0 万。日报未收。",
+          "sponsored": false
+        },
+        {
+          "title": "哆啦A梦的口袋打开了（韩国本地）",
+          "url": "https://www.youtube.com/watch?v=x169DZBXZBc",
+          "id": "x169DZBXZBc",
+          "channel": "만약애니",
+          "views": 1342002,
+          "views_label": "134.2万",
+          "duration_label": "0:44",
+          "upload_date": "12-25",
+          "stats": "134.2万播放 · 0:44 · 12-25 · 만약애니",
+          "thumb": "media/yt_x169DZBXZBc.jpg",
+          "portrait": true,
+          "why": "评论 362（0.027%）。日报未收。",
+          "sponsored": false
+        }
+      ]
+    },
+    {
+      "id": "fable-karma",
+      "badge": "新出路",
+      "title": "电影感寓言与因果温情短片",
+      "judgment": "不靠节日梗，靠完整小故事拿播放，评论在讲故事本身。对 Topview：品牌片可以学“一个选择、一个回报”的短结构。",
+      "evidence": [
+        {
+          "title": "I BROUGHT THE SKY（我带来了天空）",
+          "url": "https://www.instagram.com/reel/DhZ5c-3hCP8/",
+          "id": "DhZ5c-3hCP8",
+          "channel": "dead_signal_33",
+          "views": 10150816,
+          "views_label": "1,015.1万",
+          "duration_label": "1:15",
+          "upload_date": "12-26",
+          "stats": "1,015.1万播放 · 74.6 秒 · 12-26 · IG dead_signal_33",
+          "thumb": "media/ig_DhZ5c-3hCP8.jpg",
+          "portrait": true,
+          "why": "评论 8,001（0.079%）。12-28 日报已收。",
+          "sponsored": false
+        },
+        {
+          "title": "善有善报（付费创作者活动）",
+          "url": "https://www.instagram.com/reel/DhP1N5itBs0/",
+          "id": "DhP1N5itBs0",
+          "channel": "tetiana.noir",
+          "views": 620101,
+          "views_label": "62.0万",
+          "duration_label": "1:25",
+          "upload_date": "12-22",
+          "stats": "62.0万播放 · 85.1 秒 · 12-22 · IG tetiana.noir",
+          "thumb": "media/ig_DhP1N5itBs0.jpg",
+          "portrait": true,
+          "why": "评论 119（0.019%）。12-23 为 29.7 万。简介带 #HiggsfieldCreator。",
+          "sponsored": true
+        },
+        {
+          "title": "孩子们的恶作剧里有善意",
+          "url": "https://www.instagram.com/reel/DhP1VgZqa53/",
+          "id": "DhP1VgZqa53",
+          "channel": "skaigenerated",
+          "views": 657239,
+          "views_label": "65.7万",
+          "duration_label": "0:33",
+          "upload_date": "12-22",
+          "stats": "65.7万播放 · 32.7 秒 · 16:9 · 12-22 · IG skaigenerated",
+          "thumb": "media/ig_DhP1VgZqa53.jpg",
+          "portrait": false,
+          "why": "评论 574（0.087%）。简介用评论领取提示词，属于导流。",
+          "sponsored": false
+        }
+      ]
+    },
+    {
+      "id": "christmas-after",
+      "badge": "持续",
+      "title": "圣诞余温：复古浪漫，以及对 AI 礼物的反讽",
+      "judgment": "节日过后，留下讨论的是人物关系清楚的复古浪漫，以及吐槽 AI 套话礼物的讽刺片。跨年不要再做通用圣诞模板。",
+      "evidence": [
+        {
+          "title": "小女孩圣诞购物，要给妈妈找个丈夫",
+          "url": "https://www.youtube.com/watch?v=lJABYY8j65Q",
+          "id": "lJABYY8j65Q",
+          "channel": "Ever After Scenes",
+          "views": 2542827,
+          "views_label": "254.3万",
+          "duration_label": "0:30",
+          "upload_date": "12-22",
+          "stats": "254.3万播放 · 0:30 · 12-22 · Ever After Scenes",
+          "thumb": "media/yt_lJABYY8j65Q.jpg",
+          "portrait": true,
+          "why": "评论 266（0.010%）。12-23 为 65.5 万。热点证据出现过，日报主榜未收。",
+          "sponsored": false
+        },
+        {
+          "title": "AI 圣诞礼物末日",
+          "url": "https://www.youtube.com/watch?v=lLvBC1L0AcU",
+          "id": "lLvBC1L0AcU",
+          "channel": "Lessons in Internet Culture",
+          "views": 1187696,
+          "views_label": "118.8万",
+          "duration_label": "2:16",
+          "upload_date": "12-26",
+          "stats": "118.8万播放 · 2:16 · 16:9 · 12-26",
+          "thumb": "media/yt_lLvBC1L0AcU.jpg",
+          "portrait": false,
+          "why": "评论 3,800（0.320%）。周末发布，日报未收。",
+          "sponsored": false
+        },
+        {
+          "title": "雪人被卡车撞，卡车反而报废",
+          "url": "https://www.youtube.com/watch?v=P1Y21ngq41Q",
+          "id": "P1Y21ngq41Q",
+          "channel": "WhatIf",
+          "views": 584696,
+          "views_label": "58.5万",
+          "duration_label": "0:30",
+          "upload_date": "12-23",
+          "stats": "58.5万播放 · 0:30 · 12-23 · WhatIf",
+          "thumb": "media/yt_P1Y21ngq41Q.jpg",
+          "portrait": false,
+          "why": "评论 173（0.030%）。简介写明 made with AI。",
+          "sponsored": false
+        }
+      ]
+    },
+    {
+      "id": "claude-games",
+      "badge": "持续",
+      "title": "Claude / Opus 5.6 做游戏，热度从大主播回落",
+      "judgment": "用对话让模型写出能玩的游戏还在，但播放已从上周大主播的百万级回落到二三十万。官方发布片不算自然创作者爆款。",
+      "evidence": [
+        {
+          "title": "Claude 写的飞行游戏，隔了六轮提示词",
+          "url": "https://www.youtube.com/watch?v=yX46otdY6KE",
+          "id": "yX46otdY6KE",
+          "channel": "Hamza Shabbir",
+          "views": 279978,
+          "views_label": "28.0万",
+          "duration_label": "0:33",
+          "upload_date": "12-26",
+          "stats": "28.0万播放 · 0:33 · 12-26 · Hamza Shabbir",
+          "thumb": "media/yt_yX46otdY6KE.jpg",
+          "portrait": true,
+          "why": "评论 392（0.140%）。置顶评论是提示词领取页，导流。",
+          "sponsored": false
+        },
+        {
+          "title": "OpenAI Voyager 官方介绍",
+          "url": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
+          "id": "k6k-l4MAPCg",
+          "channel": "OpenAI",
+          "views": 1768715,
+          "views_label": "176.9万",
+          "duration_label": "1:18",
+          "upload_date": "12-21",
+          "stats": "176.9万播放 · 1:18 · 12-21 · OpenAI",
+          "thumb": "media/yt_k6k-l4MAPCg.jpg",
+          "portrait": false,
+          "why": "评论 2,300（0.130%）。官方发布，只作模型动向。",
+          "sponsored": true
+        }
+      ]
+    },
+    {
+      "id": "korea-family",
+      "badge": "持续",
+      "title": "韩国温情、喜剧与连载短剧",
+      "judgment": "韩国本地高评论内容仍是人情故事。评论在讲家人，不是购物引导。跨年和春节更适合这种家庭关系。",
+      "evidence": [
+        {
+          "title": "爷爷问百货店女店员的体重（韩国本地）",
+          "url": "https://www.youtube.com/watch?v=nAqYO1bXxOs",
+          "id": "nAqYO1bXxOs",
+          "channel": "인생나들이",
+          "views": 1164642,
+          "views_label": "116.5万",
+          "duration_label": "2:06",
+          "upload_date": "12-22",
+          "stats": "116.5万播放 · 2:06 · 12-22 · 인생나들이",
+          "thumb": "media/yt_nAqYO1bXxOs.jpg",
+          "portrait": true,
+          "why": "评论 441（0.038%）。评论说父女互相体谅。",
+          "sponsored": false
+        },
+        {
+          "title": "死神都放弃的奶奶（韩国本地）",
+          "url": "https://www.youtube.com/watch?v=Li5wD5bglQk",
+          "id": "Li5wD5bglQk",
+          "channel": "위로온 상담 센터",
+          "views": 913792,
+          "views_label": "91.4万",
+          "duration_label": "0:51",
+          "upload_date": "12-21",
+          "stats": "91.4万播放 · 0:51 · 12-21 · 위로온 상담 센터",
+          "thumb": "media/yt_Li5wD5bglQk.jpg",
+          "portrait": true,
+          "why": "评论 255（0.028%）。12-23 为 11.4 万。日报未收。",
+          "sponsored": false
+        },
+        {
+          "title": "我们家的寄生虫女儿第 5 集（韩国本地）",
+          "url": "https://www.instagram.com/reel/DhP7krzTdD8/",
+          "id": "DhP7krzTdD8",
+          "channel": "aidailykr",
+          "views": 1749153,
+          "views_label": "174.9万",
+          "duration_label": "1:01",
+          "upload_date": "12-22",
+          "stats": "174.9万播放 · 61.3 秒 · 12-22 · IG aidailykr",
+          "thumb": "media/ig_DhP7krzTdD8.jpg",
+          "portrait": true,
+          "why": "评论 197（0.011%）。固定角色连载。",
+          "sponsored": false
+        },
+        {
+          "title": "说疗养院是天堂的儿子夫妇（韩国本地）",
+          "url": "https://www.youtube.com/watch?v=kzgZMgd-iRE",
+          "id": "kzgZMgd-iRE",
+          "channel": "이야기쿵",
+          "views": 829807,
+          "views_label": "83.0万",
+          "duration_label": "1:58",
+          "upload_date": "12-23",
+          "stats": "83.0万播放 · 1:58 · 12-23 · 이야기쿵",
+          "thumb": "media/yt_kzgZMgd-iRE.jpg",
+          "portrait": true,
+          "why": "评论 353（0.043%）。评论夸孙子孝顺。",
+          "sponsored": false
+        }
+      ]
+    },
+    {
+      "id": "animal-affiliate",
+      "badge": "持续",
+      "title": "动物跳舞仍在冲播放，但简介带返佣链接",
+      "judgment": "跳舞鹦鹉仍是百万级。该账号简介有 Higgsfield 返佣链接，不能当成纯自然推荐。精选只留 1 条评论更健康的弃犬故事。",
+      "evidence": [
+        {
+          "title": "我的鹦鹉在跳舞（返佣链接）",
+          "url": "https://www.youtube.com/watch?v=D6kFnaZLWHw",
+          "id": "D6kFnaZLWHw",
+          "channel": "Kennyslowbird",
+          "views": 3134828,
+          "views_label": "313.5万",
+          "duration_label": "0:11",
+          "upload_date": "12-21",
+          "stats": "313.5万播放 · 0:11 · 12-21 · Kennyslowbird",
+          "thumb": "media/yt_D6kFnaZLWHw.jpg",
+          "portrait": true,
+          "why": "评论 630（0.020%）。简介含 Higgsfield 返佣链接。",
+          "sponsored": true
+        },
+        {
+          "title": "鸟儿跟着同一首歌跳舞（返佣链接）",
+          "url": "https://www.youtube.com/watch?v=OSreWl2iKbA",
+          "id": "OSreWl2iKbA",
+          "channel": "Kennyslowbird",
+          "views": 2823792,
+          "views_label": "282.4万",
+          "duration_label": "0:11",
+          "upload_date": "12-23",
+          "stats": "282.4万播放 · 0:11 · 12-23 · Kennyslowbird",
+          "thumb": "media/yt_OSreWl2iKbA.jpg",
+          "portrait": true,
+          "why": "评论 763（0.027%）。同样有返佣链接。",
+          "sponsored": true
+        },
+        {
+          "title": "雨中被遗弃的小狗",
+          "url": "https://www.youtube.com/watch?v=D_GU470NAyo",
+          "id": "D_GU470NAyo",
+          "channel": "Luevi",
+          "views": 1922183,
+          "views_label": "192.2万",
+          "duration_label": "1:53",
+          "upload_date": "12-25",
+          "stats": "192.2万播放 · 1:53 · 12-25 · Luevi",
+          "thumb": "media/yt_D_GU470NAyo.jpg",
+          "portrait": true,
+          "why": "评论 1,000（0.052%）。12-27 为 96.9 万。日报未收。",
+          "sponsored": false
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "themes": 6,
+    "evidence": 19
+  }
+}
