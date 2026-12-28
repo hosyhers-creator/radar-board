@@ -1,0 +1,254 @@
+{
+ "updated": "2026-12-28",
+ "market": "overseas",
+ "timezone": "Asia/Shanghai",
+ "collected_at": "2026-12-28 07:00–07:28（北京时间）",
+ "window": "YouTube 采集（海外 201 条）",
+ "source": "overseas-daily-1228",
+ "themes": [
+  {
+   "id": "t1",
+   "badge": "上升速",
+   "title": "Claude / Opus 5.6 氛围编程做游戏",
+   "judgment": "Hamza Shabbir 用 33 秒展示 Claude 飞行游戏经过 6 轮提示词变清晰，23.5 万播放、评论率 0.153%。xQc 直播和多条 Opus 5.6 做游戏长视频评论率多在 0.10% 以上。对 Topview：过程对比适合讲从想法到成片，可用 Seedance 2.5「30 天无限」或 T1「Seedance 2.5 一样的效果，3.8 折的价格」。",
+   "evidence": [
+    {
+     "id": "yX46otdY6KE",
+     "title": "Claude coded this flying game, six prompts apart",
+     "channel": "Hamza Shabbir",
+     "url": "https://www.youtube.com/shorts/yX46otdY6KE",
+     "views": 234930,
+     "views_label": "23.5万",
+     "duration": "0:33",
+     "uploaded": "12-27",
+     "stats": "23.5万播放 · 0:33 · 12-27 · Hamza Shabbir",
+     "thumb": "https://i.ytimg.com/vi/yX46otdY6KE/hqdefault.jpg",
+     "why": "评论 360（0.153%）；今日主榜"
+    },
+    {
+     "id": "rUdIYUyXzvA",
+     "title": "xQc perfected his vibecoded games offline",
+     "channel": "xQc",
+     "url": "https://www.youtube.com/watch?v=rUdIYUyXzvA",
+     "views": 223223,
+     "views_label": "22.3万",
+     "duration": "33:28",
+     "uploaded": "12-27",
+     "stats": "22.3万播放 · 33:28 · 12-27 · xQc",
+     "thumb": "https://i.ytimg.com/vi/rUdIYUyXzvA/hqdefault.jpg",
+     "why": "评论 308（0.138%）"
+    },
+    {
+     "id": "ZxOz0cq-Lz4",
+     "title": "I Used 10 Billion Tokens to Build One Game With Claude Opus 5.6",
+     "channel": "Higgsfield AI",
+     "url": "https://www.youtube.com/watch?v=ZxOz0cq-Lz4",
+     "views": 142912,
+     "views_label": "14.3万",
+     "duration": "20:55",
+     "uploaded": "12-27",
+     "stats": "14.3万播放 · 20:55 · 12-27 · Higgsfield AI",
+     "thumb": "https://i.ytimg.com/vi/ZxOz0cq-Lz4/hqdefault.jpg",
+     "why": "竞品官方频道，只作主题证据"
+    },
+    {
+     "id": "FIy1yjhyFLU",
+     "title": "This Isn't Real. Opus 5.6 Made All of It in 3D",
+     "channel": "Stefan 3D AI",
+     "url": "https://www.youtube.com/watch?v=FIy1yjhyFLU",
+     "views": 124470,
+     "views_label": "12.4万",
+     "duration": "9:26",
+     "uploaded": "12-26",
+     "stats": "12.4万播放 · 9:26 · 12-26 · Stefan 3D AI",
+     "thumb": "https://i.ytimg.com/vi/FIy1yjhyFLU/hqdefault.jpg",
+     "why": "评论 137（0.110%）"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "badge": "持续",
+   "title": "高播放动物与绘画翻车 Shorts，多数评论率偏低",
+   "judgment": "绘画翻车和动物 Shorts 播放很高，但评论率普遍低于 0.01%。对 Topview：可以看画面钩子，不要把低评论高播放当成自然爆款。",
+   "evidence": [
+    {
+     "id": "PdXIIpcMVGE",
+     "title": "Omg… I ruined my wall（墙上作画翻车）",
+     "channel": "Iryna Lianka",
+     "url": "https://www.youtube.com/shorts/PdXIIpcMVGE",
+     "views": 871148,
+     "views_label": "87.1万",
+     "duration": "0:13",
+     "uploaded": "12-27",
+     "stats": "87.1万播放 · 0:13 · 12-27 · Iryna Lianka",
+     "thumb": "https://i.ytimg.com/vi/PdXIIpcMVGE/hqdefault.jpg",
+     "why": "评论 5（0.001%）⚠️疑似投流"
+    },
+    {
+     "id": "-uJfVLpOHBg",
+     "title": "Two moms, two babies, one big cuddle",
+     "channel": "Cute Paw Moments",
+     "url": "https://www.youtube.com/shorts/-uJfVLpOHBg",
+     "views": 731401,
+     "views_label": "73.1万",
+     "duration": "0:20",
+     "uploaded": "12-27",
+     "stats": "73.1万播放 · 0:20 · 12-27 · Cute Paw Moments",
+     "thumb": "https://i.ytimg.com/vi/-uJfVLpOHBg/hqdefault.jpg",
+     "why": "评论 48（0.007%）⚠️疑似投流"
+    },
+    {
+     "id": "37nFAHpgpwc",
+     "title": "My parrot brought humanity out of the Stone Age",
+     "channel": "Kennyslowbird",
+     "url": "https://www.youtube.com/watch?v=37nFAHpgpwc",
+     "views": 706338,
+     "views_label": "70.6万",
+     "duration": "0:10",
+     "uploaded": "12-27",
+     "stats": "70.6万播放 · 0:10 · 12-27 · Kennyslowbird",
+     "thumb": "https://i.ytimg.com/vi/37nFAHpgpwc/hqdefault.jpg",
+     "why": "评论 36（0.005%）⚠️疑似投流"
+    },
+    {
+     "id": "0wOK-OaUgzc",
+     "title": "The Funniest Courtroom Twist Ever!",
+     "channel": "The Viral Hub",
+     "url": "https://www.youtube.com/shorts/0wOK-OaUgzc",
+     "views": 205941,
+     "views_label": "20.6万",
+     "duration": "0:26",
+     "uploaded": "12-26",
+     "stats": "20.6万播放 · 0:26 · 12-26 · The Viral Hub",
+     "thumb": "https://i.ytimg.com/vi/0wOK-OaUgzc/hqdefault.jpg",
+     "why": "评论 8（0.004%）⚠️疑似投流"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "badge": "持续",
+   "title": "Gossip Goblin 暗黑超现实短片仍有高评论率",
+   "judgment": "《Everybody's A Bot》144 秒 6.2 万播放、评论率 0.433%。该账号 12-22 同族已上主榜，今天只放折叠区。对 Topview：怪诞对白能带动讨论，但不宜连续上主榜。",
+   "evidence": [
+    {
+     "id": "viC4n8jYDKQ",
+     "title": "Everybody's A Bot",
+     "channel": "Gossip Goblin",
+     "url": "https://www.youtube.com/shorts/viC4n8jYDKQ",
+     "views": 62345,
+     "views_label": "6.2万",
+     "duration": "2:24",
+     "uploaded": "12-28",
+     "stats": "6.2万播放 · 2:24 · 12-28 · Gossip Goblin",
+     "thumb": "https://i.ytimg.com/vi/viC4n8jYDKQ/hqdefault.jpg",
+     "why": "评论 270（0.433%）"
+    },
+    {
+     "id": "Ta3J1b_Hp2E",
+     "title": "The Other Woman | 90s AI Short Film",
+     "channel": "Velvet Hour Films",
+     "url": "https://www.youtube.com/shorts/Ta3J1b_Hp2E",
+     "views": 62943,
+     "views_label": "6.3万",
+     "duration": "0:34",
+     "uploaded": "12-27",
+     "stats": "6.3万播放 · 0:34 · 12-27 · Velvet Hour Films",
+     "thumb": "https://i.ytimg.com/vi/Ta3J1b_Hp2E/hqdefault.jpg",
+     "why": "评论 22（0.035%）"
+    },
+    {
+     "id": "-qTMQ5s5i8o",
+     "title": "I Will, Mum! | Family Comedy",
+     "channel": "VOLQY",
+     "url": "https://www.youtube.com/shorts/-qTMQ5s5i8o",
+     "views": 161510,
+     "views_label": "16.2万",
+     "duration": "0:15",
+     "uploaded": "12-27",
+     "stats": "16.2万播放 · 0:15 · 12-27 · VOLQY",
+     "thumb": "https://i.ytimg.com/vi/-qTMQ5s5i8o/hqdefault.jpg",
+     "why": "评论 108（0.067%）"
+    },
+    {
+     "id": "G0wS-rvAo4Q",
+     "title": "Terminatorfeld",
+     "channel": "Grickus AI",
+     "url": "https://www.youtube.com/shorts/G0wS-rvAo4Q",
+     "views": 55209,
+     "views_label": "5.5万",
+     "duration": "0:56",
+     "uploaded": "12-27",
+     "stats": "5.5万播放 · 0:56 · 12-27 · Grickus AI",
+     "thumb": "https://i.ytimg.com/vi/G0wS-rvAo4Q/hqdefault.jpg",
+     "why": "评论 40（0.072%）"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "badge": "持续",
+   "title": "Seedance 2.6 产品广告教程仍在，但播放不高",
+   "judgment": "Seedance 2.6 教程播放低于游戏和动物 Shorts，但评论率不低。对 Topview：创作者在找可复制的产品广告流程，可用 Wan 3.0「30 秒 720p 只要 $1.20，365 天无限」做对照。教程不进主榜。",
+   "evidence": [
+    {
+     "id": "KwwRLhxYUyg",
+     "title": "都跪下了，结果不是戒指，AI 广告｜Dreamina Seedance 2.6 制作",
+     "channel": "Area bro",
+     "url": "https://www.youtube.com/watch?v=KwwRLhxYUyg",
+     "views": 58132,
+     "views_label": "5.8万",
+     "duration": "10:16",
+     "uploaded": "12-26",
+     "stats": "5.8万播放 · 10:16 · 12-26 · Area bro",
+     "thumb": "https://i.ytimg.com/vi/KwwRLhxYUyg/hqdefault.jpg",
+     "why": "评论 75（0.129%）"
+    },
+    {
+     "id": "7Nst8C7B1NM",
+     "title": "I Created a Cinematic Sneaker Commercial With Codex and Dreamina Seedance 2.6!",
+     "channel": "AI Legend",
+     "url": "https://www.youtube.com/watch?v=7Nst8C7B1NM",
+     "views": 10818,
+     "views_label": "1.1万",
+     "duration": "5:44",
+     "uploaded": "12-26",
+     "stats": "1.1万播放 · 5:44 · 12-26 · AI Legend",
+     "thumb": "https://i.ytimg.com/vi/7Nst8C7B1NM/hqdefault.jpg",
+     "why": "评论 57（0.527%）"
+    },
+    {
+     "id": "VmDHYv6oUxQ",
+     "title": "Claude Opus 5.6 Recreates FC27 From Scratch",
+     "channel": "BIPN AI",
+     "url": "https://www.youtube.com/watch?v=VmDHYv6oUxQ",
+     "views": 108241,
+     "views_label": "10.8万",
+     "duration": "9:09",
+     "uploaded": "12-26",
+     "stats": "10.8万播放 · 9:09 · 12-26 · BIPN AI",
+     "thumb": "https://i.ytimg.com/vi/VmDHYv6oUxQ/hqdefault.jpg",
+     "why": "评论 188（0.174%）"
+    },
+    {
+     "id": "yDRmM3rTV50",
+     "title": "I Built a AAA Game in 1 Day With Claude Opus 5.6",
+     "channel": "Silas AI",
+     "url": "https://www.youtube.com/watch?v=yDRmM3rTV50",
+     "views": 73447,
+     "views_label": "7.3万",
+     "duration": "20:00",
+     "uploaded": "12-26",
+     "stats": "7.3万播放 · 20:00 · 12-26 · Silas AI",
+     "thumb": "https://i.ytimg.com/vi/yDRmM3rTV50/hqdefault.jpg",
+     "why": "评论 123（0.167%）"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "theme_cards": 4,
+  "evidence_videos": 16
+ }
+}

@@ -2000,5 +2000,33 @@
   "genre": "cinema",
   "pattern": "3D 皮克斯风家庭圆梦：四个儿子和爸爸帮妈妈重拾粉红冰鞋，4.3 万视频播放",
   "title": "X @bun_pingku 3D 温情短片：《四个儿子和爸爸帮妈妈圆粉红冰鞋梦》（아들만 넷. 엄마의 분홍 스케이트는"
+ },
+ {
+  "date": "12-28",
+  "market": "overseas",
+  "genre": "cinema",
+  "pattern": "稻草人与乌鸦的寓言旁白，16:9 电影感",
+  "title": "《I BROUGHT THE SKY》：稻草人与乌鸦的 16:9 电影感寓言短片"
+ },
+ {
+  "date": "12-28",
+  "market": "overseas",
+  "genre": "product",
+  "pattern": "公开 Agent 流程：MCP + 素材 + 分镜 + Kling 4.5 出写实科幻恐怖",
+  "title": "Claude Opus 5.6 + Higgsfield Kling 4.5：50 秒写实科幻恐怖片，并公开全流程"
+ },
+ {
+  "date": "12-28",
+  "market": "overseas",
+  "genre": "game",
+  "pattern": "Claude 写的飞行游戏，6 轮提示词从低模到体积云",
+  "title": "Claude coded this flying game, six prompts apart"
+ },
+ {
+  "date": "12-28",
+  "market": "overseas",
+  "genre": "comedy",
+  "pattern": "把《异形》拍成 1971 年旧片颗粒质感",
+  "title": "《Alien but it's 1971》：把《异形》拍成 1971 年旧片质感"
  }
 ]
