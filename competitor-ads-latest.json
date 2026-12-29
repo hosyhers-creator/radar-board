@@ -1179,8 +1179,196 @@
       "date": "2026-12-29",
       "regions": {
         "overseas": {
-          "n": 3,
+          "n": 35,
           "blocks": [
+            {
+              "kind": "same",
+              "label": "用对话和助手生成完整内容",
+              "text": "Pollo AI、Arcads 和 Creatify 都在推广把制作过程交给 AI 助手，共 4 条：Pollo AI 由 IA Boss、Finanzas 3.0 等第三方演示连接 Claude 做科幻片和动画故事；Arcads 用「真实还是 AI」白板测验演示 Claude 批量出广告；Creatify 介绍 AI 广告助手 Max。",
+              "cards": [
+                {
+                  "key": "meta-1229-pollo-claude",
+                  "n": 1,
+                  "ids": [
+                    "999914869580171"
+                  ]
+                },
+                {
+                  "key": "meta-1229-arcads-whiteboard",
+                  "n": 1,
+                  "ids": [
+                    "1580753737214661"
+                  ]
+                },
+                {
+                  "key": "meta-1229-creatify-max",
+                  "n": 1,
+                  "ids": [
+                    "1019513487445920"
+                  ]
+                },
+                {
+                  "key": "meta-1229-pollo-es",
+                  "n": 1,
+                  "ids": [
+                    "1208621078293746"
+                  ]
+                }
+              ],
+              "n": 4,
+              "brands": [
+                "Pollo AI",
+                "Arcads",
+                "Creatify"
+              ]
+            },
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Kling 在海外区新开投 1 条 Kling 4.5 预览版广告：红披风角色先出一组草稿，再锁定形象生成最终动作场面。",
+              "cards": [
+                {
+                  "key": "meta-1229-kling-draft",
+                  "n": 1,
+                  "ids": [
+                    "1182469028105054"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "Kling"
+              ]
+            },
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Pika 投了 2 条 HappyWan 广告：一条展示带计时的连续长镜头，另一条由女生口播，演示上传已拍视频后换装、换背景。",
+              "cards": [
+                {
+                  "key": "meta-1229-pika-happywan",
+                  "n": 2,
+                  "ids": [
+                    "2362181697935617",
+                    "2295011967745525"
+                  ]
+                }
+              ],
+              "n": 2,
+              "brands": [
+                "Pika"
+              ]
+            },
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Pollo AI 围绕 Story Video 投了 19 条短剧广告：官方主播用同一套口播搭配不同写实剧情，多语种达人演示一句话做短剧，另有带分镜的 3D 动画、上传自拍和逐镜头修改。这些广告以及下面几组 Pollo AI 广告，已从公开广告页补到首投日期 12-28。",
+              "cards": [
+                {
+                  "key": "meta-1229-pollo-host",
+                  "n": 9,
+                  "ids": [
+                    "1487165963486469",
+                    "1530291659059542",
+                    "1493982222159208",
+                    "1217096944085159",
+                    "1886040115926729",
+                    "1875778977096708",
+                    "2736085773490651",
+                    "1479759767107676",
+                    "1748378013628474"
+                  ]
+                },
+                {
+                  "key": "meta-1229-pollo-creators",
+                  "n": 2,
+                  "ids": [
+                    "1495528939453075",
+                    "1493965458842578"
+                  ]
+                },
+                {
+                  "key": "meta-1229-pollo-animation",
+                  "n": 3,
+                  "ids": [
+                    "1834475724489827",
+                    "1172263415588473",
+                    "1487076571164127"
+                  ]
+                },
+                {
+                  "key": "meta-1229-pollo-bride",
+                  "n": 1,
+                  "ids": [
+                    "1180556094870613"
+                  ]
+                },
+                {
+                  "key": "meta-1229-pollo-selfie",
+                  "n": 2,
+                  "ids": [
+                    "1828131681780215",
+                    "2235805360339479"
+                  ]
+                },
+                {
+                  "key": "meta-1229-pollo-director",
+                  "n": 2,
+                  "ids": [
+                    "1036954338932300",
+                    "1914467642881634"
+                  ]
+                }
+              ],
+              "n": 19,
+              "brands": [
+                "Pollo AI"
+              ]
+            },
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Pollo AI 投了 2 条年末回顾广告：把照片和视频片段做成 2026 年回顾，一条加入烟花和时装画面，另一条从闺蜜和宠物的回忆讲起。",
+              "cards": [
+                {
+                  "key": "meta-1229-pollo-recap",
+                  "n": 2,
+                  "ids": [
+                    "1234993839497866",
+                    "2189335771952370"
+                  ]
+                }
+              ],
+              "n": 2,
+              "brands": [
+                "Pollo AI"
+              ]
+            },
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Pollo AI 还有 2 条创作者合作广告：Pollo AICreators 演示手机上做人体内部科普动画，Miguel Inventor 用同一段散步画面对比 1980 年代和未来城市。",
+              "cards": [
+                {
+                  "key": "meta-1229-pollo-explainer",
+                  "n": 1,
+                  "ids": [
+                    "1739590084216957"
+                  ]
+                },
+                {
+                  "key": "meta-1229-pollo-cinema",
+                  "n": 1,
+                  "ids": [
+                    "3740045972823050"
+                  ]
+                }
+              ],
+              "n": 2,
+              "brands": [
+                "Pollo AI"
+              ]
+            },
             {
               "kind": "single",
               "label": "",
@@ -1217,16 +1405,91 @@
               "brands": [
                 "CapCut"
               ]
+            },
+            {
+              "kind": "late",
+              "label": "晚收录",
+              "text": "晚收录：Arcads 有 2 条以前没展示过的素材，首投 12-15，Meta 广告库晚收录，12-29 才第一次扫到，补在今天。",
+              "cards": [
+                {
+                  "key": "meta-1229-arcads-late",
+                  "n": 2,
+                  "ids": [
+                    "1617821750112891",
+                    "1858955308560393"
+                  ],
+                  "late": true
+                }
+              ],
+              "n": 2,
+              "brands": [
+                "Arcads"
+              ]
             }
           ],
-          "topview": "对 Topview：今天海外的新开投只有 CapCut 一家，没有两家及以上做同类素材的情况。CapCut 一边把韩国区的 Seedance 2.6 大片演示搬到美国，一边用真实首映现场给创作者的完整作品背书。Topview 可以先做「一句提示词 → 成片」的演示，并把创作者的完整短片剪成观众观看的纪实；价格只用 Seedance 2.5 / T1「30 天无限」、T1「Seedance 2.5 一样的效果，3.8折的价格」，以及 Wan 3.0「30 秒 720p 只要 $1.20，365 天无限」。",
+          "topview": "对 Topview：今天海外除 CapCut 外，还有 Kling、Pika、Pollo AI、Arcads 和 Creatify 的新素材。Pollo AI 集中推广手机上做连载短剧，多家也在用 AI 助手串联从想法到成片的流程。Topview 可以先做「一句话 → 分镜 → 成片 → 只改一个镜头」的演示；价格用 Seedance 2.5 / T1「30 天无限」、T1「Seedance 2.5 一样的效果，3.8折的价格」，以及 Wan 3.0「30 秒 720p 只要 $1.20，365 天无限」。",
           "no_video": [],
-          "excluded_n": 0,
-          "excluded": []
+          "excluded_n": 4,
+          "excluded": [
+            {
+              "id": "1545301284143861",
+              "brand": "Kling",
+              "regions": [
+                "US"
+              ],
+              "adv": "Klingai",
+              "reason": "重复：与 12-25 已展示的 Kling 1989706512403051 是同一支视频（封面、画面和音频一致）"
+            },
+            {
+              "id": "2198486517500883",
+              "brand": "Kling",
+              "regions": [
+                "US"
+              ],
+              "adv": "Klingai",
+              "reason": "重复：与 12-25 已展示的 Kling 3570022349835529 是同一支视频（封面、画面和音频一致）"
+            },
+            {
+              "id": "1664132271352540",
+              "brand": "Pika",
+              "regions": [
+                "US"
+              ],
+              "adv": "Pika_Labs",
+              "reason": "重复：与 12-28 已展示的 Pika 1222942343407362 是同一支视频（视频文件完全相同）"
+            },
+            {
+              "id": "1185654827497246",
+              "brand": "Framia",
+              "regions": [
+                "US"
+              ],
+              "adv": "Zero Shoots with Framia Pro",
+              "reason": "误匹配：虽与 Framia Pro 主页联合显示，文案、视频水印和落地页都推广 Migoo（MIGOO.AI）"
+            }
+          ]
         },
         "korea": {
-          "n": 3,
+          "n": 4,
           "blocks": [
+            {
+              "kind": "single",
+              "label": "",
+              "text": "Kling 在 Meta 韩国区投了 1 条韩语 Kling 4.5 预览版广告：粉色魔法少女对战巨型机械兽，中途插入韩语提示词和参考图，宣传一次最长生成 45 秒。",
+              "cards": [
+                {
+                  "key": "meta-1229-kling-kr",
+                  "n": 1,
+                  "ids": [
+                    "1001371372795840"
+                  ]
+                }
+              ],
+              "n": 1,
+              "brands": [
+                "Kling"
+              ]
+            },
             {
               "kind": "late",
               "label": "晚收录",
@@ -1249,7 +1512,7 @@
               ]
             }
           ],
-          "topview": "对 Topview：今天韩国区没有近 7 天内首投的新素材，只有 CapCut 的晚收录达人教程，因此没有多家同类素材。韩国区可以先跟「一件商品 → 生成广告 → 只改不满意的镜头」的短教程，用修改前后对比做封面；价格用 Seedance 2.5 / T1「30 天无限」。",
+          "topview": "对 Topview：今天韩国区有 Kling 的新模型动漫战斗广告，以及 CapCut 晚收录的达人教程。韩国区可以用韩语字幕做一条动漫短片，展示参考图生成角色，也可以继续做商品广告教程；价格用 Seedance 2.5 / T1「30 天无限」。",
           "no_video": [],
           "excluded_n": 0,
           "excluded": []
@@ -5012,6 +5275,829 @@
       ],
       "series_n": 1,
       "window_n": 1
+    },
+    "meta-1229-kling-draft": {
+      "key": "meta-1229-kling-draft",
+      "brand": "Kling",
+      "competitor": "Kling",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "模型或效果对比",
+      "short_title": "红披风角色先试草稿再定稿",
+      "title": "Kling · US：Kling 4.5 预览版——红披风角色从草稿草图到定稿（21 秒竖屏）",
+      "analysis": "为什么做：Kling 官方宣传 Kling 4.5 预览版向所有人开放，重点讲草稿模式和角色一致性。\n画面：穿红披风的白发角色先看城市外墙的破碎画面，再从高楼窗口跃出；接着出现多张角色草稿小样，字幕提示快速生成草稿、验证风格和动作；随后锁定角色概念，红色背景上展示完整动作，结尾是 KlingAI 4.5 Preview 和下载入口。文案：KlingAI 4.5 预览版现已向所有人开放（KlingAI 4.5 Preview is now open to everyone.），一次生成最长 45 秒，可先用 480p 验证想法再出 1080p 成片。\n可借鉴：用同一个角色贯穿「草稿 → 多版本 → 定稿」，把抽象的省成本功能变成看得见的前后对比。\n对 Topview：可以拍一个商品或角色，从低成本试拍到最终成片的过程，让用户看到先选方向再做成品。",
+      "cover": "media/ads_meta_1182469028105054.jpg",
+      "versions": [
+        {
+          "id": "1182469028105054",
+          "plat": "meta",
+          "fs": "2026-12-23",
+          "adv": "Klingai",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1182469028105054",
+          "cover": "media/ads_meta_1182469028105054.jpg",
+          "video": "media/ads_meta_1182469028105054.mp4",
+          "orient": "port",
+          "dur": 21
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1
+    },
+    "meta-1229-kling-kr": {
+      "key": "meta-1229-kling-kr",
+      "brand": "Kling",
+      "competitor": "Kling",
+      "regions": [
+        "KR"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "模型或效果对比",
+      "short_title": "魔法少女对战巨型机械兽",
+      "title": "Kling · KR：Kling 4.5 预览版韩语广告——粉色魔法少女对战机械兽（30 秒竖屏）",
+      "analysis": "为什么做：面向韩国用户推广 Kling 4.5 预览版，用连续动作场面展示一次最长生成 45 秒。\n画面：银发角色开场，巨大机械生物从环形结构中出现；爆炸后切到粉色双马尾魔法少女，她释放粉色光束袭击机械兽；中途插入韩语提示词和两张参考图，结尾是巨大的粉色爆炸。韩语文案：KlingAI 4.5 预览版现已向所有人开放（KlingAI 4.5 Preview가 모든 사람에게 공개되었습니다.），随后介绍先用 480p 草稿验证，再生成 1080p 本片。\n可借鉴：先用强视觉冲突吸引停留，中段只露出一次参考图和提示词，说明成片从哪里来。\n对 Topview：韩国区可以用韩语字幕做一条动漫战斗演示，突出参考图保持角色一致。",
+      "cover": "media/ads_meta_1001371372795840.jpg",
+      "versions": [
+        {
+          "id": "1001371372795840",
+          "plat": "meta",
+          "fs": "2026-12-24",
+          "adv": "Klingai",
+          "regions": [
+            "KR"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1001371372795840",
+          "cover": "media/ads_meta_1001371372795840.jpg",
+          "video": "media/ads_meta_1001371372795840.mp4",
+          "orient": "port",
+          "dur": 30
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1
+    },
+    "meta-1229-pika-happywan": {
+      "key": "meta-1229-pika-happywan",
+      "brand": "Pika",
+      "competitor": "Pika",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "HappyWan 长片与视频改图",
+      "title": "Pika · US：Pika 上的 HappyWan——45 秒连续生成和上传视频修改（27 秒、33 秒）",
+      "analysis": "为什么做：Pika 推广平台上的 HappyWan，分别讲长视频生成和已有视频的局部修改。\n画面：①2362181697935617（27 秒）：带计时的连续长镜头，男子拖着乐队设备和红色巨翼穿过室内，走入草地，画面出现驴和马；镜头继续进入厨房和人物近景，最后显示 Pika 现已上线。②2295011967745525（33 秒）：戴眼镜的女生对镜头口播，换了发型、衣服和背景，旁边弹出修改提示，演示上传已拍视频、输入文字即可修改。文案：已经拍好了？换衣服、把夜晚变白天、把猫换成老虎。（Already filmed it? Change the outfit, turn night into day, swap the cat for a tiger.）另一条文案介绍一次生成 45 秒、最多 70 个参考素材，哪里不对只改哪里。\n可借鉴：连续计时能直观证明长镜头；真人对着镜头连续切换造型，适合展示视频修改。\n对 Topview：可以用同一支商品视频演示只改背景或服装，做成修改前后对照。",
+      "cover": "media/ads_meta_2362181697935617.jpg",
+      "versions": [
+        {
+          "id": "2362181697935617",
+          "plat": "meta",
+          "fs": "2026-12-25",
+          "adv": "Pika_Labs",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2362181697935617",
+          "cover": "media/ads_meta_2362181697935617.jpg",
+          "video": "media/ads_meta_2362181697935617.mp4",
+          "orient": "port",
+          "dur": 27
+        },
+        {
+          "id": "2295011967745525",
+          "plat": "meta",
+          "fs": "2026-12-25",
+          "adv": "Pika_Labs",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2295011967745525",
+          "cover": "media/ads_meta_2295011967745525.jpg",
+          "video": "media/ads_meta_2295011967745525.mp4",
+          "orient": "port",
+          "dur": 33
+        }
+      ],
+      "series_n": 2,
+      "window_n": 2
+    },
+    "meta-1229-pollo-claude": {
+      "key": "meta-1229-pollo-claude",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "短剧/故事",
+      "short_title": "法语达人：Claude 写科幻短片",
+      "title": "Pollo AI · US：代投放（实际广告主：IA Boss，合作主页 Polloai-AI Video & Imgae-B）——连接 Claude 与 Pollo MCP 做科幻短片（55 秒竖屏）",
+      "analysis": "为什么做：由第三方 IA Boss 投放推广 Pollo AI，宣传一句话通过 Claude 和 Pollo 变成科幻微电影。\n画面：法语四宫格先展示科幻舱、双塔城市、熊和红发女子；随后展示 Claude 中生成的剧本和对白、连接器列表中的 Pollo AI；接着是红发女子在户外抱着孩子、面对镜头说话的成片，画面带 Pollo AI 标志。文案：一句话，靠 Claude 变成一部微电影！（Une phrase = un mini-film grâce à Claude !）\n可借鉴：先给成片四宫格，再展示剧本和工具连接过程，最后回到人物表演。\n对 Topview：可以做「一句话 → 剧本 → 角色 → 成片」的完整流程演示。",
+      "cover": "media/ads_meta_999914869580171.jpg",
+      "versions": [
+        {
+          "id": "999914869580171",
+          "plat": "meta",
+          "fs": "2026-12-22",
+          "adv": "IA Boss with Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=999914869580171",
+          "cover": "media/ads_meta_999914869580171.jpg",
+          "video": "media/ads_meta_999914869580171.mp4",
+          "orient": "port",
+          "dur": 55
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1
+    },
+    "meta-1229-arcads-whiteboard": {
+      "key": "meta-1229-arcads-whiteboard",
+      "brand": "Arcads",
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "白板测验：这是真人还是 AI",
+      "title": "Arcads · US：官方白板口播——让观众判断 Claude 做的 5 条广告是真人还是 AI（76 秒竖屏）",
+      "analysis": "为什么做：Arcads 用互动测验吸引观众，推广在 Claude 里连接 Arcads MCP 批量做广告。\n画面：开头白板写着「真实还是 AI？Claude 做的 5 条广告，你来判断」（REAL OR AI? 5 ADS FROM CLAUDE. YOU DECIDE.）；短发男生在圆形窗口里口播，白板依次展示从 1 条到 10 条广告、给竞品广告换成自己的产品等流程。本条与 12-25 展示的白板系列主体相似，但前几秒的画面、口播和标题是新的钩子，因此作为同系列新版本收录。\n可借鉴：开头先抛出让观众判断真假的测验，再进入产品演示；同一主体可换多个开头测试。\n对 Topview：可以用真人和 AI 商品广告混合做一条竞猜视频，结尾揭晓生成方法。",
+      "cover": "media/ads_meta_1580753737214661.jpg",
+      "versions": [
+        {
+          "id": "1580753737214661",
+          "plat": "meta",
+          "fs": "2026-12-22",
+          "adv": "Arcads AI",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1580753737214661",
+          "cover": "media/ads_meta_1580753737214661.jpg",
+          "video": "media/ads_meta_1580753737214661.mp4",
+          "orient": "port",
+          "dur": 76
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1
+    },
+    "meta-1229-creatify-max": {
+      "key": "meta-1229-creatify-max",
+      "brand": "Creatify",
+      "competitor": "Creatify",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "AI 广告助手 Max 帮团队出片",
+      "title": "Creatify · US：介绍 AI 广告助手 Max——从洞察到成片的团队故事（1 分 33 秒，竖版内嵌横屏）",
+      "analysis": "为什么做：Creatify 发布 AI 广告助手 Max，用团队成员的工作场景说明它能帮忙做广告。\n画面：夜晚女子躺在床上看手机，屏幕上有工作消息；切换到紫色跑车广告画面；营销负责人、首席执行官等人物先后出镜讲话；男子坐在电脑前操作；结尾两位人物一起出现在办公室。文案：认识 Max，我们的 AI 广告助手（Meet Max, our AI ad agent）。\n可借鉴：用紧迫的工作场景开场，再让不同岗位的人轮流说明助手解决的问题，中间穿插成品广告。\n对 Topview：可以围绕商家赶着上新的场景，展示从商品链接到多条广告的过程，并放入真实风格的成片。",
+      "cover": "media/ads_meta_1019513487445920.jpg",
+      "versions": [
+        {
+          "id": "1019513487445920",
+          "plat": "meta",
+          "fs": "2026-12-24",
+          "adv": "Creatify AI",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1019513487445920",
+          "cover": "media/ads_meta_1019513487445920.jpg",
+          "video": "media/ads_meta_1019513487445920.mp4",
+          "orient": "port",
+          "dur": 93
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1
+    },
+    "meta-1229-pollo-host": {
+      "key": "meta-1229-pollo-host",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "短剧/故事",
+      "short_title": "主播口播：手机做连载短剧",
+      "title": "Pollo AI · US：官方主播口播系列——手机上创建和编辑连载短剧（55–59 秒竖屏）",
+      "analysis": "为什么做：Pollo AI 用固定主播连续测试不同短剧片段，推广手机应用里的 Story Video。\n画面：多数版本由穿白衣的男主播开场，手机上输入制作连载短剧的需求；中间分别切入办公室争吵、医院、婚姻冲突、餐厅、雨中人物等写实短剧；再回到主播，展示 Pollo 应用界面和手机播放的成片。另有一条（1748378013628474）换成另一位主播，演示修改角色年龄，结尾显示 Pollo AI 和 GPT-6.2 Astra。文案以「一个工具，无限场景，一条完美视频」（One Tool, Infinite Scenes, One Perfect Video.）和「几步就能用 Pollo AI 创建和编辑迷你短剧」为主。其中 1487165963486469 与 1875778977096708 经核对是同一支视频的两个投放 ID，合并展示，只在计数中保留投放条数。\n可借鉴：固定口播和操作界面，只替换中间的剧情片段，方便批量测试不同题材。\n对 Topview：可以固定一套主播讲解模板，分别接入复仇、家庭、悬疑等短剧开场，测试哪个题材更吸引人。",
+      "cover": "media/ads_meta_2736085773490651.jpg",
+      "versions": [
+        {
+          "id": "2736085773490651",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Pollo AI APP",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2736085773490651",
+          "cover": "media/ads_meta_2736085773490651.jpg",
+          "video": "media/ads_meta_2736085773490651.mp4",
+          "orient": "port",
+          "dur": 57
+        },
+        {
+          "id": "1886040115926729",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Pollo AI APP",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1886040115926729",
+          "cover": "media/ads_meta_1886040115926729.jpg",
+          "video": "media/ads_meta_1886040115926729.mp4",
+          "orient": "port",
+          "dur": 57
+        },
+        {
+          "id": "1875778977096708",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Pollo AI APP",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1875778977096708",
+          "cover": "media/ads_meta_1875778977096708.jpg",
+          "video": "media/ads_meta_1875778977096708.mp4",
+          "orient": "port",
+          "dur": 56
+        },
+        {
+          "id": "1748378013628474",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Pollo AI Spark",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1748378013628474",
+          "cover": "media/ads_meta_1748378013628474.jpg",
+          "video": "media/ads_meta_1748378013628474.mp4",
+          "orient": "port",
+          "dur": 57
+        },
+        {
+          "id": "1530291659059542",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Pollo AI APP",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1530291659059542",
+          "cover": "media/ads_meta_1530291659059542.jpg",
+          "video": "media/ads_meta_1530291659059542.mp4",
+          "orient": "port",
+          "dur": 57
+        },
+        {
+          "id": "1493982222159208",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Pollo AI APP",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1493982222159208",
+          "cover": "media/ads_meta_1493982222159208.jpg",
+          "video": "media/ads_meta_1493982222159208.mp4",
+          "orient": "port",
+          "dur": 59
+        },
+        {
+          "id": "1487165963486469",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1487165963486469",
+          "cover": "media/ads_meta_1487165963486469.jpg",
+          "video": "media/ads_meta_1487165963486469.mp4",
+          "orient": "port",
+          "dur": 56
+        },
+        {
+          "id": "1479759767107676",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Pollo AI Magic",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1479759767107676",
+          "cover": "media/ads_meta_1479759767107676.jpg",
+          "video": "media/ads_meta_1479759767107676.mp4",
+          "orient": "port",
+          "dur": 55
+        },
+        {
+          "id": "1217096944085159",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Pollo AI APP",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1217096944085159",
+          "cover": "media/ads_meta_1217096944085159.jpg",
+          "video": "media/ads_meta_1217096944085159.mp4",
+          "orient": "port",
+          "dur": 57
+        }
+      ],
+      "series_n": 9,
+      "window_n": 9
+    },
+    "meta-1229-pollo-creators": {
+      "key": "meta-1229-pollo-creators",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "UGC 口播与真人",
+      "short_title": "达人教程：一个点子拍短剧",
+      "title": "Pollo AI · US：代投放、创作者合作——阿拉伯语达人 nourgomaa.tech 和达人 kavangunsingh 演示 Pollo 短剧（46 秒、42 秒竖屏）",
+      "analysis": "为什么做：Pollo AI 借不同语言的达人以教程形式推广 Story Video。\n画面：①代投放，实际广告主 nourgomaa.tech（合作主页 Pollo AI APP）：年轻人在红色灯光下出现在多个戏剧镜头中，随后切到男孩骑车的动画，展示 Pollo 聊天式生成界面，结尾为橙色 Pollo 标志。阿拉伯语文案：怎么轻松用 AI 做出完整的戏剧场景？（ازاي تعمل مشهد درامي كاملة بالـ AI بسهولة؟）②代投放，实际广告主 kavangunsingh（合作主页 Pollo AI APP）：雨夜中被捆绑的男子、持枪的人和戴黑色头巾的另一人，随后达人展示手机上的 Pollo 界面和角色设定。文案：我只用一个点子就做了自己的 AI 短剧！（I made my own AI short drama with just one idea!）\n可借鉴：先放完整的紧张剧情，再由达人用几步说明制作过程。\n对 Topview：可找不同语言的达人，用各自熟悉的题材拍同样结构的短剧教程。",
+      "cover": "media/ads_meta_1495528939453075.jpg",
+      "versions": [
+        {
+          "id": "1495528939453075",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "nourgomaa.tech with Pollo AI APP",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1495528939453075",
+          "cover": "media/ads_meta_1495528939453075.jpg",
+          "video": "media/ads_meta_1495528939453075.mp4",
+          "orient": "port",
+          "dur": 46
+        },
+        {
+          "id": "1493965458842578",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "kavangunsingh with Pollo AI APP",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1493965458842578",
+          "cover": "media/ads_meta_1493965458842578.jpg",
+          "video": "media/ads_meta_1493965458842578.mp4",
+          "orient": "port",
+          "dur": 42
+        }
+      ],
+      "series_n": 2,
+      "window_n": 2
+    },
+    "meta-1229-pollo-animation": {
+      "key": "meta-1229-pollo-animation",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "短剧/故事",
+      "short_title": "带分镜展示的 3D 动画故事",
+      "title": "Pollo AI · US：官方 Story Video——上方动画成片、下方分镜网格（16–37 秒竖屏）",
+      "analysis": "为什么做：用 3D 动画家庭故事展示 Pollo 能同时生成多个连续镜头。\n画面：上方播放 3D 动画，下方排列整套分镜缩略图。一条是父母和婴儿争吵、婴儿在客厅捣乱；一条是喷着粉色头发的小女孩在厨房和家里闯祸，结尾出现大人；第三条是黑翼角色与男孩在奇幻场景中对峙。前两条结尾切到 Pollo 应用功能和购物场景。\n可借鉴：成片下方直接放完整分镜，让观众一眼看到大量镜头来自同一次创作。\n对 Topview：可以把一条短剧的分镜网格和成片放在同屏，突出一句话生成整部故事。",
+      "cover": "media/ads_meta_1834475724489827.jpg",
+      "versions": [
+        {
+          "id": "1834475724489827",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1834475724489827",
+          "cover": "media/ads_meta_1834475724489827.jpg",
+          "video": "media/ads_meta_1834475724489827.mp4",
+          "orient": "port",
+          "dur": 16
+        },
+        {
+          "id": "1487076571164127",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1487076571164127",
+          "cover": "media/ads_meta_1487076571164127.jpg",
+          "video": "media/ads_meta_1487076571164127.mp4",
+          "orient": "port",
+          "dur": 16
+        },
+        {
+          "id": "1172263415588473",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1172263415588473",
+          "cover": "media/ads_meta_1172263415588473.jpg",
+          "video": "media/ads_meta_1172263415588473.mp4",
+          "orient": "port",
+          "dur": 37
+        }
+      ],
+      "series_n": 3,
+      "window_n": 3
+    },
+    "meta-1229-pollo-bride": {
+      "key": "meta-1229-pollo-bride",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "短剧/故事",
+      "short_title": "逃婚新娘跳上出租车",
+      "title": "Pollo AI · US：官方 3D 动画——逃婚新娘与出租车司机（56 秒竖屏）",
+      "analysis": "为什么做：Pollo AI 宣传不用会画画，输入想法就能生成自己的动画故事。\n画面：穿白色婚纱的红棕色卷发女子从黄色出租车里走出来，车内老人回头看她；女子惊讶、大笑，中间插入 Pollo 应用输入框，内容是逃婚新娘和出租车司机；结尾女子回望。文案：你的故事，你的动画，只要输入你的想法。（Your story. Your anime. Just type your idea.）\n可借鉴：用婚纱、出租车这种一眼能懂的反差场景开场，再亮出很短的提示词。\n对 Topview：可以展示一句简短提示词和完整动画片段的对应关系。",
+      "cover": "media/ads_meta_1180556094870613.jpg",
+      "versions": [
+        {
+          "id": "1180556094870613",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Pollo AI APP",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1180556094870613",
+          "cover": "media/ads_meta_1180556094870613.jpg",
+          "video": "media/ads_meta_1180556094870613.mp4",
+          "orient": "port",
+          "dur": 56
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1
+    },
+    "meta-1229-pollo-recap": {
+      "key": "meta-1229-pollo-recap",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "节日/节点",
+      "short_title": "照片和片段做年度回顾",
+      "title": "Pollo AI · US：官方年度回顾系列——用照片和视频片段生成 2026 年回顾（44 秒、42 秒竖屏）",
+      "analysis": "为什么做：年末推出年度回顾，让普通用户把自己的照片和视频做成纪念视频。\n画面：①金色或橙色的 2026 大字开场，操作 Pollo 智能助手，多张照片飞入屏幕，生成夏季胶片、红色时装和彩色烟花背景中的人物。②女子镜头开场，字幕说这一年好像什么都没发生；输入制作 2026 回顾的要求后，出现闺蜜合照和会长大的小狗，女子最后发现这一年留下了很多回忆。文案：这么多回忆，一条视频。（So many memories. One video.）\n可借鉴：用情绪反差开场，再把用户熟悉的个人素材变成成片，适合年末节日传播。\n对 Topview：可以上线年末回顾模板，用几张用户照片展示家人、宠物和旅行的成片变化。",
+      "cover": "media/ads_meta_2189335771952370.jpg",
+      "versions": [
+        {
+          "id": "2189335771952370",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Pollo AI APP",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2189335771952370",
+          "cover": "media/ads_meta_2189335771952370.jpg",
+          "video": "media/ads_meta_2189335771952370.mp4",
+          "orient": "port",
+          "dur": 42
+        },
+        {
+          "id": "1234993839497866",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1234993839497866",
+          "cover": "media/ads_meta_1234993839497866.jpg",
+          "video": "media/ads_meta_1234993839497866.mp4",
+          "orient": "port",
+          "dur": 44
+        }
+      ],
+      "series_n": 2,
+      "window_n": 2
+    },
+    "meta-1229-pollo-selfie": {
+      "key": "meta-1229-pollo-selfie",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "短剧/故事",
+      "short_title": "上传自拍演一场豪门短剧",
+      "title": "Pollo AI · US：官方广告——上传自拍成为短剧主角（53 秒竖屏，同一支视频 2 个投放 ID）",
+      "analysis": "为什么做：让用户把自己的照片放进短剧，降低开始创作的门槛。\n画面：餐厅里女子对男子说「做我男朋友吧」（Be my boyfriend）；另一名金发男子出现；桌上有现金，黑发男子查看，女子质问；中间展示上传媒体界面，结尾男子举杯看向镜头。两个投放 ID 经抽帧核对为同一支视频，合并为一张卡。\n可借鉴：先用豪门、金钱冲突吸引注意，再展示上传自拍这一步。\n对 Topview：可以做「上传一张照片，当一集短剧主角」的演示。",
+      "cover": "media/ads_meta_2235805360339479.jpg",
+      "versions": [
+        {
+          "id": "2235805360339479",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Pollo AI APP",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=2235805360339479",
+          "cover": "media/ads_meta_2235805360339479.jpg",
+          "video": "media/ads_meta_2235805360339479.mp4",
+          "orient": "port",
+          "dur": 53
+        },
+        {
+          "id": "1828131681780215",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1828131681780215",
+          "cover": "media/ads_meta_1828131681780215.jpg",
+          "video": "media/ads_meta_1828131681780215.mp4",
+          "orient": "port",
+          "dur": 53
+        }
+      ],
+      "series_n": 2,
+      "window_n": 2
+    },
+    "meta-1229-pollo-explainer": {
+      "key": "meta-1229-pollo-explainer",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "手机上做人体内部科普动画",
+      "title": "Pollo AI · US：创作者合作（实际广告主：Pollo AICreators，合作主页 Pollo AI APP）——手机生成科普动画（33 秒竖屏）",
+      "analysis": "为什么做：面向知识类创作者，展示用手机就能制作动画解说视频。\n画面：上半部分是人体内部动画和 Pollo 手机界面，依次展示场景、图片提示词和视频提示词；下半部分是光头男主播口播；最后把图片变成会动的人体内部动画，结尾出现 Pollo 标志。文案：你可以完全在手机上制作动画解说视频。（You can create animated explainer videos entirely on your phone.）\n可借鉴：上下分屏同时展示讲解人和操作步骤，教程信息清楚。\n对 Topview：可以为知识类或商品讲解账号做一条分屏教程，从主题到分镜再到图生视频。",
+      "cover": "media/ads_meta_1739590084216957.jpg",
+      "versions": [
+        {
+          "id": "1739590084216957",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Pollo AICreators with Pollo AI APP",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1739590084216957",
+          "cover": "media/ads_meta_1739590084216957.jpg",
+          "video": "media/ads_meta_1739590084216957.mp4",
+          "orient": "port",
+          "dur": 33
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1
+    },
+    "meta-1229-pollo-director": {
+      "key": "meta-1229-pollo-director",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "短剧/故事",
+      "short_title": "像聊天一样修改连续短剧",
+      "title": "Pollo AI · US：官方案例——在手机上用聊天修改短剧镜头和续写下一集（51 秒、56 秒竖屏）",
+      "analysis": "为什么做：强调 Pollo Story Video 可以细调镜头，并沿用同一角色继续拍下一集。\n画面：穿黑色运动外套的男子看手机，切入红发女子在旅馆的写实短剧；随后展示角色、公寓场景、时间线和对白修改界面，另一条则以黑发女子收到手机消息、遇到银色头发的女子开场。两条都展示了复用角色生成下一集的界面。文案：用 Pollo AI 拍短剧很像边发短信边当导演。（Making a short drama with Pollo AI feels a lot like directing over text.）\n可借鉴：把「修改单个镜头」和「下一集角色不变」作为连续剧创作者最关心的卖点。\n对 Topview：可以演示同一角色连续两集的短剧，并只修改其中一个镜头。",
+      "cover": "media/ads_meta_1914467642881634.jpg",
+      "versions": [
+        {
+          "id": "1914467642881634",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Pollo AI with Pollo AI APP",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1914467642881634",
+          "cover": "media/ads_meta_1914467642881634.jpg",
+          "video": "media/ads_meta_1914467642881634.mp4",
+          "orient": "port",
+          "dur": 56
+        },
+        {
+          "id": "1036954338932300",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Pollo AI with Pollo AI APP",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1036954338932300",
+          "cover": "media/ads_meta_1036954338932300.jpg",
+          "video": "media/ads_meta_1036954338932300.mp4",
+          "orient": "port",
+          "dur": 51
+        }
+      ],
+      "series_n": 2,
+      "window_n": 2
+    },
+    "meta-1229-pollo-cinema": {
+      "key": "meta-1229-pollo-cinema",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "模型或效果对比",
+      "short_title": "同一次散步换不同时代",
+      "title": "Pollo AI · US：创作者合作（实际广告主：Miguel Inventor，合作主页 Polloai-AI Video & Imgae-B）——葡萄牙语演示 Pollo Cinema（41 秒竖屏）",
+      "analysis": "为什么做：用同一个动作换时代、镜头和光线，展示 Pollo Cinema 的控制能力。\n画面：长发眼镜达人对镜头讲解，上方显示剪辑界面和葡萄牙语标题「结束了，这个 AI 能生成电影」（ACABOU. ESSA IA GERA CINEMA）；随后同一个人行走的画面分别变成 1980 年代街道和未来城市，并排对比标注 1980s（1980 年代）和 FUTURO（未来）。\n可借鉴：固定人物动作，只改变时代背景，左右对比很容易看懂。\n对 Topview：可以用同一个商品或人物行走镜头，生成复古、现代、未来三个版本。",
+      "cover": "media/ads_meta_3740045972823050.jpg",
+      "versions": [
+        {
+          "id": "3740045972823050",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Miguel Inventor with Polloai-AI Video & Imgae-B",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=3740045972823050",
+          "cover": "media/ads_meta_3740045972823050.jpg",
+          "video": "media/ads_meta_3740045972823050.mp4",
+          "orient": "port",
+          "dur": 41
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1
+    },
+    "meta-1229-pollo-es": {
+      "key": "meta-1229-pollo-es",
+      "brand": "Pollo AI",
+      "competitor": "Pollo AI",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "短剧/故事",
+      "short_title": "西语达人：小女孩求婚反转",
+      "title": "Pollo AI · US：创作者合作（实际广告主：Finanzas 3.0，合作主页 Pollo AI APP）——西语 3D 动画故事（83 秒竖屏）",
+      "analysis": "为什么做：用有反转的动画故事吸引西语观众，展示连接 Claude 和 Pollo AI 可以做动画。\n画面：金发女子在轿车旁接过小女孩递出的钱；车内女子坐在白发老人旁；手机屏幕展示整套分镜；随后是与 Claude 的西语对话，询问主角等设定；切到达人讲话，结尾小女孩再次向老人递东西。文案开头：你愿意和我爸爸结婚吗？我有一千比索……她笑了。一年后，她请求原谅。（¿Te querés casar con mi papá? Tengo mil pesos del Ratón Pérez. Ella se rió. Un año después, pidió perdón.）\n可借鉴：文案本身就给出一个反转故事，配合先看成片、再看生成对话。\n对 Topview：可以为拉美受众做带反转的亲情动画，并展示从故事到分镜的过程。",
+      "cover": "media/ads_meta_1208621078293746.jpg",
+      "versions": [
+        {
+          "id": "1208621078293746",
+          "plat": "meta",
+          "fs": "2026-12-28",
+          "adv": "Finanzas 3.0 with Pollo AI APP",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1208621078293746",
+          "cover": "media/ads_meta_1208621078293746.jpg",
+          "video": "media/ads_meta_1208621078293746.mp4",
+          "orient": "port",
+          "dur": 83
+        }
+      ],
+      "series_n": 1,
+      "window_n": 1
+    },
+    "meta-1229-arcads-late": {
+      "key": "meta-1229-arcads-late",
+      "brand": "Arcads",
+      "competitor": "Arcads",
+      "regions": [
+        "US"
+      ],
+      "platforms": [
+        "meta"
+      ],
+      "platform": "meta",
+      "tactic": "产品功能演示",
+      "short_title": "晚收录 · 首投 12-15｜代投放：几分钟批量做广告",
+      "title": "【晚收录 · 首投 12-15】Arcads · US：代投放（实际广告主：Mr. Paid Social，落地页 arcads.ai）——Arcads 批量生成广告的两条演示（1 分 13 秒、3 分 17 秒）",
+      "analysis": "为什么做：第三方 Mr. Paid Social 投放推广 Arcads，面向需要频繁更新广告的品牌和代理商。\n画面：①1617821750112891（1 分 13 秒）：女子在车内说自己不存在，随后展示手机和电脑界面、戴夹子的头发场景、手持包装、女子拿手机以及男子讲话的多个 AI 广告片段。②1858955308560393（3 分 17 秒）：戴眼镜和帽子的男子口播，展示 Claude 制作的 AI 广告，指出电脑上的节点流程、房子前的熊、厨房里推销产品的女子，结尾讲每月制作大量广告。两条文案都说：不用每周重新拍摄，几分钟就能生成高质量 AI 广告。\n可借鉴：用「我不是真人」的反常识开头，或直接录屏展示完整工作流；连续展示多种商品广告证明批量能力。\n对 Topview：可以给电商商家做一条从商品照片到多位数字人口播的完整演示。",
+      "cover": "media/ads_meta_1858955308560393.jpg",
+      "versions": [
+        {
+          "id": "1858955308560393",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Mr. Paid Social",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1858955308560393",
+          "cover": "media/ads_meta_1858955308560393.jpg",
+          "video": "media/ads_meta_1858955308560393.mp4",
+          "orient": "port",
+          "dur": 196
+        },
+        {
+          "id": "1617821750112891",
+          "plat": "meta",
+          "fs": "2026-12-15",
+          "adv": "Mr. Paid Social",
+          "regions": [
+            "US"
+          ],
+          "link": "https://www.facebook.com/ads/library/?id=1617821750112891",
+          "cover": "media/ads_meta_1617821750112891.jpg",
+          "video": "media/ads_meta_1617821750112891.mp4",
+          "orient": "port",
+          "dur": 73
+        }
+      ],
+      "series_n": 2,
+      "window_n": 2,
+      "late": true,
+      "late_first_shown": [
+        "2026-12-15"
+      ]
     }
   }
 }
