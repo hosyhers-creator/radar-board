@@ -1,0 +1,241 @@
+{
+ "updated": "2026-12-29",
+ "market": "overseas",
+ "timezone": "Asia/Shanghai",
+ "collected_at": "2026-12-29 06:57–07:27（北京时间）",
+ "window": "YouTube 采集（海外 207 条）",
+ "source": "overseas-daily-1229",
+ "themes": [
+  {
+   "id": "t1",
+   "badge": "上升速",
+   "title": "AI 游戏从单人演示扩展到主播联动和跨游戏混搭",
+   "judgment": "Scalpo 把 GTA 5 和童年游戏混搭，拿到 329.3 万播放；xQc 继续直播用 AI 做游戏，还邀请其他主播一起做。观众仍爱看熟悉的游戏被 AI 改头换面，但部分长视频是真人直播或反应内容。对 Topview：可借童年游戏情怀和直播式创作过程，用原创角色做 16:9 广告，主打 Seedance 2.5「30 天无限」。",
+   "evidence": [
+    {
+     "id": "VkKm6bfz43s",
+     "title": "AI 能把 GTA 5 和童年游戏混在一起吗？（Can Ai Mix GTA 5 With Our Childhood Games）",
+     "channel": "Scalpo",
+     "url": "https://www.youtube.com/shorts/VkKm6bfz43s",
+     "views": 3292507,
+     "views_label": "329.3万",
+     "duration": "2:31",
+     "uploaded": "12-28",
+     "stats": "329.3万播放 · 2:31 · 12-28 · Scalpo",
+     "thumb": "https://i.ytimg.com/vi/VkKm6bfz43s/hqdefault.jpg",
+     "why": "游戏怀旧混搭；公开预览图含真人反应，AI 部分未完整核实"
+    },
+    {
+     "id": "twzSqKWaWlY",
+     "title": "xQc 拉 Summit 一起用 AI 做游戏（xQc Recruits Summit to Vibe Code the BEST Game）",
+     "channel": "xQc",
+     "url": "https://www.youtube.com/watch?v=twzSqKWaWlY",
+     "views": 298473,
+     "views_label": "29.8万",
+     "duration": "62:50",
+     "uploaded": "12-27",
+     "stats": "29.8万播放 · 62:50 · 12-27 · xQc",
+     "thumb": "https://i.ytimg.com/vi/twzSqKWaWlY/hqdefault.jpg",
+     "why": "主播联动的 AI 做游戏直播"
+    },
+    {
+     "id": "U1uXpzKggEo",
+     "title": "xQc 让 AI 给自己的游戏配乐（xQc Forces His AI to Make Music for His Vibecoded Game）",
+     "channel": "xQc",
+     "url": "https://www.youtube.com/watch?v=U1uXpzKggEo",
+     "views": 122038,
+     "views_label": "12.2万",
+     "duration": "48:33",
+     "uploaded": "12-28",
+     "stats": "12.2万播放 · 48:33 · 12-28 · xQc",
+     "thumb": "https://i.ytimg.com/vi/U1uXpzKggEo/hqdefault.jpg",
+     "why": "从做游戏扩展到给游戏配乐"
+    },
+    {
+     "id": "gEatwtIB5ts",
+     "title": "让两个模型在虚幻引擎做赛车游戏（I Made Opus 5.6 and GPT 6.3 Astra Build the Most Realistic Racing Game in Unreal Engine 5）",
+     "channel": "Nafay 3D",
+     "url": "https://www.youtube.com/watch?v=gEatwtIB5ts",
+     "views": 79595,
+     "views_label": "8.0万",
+     "duration": "9:59",
+     "uploaded": "12-27",
+     "stats": "8.0万播放 · 9:59 · 12-27 · Nafay 3D",
+     "thumb": "https://i.ytimg.com/vi/gEatwtIB5ts/hqdefault.jpg",
+     "why": "两个模型同一提示词做游戏；简介推广自有工具 Forge"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "badge": "新出路",
+   "title": "跨年前的新年转场、烟花和倒计时素材开始出现",
+   "judgment": "距离 12 月 31 日跨年只剩两天，YouTube 上出现了新年转场、烟花和倒计时视频，播放量整体还不算高。部分新年教程是工具赞助内容，已逐条标注。对 Topview：可以抢在跨年前做「2026 → 2027」一键转场或年度回顾广告，用 Wan 3.0「30 秒 720p 只要 $1.20，365 天无限」降低批量制作门槛。",
+   "evidence": [
+    {
+     "id": "UNmfXrjuGWI",
+     "title": "樱花烟花迎 2027（Cherry Blossom Fireworks Bloom for New Year 2027）",
+     "channel": "SkyBurst Fireworks",
+     "url": "https://www.youtube.com/shorts/UNmfXrjuGWI",
+     "views": 66182,
+     "views_label": "6.6万",
+     "duration": "0:30",
+     "uploaded": "12-27",
+     "stats": "6.6万播放 · 0:30 · 12-27 · SkyBurst Fireworks",
+     "thumb": "https://i.ytimg.com/vi/UNmfXrjuGWI/hqdefault.jpg",
+     "why": "简介写明 AI 生成烟花；评论率低，降权参考"
+    },
+    {
+     "id": "1hfVPXwx3zU",
+     "title": "2026 到 2027 的 AI 魔法转场（2026 to 2027 AI New Year Magic Transition）",
+     "channel": "Cute Sisters",
+     "url": "https://www.youtube.com/watch?v=1hfVPXwx3zU",
+     "views": 47561,
+     "views_label": "4.8万",
+     "duration": "0:10",
+     "uploaded": "12-27",
+     "stats": "4.8万播放 · 0:10 · 12-27 · Cute Sisters",
+     "thumb": "https://i.ytimg.com/vi/1hfVPXwx3zU/hqdefault.jpg",
+     "why": "10 秒新年转场，结构最短"
+    },
+    {
+     "id": "tzI9fLxU8ls",
+     "title": "把马克杯照片变成新年倒计时（I Turned a Mug Photo Into a New Year’s Countdown）【付费合作：CapCut】",
+     "channel": "BMF MEDIA",
+     "url": "https://www.youtube.com/watch?v=tzI9fLxU8ls",
+     "views": 21586,
+     "views_label": "2.2万",
+     "duration": "5:46",
+     "uploaded": "12-28",
+     "stats": "2.2万播放 · 5:46 · 12-28 · BMF MEDIA",
+     "thumb": "https://i.ytimg.com/vi/tzI9fLxU8ls/hqdefault.jpg",
+     "why": "单张产品图生成新年视频；简介写明 CapCut 赞助"
+    },
+    {
+     "id": "DwE-7IkjP10",
+     "title": "用 Freebeat AI 做新年 MV（I Created a New Year’s Music Video Using Freebeat AI!）【付费合作：Freebeat】",
+     "channel": "BMF MEDIA",
+     "url": "https://www.youtube.com/watch?v=DwE-7IkjP10",
+     "views": 11141,
+     "views_label": "1.1万",
+     "duration": "7:25",
+     "uploaded": "12-28",
+     "stats": "1.1万播放 · 7:25 · 12-28 · BMF MEDIA",
+     "thumb": "https://i.ytimg.com/vi/DwE-7IkjP10/hqdefault.jpg",
+     "why": "新年 MV；简介写明赞助并附返佣链接"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "badge": "持续",
+   "title": "经典 IP 同人和长篇奇幻连载带动讨论",
+   "judgment": "今天评论率较高的几条 YouTube 内容集中在经典 IP 同人和奇幻连载：两个版本的德古拉相遇、哈利·波特前传、宝可梦对战续集和精灵王国第 34 集。热度主要借自原作和系列老粉，可借鉴的是「让观众熟知的角色意外相遇」和续集结构。对 Topview：可用原创角色做系列短片，官方广告不要直接使用这些 IP。",
+   "evidence": [
+    {
+     "id": "m5ioNbptLDU",
+     "title": "当德古拉遇见德古拉（When Dracula Meets Dracula）",
+     "channel": "Intriga AI Animations",
+     "url": "https://www.youtube.com/watch?v=m5ioNbptLDU",
+     "views": 574967,
+     "views_label": "57.5万",
+     "duration": "7:00",
+     "uploaded": "12-28",
+     "stats": "57.5万播放 · 7:00 · 12-28 · Intriga AI Animations",
+     "thumb": "https://i.ytimg.com/vi/m5ioNbptLDU/hqdefault.jpg",
+     "why": "跨作品角色相遇，超 180 秒，只作主题证据"
+    },
+    {
+     "id": "-yCGxskLPpQ",
+     "title": "最后的精灵王国：最后时刻（The Last Elven Kingdom: The Final Hours）第 34 集",
+     "channel": "Crownrift Studios",
+     "url": "https://www.youtube.com/watch?v=-yCGxskLPpQ",
+     "views": 289267,
+     "views_label": "28.9万",
+     "duration": "31:05",
+     "uploaded": "12-27",
+     "stats": "28.9万播放 · 31:05 · 12-27 · Crownrift Studios",
+     "thumb": "https://i.ytimg.com/vi/-yCGxskLPpQ/hqdefault.jpg",
+     "why": "长篇奇幻 AI 连载"
+    },
+    {
+     "id": "ZxM3BkSm_a4",
+     "title": "太阳伊布对月亮伊布 第 2 部分（Espeon vs Umbreon Part 2）",
+     "channel": "AI RealVerse",
+     "url": "https://www.youtube.com/shorts/ZxM3BkSm_a4",
+     "views": 99709,
+     "views_label": "10.0万",
+     "duration": "2:46",
+     "uploaded": "12-28",
+     "stats": "10.0万播放 · 2:46 · 12-28 · AI RealVerse",
+     "thumb": "https://i.ytimg.com/vi/ZxM3BkSm_a4/hqdefault.jpg",
+     "why": "宝可梦对战续集"
+    },
+    {
+     "id": "7S1cyfN-ck4",
+     "title": "波特初见马尔福（When Potter Met Malfoy）",
+     "channel": "Matiel_AI",
+     "url": "https://www.youtube.com/watch?v=7S1cyfN-ck4",
+     "views": 92343,
+     "views_label": "9.2万",
+     "duration": "2:00",
+     "uploaded": "12-28",
+     "stats": "9.2万播放 · 2:00 · 12-28 · Matiel_AI",
+     "thumb": "https://i.ytimg.com/vi/7S1cyfN-ck4/hqdefault.jpg",
+     "why": "补写经典角色初次见面的前传"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "badge": "持续",
+   "title": "单张照片生成产品广告的教程多与工具合作绑定",
+   "judgment": "今天采集到的几条产品广告和爆款复刻教程，简介都写明了工具赞助或返佣。它们播放不算最高，但反映出创作者关心「一张图生成一整套广告素材」。对 Topview：这正是产品图生视频的使用场景，可用自己的对比演示讲 T1「Seedance 2.5 一样的效果，3.8折的价格」；这些教程不作为大众自然爆款。",
+   "evidence": [
+    {
+     "id": "3N-bvUYYceY",
+     "title": "一张照片做成品牌片、产品特效和店铺图（I Turned One Photo into a Brand Film, Product Effects & Store Images）【付费合作：Migoo】",
+     "channel": "Kaito Ai",
+     "url": "https://www.youtube.com/watch?v=3N-bvUYYceY",
+     "views": 43146,
+     "views_label": "4.3万",
+     "duration": "5:39",
+     "uploaded": "12-27",
+     "stats": "4.3万播放 · 5:39 · 12-27 · Kaito Ai",
+     "thumb": "https://i.ytimg.com/vi/3N-bvUYYceY/hqdefault.jpg",
+     "why": "一张图到整套品牌素材；简介标 #ad"
+    },
+    {
+     "id": "N1HI3St8Njc",
+     "title": "Dreamina Seedance 2.6 AI 产品广告教程（Dreamina Seedance 2.6 Tutorial: AI Product Ads）【付费合作：Dreamina】",
+     "channel": "Kingy AI",
+     "url": "https://www.youtube.com/watch?v=N1HI3St8Njc",
+     "views": 29390,
+     "views_label": "2.9万",
+     "duration": "7:39",
+     "uploaded": "12-28",
+     "stats": "2.9万播放 · 7:39 · 12-28 · Kingy AI",
+     "thumb": "https://i.ytimg.com/vi/N1HI3St8Njc/hqdefault.jpg",
+     "why": "产品广告教程；简介写明 Dreamina 赞助"
+    },
+    {
+     "id": "XkKSJ1z5mRA",
+     "title": "用 Seedance 2.6 复刻爆款趋势（I Recreated a Viral Trend with Seedance 2.6!）【付费合作：Dreamina】",
+     "channel": "DiegoTalksAI",
+     "url": "https://www.youtube.com/watch?v=XkKSJ1z5mRA",
+     "views": 21778,
+     "views_label": "2.2万",
+     "duration": "7:03",
+     "uploaded": "12-28",
+     "stats": "2.2万播放 · 7:03 · 12-28 · DiegoTalksAI",
+     "thumb": "https://i.ytimg.com/vi/XkKSJ1z5mRA/hqdefault.jpg",
+     "why": "复刻热门趋势；简介写明 Dreamina 赞助"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "theme_cards": 4,
+  "evidence_videos": 15
+ }
+}

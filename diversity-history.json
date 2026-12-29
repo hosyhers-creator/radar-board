@@ -2028,5 +2028,33 @@
   "genre": "comedy",
   "pattern": "把《异形》拍成 1971 年旧片颗粒质感",
   "title": "《Alien but it's 1971》：把《异形》拍成 1971 年旧片质感"
+ },
+ {
+  "date": "12-29",
+  "market": "overseas",
+  "genre": "drama",
+  "pattern": "女性自立价值观街边对白",
+  "title": "雪街上的大人和小女孩：女孩也可以自己买喜欢的东西"
+ },
+ {
+  "date": "12-29",
+  "market": "overseas",
+  "genre": "game",
+  "pattern": "单文件可玩 3D 游戏成品预告",
+  "title": "GPT-6.3 Astra 做出的 3D 马里奥：整个游戏只是一个 HTML 文件"
+ },
+ {
+  "date": "12-29",
+  "market": "overseas",
+  "genre": "product",
+  "pattern": "专业术语逐项改变同一场景",
+  "title": "同样一段摩托追逐，每换一个专业术语，画面就多一层"
+ },
+ {
+  "date": "12-29",
+  "market": "overseas",
+  "genre": "build",
+  "pattern": "方块到完整 3D 角色的建模延时",
+  "title": "Opus 5.6 建模延时：一个立方体逐步变成兔耳 3D 角色"
  }
 ]
