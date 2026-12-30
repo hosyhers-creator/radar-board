@@ -1,0 +1,301 @@
+{
+ "updated": "2026-12-30",
+ "market": "overseas",
+ "timezone": "Asia/Shanghai",
+ "collected_at": "2026-12-30 07:02–07:24（北京时间），另有当日补检索",
+ "window": "YouTube 采集（海外 202 条）",
+ "source": "overseas-daily-1230",
+ "themes": [
+  {
+   "id": "t1",
+   "badge": "上升速",
+   "title": "AI 作者把原创作品包装成电影预告片和连载",
+   "judgment": "今天 YouTube 上，The Noctuary 用正式电影预告片的形式发布原创丧尸系列《DAY ZERO》，拿到 141.9 万播放，但简介带 Higgsfield 推广链接。另有作者用星际、外星入侵和每日连载的形式持续更新原创作品。对 Topview：可以把用户生成的 16:9 成片剪成「片名出现 + 大场面」的预告片，开头 3 秒直接给最大场面。",
+   "evidence": [
+    {
+     "id": "Yw6kYr_2mVk",
+     "title": "《第一天》2027 官方预告片（DAY ZERO | Official Trailer (2027)）【推广链接：Higgsfield】",
+     "channel": "The Noctuary",
+     "url": "https://www.youtube.com/watch?v=Yw6kYr_2mVk",
+     "views": 1419053,
+     "views_label": "141.9万",
+     "duration": "2:05",
+     "uploaded": "12-29",
+     "stats": "141.9万播放 · 2:05 · 12-29 · The Noctuary",
+     "thumb": "https://i.ytimg.com/vi/Yw6kYr_2mVk/hqdefault.jpg",
+     "why": "原创丧尸系列预告片"
+    },
+    {
+     "id": "buhfeAYjbqc",
+     "title": "《泳池只能容一人》：怪诞短片（POOL CAPACITY ONE - Grotesque Short Film）",
+     "channel": "The Grotlings",
+     "url": "https://www.youtube.com/watch?v=buhfeAYjbqc",
+     "views": 58634,
+     "views_label": "5.9万",
+     "duration": "1:52",
+     "uploaded": "12-29",
+     "stats": "5.9万播放 · 1:52 · 12-29 · The Grotlings",
+     "thumb": "https://i.ytimg.com/vi/buhfeAYjbqc/hqdefault.jpg",
+     "why": "每日原创怪诞喜剧连载第 19 集"
+    },
+    {
+     "id": "n7T30A_WRBY",
+     "title": "Kling 4.5 改变了 AI 动作片：《光环》短片（Kling 4.5 Just Changed AI Action: Brutal Halo Short）",
+     "channel": "JSFILMZ",
+     "url": "https://www.youtube.com/watch?v=n7T30A_WRBY",
+     "views": 41985,
+     "views_label": "4.2万",
+     "duration": "2:22",
+     "uploaded": "12-29",
+     "stats": "4.2万播放 · 2:22 · 12-29 · JSFILMZ",
+     "thumb": "https://i.ytimg.com/vi/n7T30A_WRBY/hqdefault.jpg",
+     "why": "用新模型做游戏同人动作片；简介有作者自售素材链接"
+    },
+    {
+     "id": "VWuggKd2i3c",
+     "title": "《我们准备好了》：2040 年外星人入侵（WE ARE READY | Alien Invasion 2040 – Cinematic AI Short Film）",
+     "channel": "Next Millennia",
+     "url": "https://www.youtube.com/watch?v=VWuggKd2i3c",
+     "views": 31094,
+     "views_label": "3.1万",
+     "duration": "9:48",
+     "uploaded": "12-29",
+     "stats": "3.1万播放 · 9:48 · 12-29 · Next Millennia",
+     "thumb": "https://i.ytimg.com/vi/VWuggKd2i3c/hqdefault.jpg",
+     "why": "原创 AI 科幻片，超过 180 秒，只作主题证据"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "badge": "新出路",
+   "title": "同一提示词上下分屏，直接对比 Kling 4.5 和新模型",
+   "judgment": "创作者用同一段提示词生成上下两版童话动画，并在简介公开完整提示词，结尾用问题引导评论。两条对比视频来自同一频道，两条的评论率都偏低，已降权。另一类长教程展示用聊天工具加视频模型做完整动漫，但有工具赞助。对 Topview：可做 T1 与 Seedance 2.5 的同提示词分屏，接话术「Seedance 2.5 一样的效果，3.8折的价格」。",
+   "evidence": [
+    {
+     "id": "aOYxLXuFJH4",
+     "title": "Kling 4.5 对比 Muse Video 2：龙牙医（Kling 4.5 vs Muse Video 2 — The Dragon Dentist） · 疑似投流",
+     "channel": "AI Andy",
+     "url": "https://www.youtube.com/watch?v=aOYxLXuFJH4",
+     "views": 185448,
+     "views_label": "18.5万",
+     "duration": "0:44",
+     "uploaded": "12-28",
+     "stats": "18.5万播放 · 0:44 · 12-28 · AI Andy",
+     "thumb": "https://i.ytimg.com/vi/aOYxLXuFJH4/hqdefault.jpg",
+     "why": "同提示词上下对比，简介公开提示词"
+    },
+    {
+     "id": "56q9WPrqc6c",
+     "title": "Kling 4.5 对比 Muse Video 2：皇家健身房（Kling 4.5 vs Muse Video 2 — The Royal Gym） · 疑似投流",
+     "channel": "AI Andy",
+     "url": "https://www.youtube.com/watch?v=56q9WPrqc6c",
+     "views": 1017472,
+     "views_label": "101.7万",
+     "duration": "0:46",
+     "uploaded": "12-29",
+     "stats": "101.7万播放 · 0:46 · 12-29 · AI Andy",
+     "thumb": "https://i.ytimg.com/vi/56q9WPrqc6c/hqdefault.jpg",
+     "why": "播放高、评论极少，降权参考"
+    },
+    {
+     "id": "2-5nP-GsJ9U",
+     "title": "我用 ChatGPT 和 Kling 4.5 做了一部原创 10 分钟动漫（I Made an original 10-Minute Anime with ChatGPT + Kling4.5 (Full breakdown)）【付费合作：Higgsfield】",
+     "channel": "Noetic | AI",
+     "url": "https://www.youtube.com/watch?v=2-5nP-GsJ9U",
+     "views": 11153,
+     "views_label": "1.1万",
+     "duration": "18:05",
+     "uploaded": "12-29",
+     "stats": "1.1万播放 · 18:05 · 12-29 · Noetic | AI",
+     "thumb": "https://i.ytimg.com/vi/2-5nP-GsJ9U/hqdefault.jpg",
+     "why": "聊天工具串联长篇动漫制作"
+    },
+    {
+     "id": "C9n5c7YO7mU",
+     "title": "《许个愿》：用 Kling 4.5 做的恐怖动漫（Make a Wish | The Scariest Anime Made With Al | Higgsfield Kling 4.5）【品牌官方：Higgsfield】",
+     "channel": "Higgsfield AI",
+     "url": "https://www.youtube.com/watch?v=C9n5c7YO7mU",
+     "views": 45451,
+     "views_label": "4.5万",
+     "duration": "6:09",
+     "uploaded": "12-29",
+     "stats": "4.5万播放 · 6:09 · 12-29 · Higgsfield AI",
+     "thumb": "https://i.ytimg.com/vi/C9n5c7YO7mU/hqdefault.jpg",
+     "why": "工具官方账号发布的动漫样片"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "badge": "持续",
+   "title": "AI 做游戏仍在持续，转折点变成多个模型合作",
+   "judgment": "做游戏的内容从单人演示继续扩展到两个模型合作、多人作品合集和图形效果逐项教学。观众爱看「输入一句要求，最后得到一个完整游戏」的过程。对 Topview：可借这个结构展示一句提示词生成完整广告片，使用 Seedance 2.5「30 天无限」。",
+   "evidence": [
+    {
+     "id": "H-VuktIiB7I",
+     "title": "Claude Opus 5.6 加虚幻引擎，太疯狂了（CLAUDE OPUS 5.6 + UNREAL ENGINE IS MADNESS LMAOOOO）【推广链接：Higgsfield】",
+     "channel": "tef",
+     "url": "https://www.youtube.com/watch?v=H-VuktIiB7I",
+     "views": 70903,
+     "views_label": "7.1万",
+     "duration": "11:35",
+     "uploaded": "12-28",
+     "stats": "7.1万播放 · 11:35 · 12-28 · tef",
+     "thumb": "https://i.ytimg.com/vi/H-VuktIiB7I/hqdefault.jpg",
+     "why": "从构思到成片演示 AI 做游戏"
+    },
+    {
+     "id": "KtXUnBXE1yY",
+     "title": "人们正在用 AI 做的 20 个疯狂游戏（20 Crazy Games People Are Building With AI）",
+     "channel": "Code With Sahand",
+     "url": "https://www.youtube.com/watch?v=KtXUnBXE1yY",
+     "views": 42279,
+     "views_label": "4.2万",
+     "duration": "8:37",
+     "uploaded": "12-28",
+     "stats": "4.2万播放 · 8:37 · 12-28 · Code With Sahand",
+     "thumb": "https://i.ytimg.com/vi/KtXUnBXE1yY/hqdefault.jpg",
+     "why": "汇总多个不同的 AI 游戏"
+    },
+    {
+     "id": "gw02jp0SPuA",
+     "title": "你让 AI 做一个赛车游戏，结果得到这个（You Ask AI for a Racing Game. You Get This.）",
+     "channel": "Anansi Ex Machina",
+     "url": "https://www.youtube.com/shorts/gw02jp0SPuA",
+     "views": 20896,
+     "views_label": "2.1万",
+     "duration": "0:43",
+     "uploaded": "12-29",
+     "stats": "2.1万播放 · 0:43 · 12-29 · Anansi Ex Machina",
+     "thumb": "https://i.ytimg.com/vi/gw02jp0SPuA/hqdefault.jpg",
+     "why": "43 秒短片逐项增加图形效果"
+    },
+    {
+     "id": "cAlsnGx6MwA",
+     "title": "GPT 和 Claude 不再吵架，一起做了一款游戏（GPT and Claude Stopped Fighting and Built a Game Together）",
+     "channel": "Ado Jay",
+     "url": "https://www.youtube.com/watch?v=cAlsnGx6MwA",
+     "views": 20308,
+     "views_label": "2.0万",
+     "duration": "15:35",
+     "uploaded": "12-29",
+     "stats": "2.0万播放 · 15:35 · 12-29 · Ado Jay",
+     "thumb": "https://i.ytimg.com/vi/cAlsnGx6MwA/hqdefault.jpg",
+     "why": "把两个模型的角色关系当作游戏开发故事"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "badge": "持续",
+   "title": "跨年前的新年题材转向情侣回忆和新年愿望 MV",
+   "judgment": "明天就是 12 月 31 日。今天看到的新年 AI 内容包括多年伴侣每年跨年相伴的故事，以及把 2027 年新年愿望做成音乐视频；播放量还不高，部分 MV 教程是赞助内容。对 Topview：可做跨年当天可用的情侣或家庭年度回顾，用 Wan 3.0「30 秒 720p 只要 $1.20，365 天无限」批量制作不同版本。",
+   "evidence": [
+    {
+     "id": "tRR5-Pcy_jM",
+     "title": "倒计时之吻：永恒的 50 年代情歌（Countdown Kiss | A Timeless 50s Love Song 🎆 #oldies #50smusic #shorts）",
+     "channel": "Jukebox Hearts",
+     "url": "https://www.youtube.com/shorts/tRR5-Pcy_jM",
+     "views": 34368,
+     "views_label": "3.4万",
+     "duration": "0:24",
+     "uploaded": "12-29",
+     "stats": "3.4万播放 · 0:24 · 12-29 · Jukebox Hearts",
+     "thumb": "https://i.ytimg.com/vi/tRR5-Pcy_jM/hqdefault.jpg",
+     "why": "AI 歌曲和画面讲述相隔 71 年仍一起跨年的情侣；含亲吻画面，官方广告慎用"
+    },
+    {
+     "id": "cYr6Rh7XAVA",
+     "title": "我把 2027 年新年目标做成了电影感 AI 音乐视频（I Turned My 2027 New Year's Resolution Into a Cinematic AI Music Video）【付费合作：freebeat】",
+     "channel": "Sanky",
+     "url": "https://www.youtube.com/watch?v=cYr6Rh7XAVA",
+     "views": 29724,
+     "views_label": "3.0万",
+     "duration": "5:22",
+     "uploaded": "12-28",
+     "stats": "3.0万播放 · 5:22 · 12-28 · Sanky",
+     "thumb": "https://i.ytimg.com/vi/cYr6Rh7XAVA/hqdefault.jpg",
+     "why": "新年愿望转成电影感 MV"
+    },
+    {
+     "id": "UsyENNzyTds",
+     "title": "跨年夜特别篇：2026 年 AI 女同情侣系列（NEW YEAR'S EVE SPECIAL | AI GL SERIES 2026）",
+     "channel": "Silver Blush",
+     "url": "https://www.youtube.com/watch?v=UsyENNzyTds",
+     "views": 26139,
+     "views_label": "2.6万",
+     "duration": "9:19",
+     "uploaded": "12-29",
+     "stats": "2.6万播放 · 9:19 · 12-29 · Silver Blush",
+     "thumb": "https://i.ytimg.com/vi/UsyENNzyTds/hqdefault.jpg",
+     "why": "连载剧借跨年夜做特别篇"
+    },
+    {
+     "id": "3r9sl17412E",
+     "title": "他遵守了 50 年的承诺（He Kept His Promise for 50 Years 🥹❤️ #fyp #shorts #romcom #newyears）",
+     "channel": "Ever After Scenes",
+     "url": "https://www.youtube.com/shorts/3r9sl17412E",
+     "views": 17432,
+     "views_label": "1.7万",
+     "duration": "0:30",
+     "uploaded": "12-29",
+     "stats": "1.7万播放 · 0:30 · 12-29 · Ever After Scenes",
+     "thumb": "https://i.ytimg.com/vi/3r9sl17412E/hqdefault.jpg",
+     "why": "50 年跨年夜传统的温情短片；简介未明确写 AI，未独立验证"
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "badge": "持续",
+   "title": "Seedance 2.6 产品广告教程继续用统一的推广文案",
+   "judgment": "下面几条产品广告教程都带 Dreamina 的专属链接，提供免费生成次数，标题还高频使用「2027 年最佳 AI 视频模型」等相近说法。内容形式值得参考：不实拍，用一张照片或一句描述扩展成多条产品广告。对 Topview：可直接做「一张产品图 → 三条 16:9 广告」的自然演示，并突出 Seedance 2.5 和 T1「30 天无限」。",
+   "evidence": [
+    {
+     "id": "b1uRGlurYoU",
+     "title": "我用 Codex 和 Dreamina Seedance 2.6 做了 3 条产品广告，无需拍摄（I Created 3 Product Ads With Codex and Dreamina Seedance 2.6 — No Filming Required!）【推广链接：Dreamina】",
+     "channel": "AI EXPLORE",
+     "url": "https://www.youtube.com/watch?v=b1uRGlurYoU",
+     "views": 65127,
+     "views_label": "6.5万",
+     "duration": "6:08",
+     "uploaded": "12-23",
+     "stats": "6.5万播放 · 6:08 · 12-23 · AI EXPLORE",
+     "thumb": "https://i.ytimg.com/vi/b1uRGlurYoU/hqdefault.jpg",
+     "why": "智能助手加视频模型批量做广告"
+    },
+    {
+     "id": "F3MlCZmtd0o",
+     "title": "1 张照片，用 Seedance 2.6 做 2 条广告（1 Photo, 2 Ads with Seedance 2.6 | Is Seedance 3.0 the 2027 Best AI Video Model?）【推广链接：Dreamina】",
+     "channel": "Kaito Ai",
+     "url": "https://www.youtube.com/watch?v=F3MlCZmtd0o",
+     "views": 51363,
+     "views_label": "5.1万",
+     "duration": "9:30",
+     "uploaded": "12-25",
+     "stats": "5.1万播放 · 9:30 · 12-25 · Kaito Ai",
+     "thumb": "https://i.ytimg.com/vi/F3MlCZmtd0o/hqdefault.jpg",
+     "why": "一张照片生成两条广告"
+    },
+    {
+     "id": "wNdqaSsThm0",
+     "title": "先做一条剧情广告，再让智能助手做 3 条（AI Drama Ad, Then My Agent Made 3 More | Seedance 2.6 | 2027 Best AI Video Model | Seedance 3.0?）【推广链接：Dreamina】",
+     "channel": "Marcus AI Tool Hunt",
+     "url": "https://www.youtube.com/watch?v=wNdqaSsThm0",
+     "views": 31962,
+     "views_label": "3.2万",
+     "duration": "7:18",
+     "uploaded": "12-24",
+     "stats": "3.2万播放 · 7:18 · 12-24 · Marcus AI Tool Hunt",
+     "thumb": "https://i.ytimg.com/vi/wNdqaSsThm0/hqdefault.jpg",
+     "why": "由一条剧情广告扩展出更多版本"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "theme_cards": 5,
+  "evidence_videos": 19
+ }
+}
