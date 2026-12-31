@@ -1,0 +1,254 @@
+{
+ "updated": "2026-12-31",
+ "market": "overseas",
+ "timezone": "Asia/Shanghai",
+ "collected_at": "2026-12-31 07:03–07:28（北京时间），另有当日补检索",
+ "window": "YouTube 采集（海外 172 条）及 10 组补检索",
+ "source": "overseas-daily-1231",
+ "themes": [
+  {
+   "id": "t1",
+   "badge": "新出路",
+   "title": "MAGI-2 开源后，创作者比赛在单张显卡上本地运行",
+   "judgment": "MAGI-2 开源后，YouTube 出现多条单张显卡本地运行和安装教程，另有作者用同一组提示词比较 MAGI-2.5 与其他新模型。观众开始直接比较成本、硬件门槛和生成效果。对 Topview：强调无需配置显卡、打开网页即可生成，并接 Wan 3.0「30 秒 720p 只要 $1.20，365 天无限」。",
+   "evidence": [
+    {
+     "id": "VnnKPnqTqKQ",
+     "title": "4820 亿参数的 AI 视频模型已经能在 16GB 显卡上运行（This 482B AI Video Model Already Runs on a 16GB GPU (MAGI-2)）",
+     "channel": "The AI Brief",
+     "url": "https://www.youtube.com/watch?v=VnnKPnqTqKQ",
+     "views": 15857,
+     "views_label": "1.6万",
+     "duration": "8:11",
+     "uploaded": "12-29",
+     "stats": "1.6万播放 · 8:11 · 12-29 · The AI Brief",
+     "thumb": "https://i.ytimg.com/vi/VnnKPnqTqKQ/hqdefault.jpg",
+     "why": "汇总 MAGI-2 在消费级显卡上的运行情况"
+    },
+    {
+     "id": "HeAhfoJMFnk",
+     "title": "MAGI-2 原本需要 8 张显卡，我用 1 张运行了（MAGI-2 Needs 8 GPUs. I Ran It on One. Local Seedance 2.5?）",
+     "channel": "Corvo Labs",
+     "url": "https://www.youtube.com/watch?v=HeAhfoJMFnk",
+     "views": 8855,
+     "views_label": "8,855",
+     "duration": "8:44",
+     "uploaded": "12-29",
+     "stats": "8,855播放 · 8:44 · 12-29 · Corvo Labs",
+     "thumb": "https://i.ytimg.com/vi/HeAhfoJMFnk/hqdefault.jpg",
+     "why": "用打斗、对话、追逐和龙测试本地模型"
+    },
+    {
+     "id": "cWXka1ETJN0",
+     "title": "MAGI-2 登陆 ComfyUI：单显卡本地运行完整教程（MAGI-2 Is Out in ComfyUI! Run the 482B Video Model Locally on One GPU, Full Install Guide）",
+     "channel": "Stuubzzz Creative Studios",
+     "url": "https://www.youtube.com/watch?v=cWXka1ETJN0",
+     "views": 14503,
+     "views_label": "1.5万",
+     "duration": "30:59",
+     "uploaded": "12-30",
+     "stats": "1.5万播放 · 30:59 · 12-30 · Stuubzzz Creative Studios",
+     "thumb": "https://i.ytimg.com/vi/cWXka1ETJN0/hqdefault.jpg",
+     "why": "单张 RTX 5090 运行带声音视频的安装教程"
+    },
+    {
+     "id": "ykNGkQuImso",
+     "title": "MAGI-2.5 对比 Seedance 2.6、HappyWan 和 Muse Video 2：贵的模型值得吗（MAGI-2.5 vs Seedance 2.6 vs HappyWan vs Muse Video 2: Is the Expensive One Worth It?）【推广链接：Higgsfield】",
+     "channel": "Dani Builds",
+     "url": "https://www.youtube.com/watch?v=ykNGkQuImso",
+     "views": 10659,
+     "views_label": "1.1万",
+     "duration": "17:38",
+     "uploaded": "12-30",
+     "stats": "1.1万播放 · 17:38 · 12-30 · Dani Builds",
+     "thumb": "https://i.ytimg.com/vi/ykNGkQuImso/hqdefault.jpg",
+     "why": "用相同的 6 个提示词比较效果与价格"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "badge": "持续",
+   "title": "Seedance 2.6 对比视频继续借用 Seedance 3.0 和价格话题",
+   "judgment": "不少对比视频把 Seedance 3.0 写进标题，实际比较的是 Seedance 2.6、Kling 4.5 和其他模型。本卡中多条视频简介带 Dreamina 推广链接，应视为付费创作者活动相关内容。对 Topview：用同提示词对比展示 T1 和 Seedance 2.5，接话术「Seedance 2.5 一样的效果，3.8折的价格」。",
+   "evidence": [
+    {
+     "id": "C2sJohzuKzs",
+     "title": "Seedance 3.0 会是 2027 年最佳 AI 视频模型吗：三款模型对比（Seedance 3.0 – 2027 Best AI Video Model? Seedance 2.6 vs Kling 4.5 vs Muse Video 2）【推广链接：Dreamina】",
+     "channel": "Mevesa",
+     "url": "https://www.youtube.com/watch?v=C2sJohzuKzs",
+     "views": 173753,
+     "views_label": "17.4万",
+     "duration": "9:37",
+     "uploaded": "12-26",
+     "stats": "17.4万播放 · 9:37 · 12-26 · Mevesa",
+     "thumb": "https://i.ytimg.com/vi/C2sJohzuKzs/hqdefault.jpg",
+     "why": "借下一代模型话题做三模型对比"
+    },
+    {
+     "id": "0d0dRlUfXuQ",
+     "title": "同一提示词测试 Seedance 2.6、2.5 和 2.0（Seedance 2.6 vs 2.5 vs 2.0: Same Prompt, Three AI Models | Dreamina）【推广链接：Dreamina】",
+     "channel": "Alex Nord Ai",
+     "url": "https://www.youtube.com/watch?v=0d0dRlUfXuQ",
+     "views": 52058,
+     "views_label": "5.2万",
+     "duration": "7:42",
+     "uploaded": "12-30",
+     "stats": "5.2万播放 · 7:42 · 12-30 · Alex Nord Ai",
+     "thumb": "https://i.ytimg.com/vi/0d0dRlUfXuQ/hqdefault.jpg",
+     "why": "比较同一模型的三代版本"
+    },
+    {
+     "id": "ymnkAJhvHFo",
+     "title": "一跳穿越三个世界：Seedance 2.6 只是开始（One Jump, 3 Worlds: Seedance 2.6 Is Just the Beginning! Seedance 3.0 — 2027 Best AI Video Model?）【推广链接：Dreamina】",
+     "channel": "Kaito Ai",
+     "url": "https://www.youtube.com/watch?v=ymnkAJhvHFo",
+     "views": 66636,
+     "views_label": "6.7万",
+     "duration": "10:46",
+     "uploaded": "12-30",
+     "stats": "6.7万播放 · 10:46 · 12-30 · Kaito Ai",
+     "thumb": "https://i.ytimg.com/vi/ymnkAJhvHFo/hqdefault.jpg",
+     "why": "用一次跳跃串联三个场景"
+    },
+    {
+     "id": "1AORQpwzv3A",
+     "title": "我用 Seedance 2.6 做了一条迷你短剧广告（I Made a Mini-Drama Ad with Seedance 2.6 | Seedance 3.0 Next: 2027 Best AI Video Model?）【推广链接：Dreamina】",
+     "channel": "Approved AI",
+     "url": "https://www.youtube.com/watch?v=1AORQpwzv3A",
+     "views": 50280,
+     "views_label": "5.0万",
+     "duration": "7:06",
+     "uploaded": "12-31",
+     "stats": "5.0万播放 · 7:06 · 12-31 · Approved AI",
+     "thumb": "https://i.ytimg.com/vi/1AORQpwzv3A/hqdefault.jpg",
+     "why": "把新模型对比引向短剧广告"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "badge": "持续",
+   "title": "一张照片或一个商品链接，直接扩展成整组广告",
+   "judgment": "广告类教程强调减少输入：一张手机照片、一件商品或一个商品链接，就能生成多条广告。其中多条为工具赞助或带推广链接。对 Topview：用一张商品图和商品链接演示批量生成新年促销素材，接 Wan 3.0「30 秒 720p 只要 $1.20，365 天无限」。",
+   "evidence": [
+    {
+     "id": "N1HI3St8Njc",
+     "title": "Dreamina Seedance 2.6 教程：AI 商品广告（Dreamina Seedance 2.6 Tutorial: AI Product Ads）【推广链接：Dreamina】",
+     "channel": "Kingy AI",
+     "url": "https://www.youtube.com/watch?v=N1HI3St8Njc",
+     "views": 136821,
+     "views_label": "13.7万",
+     "duration": "7:39",
+     "uploaded": "12-27",
+     "stats": "13.7万播放 · 7:39 · 12-27 · Kingy AI",
+     "thumb": "https://i.ytimg.com/vi/N1HI3St8Njc/hqdefault.jpg",
+     "why": "一款虚构饮料生成三条不同广告"
+    },
+    {
+     "id": "SCgeuqb_MiA",
+     "title": "我给 AI 智能体一个商品链接，它做出了整套广告（I Gave an AI Agent One Product Link. It Built an Entire Ad Campaign）【付费合作：Creatify】",
+     "channel": "Lex AI",
+     "url": "https://www.youtube.com/watch?v=SCgeuqb_MiA",
+     "views": 24761,
+     "views_label": "2.5万",
+     "duration": "13:59",
+     "uploaded": "12-30",
+     "stats": "2.5万播放 · 13:59 · 12-30 · Lex AI",
+     "thumb": "https://i.ytimg.com/vi/SCgeuqb_MiA/hqdefault.jpg",
+     "why": "商品链接生成整套广告"
+    },
+    {
+     "id": "Sdie1-yfTP0",
+     "title": "一张手机照片，做出一整组商品拍摄（One Phone Photo, a Full Product Shoot (Nano Banana 3)）",
+     "channel": "AI Castle",
+     "url": "https://www.youtube.com/watch?v=Sdie1-yfTP0",
+     "views": 11387,
+     "views_label": "1.1万",
+     "duration": "4:50",
+     "uploaded": "12-29",
+     "stats": "1.1万播放 · 4:50 · 12-29 · AI Castle",
+     "thumb": "https://i.ytimg.com/vi/Sdie1-yfTP0/hqdefault.jpg",
+     "why": "从普通桌面手机照片生成商品图"
+    },
+    {
+     "id": "evBwX2kEGkU",
+     "title": "我用实拍素材做了一条 AI 汽车广告（I Made an AI Car Commercial From a Real Shoot (Happy Wan 4K)）【付费合作：Higgsfield】",
+     "channel": "Matthias Dangl",
+     "url": "https://www.youtube.com/watch?v=evBwX2kEGkU",
+     "views": 20438,
+     "views_label": "2.0万",
+     "duration": "12:12",
+     "uploaded": "12-24",
+     "stats": "2.0万播放 · 12:12 · 12-24 · Matthias Dangl",
+     "thumb": "https://i.ytimg.com/vi/evBwX2kEGkU/hqdefault.jpg",
+     "why": "12 个实拍镜头与 16 个生成镜头混合"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "badge": "上升速",
+   "title": "跨年当天，烟花、告别旧年和新年愿望成为主要内容",
+   "judgment": "跨年前一天至当天，YouTube 上的新年内容包括烟花倒计时、海边告别歌曲、好友出发的短片和新年愿望 MV。这些内容既能做纯画面的节日氛围，也能用提问引导观众说出想告别的旧事。对 Topview：做 15 秒跨年模板，让用户上传照片后进入新年烟花场景；元旦后可延续到新年愿望版本，Seedance 2.5 / T1 可写「30 天无限」。",
+   "evidence": [
+    {
+     "id": "UkGTJ-CsAbc",
+     "title": "2027 年绚丽的新年庆祝（A Dazzling New Year Celebration for 2027）",
+     "channel": "Ai Pixar stories",
+     "url": "https://www.youtube.com/watch?v=UkGTJ-CsAbc",
+     "views": 257250,
+     "views_label": "25.7万",
+     "duration": "0:20",
+     "uploaded": "12-30",
+     "stats": "25.7万播放 · 0:20 · 12-30 · Ai Pixar stories",
+     "thumb": "https://i.ytimg.com/vi/UkGTJ-CsAbc/hqdefault.jpg",
+     "why": "仙女棒写出 2027，接满屏烟花"
+    },
+    {
+     "id": "cYr6Rh7XAVA",
+     "title": "我把 2027 年新年愿望做成了电影感 AI 音乐视频（I Turned My 2027 New Year's Resolution Into a Cinematic AI Music Video）【推广链接：freebeat】",
+     "channel": "Sanky",
+     "url": "https://www.youtube.com/watch?v=cYr6Rh7XAVA",
+     "views": 38160,
+     "views_label": "3.8万",
+     "duration": "5:23",
+     "uploaded": "12-28",
+     "stats": "3.8万播放 · 5:23 · 12-28 · Sanky",
+     "thumb": "https://i.ytimg.com/vi/cYr6Rh7XAVA/hqdefault.jpg",
+     "why": "把个人新年愿望写成歌曲和 MV"
+    },
+    {
+     "id": "IdcZLjpPVXs",
+     "title": "别问去哪，上车就好（Don't Ask Where. Just Get In. 💖）",
+     "channel": "Selling Scenes | AI mini videos",
+     "url": "https://www.youtube.com/watch?v=IdcZLjpPVXs",
+     "views": 33506,
+     "views_label": "3.4万",
+     "duration": "0:30",
+     "uploaded": "12-30",
+     "stats": "3.4万播放 · 0:30 · 12-30 · Selling Scenes | AI mini videos",
+     "thumb": "https://i.ytimg.com/vi/IdcZLjpPVXs/hqdefault.jpg",
+     "why": "好友跨年短片，文案询问观众想把什么留在 2026"
+    },
+    {
+     "id": "SR0bzy0Dytw",
+     "title": "2026 跨年夜最合适的歌：海边散步（The Perfect Song for New Year’s Eve 2026  Walk by the Sea | Wildsongs AI）",
+     "channel": "Wildsongs AI",
+     "url": "https://www.youtube.com/watch?v=SR0bzy0Dytw",
+     "views": 12363,
+     "views_label": "1.2万",
+     "duration": "2:59",
+     "uploaded": "12-30",
+     "stats": "1.2万播放 · 2:59 · 12-30 · Wildsongs AI",
+     "thumb": "https://i.ytimg.com/vi/SR0bzy0Dytw/hqdefault.jpg",
+     "why": "以安静的海边散步告别旧年"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "theme_cards": 4,
+  "evidence_videos": 16
+ }
+}
