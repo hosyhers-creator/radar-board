@@ -65,10 +65,16 @@
     "retro": 1
    },
    "hist": {
-    "days": 0,
-    "total": 0,
-    "counts": {},
-    "range": ""
+    "days": 1,
+    "total": 5,
+    "counts": {
+     "holiday": 1,
+     "cinema": 1,
+     "reveal": 1,
+     "drama": 1,
+     "animal": 1
+    },
+    "range": "01-01～01-01"
    }
   }
  }
